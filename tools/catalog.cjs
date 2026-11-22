@@ -1,6 +1,8 @@
 #!/usr/bin/env node
-/* Writes data/catalog.json, the list on the home screen: each test's id, its four topics, and
-   its length in minutes (from the recorded audio, plus the pauses and 2 minutes to check).
+/* Writes the lists on the home screen:
+   data/catalog.json          each listening test's id, its four topics, and its length in minutes
+                              (from the recorded audio, plus the pauses and 2 minutes to check)
+   data/reading-catalog.json  each reading test's id and the titles of its three passages (60 minutes)
      node tools/catalog.cjs */
 const fs = require('fs');
 const path = require('path');
@@ -8,14 +10,10 @@ const { steps } = require('../js/timeline.js');
 const { partWords } = require('../tests/checks/structure.cjs');
 
 const ROOT = path.join(__dirname, '..');
-const TESTS = path.join(ROOT, 'data', 'tests');
-const OUT = path.join(ROOT, 'data', 'catalog.json');
 const CHECK_MIN = 2;
+const READING_MIN = 60;
 const WPM = 150;
 const pad = n => String(n).padStart(2, '0');
-
-const ids = () => fs.readdirSync(TESTS).filter(f => /^\d\d\.json$/.test(f)).map(f => Number(f.slice(0, 2))).sort((a, b) => a - b);
-const load = id => JSON.parse(fs.readFileSync(path.join(TESTS, `${pad(id)}.json`), 'utf8'));
 
 function durations(id) {
   const p = path.join(ROOT, 'audio', pad(id), 'index.json');
@@ -32,21 +30,34 @@ function minutes(test) {
   return Math.round((audio + waits) / 60 + CHECK_MIN);
 }
 
-const entry = test => ({ id: test.id, topics: test.parts.map(p => p.topic), minutes: minutes(test) });
-const build = () => ids().map(id => entry(load(id)));
+const LISTS = [
+  { dir: path.join(ROOT, 'data', 'tests'), out: path.join(ROOT, 'data', 'catalog.json'), minutes },
+  { dir: path.join(ROOT, 'data', 'reading'), out: path.join(ROOT, 'data', 'reading-catalog.json'), minutes: () => READING_MIN }
+];
 
-/* For the checker: the catalog must list every test with its current topics. */
+const tests = list => (fs.existsSync(list.dir) ? fs.readdirSync(list.dir) : []).filter(f => /^\d\d\.json$/.test(f)).sort()
+  .map(f => JSON.parse(fs.readFileSync(path.join(list.dir, f), 'utf8')));
+const build = list => tests(list).map(t => ({ id: t.id, topics: t.parts.map(p => p.topic), minutes: list.minutes(t) }));
+const sign = t => `${t.id}:${t.topics.join('|')}`;
+
+/* For the checker: each list must hold every test with its current topics. */
 function stale() {
-  if (!fs.existsSync(OUT)) return 'data/catalog.json is missing';
-  const have = JSON.parse(fs.readFileSync(OUT, 'utf8')).map(t => `${t.id}:${t.topics.join('|')}`);
-  const want = ids().map(id => { const t = load(id); return `${t.id}:${t.parts.map(p => p.topic).join('|')}`; });
-  return have.join('\n') === want.join('\n') ? '' : 'data/catalog.json is out of date';
+  for (const list of LISTS) {
+    const name = path.relative(ROOT, list.out);
+    if (!fs.existsSync(list.out)) return `${name} is missing`;
+    const have = JSON.parse(fs.readFileSync(list.out, 'utf8')).map(sign).join('\n');
+    const want = tests(list).map(t => sign({ id: t.id, topics: t.parts.map(p => p.topic) })).join('\n');
+    if (have !== want) return `${name} is out of date`;
+  }
+  return '';
 }
 
 if (require.main === module) {
-  const list = build();
-  fs.writeFileSync(OUT, `${JSON.stringify(list, null, 1)}\n`);
-  console.log(`data/catalog.json: ${list.length} tests, ${list.reduce((t, x) => t + x.minutes, 0)} minutes in all`);
+  for (const list of LISTS) {
+    const rows = build(list);
+    fs.writeFileSync(list.out, `${JSON.stringify(rows, null, 1)}\n`);
+    console.log(`${path.relative(ROOT, list.out)}: ${rows.length} tests, ${rows.reduce((t, x) => t + x.minutes, 0)} minutes in all`);
+  }
 }
 
-module.exports = { build, stale };
+module.exports = { stale };

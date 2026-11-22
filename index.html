@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IELTS Listening Practice</title>
-<meta name="description" content="30 full IELTS Listening practice tests: 4 parts, 40 questions, about 30–33 minutes each, played once like the real exam, with band scores and transcripts.">
+<title>IELTS Listening and Reading Practice</title>
+<meta name="description" content="Full IELTS practice tests. Listening: 4 parts, 40 questions, played once like the real exam. Academic Reading: 3 passages, 40 questions, 60 minutes. Band scores, and every answer shown where it is heard or read.">
 <link rel="canonical" href="https://kikulik.github.io/ielts-listening/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kikulik.github.io/ielts-listening/">
-<meta property="og:site_name" content="IELTS Listening Practice">
-<meta property="og:title" content="IELTS Listening Practice: 30 full tests">
-<meta property="og:description" content="Four parts, 40 questions, about 30–33 minutes, the audio played once like the real exam. Band score, answer key and transcript after every test. Free, no sign-up.">
+<meta property="og:site_name" content="IELTS Listening and Reading Practice">
+<meta property="og:title" content="IELTS Listening and Reading Practice: full tests">
+<meta property="og:description" content="Listening tests with the audio played once like the real exam, and 60-minute Academic Reading tests. Band score and answer key after every test. Free, no sign-up.">
 <meta property="og:image" content="https://kikulik.github.io/ielts-listening/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,14 +23,16 @@
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/exam.css">
 <link rel="stylesheet" href="css/results.css">
+<link rel="stylesheet" href="css/reading.css">
 </head>
 <body>
 <main id="app">
   <section id="home" class="screen" aria-labelledby="home-title">
     <header class="masthead">
-      <p class="eyebrow">Academic and General Training · Listening</p>
-      <h1 id="home-title">IELTS Listening Practice</h1>
-      <p class="lead">Thirty full tests in the real exam format: four parts, 40 questions, about 30–33 minutes. Each recording plays once, with time to read the questions first and to check your answers after.</p>
+      <p class="eyebrow" id="home-eyebrow">Academic and General Training · Listening</p>
+      <h1 id="home-title">IELTS Listening and Reading Practice</h1>
+      <div id="skill-pick" class="seg skills" role="group" aria-label="Which paper"></div>
+      <p class="lead" id="home-lead"></p>
       <div id="stats" class="stats" aria-live="polite"></div>
     </header>
 
@@ -40,23 +42,29 @@
         <div id="mode-pick" class="seg"></div>
         <p id="mode-hint" class="hint"></p>
       </fieldset>
-      <fieldset class="pick">
+      <fieldset class="pick" data-for="listening">
         <legend>Time to check at the end</legend>
         <div id="review-pick" class="seg"></div>
         <p id="review-hint" class="hint"></p>
       </fieldset>
     </div>
 
-    <h2 class="list-title">Choose a test</h2>
+    <h2 class="list-title" id="list-title">Choose a test</h2>
     <ol id="test-list" class="tests"></ol>
 
     <aside class="note sheet">
       <h3>Before you start</h3>
-      <ul>
+      <ul data-for="listening">
         <li>Use headphones and a quiet room. Each test takes about 30–33 minutes; you cannot pause it in exam mode.</li>
         <li>Spelling counts. Capitals don’t. Keep to the word limit: “ONE WORD ONLY” means one word.</li>
         <li>The band score uses the usual IELTS Listening conversion of your mark out of 40. It is an estimate: the real conversion moves by a mark or so between test versions.</li>
         <li>These are original practice tests in the IELTS format, not official IELTS material, and this site has no connection with IELTS, the British Council, IDP or Cambridge. The recordings use computer voices.</li>
+      </ul>
+      <ul data-for="reading">
+        <li>Each test has three passages and 40 questions. In exam mode you have 60 minutes for all of it, with no extra time at the end; about 20 minutes a passage is the usual plan.</li>
+        <li>Answers you type must be words taken from the passage, spelled as they are there. Capitals don’t count. Keep to the word limit: “ONE WORD ONLY” means one word.</li>
+        <li>The band score uses the usual Academic Reading conversion of your mark out of 40. It is an estimate: the real conversion moves by a mark or so between test versions.</li>
+        <li>These are original practice tests in the IELTS format, not official IELTS material, and this site has no connection with IELTS, the British Council, IDP or Cambridge.</li>
       </ul>
     </aside>
   </section>
@@ -67,7 +75,7 @@
       <h2 id="intro-title"></h2>
       <ol id="intro-parts" class="intro-parts"></ol>
       <p id="intro-time" class="meta"></p>
-      <div class="soundcheck">
+      <div class="soundcheck" id="intro-sound">
         <button id="sound-check" class="btn ghost" type="button">Play sound check</button>
         <label class="volume">Volume <input id="intro-volume" type="range" min="0" max="1" step="0.05"></label>
       </div>
@@ -77,7 +85,7 @@
     </div>
   </section>
 
-  <section id="exam" class="screen" hidden aria-label="Listening test">
+  <section id="exam" class="screen" hidden aria-label="Test">
     <div class="console">
       <div class="console-row">
         <p class="where"><b id="c-test"></b> <span id="c-part"></span></p>
@@ -113,7 +121,7 @@
       </div>
     </div>
     <div class="sheet">
-      <h3>By part</h3>
+      <h3 id="r-by-part">By part</h3>
       <div id="r-parts" class="bars"></div>
       <h3>By question type</h3>
       <div id="r-kinds" class="bars"></div>
@@ -124,8 +132,8 @@
       <div id="r-answers"></div>
     </div>
     <div class="sheet">
-      <h3>Transcripts</h3>
-      <p class="hint">Highlighted words are where each answer is heard. Play any section again to listen for what you missed.</p>
+      <h3 id="r-text-title">Transcripts</h3>
+      <p class="hint" id="r-text-hint"></p>
       <div id="r-transcripts"></div>
     </div>
     <div class="actions">
@@ -145,7 +153,9 @@
 <script src="js/render-gap.js"></script>
 <script src="js/render-choice.js"></script>
 <script src="js/questions.js"></script>
+<script src="js/reading.js"></script>
 <script src="js/player.js"></script>
+<script src="js/clock.js"></script>
 <script src="js/console.js"></script>
 <script src="js/exam.js"></script>
 <script src="js/transcript.js"></script>

@@ -1,0 +1,229 @@
+{
+  "id": 2,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The Rosetta Stone",
+      "paras": [
+        "In July 1799, French soldiers in the Nile Delta were [[1|strengthening the defences of an old fort]] near the town of Rashid, known to Europeans as Rosetta. In a wall that they were pulling down they came upon a broken slab of dark stone, one face of which was covered with carved writing. The officer in charge, Pierre-François Bouchard, saw that it might be important and had it sent to Cairo, to the scholars who had accompanied Napoleon Bonaparte's army to Egypt.",
+        "What excited the scholars was that the slab carried three bands of writing. The uppermost was in hieroglyphs, the picture-signs that cover the walls of Egyptian temples, and [[2|it had suffered most, for the top of the stone was missing]]. The middle band was in a flowing script which none of them recognised, now called Demotic; the lowest was in ancient Greek, which they could read. The three inscriptions, as the Greek itself made clear, said the same thing, and here at last was a possible key to a script that nobody had been able to read for some fourteen centuries.",
+        "As a document, the text is unremarkable. It is a decree issued in 196 BC by [[3|a council of priests meeting at Memphis]], and it lists the honours to be paid to the young king, Ptolemy V, in return for favours he had shown to the temples, among them a reduction in their taxes. The Ptolemies were a Greek-speaking dynasty: Greek was the language of government, Demotic the everyday script of literate Egyptians, and hieroglyphs the ancient script of religious monuments. Copies of the decree were to be placed in temples throughout the country, and [[4|parts of several others have since come to light]].",
+        "The French did not keep their prize for long. In 1801 their army in Egypt surrendered to the British, and under the terms of the surrender [[5|the antiquities it had collected, the stone among them]], passed to Britain. The stone reached Portsmouth in February 1802 and was placed in the British Museum, which holds it to this day. French scholarship lost less than might be supposed, however. [[6|Before the stone was given up, its surface had been covered with ink and sheets of paper pressed against it]], and the resulting prints were already circulating among scholars in Europe.",
+        "The Greek was soon translated, and it was widely expected that the rest would follow within months. It did not. The chief obstacle was a belief, inherited from Greek and Roman writers, that hieroglyphs were not writing in the ordinary sense: each sign was supposed to stand for an [[8|idea]], with a hidden religious meaning, and not for a sound. Scholars therefore turned first to the Demotic. In 1802 a Swedish diplomat, Johan David Åkerblad, located the names of several people in it by comparing it with the Greek, but he wrongly decided that the script was an alphabet and nothing more, and he made little further progress.",
+        "The next advance came from Thomas Young, an English physician and physicist, who took up the problem in 1814. It was already suspected that the oval rings, or cartouches, which enclose certain groups of hieroglyphs contain the names of rulers. Young matched the cartouches on the stone with the name Ptolemy in the Greek and assigned sounds to the signs inside them, several of them correctly. But Young never abandoned the old belief entirely. In his view the Egyptians had spelled words by sound only when they had [[9|foreign]] names to record, and everything else was symbolic. He set out his results in 1819 in an article for the Encyclopaedia Britannica.",
+        "The man who went further was Jean-François Champollion, a French scholar who had been absorbed in ancient Egypt since boyhood and who had, crucially, learned [[10|Coptic]], the language of Egypt's Christians, which is descended from that of the pharaohs. Among the material he worked on was a copy of the inscriptions on an [[11|obelisk]] from Philae which an English collector had brought home; they gave him the name of a queen, Cleopatra, to set beside that of Ptolemy. The two names have several sounds in common, and the signs for those sounds appeared exactly where they should. Then, in September 1822, he received drawings of inscriptions from Abu Simbel, a temple far older than the Greek period. One cartouche began with a picture of the [[12|sun]], for which the Coptic word is 're', and ended with two signs he already knew as 's'. He recognised the name of the pharaoh Ramesses. If an Egyptian name of such antiquity was spelled by sound, then sound-signs were not a late device for writing the names of outsiders but had belonged to the script from the start.",
+        "Later that month his findings, set out in the form of a [[13|letter]] to the secretary of a learned academy in Paris, were read to its members, with Young among the audience. Within two years he had shown that hieroglyphic writing is a mixed system, in which some signs stand for sounds, some for whole words, and some are not pronounced at all but indicate the kind of thing a word refers to.",
+        "The stone itself has continued to yield surprises. For two centuries it was described as black basalt. When it was cleaned in 1999, [[7|the darkness proved to be largely the work of human hands]]: a layer of protective wax, the remains of printers' ink, and the dirt left by the fingers of generations of visitors. Beneath them was a grey stone with a pink vein, of a kind called granodiorite."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The stone was found in the course of a search for ancient objects.", "answer": "FALSE" },
+            { "q": 2, "text": "More has been lost from the hieroglyphic text than from either of the other two.", "answer": "TRUE" },
+            { "q": 3, "text": "Ptolemy V was present when the priests met at Memphis.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "The Rosetta Stone is the only known example of the decree.", "answer": "FALSE" },
+            { "q": 5, "text": "The stone was regarded as the most valuable of the antiquities handed over by the French.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "Copies of the inscriptions were made while the stone was still in French hands.", "answer": "TRUE" },
+            { "q": 7, "text": "The colour of the stone was partly the result of substances that reached it after its discovery.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "flow",
+          "title": "Steps towards reading the hieroglyphs",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Scholars begin by assuming that each hieroglyph represents an {8} and has nothing to do with speech.",
+            "1802: Åkerblad identifies some personal names in the Demotic text.",
+            "1814–19: Young works out the sounds of some signs in the name Ptolemy, but thinks that only {9} names were written in this way.",
+            "Champollion, who knows the {10} language, compares the name Ptolemy with that of a queen, taken from an {11} that had been removed from Philae.",
+            "September 1822: in a name from Abu Simbel he sees a sign showing the {12}, and reads the name Ramesses.",
+            "His discovery is made public in Paris, where a {13} he has written is read aloud at an academy."
+          ],
+          "answers": { "8": ["idea"], "9": ["foreign"], "10": ["Coptic"], "11": ["obelisk"], "12": ["sun"], "13": ["letter"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "How a swarm of bees chooses a home",
+      "letters": true,
+      "paras": [
+        "In late spring or early summer a thriving colony of honeybees divides. The old queen and roughly two-thirds of the workers, some ten thousand insects, pour out of the hive and settle in a dense cluster on a nearby branch, leaving the old home to a daughter queen. The bees in the cluster are now homeless, and [[15|they have nothing to live on but the honey they swallowed before leaving]]. Within a few days they must find a cavity, usually a hollow tree, in which to build new combs, and the choice is a matter of life and death: a colony that settles in a hole too small to hold its winter stores, or too draughty to keep warm, will not see the following spring.",
+        "The story begins with a discovery about food, not housing. The Austrian zoologist Karl von Frisch found that a forager returning from a rich patch of flowers performs a 'waggle dance' on the vertical comb inside the dark hive. She runs forward in a straight line, shaking her body from side to side, then circles back to the start and repeats the run. The angle between the run and the vertical corresponds to the angle between the direction of the food and the direction of the sun; the length of time that the run lasts indicates how far away the food is. [[20|For this work von Frisch shared a Nobel Prize in 1973]].",
+        "It was a student of von Frisch, Martin Lindauer, who connected the dance with swarming. Watching a swarm that had settled outside his institute in Munich, Lindauer saw that bees were dancing on its surface, but [[21|they could not have been foragers]]: they carried no pollen, and [[19|some were black with soot, others red with brick dust or grey with earth]]. They had been exploring chimneys and holes in walls. They were, he realised, scouts, and their dances announced not flowers but possible homes. By recording the dances on one swarm after another, Lindauer found a pattern. At first the scouts advertised a dozen or more sites in all directions. Over the following hours or days, one site gained dancers while the others lost them, until every dance pointed the same way. Only then did the swarm take to the air, and [[23|Lindauer, running beneath it through the streets]], was able to confirm that it went where the dances had said.",
+        "What the scouts are looking for was established in the 1970s by an American, Thomas Seeley. He set out groups of wooden nest boxes that differed in a single respect and noted which of them wild swarms chose to occupy. The bees turned out to have firm preferences: a cavity of about forty litres, with a small entrance that faces south, lies near the floor of the cavity and is well above the ground. A scout examining a possible site may stay for more than half an hour, and [[17|she gauges the volume of the dark interior by walking across its walls]].",
+        "How reliably do swarms obtain what they prefer? Seeley took swarms to Appledore, a small island off the coast of Maine which has no large trees and therefore no natural cavities, and offered them five boxes: one of the ideal size and four that were acceptable but cramped. [[22|The swarms nearly always chose the best box, even when other boxes had been discovered before it]]. The explanation lies in the way scouts report. A bee returning from an excellent site repeats her waggle run many more times than one returning from a mediocre site, and so sends more recruits to inspect it. Moreover, [[16|each scout dances a little less on every return to the swarm and eventually stops altogether]], so that a site keeps its support only if fresh recruits continue to arrive; a poor site, which attracts few, soon drops out. Most scouts visit only one site. No single bee compares the alternatives; the comparison is made by the swarm as a whole.",
+        "Lindauer had noticed that swarms left only when their dancers were unanimous, and it was long assumed that the bees somehow detect this agreement. Seeley and his colleague Kirk Visscher showed otherwise. What matters is the number of scouts at the site itself. Once enough of them are present there at the same moment, they return to the swarm and produce a high-pitched signal called piping, which prompts the other bees to warm their flight [[24|muscles]] in readiness for departure. To prove the point, [[18|the researchers placed five identical boxes side by side at a single spot]]. Dances on the swarm all indicated the same place, yet the scouts who flew there were divided among five entrances; the necessary number was slow to build up at any one of them, and take-off was delayed for hours.",
+        "A final refinement was reported in 2011. Scouts do not merely promote their own site; they also discourage support for others. A scout approaches a bee dancing for a rival location, presses her [[25|head]] against the dancer and gives a brief beep. A dancer that has received enough of these 'stop signals' ceases to dance. This mutual suppression saves the swarm from [[26|deadlock]] when two sites are equally good, a real danger for a group that has only one queen and cannot divide. [[14|Seeley and his co-authors pointed out that the brain appears to reach decisions in a similar way]]: groups of nerve cells gather evidence for competing options and inhibit one another until the activity of one group crosses a threshold. The queen plays no part in the choice, which emerges from the actions of a few hundred scouts."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "items": [
+            { "q": 14, "text": "a comparison between a swarm and a different kind of decision-making system", "answer": "G" },
+            { "q": 15, "text": "the reason why a swarm cannot afford a long delay", "answer": "A" },
+            { "q": 16, "text": "an explanation of why support for an inferior site dies away", "answer": "E" },
+            { "q": 17, "text": "an account of how a bee judges the size of a possible home", "answer": "D" },
+            { "q": 18, "text": "an experiment in which several identical choices were offered in one place", "answer": "F" },
+            { "q": 19, "text": "a reference to marks on bees' bodies that revealed where they had been", "answer": "C" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 20,
+          "to": 23,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 20–23) and the list of researchers below. Match each statement with the correct researcher, A–C.",
+          "boxTitle": "List of Researchers",
+          "options": ["Karl von Frisch", "Martin Lindauer", "Thomas Seeley"],
+          "items": [
+            { "q": 20, "text": "He was honoured for explaining how bees tell one another where food is.", "answer": "A" },
+            { "q": 21, "text": "He realised that the bees dancing on a swarm had not been out collecting food.", "answer": "B" },
+            { "q": 22, "text": "He found that the most suitable site can win although scouts come across others first.", "answer": "C" },
+            { "q": 23, "text": "He checked his reading of the dances by following swarms to their destination.", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 24,
+          "to": 26,
+          "layout": "summary",
+          "title": "How a swarm commits itself",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "It used to be thought that a swarm departs when all of its dancers agree. In fact, departure is triggered when a sufficient number of scouts have gathered at one site. These scouts go back and make a sound that causes the rest of the swarm to heat the {24} they use for flying. Scouts also interfere with dancers that favour a different site: a scout pushes her {25} against such a dancer while making a short sound, and a dancer treated in this way often enough gives up. This behaviour prevents {26} if two sites are of equal quality."
+          ],
+          "answers": { "24": ["muscles"], "25": ["head"], "26": ["deadlock"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Is multitasking a myth?",
+      "intro": "Many people believe they can attend to two things at once. Research on attention suggests otherwise.",
+      "paras": [
+        "The word 'multitasking' was not coined to describe people. It appeared in the 1960s in the vocabulary of computer engineers, who applied it to a machine that seemed to run several programs at once. The seeming matters. [[27|A computer with a single processor did nothing of the kind]]; it passed from one program to another so rapidly that its users did not notice. When the word was transferred to human beings, that qualification was left behind. [[32|By the end of the century the ability to multitask was demanded in job advertisements and claimed by applicants]].",
+        "Psychologists had grounds for doubt long before the word became fashionable. Experiments going back to the 1930s had shown that when a person must respond to two signals in quick succession, [[37|the second response is delayed]], and the shorter the interval between the signals, the longer the delay. Practice reduces the effect but rarely removes it. The American psychologist Harold Pashler, reviewing this research in the 1990s, concluded that the mind contains a bottleneck. The eyes and ears can take in a good deal at once, and the hands can move while the mouth speaks, but [[28|the act of choosing a response can be carried out for only one task at a time]].",
+        "What feels like doing two things at once is therefore, in most cases, alternating between them, and alternation has a price. In experiments published in 2001, Joshua Rubinstein, David Meyer and Jeffrey Evans asked volunteers to switch back and forth between tasks such as solving arithmetic problems and classifying geometric shapes. Time was lost at every switch, and [[33|more was lost when the tasks were complicated or unfamiliar]]. Each loss is a fraction of a second, which sounds trivial until it is multiplied by hundreds of switches a day. Nor is time the only cost. Sophie Leroy has shown that part of a person's attention stays with an unfinished task after he or she has moved on to another, and that performance on the new task suffers; she calls the effect 'attention residue'.",
+        "Nowhere has the price been measured more carefully than on the road. David Strayer and his colleagues at the University of Utah put volunteers in a driving simulator and had them talk on a telephone. The volunteers braked later than usual and failed to register objects at which they had looked directly. In one comparison their driving was impaired as much as that of volunteers who had drunk enough alcohol to reach [[34|the legal limit for drivers]]. Two further findings are instructive. A hands-free telephone proved no safer than one held to the ear, which shows that [[29|the difficulty lies in the mind and not in the hands]]. And [[38|conversation with a passenger did less harm]], apparently because a passenger can see the traffic and falls silent when driving becomes difficult.",
+        "It might be supposed that people who multitask constantly become good at it. The evidence points the other way. In 2009 researchers at Stanford University compared students who habitually used several media at once with students who seldom did so. They had expected the heavy users to show some advantage. They found none: these students were more easily distracted by irrelevant information and, more surprisingly, slower at switching from one task to another. Later studies have not always repeated the result, and [[35|it remains unclear whether the habit produces the weakness or the weakness the habit]]. A study at Utah added a further twist. [[39|The people who reported multitasking most were not those who did best on a test of the ability; they tended to be those who did worst]], and most participants rated themselves above average.",
+        "It would be wrong, however, to conclude that human beings can never do two things at once. People walk and talk, and experienced drivers change gear while reading road signs. In such cases one of the activities has been practised until it is automatic and makes little demand on attention. Practice can achieve surprising things: in a well-known study of the 1970s, Elizabeth Spelke, William Hirst and Ulric Neisser [[40|trained two students, over many weeks, to read stories with understanding while writing down words dictated to them]]. Strayer and his colleague Jason Watson have found, moreover, that a small minority, about one person in forty of those they tested, can combine simulated driving with a demanding memory task and show no loss on either. These [[36|'supertaskers']] are of great interest to science. They are of no comfort to anyone else. [[30|Since nearly everybody believes himself or herself to be an exception, the news that a few exceptions exist is more likely to encourage bad habits than to cure them.]]",
+        "Is multitasking, then, a myth? As the word is commonly used, to mean giving full attention to two demanding tasks at the same moment, it is, for all but a handful of people. Yet the behaviour is real enough; what is mythical is the belief that it saves time. Nor is the limit a product of modern life: the bottleneck was there long before the telephone, and what electronic devices have changed is only the number of invitations to switch. The useful question is therefore not whether to do two things at once but which two things. [[31|A routine task may safely accompany a demanding one. Two demanding tasks cannot share a mind]], and the attempt to make them do so yields work that is slower and worse than it would have been had each been done in turn. The remedy is to do demanding work in unbroken stretches, and to treat the sense of efficiency that comes from juggling several things as evidence of being busy, not of getting much done."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make about the term 'multitasking' in the first paragraph?",
+              "options": [
+                "It was invented by people who were critical of early computers.",
+                "It originally referred to something that only looked like simultaneous activity.",
+                "It was taken into computing from the language of psychology.",
+                "It was first applied to people in advertisements for jobs."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "According to Pashler, the limit on doing two things at once lies in",
+              "options": [
+                "the amount of information that the senses can take in.",
+                "the co-ordination of different parts of the body.",
+                "the length of time that a person has spent practising.",
+                "the stage at which a person decides how to react."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "The writer refers to hands-free telephones in order to show that",
+              "options": [
+                "the problem facing drivers is one of attention, not of physical control.",
+                "new technology can reduce the risks of driving.",
+                "a simulator cannot reproduce the conditions of a real road.",
+                "drivers underestimate the effects of alcohol."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What is the writer's view of the discovery of 'supertaskers'?",
+              "options": [
+                "It casts doubt on earlier research into attention.",
+                "It proves that anyone can learn to multitask with enough practice.",
+                "It is likely to have an unhelpful effect on how people behave.",
+                "It has received more attention from scientists than it deserves."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's conclusion?",
+              "options": [
+                "Multitasking should be avoided in every situation.",
+                "Whether tasks can be combined depends on how much attention each requires.",
+                "Modern devices have made people less capable of concentrating.",
+                "Most people could become supertaskers if they organised their work better."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 32,
+              "text": "At the end of the twentieth century, employers generally regarded multitasking as a desirable skill.",
+              "answer": "YES"
+            },
+            { "q": 33, "text": "The amount of time lost in changing from one task to another is the same whatever the tasks are.", "answer": "NO" },
+            { "q": 34, "text": "Strayer's research has led to changes in the law on the use of telephones by drivers.", "answer": "NOT GIVEN" },
+            { "q": 35, "text": "It has been proved that using several media at once weakens a person's powers of concentration.", "answer": "NO" },
+            { "q": 36, "text": "The ability of supertaskers is something they were born with.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "the brain becomes quicker at changing tasks the more often it does so.",
+            "talking is less of a risk when the other person can see what is happening.",
+            "one reaction has to wait until another has been dealt with.",
+            "people become less able to divide their attention as they grow older.",
+            "lengthy training can make it possible to combine two demanding activities.",
+            "equipment that leaves the hands free removes most of the danger.",
+            "those who do something most often are not necessarily the most skilled at it."
+          ],
+          "items": [
+            { "q": 37, "text": "Early experiments in which people had to react to two signals suggest that", "answer": "C" },
+            { "q": 38, "text": "Research comparing telephone calls with conversations inside a car suggests that", "answer": "B" },
+            { "q": 39, "text": "The Utah study of people's opinions of their own ability suggests that", "answer": "G" },
+            { "q": 40, "text": "The study in which two students learned to read and write simultaneously suggests that", "answer": "E" }
+          ]
+        }
+      ]
+    }
+  ]
+}

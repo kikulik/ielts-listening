@@ -6,7 +6,7 @@ const S = require('../../js/score.js');
 const { checkMap } = require('./map.cjs');
 const { PART_RANGE } = require('./structure.cjs');
 
-const LAYOUTS = ['form', 'notes', 'table', 'flow', 'sentences', 'summary'];
+const LAYOUTS = ['form', 'notes', 'table', 'flow', 'sentences', 'summary', 'short'];
 const PREFIX = /^[A-H][.)]\s*\S/;
 const isLetter = (l, n) => typeof l === 'string' && /^[A-Z]$/.test(l) && l.charCodeAt(0) - 65 < n;
 const strings = (a, min, max) => Array.isArray(a) && a.length >= min && a.length <= max && a.every(s => typeof s === 'string' && s.trim());
@@ -64,7 +64,7 @@ function checkGap(g, marks, where, r) {
   const nums = gapTexts(g, where, r).flatMap(M.gaps);
   const want = S.range(g.from, g.to);
   if ([...nums].sort((a, b) => a - b).join() !== want.join()) r.err(`${where}: answer boxes {n} should be ${want.join(', ')}, each once (found ${nums.join(', ')})`);
-  if (g.layout === 'sentences') g.rows.forEach(row => { if (M.gaps(row).length !== 1) r.warn(`${where}: sentence "${row}" should hold one gap`); });
+  if (['sentences', 'short'].includes(g.layout) && Array.isArray(g.rows)) g.rows.forEach(row => { if (M.gaps(row).length !== 1) r.warn(`${where}: sentence "${row}" should hold one gap`); });
   if (g.options) {
     checkOptions(g.options, 5, 12, where, r);
     const used = want.map(q => g.answers && g.answers[q]);
@@ -156,4 +156,4 @@ function checkKey(test, r) {
   if (letters.length >= 5 && top / letters.length > 0.6) r.warn(`multiple-choice answers lean on one letter (${letters.join('')})`);
 }
 
-module.exports = { checkGroups, checkKey };
+module.exports = { checkGroups, checkKey, CHECKS, checkGap, checkItems, checkOptions };

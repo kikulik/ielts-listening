@@ -21,6 +21,24 @@
     match: 'Matching: read the box first and think of other ways to say each option. The speakers rarely use the same words.',
     map: 'Maps and plans: find the entrance or “You are here” first, then follow the speaker’s route: left, right, opposite, past, next to.'
   };
+  const READING_MESSAGES = [
+    [8, 'Excellent. That is expert-level reading.'],
+    [7, 'Very good. You are finding nearly every answer, the Not Given ones included.'],
+    [6, 'Good. A few more marks in Passage 3 will lift your band.'],
+    [5, 'A fair start. Look at where each answer is in the passages and see how the question rewords it.'],
+    [0, 'Keep going. Try practice mode with no time limit, then check every answer against the passage.']
+  ];
+  Object.assign(TIPS, {
+    short: 'Short answers: take the words straight from the passage, unchanged, and count them against the limit.',
+    tfng: 'True / False / Not Given: FALSE means the passage says the opposite; NOT GIVEN means it does not say. Do not use what you know about the subject.',
+    ynng: 'Yes / No / Not Given is about the writer’s opinion. Look for the sentence where the writer judges or claims something; NOT GIVEN means the writer gives no view on it.',
+    headings: 'Matching headings: a heading sums up the whole paragraph, not one detail in it. Read the first and last sentences, then check the middle.',
+    paragraphs: 'Matching information: these do not follow the order of the passage. Underline the key idea in each statement and scan for it in other words.',
+    features: 'Matching features: find each name in the passage first, then read what is said about that person or thing; the statements reword it.',
+    endings: 'Sentence endings: the questions follow the order of the passage. Find the part about the first half of the sentence, then choose the ending that says the same thing.'
+  });
+  const READING_TEXT = ['Passages', 'Highlighted words are where each answer is found. Press Where? beside an answer to jump to it.'];
+  const LISTENING_TEXT = ['Transcripts', 'Highlighted words are where each answer is heard. Play any section again to listen for what you missed.'];
   const share = t => (t.total ? t.right / t.total : 0);
 
   const barHtml = (label, t) => `<div class="bar"><span>${IL.esc(label)}</span>` +
@@ -34,9 +52,9 @@
   /* "C" -> "C · making and repairing sails", so a letter answer makes sense on its own. Map letters stay letters. */
   function optionText(r, letter) {
     const g = r.group;
-    if (!letter || g.type === 'map' || (g.type === 'gap' && !g.options)) return letter;
+    if (!letter || g.type === 'map' || g.type === 'tfng' || g.style === 'paragraphs' || (g.type === 'gap' && !g.options)) return letter;
     const opts = g.type === 'mcq' ? g.items.find(it => it.q === r.q).options : g.options;
-    const text = opts[letter.charCodeAt(0) - 65];
+    const text = opts[IL.score.labels(g, opts.length).indexOf(letter)];
     return text ? `${letter} · ${text}` : letter;
   }
 
@@ -56,22 +74,25 @@
     return test.parts.map(p => {
       const rows = res.rows.filter(r => r.part === p.n);
       const right = rows.filter(r => r.right).length;
-      return `<table class="answers"><caption>Part ${p.n}: ${IL.esc(p.topic)} · ${right}/${rows.length}</caption>${head}<tbody>${rows.map(answerRow).join('')}</tbody></table>`;
+      return `<table class="answers"><caption>${IL.SKILLS[IL.skillOf(test)].part} ${p.n}: ${IL.esc(p.topic)} · ${right}/${rows.length}</caption>${head}<tbody>${rows.map(answerRow).join('')}</tbody></table>`;
     }).join('');
   }
 
   function show(test, res) {
-    $('#r-test').textContent = `Test ${test.id}`;
+    const name = IL.skillOf(test), skill = IL.SKILLS[name], reading = name === 'reading';
+    $('#r-test').textContent = skill.title(test.id);
     $('#r-band').textContent = res.band.toFixed(1);
     $('#r-raw').textContent = `${res.raw} / 40 correct`;
-    $('#r-msg').textContent = MESSAGES.find(([b]) => res.band >= b)[1];
-    $('#r-parts').innerHTML = test.parts.map(p => barHtml(`Part ${p.n}`, res.byPart[p.n])).join('');
+    $('#r-msg').textContent = (reading ? READING_MESSAGES : MESSAGES).find(([b]) => res.band >= b)[1];
+    $('#r-by-part').textContent = `By ${skill.part.toLowerCase()}`;
+    [$('#r-text-title').textContent, $('#r-text-hint').textContent] = reading ? READING_TEXT : LISTENING_TEXT;
+    $('#r-parts').innerHTML = test.parts.map(p => barHtml(`${skill.part} ${p.n}`, res.byPart[p.n])).join('');
     $('#r-kinds').innerHTML = Object.entries(res.byKind).map(([k, t]) => barHtml(IL.score.KINDS[k], t)).join('');
     const weak = weakest(res.byKind);
     $('#r-tip').textContent = weak ? TIPS[weak[0]] : '';
     $('#r-answers').innerHTML = answersHtml(test, res);
     $('#r-transcripts').innerHTML = IL.transcript.html(test);
-    $('#r-again').onclick = () => IL.home.intro(test.id);
+    $('#r-again').onclick = () => IL.home.intro(test.id, name);
     IL.show('result');
   }
 

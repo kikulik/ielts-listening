@@ -1,4 +1,4 @@
-/* IELTS Listening: turns a test into its 40 questions, marks a set of answers and gives the band.
+/* IELTS practice: turns a test (listening or reading) into its 40 questions, marks a set of answers and gives the band.
    Shared by the page (results screen) and the checker (every answer key must score 40/40). */
 (function (root, make) {
   const isNode = typeof module === 'object' && module.exports;
@@ -9,15 +9,42 @@
   /* Raw score out of 40 -> band. The usual Listening conversion; the official table moves by a mark or so between test versions. */
   const BANDS = [[39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5],
     [16, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5], [2, 2], [1, 1], [0, 0]];
-  const band = raw => BANDS.find(([min]) => raw >= min)[1];
+  /* Academic Reading has its own conversion: a mark or two more for the same band. */
+  const READING_BANDS = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5],
+    [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5], [2, 2], [1, 1], [0, 0]];
+  const band = (raw, skill) => (skill === 'reading' ? READING_BANDS : BANDS).find(([min]) => raw >= min)[1];
 
   const KINDS = {
     form: 'Form completion', notes: 'Note completion', table: 'Table completion', flow: 'Flow-chart completion',
     sentences: 'Sentence completion', summary: 'Summary completion',
-    mcq: 'Multiple choice', multi: 'Choose two (or three)', match: 'Matching', map: 'Map and plan labelling'
+    short: 'Short-answer questions',
+    mcq: 'Multiple choice', multi: 'Choose two (or three)', match: 'Matching', map: 'Map and plan labelling',
+    tfng: 'True / False / Not Given', ynng: 'Yes / No / Not Given', headings: 'Matching headings',
+    paragraphs: 'Matching information', features: 'Matching features', endings: 'Matching sentence endings'
   };
-  const kindOf = g => (g.type === 'gap' ? g.layout : g.type);
+  const kindOf = g => {
+    if (g.type === 'gap') return g.layout;
+    if (g.type === 'tfng') return g.mode === 'YES' ? 'ynng' : 'tfng';
+    return (g.type === 'match' && g.style) || g.type;
+  };
   const range = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+
+  /* What a candidate can answer in a choice group: letters, i–xii for headings, TRUE / FALSE / NOT GIVEN. */
+  const ROMAN = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
+  const TFNG = { TRUE: ['TRUE', 'FALSE', 'NOT GIVEN'], YES: ['YES', 'NO', 'NOT GIVEN'] };
+  function labels(g, n = (g.options || []).length) {
+    if (g.type === 'tfng') return TFNG[g.mode] || TFNG.TRUE;
+    if (g.style === 'headings') return ROMAN.slice(0, n);
+    return Array.from({ length: n }, (_, i) => A.letter(i));
+  }
+
+  /* Reading: "which paragraph contains…" tasks take the passage's paragraph letters as their options. */
+  function prepare(test) {
+    test.parts.forEach(p => p.groups.forEach(g => {
+      if (g.type === 'match' && g.style === 'paragraphs') g.options = (p.paras || []).map((_, i) => `Paragraph ${A.letter(i)}`);
+    }));
+    return test;
+  }
 
   /* The 40 questions in order: { q, part, kind, group, answer }. answer is a list of accepted
      texts (typed answers) or one letter; for "choose two" it is the group's set of letters. */
@@ -53,7 +80,8 @@
     if (x.group.type === 'gap' && !x.group.options) {
       return { q: x.q, given, right: A.isRight(given, x.answer), expected: x.answer[0], also: x.answer.slice(1) };
     }
-    return { q: x.q, given: given.toUpperCase(), right: given.toUpperCase() === x.answer[0], expected: x.answer[0] };
+    const right = given !== '' && given.toUpperCase() === String(x.answer[0]).toUpperCase();
+    return { q: x.q, given: right ? x.answer[0] : given, right, expected: x.answer[0] };
   }
 
   /* responses: { "1": "Harrington", "11": "B", ... } -> marks for every question plus totals. */
@@ -76,7 +104,7 @@
       t.total += 1; t.right += r.right ? 1 : 0;
       return m;
     }, {});
-    return { raw, band: band(raw), rows, byPart: tally('part'), byKind: tally('kind') };
+    return { raw, band: band(raw, test.skill), rows, byPart: tally('part'), byKind: tally('kind') };
   }
 
   /* The answer key as responses: used by the checker to prove the key scores 40/40. */
@@ -93,5 +121,5 @@
     return res;
   }
 
-  return { BANDS, band, KINDS, kindOf, range, questions, mark, keyResponses };
+  return { BANDS, READING_BANDS, band, KINDS, kindOf, range, labels, prepare, questions, mark, keyResponses };
 });

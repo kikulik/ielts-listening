@@ -4,12 +4,15 @@
   const { split, GAP } = IL.markup;
   const letters = n => Array.from({ length: n }, (_, i) => IL.answers.letter(i));
 
+  /* A numbered drop-down list of the labels a candidate can choose (letters, or i–x for headings). */
+  function select(q, labels) {
+    const opts = labels.map(l => `<option value="${l}">${l}</option>`).join('');
+    return `<span class="gap" id="q-${q}"><b class="qn">${q}</b><select data-q="${q}" aria-label="Question ${q}"><option value=""></option>${opts}</select></span>`;
+  }
+
   function box(q, g) {
     const name = `Question ${q}`;
-    if (g.options) {
-      const opts = letters(g.options.length).map(l => `<option value="${l}">${l}</option>`).join('');
-      return `<span class="gap" id="q-${q}"><b class="qn">${q}</b><select data-q="${q}" aria-label="${name}"><option value=""></option>${opts}</select></span>`;
-    }
+    if (g.options) return select(q, letters(g.options.length));
     return `<span class="gap" id="q-${q}"><b class="qn">${q}</b><input type="text" data-q="${q}" aria-label="${name}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="40"></span>`;
   }
 
@@ -48,8 +51,9 @@
   const flow = g => `<div class="flow">${g.rows.map(r => `<div class="box">${fill(r, g)}</div>`).join('<div class="arrow" aria-hidden="true"></div>')}</div>`;
 
   /* The box of words or options for "Choose ... from the box" and matching tasks. */
-  const optionBox = (options, title) => `<div class="box-list">${title ? `<p class="box-title">${IL.esc(title)}</p>` : ''}` +
-    `${options.map((o, i) => `<p><b>${IL.answers.letter(i)}</b>${IL.esc(o)}</p>`).join('')}</div>`;
+  const optionBox = (options, title, labels = letters(options.length), cls = '') =>
+    `<div class="box-list ${cls}">${title ? `<p class="box-title">${IL.esc(title)}</p>` : ''}` +
+    `${options.map((o, i) => `<p><b>${labels[i]}</b>${IL.esc(o)}</p>`).join('')}</div>`;
 
   const LAYOUT = {
     form: g => `<div class="form">${formRows(g)}</div>`,
@@ -57,6 +61,7 @@
     table,
     flow,
     sentences: g => paras('sentences', g),
+    short: g => paras('sentences', g),
     summary: g => paras('summary', g)
   };
 
@@ -66,5 +71,5 @@
     return `${words}${title}${(LAYOUT[g.layout] || LAYOUT.notes)(g)}`;
   }
 
-  IL.renderGap = { render, optionBox };
+  IL.renderGap = { render, optionBox, select };
 })(window.IL);

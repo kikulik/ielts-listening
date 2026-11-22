@@ -1,0 +1,255 @@
+{
+  "id": 8,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The Great Fire of London",
+      "paras": [
+        "In the early hours of Sunday 2 September 1666, [[1|a fire broke out in the bakery of Thomas Farriner]] in Pudding Lane, near London Bridge. The baker and his family escaped through an upstairs window, and for some hours nobody was greatly alarmed, since fires were a familiar event in the crowded city. The Lord Mayor, Sir Thomas Bloodworth, was called from his bed to inspect the flames; [[2|he judged them to be of no importance and went home]]. When the fire was finally put out, four days later, it had destroyed most of the area enclosed by London's medieval walls.",
+        "London in 1666 was a city waiting to burn. Most of its houses had timber frames, and many were coated with pitch to keep out the rain. Their upper floors jutted out over the street, so that [[3|in the narrowest lanes the top storeys of facing houses almost met, and flames could leap from one to the other]]. [[4|The summer had been long and exceptionally dry]], and on the night the fire began a strong wind was blowing from the east. Worse still, Pudding Lane lay a short distance from the riverside warehouses of Thames Street, which were packed with oil, tallow, tar and spirits. Once the flames reached these stores, they were beyond the control of anyone using the methods of the time.",
+        "Those methods were primitive. Water was carried in leather buckets, and the supply soon failed when the fire burnt the waterwheels under London Bridge that pumped it from the river. The only effective technique was to tear down houses in the path of the fire with long iron hooks, leaving a gap that the flames could not cross. But this needed the authority of the Lord Mayor, and Bloodworth hesitated: anyone who ordered a house to be demolished could be made to pay for rebuilding it. [[5|Samuel Pepys, a naval official whose diary is the most famous account of the fire]], travelled by boat to the palace of Whitehall to warn King Charles II, who sent him back with instructions that houses were to be pulled down without exception. By then, however, the fire was advancing faster than the demolition gangs could work.",
+        "On Monday the King placed his brother James, Duke of York, in command of the firefighting, and [[6|both men were seen in the streets passing buckets of water]] alongside ordinary citizens. On Tuesday, St Paul's Cathedral was lost. The turning point came that night, when the wind dropped and soldiers from the Tower of London began using gunpowder to blow up whole rows of houses, creating far wider gaps than hooks could make. By Thursday the fire was out. Some 13,200 houses and 87 parish churches had been destroyed, and tens of thousands of people were homeless. Fewer than ten deaths were recorded, although historians suspect that the deaths of many poor people passed unnoticed.",
+        "Londoners looked for someone to blame. England was then at war with both the Dutch and the French, and rumours spread that foreign agents had started the fire. A Frenchman, Robert Hubert, confessed to having done so and was hanged, although it later emerged that [[7|he had not reached London until two days after the fire began]].",
+        "Even before the ashes were cold, plans for a new city were being laid before the King. The best known was drawn by Christopher Wren, then a professor of astronomy at Oxford who was beginning to turn his mind to architecture. Wren proposed to sweep away the tangle of medieval lanes and replace it with broad, straight avenues radiating from open [[8|squares]], in the manner of the grandest cities of continental Europe, with a wide quay along the river. Other schemes came from the writer John Evelyn and the scientist Robert Hooke. None of them was carried out. The burnt land belonged to thousands of separate owners, each of whom wished to rebuild on his own plot, and the Crown had no money with which to buy them out. The city's merchants, moreover, were anxious to reopen quickly, fearing that [[9|trade]] would move permanently to other towns if they delayed. London was therefore rebuilt on its old street plan.",
+        "It was not, however, rebuilt as it had been. The Rebuilding Act of 1667 laid down that the outer walls of every new house must be of brick or stone. Projecting upper floors were forbidden, the principal streets were made wider, and houses were divided into four classes, the height of each being fixed according to the [[10|width]] of the street on which it stood. A special Fire Court was created, in which judges settled disputes between landlords and their [[11|tenants]] over who should bear the cost of rebuilding, and did so in days where the ordinary courts would have taken years. Public buildings were paid for by a tax on the [[12|coal]] brought into London by sea.",
+        "Wren was not denied his opportunity altogether. He designed 51 new churches for the city, as well as a new St Paul's Cathedral, whose great dome was completed in 1711. Close to Pudding Lane he and Hooke also built the Monument, a stone column 61 metres high; its height is equal to the distance between its base and the place where Farriner's bakery had stood. The fire had one further consequence. From the 1680s Londoners were able to buy insurance against fire, and the companies that sold it kept their own brigades of firefighters to protect their customers' buildings, each of which was identified by a metal [[13|plate]] fixed to the front wall."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The fire in the bakery was caused by an oven that had been left alight overnight.", "answer": "NOT GIVEN" },
+            { "q": 2, "text": "The Lord Mayor understood at once how dangerous the fire was.", "answer": "FALSE" },
+            {
+              "q": 3,
+              "text": "The way London's houses were built helped the fire to cross from one side of a street to the other.",
+              "answer": "TRUE"
+            },
+            { "q": 4, "text": "There had been unusually heavy rain in the months before the fire.", "answer": "FALSE" },
+            { "q": 5, "text": "Samuel Pepys's own home was among the buildings that were burnt down.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "The King took part personally in the effort to put out the fire.", "answer": "TRUE" },
+            { "q": 7, "text": "Robert Hubert was in London at the time the fire started.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "notes",
+          "title": "Rebuilding London after the fire",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Wren's plan",
+            "- long, wide roads spreading outwards from a number of {8}",
+            "- rejected: too many landowners, and the Crown could not afford to pay them",
+            "- business people were afraid that {9} would be lost to other places",
+            "# The new rules",
+            "- brick or stone walls; no upper floors hanging over the street",
+            "- how tall a house could be depended on the {10} of its street",
+            "- the Fire Court rapidly ended arguments between property owners and {11}",
+            "- a tax on {12} met the cost of public buildings",
+            "# Later developments",
+            "- Wren's churches, the new cathedral and the Monument",
+            "- fire insurance: an insured building could be recognised by the {13} on its wall"
+          ],
+          "answers": { "8": ["squares"], "9": ["trade"], "10": ["width"], "11": ["tenants"], "12": ["coal"], "13": ["plate"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Living light",
+      "intro": "Why so many organisms glow, and what scientists have done with their chemistry",
+      "letters": true,
+      "paras": [
+        "On a warm night the wake of a ship crossing tropical waters may shine with a pale blue-green fire. More than two thousand years ago Aristotle recorded that dead fish could glow in the dark. The power of living things to make light, known as bioluminescence, is found among bacteria, fungi, insects, jellyfish, squid and fish, though not in any flowering plant, bird or mammal. What is striking about this list is that its members are not close relatives. The chemical details differ so much from one group to another that [[14|the ability cannot have been handed down from a single glowing ancestor; it must have arisen independently on dozens of occasions]].",
+        "The underlying chemistry was first worked out in the 1880s by the French physiologist Raphaël Dubois. Dubois ground up the light organs of a luminous clam in cold water and obtained a liquid that glowed for a few minutes before fading. A second extract, made with hot water, gave no light at all. Yet when the cold extract, now dark, was mixed with the hot one, the glow returned. [[15|Dubois concluded that two substances were involved.]] One, which survived heating, was the fuel, and had been used up in the cold extract; the other, which heat destroyed, was an enzyme that made the fuel react. He called the first luciferin and the second luciferase. The same pattern has since been found everywhere: a luciferin combines with oxygen, a luciferase speeds the reaction, and the energy released emerges as light. The names, however, describe roles, not particular chemicals: the luciferin of a firefly is a quite different molecule from that of a jellyfish.",
+        "The best-known light-makers on land are the fireflies, which are in fact beetles. On summer evenings the males of many species fly above the grass giving out flashes [[16|in a pattern peculiar to their own kind]]. A female waiting below replies with a flash of her own after a precise delay, and the male descends to her. But codes can be broken. The females of one North American group imitate the replies of females of other species and eat the males that come down to them.",
+        "On land such creatures are exceptions. In the open ocean the position is reversed. Below about 1,000 metres no sunlight penetrates at all, and in this vast, dark space [[17|most animals make light of their own]]. When researchers examined years of video recorded off the coast of California, they found that about three-quarters of the animals observed belonged to kinds capable of producing light. Nearly all of this light is blue or blue-green. Sea water absorbs red light within a short distance, while blue travels furthest, and the eyes of most deep-sea animals are accordingly sensitive to blue alone. A few species of dragonfish have turned this to their advantage. In addition to blue light they produce red, and unusually they are able to see it, so that they can light up their prey with a beam the prey cannot detect.",
+        "[[18|The uses to which marine animals put their light fall into three broad groups.]] The first is obtaining food. The female anglerfish dangles a glowing lure in front of her mouth, the light of which is produced not by the fish herself but by [[21|bacteria]] that she houses inside it. The second, paradoxically, is concealment. Seen from below, an animal swimming in the upper waters stands out darkly against the faint light coming down from the surface. The hatchetfish has rows of light organs along its [[22|belly]], and their glow, matched to the brightness of the water above, removes the [[23|silhouette]] for which hunters beneath it are looking. The third use is defence. Certain shrimps, when attacked, eject a glowing [[24|cloud]] into the water and escape while the attacker is distracted.",
+        "[[19|Bioluminescence has also become a tool of the laboratory.]] In the early 1960s the Japanese chemist Osamu Shimomura collected many thousands of jellyfish to isolate the substance that made them shine green. He found two proteins: one that gave out blue light, and a second that absorbed the blue and emitted green. The second, known as green fluorescent protein or GFP, is not strictly a source of light, since it shines only when light falls on it. Some thirty years later other researchers showed that the gene for GFP could be inserted into other organisms and joined to any gene they wished to study. [[25|Whenever that gene is switched on, the cell makes GFP as well and glows under a blue lamp]], so that biologists can watch where and when a gene is active or how a cancer spreads. Firefly chemistry has a humbler use. The firefly's reaction requires ATP, the substance in which every living cell stores energy. [[26|If a swab wiped across a surface in a food factory or a hospital glows when firefly luciferin and luciferase are added, bacteria or other living cells are present]], and cleanliness can thus be checked in seconds.",
+        "For all these advances, [[20|natural bioluminescence remains poorly understood]]. The purpose of the light is known for certain in only a handful of species; for the rest it has been inferred from the structure of the light organs, not from watching the animals use them. The difficulty is a practical one. An animal hauled up from the depths in a net usually arrives dead or dying, and the vehicles that carry cameras down are noisy and fitted with powerful lamps, which may well drive away the very creatures they are meant to film. An ability shared by most of the animals in the planet's largest habitat is, in short, one that science has only begun to describe."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "A code used in courtship, and how it is exploited",
+            "The dispute over who first identified a glowing protein",
+            "Feeding, hiding and escaping",
+            "An ability with many separate origins",
+            "Why land animals shine more brightly than those in the sea",
+            "The obstacles to further knowledge",
+            "A recipe with two ingredients",
+            "A source of energy that engineers have learned to copy",
+            "Where glowing is normal and one colour dominates",
+            "A means of seeing what cells are doing"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iv" },
+            { "q": 15, "text": "Paragraph B", "answer": "vii" },
+            { "q": 16, "text": "Paragraph C", "answer": "i" },
+            { "q": 17, "text": "Paragraph D", "answer": "ix" },
+            { "q": 18, "text": "Paragraph E", "answer": "iii" },
+            { "q": 19, "text": "Paragraph F", "answer": "x" },
+            { "q": 20, "text": "Paragraph G", "answer": "vi" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "layout": "summary",
+          "title": "How sea creatures use light",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Some marine animals use light to catch their prey: the anglerfish attracts victims with a lure that is lit by {21} living within it. Others use light in order not to be seen. Light organs on the {22} of the hatchetfish shine as brightly as the water overhead, so that predators lower down cannot make out its {23}. Light can also be a means of getting away from danger: some shrimps release a luminous {24} which holds the attention of an enemy while they flee."
+          ],
+          "answers": { "21": ["bacteria"], "22": ["belly"], "23": ["silhouette"], "24": ["cloud"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about the practical uses of bioluminescence are made in Paragraph F?",
+          "options": [
+            "GFP is able to shine in complete darkness.",
+            "Shimomura was the first person to transfer a jellyfish gene into another organism.",
+            "A glowing protein can reveal when a chosen gene is at work.",
+            "Luciferase is now given to hospital patients as a treatment for cancer.",
+            "Substances taken from fireflies make it possible to find out whether a surface is free of living cells."
+          ],
+          "answer": ["C", "E"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Measuring what matters",
+      "intro": "Gross domestic product is the most widely quoted statistic in the world. Does it deserve its influence?",
+      "paras": [
+        "Every three months, governments announce by how much their country's gross domestic product, or GDP, has risen or fallen, and growth is reported as success, contraction as failure. It is worth recalling, then, that the measure was never designed to carry such weight. Its modern form dates from the 1930s, when the United States Congress, [[37|faced with an economic depression whose scale nobody could state with confidence]], asked the economist Simon Kuznets to calculate the nation's total income. Kuznets did so, but [[27|he cautioned in his report that the welfare of a nation could scarcely be inferred from a figure of this kind]].",
+        "What turned a statistician's estimate into a national goal was war. Governments fighting the Second World War needed to know how much their economies could produce, and the new accounts answered these questions well. After 1945 the same accounts became the standard by which countries were compared and their progress judged. A single number that could be set beside last year's, or beside a neighbour's, had obvious appeal. Besides, [[28|in the decades after the war, rising output plainly did mean better lives]]: more houses, more food, the first cars. There seemed little reason to distinguish between producing more and living better.",
+        "The distinction matters, however, because of what the measure includes and what it leaves out. GDP is the market value of all the finished goods and services produced in a country in a given period. Whatever is bought and sold is counted; whatever is not, is not. Raising children, caring for elderly relatives, cooking and voluntary work are therefore invisible. Conversely, when a family begins to pay a nursery for care that a grandparent used to give, GDP rises although nothing more is being done. [[32|Some of the growth recorded by rich countries in recent decades may thus reflect no more than a transfer of activity from the household to the market.]]",
+        "If GDP omits things of value, it also counts things that ought arguably to be subtracted. [[38|The cost of cleaning a coastline after an oil spill, or of rebuilding a town after a flood, is added to the total exactly as the cost of new schools is]]; the measure cannot tell spending that improves life from spending that merely repairs damage. Nor does it record the loss of natural wealth. A country that fells its forests and sells the timber shows the proceeds as income and makes no entry for the forest that has gone. [[29|It is as if a business were to sell its machinery and report the money as profit.]] In 1968 the American politician Robert Kennedy [[33|complained that the national accounts measured everything except that which makes life worthwhile]].",
+        "Two further weaknesses have become more obvious with time. The first is that GDP is a total, and a total says nothing about how it is shared. Income per head can rise for years while the incomes of most households stand still, if the gains go to a few. The second is recent. [[39|Online encyclopaedias, maps and search engines are free to their users and so add almost nothing to measured output]], although they have replaced products for which people once paid. [[34|In this respect GDP may now understate what an economy provides]], just as in others it overstates it.",
+        "Dissatisfaction has produced a series of rivals. The Human Development Index, published by the United Nations since 1990, combines income per head with life expectancy and years of schooling. The Genuine Progress Indicator starts from household spending, adds a value for unpaid work, and subtracts the costs of crime and pollution. [[35|Both have done a service by directing attention to what GDP neglects.]] But they share a defect. To merge unlike things into one figure, somebody must decide how much each is to count: how many dollars of income, say, are equal to an extra year of life. [[30|There is no objective answer, and the choice, once made, lies hidden inside a number that looks precise.]]",
+        "A different approach was proposed by a commission set up in 2008 by the President of France and led by the economist Joseph Stiglitz. It advised against looking for a replacement at all. GDP should be accompanied by a set of separate indicators, covering health, inequality and the environment, in the way that [[40|a driver is shown speed and fuel level on separate dials; a single dial that combined the two would be of no use to anyone]]. Critics reply that such a 'dashboard' lacks the force of a headline figure: the public cannot keep a dozen statistics in mind, and politicians will quote whichever happens to flatter them. [[36|The objection has substance]], but it is an argument for keeping the indicators few, not for returning to one.",
+        "None of this is a reason to abolish GDP. It does well what it was built to do. When it falls, people lose their jobs, and countries with a higher GDP per head do have, on average, healthier and longer-lived populations. The error lies not in the statistic but in the use we have made of it, in asking a measure of market production to serve as a measure of success. The remedy is neither to discard it nor to load it with adjustments until it means nothing in particular. [[31|It is to publish beside it, as regularly and as prominently, a handful of other measures]]: the distribution of income, the health of the population, the state of the natural environment. As long as these figures appear late and in the back pages of official reports, they will remain an afterthought, and the quarterly number will continue to be mistaken for the whole truth."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make about Simon Kuznets in the first paragraph?",
+              "options": [
+                "He produced his figures at the request of a government at war.",
+                "He doubted whether the data he had been given were accurate.",
+                "He himself drew attention to a limit on what his figures could show.",
+                "He expected that his advice about the figures would be ignored."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "According to the second paragraph, growth in GDP came to be treated as an aim in itself partly because",
+              "options": [
+                "the countries that had won the war required others to adopt it.",
+                "no other means of comparing countries had yet been devised.",
+                "economists had demonstrated that it was a sound guide to welfare.",
+                "people's living conditions were at that time visibly improving as production rose."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "The writer refers to a business selling its machinery in order to show that",
+              "options": [
+                "using up natural assets is wrongly recorded as a gain.",
+                "private firms keep more accurate accounts than governments do.",
+                "countries with large forests tend to grow more quickly.",
+                "the cost of repairs should not be included in national output."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What is the writer's main criticism of measures that sum up a country's performance in one figure?",
+              "options": [
+                "They leave income out of the calculation altogether.",
+                "They rest on judgements of relative importance that cannot be shown to be correct.",
+                "They give too much importance to work that is not paid for.",
+                "They are too recent for their reliability to have been tested."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best expresses the writer's overall view?",
+              "options": [
+                "GDP should be redesigned so that it takes account of unpaid work and environmental losses.",
+                "GDP has outlived its usefulness and should no longer be published.",
+                "GDP should be kept, but reported together with a few other measures that receive equal attention.",
+                "No statistic can tell us anything meaningful about how well a country is doing."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 32,
+              "text": "Part of the economic growth reported by wealthy nations may not represent any real increase in what is done.",
+              "answer": "YES"
+            },
+            {
+              "q": 33,
+              "text": "Robert Kennedy's remarks led to changes in the way the national accounts of the United States were compiled.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 34, "text": "GDP invariably exaggerates how well an economy is performing.", "answer": "NO" },
+            { "q": 35, "text": "The single-figure alternatives to GDP have achieved nothing of value.", "answer": "NO" },
+            { "q": 36, "text": "Those who find fault with the 'dashboard' approach have identified a real difficulty.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "was created because a government lacked information during an economic crisis.",
+            "has been adopted by the majority of rich countries.",
+            "is treated no differently from spending that makes a country better off.",
+            "requires someone to judge how much weight unlike things should carry.",
+            "is almost entirely absent from the national accounts.",
+            "was abandoned once its weaknesses became clear.",
+            "keeps different kinds of information apart instead of merging them."
+          ],
+          "items": [
+            { "q": 37, "text": "The system of accounts devised in the 1930s", "answer": "A" },
+            { "q": 38, "text": "Money spent on putting right the effects of a disaster", "answer": "C" },
+            { "q": 39, "text": "The benefit that people gain from free online services", "answer": "E" },
+            { "q": 40, "text": "The approach recommended by the French commission", "answer": "G" }
+          ]
+        }
+      ]
+    }
+  ]
+}

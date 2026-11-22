@@ -22,6 +22,7 @@
 
   function html(test) {
     const seen = new Set();
+    if (IL.skillOf(test) === 'reading') return IL.reading.review(test);
     return test.parts.map(p => `<details class="transcript" data-part="${p.n}"><summary>Part ${p.n}: ${IL.esc(p.topic)}</summary>` +
       `${p.sections.map((s, i) => sectionHtml(test, p, s, i, seen)).join('')}</details>`).join('');
   }
@@ -41,5 +42,5 @@
     IL.$$('#r-transcripts audio').forEach(a => { if (a !== e.target) a.pause(); });
   }, true);
 
-  IL.transcript = { html, reveal };
+  IL.transcript = { html, reveal, lineHtml };
 })(window.IL);

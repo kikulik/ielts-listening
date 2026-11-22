@@ -1,0 +1,241 @@
+{
+  "id": 6,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "How the potato came to Europe",
+      "paras": [
+        "The potato is one of the world's four most important food crops, alongside rice, wheat and maize. Five hundred years ago, however, it was unknown outside South America. It was first grown as a crop in the high Andes, around Lake Titicaca on the borders of modern Peru and Bolivia, at least seven thousand years ago, [[1|long before the rise of the Inca empire]] that would later depend on it. At altitudes where maize will not ripen, the peoples of the Andes bred potatoes in hundreds of forms.",
+        "They also solved the problem of storage. Potatoes were left on the ground through the freezing mountain nights, trodden underfoot to squeeze out the water, and dried in the sun. The result was a light, hard substance called chuño, which [[2|could be kept for years, whereas a fresh potato rots within months]].",
+        "The Spaniards who overthrew the Inca empire in the 1530s had come for gold and silver, and [[3|for a long time took little interest in the plant]]. Some forty years passed before the potato is recorded in Spain. For the most part it was grown by botanists and collectors of rare plants. The English herbalist John Gerard [[4|included a picture and a description of it in his 'Herbal' of 1597]], though he believed, mistakenly, that it had come from Virginia in North America.",
+        "Ordinary farmers wanted nothing to do with it, and for the best part of two centuries the potato remained a curiosity. There were several reasons. Botanists recognised it as a relative of deadly nightshade, and its leaves and fruits are indeed poisonous. [[5|Some of the devout observed that the potato is nowhere mentioned in the Bible]], and concluded that it was not intended for human beings to eat. There was a practical difficulty as well. The first potatoes to reach Europe came from near the equator, where day and night are of almost equal length all year. In the long days of a northern summer they formed their tubers late, and harvests were small until generations of selection had produced plants suited to European conditions.",
+        "By the eighteenth century, rulers anxious to feed their subjects and their soldiers had begun to see what the plant could offer. Frederick the Great of Prussia [[6|issued an order in 1756 requiring his subjects to plant potatoes]]. Royal commands were not always enough, but repeated failures of the cereal harvest persuaded many who had ignored them.",
+        "In France the potato's champion was Antoine-Augustin Parmentier, an army pharmacist. Captured by the Prussians during the Seven Years' War, he was fed in prison on little but potatoes, and was surprised to find himself in good health. In the early 1770s an essay in which he recommended the plant as a food for times of famine won a prize from the Academy of Besançon, and he later gave dinners at which every dish was made from potatoes. According to the best-known story, he also planted a field of them at the edge of Paris and had it watched by soldiers during the day. [[7|At night the guards were withdrawn, so that local people, reasoning that anything so carefully protected must be worth having, could help themselves.]]",
+        "What the peasants of Europe eventually discovered was a crop with remarkable advantages. A field of potatoes fed far more people than the same field under wheat or rye. A family that owned no plough, and no animals to pull one, could raise a crop with nothing more than a [[8|spade]]. Wheat and rye have to be threshed and then carried to a [[9|mill]] before anyone can eat them; the potato goes straight from the ground into the pot. Eaten with [[10|milk]], it supplies nearly everything the body requires. And because it lay hidden in the earth, it was less easily destroyed or carried off by a passing army than a field of standing wheat.",
+        "The consequences were profound. Between 1750 and 1850 the population of Europe almost doubled, and although there were other causes, historians agree that the potato played a substantial part. The famines that had regularly followed a bad cereal harvest grew rarer, and the growing numbers of people supplied the workers for the factories of the new industrial towns.",
+        "Nowhere was dependence on the potato as complete as in Ireland. By the 1840s the island's population had passed eight million, and a large part of it lived on potatoes and almost nothing else, nearly all of them of a single [[11|variety]], the Lumper. Because potatoes are grown from tubers and not from seed, each plant was genetically identical to its neighbours, and what could kill one could kill all. In 1845 late blight, a disease previously unknown in Europe and caused by a microscopic organism from the Americas, appeared in Belgium and within months had reached Ireland. The crop failed in part that year, almost completely in 1846, and again in later years. About a million people died of hunger and of the diseases that accompany it, and at least a million more emigrated. The relief provided by the British government was widely condemned as inadequate, and throughout these years [[12|grain]] went on being shipped from Irish ports to England.",
+        "Not until the 1880s was a spray containing [[13|copper]] discovered in France, giving farmers a defence against blight. Ireland's population has never returned to the level of 1841. The potato itself went on spreading: today more potatoes are grown in China and India than anywhere else. Its history in Europe shows how much a single new plant can do for a continent, and how dangerous it is to rely on it too completely."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Potatoes were first cultivated by the Incas.", "answer": "FALSE" },
+            { "q": 2, "text": "Chuño lasted longer than potatoes that had not been treated.", "answer": "TRUE" },
+            { "q": 3, "text": "The Spanish conquerors soon saw how useful the potato could be to Europe.", "answer": "FALSE" },
+            { "q": 4, "text": "Gerard's 'Herbal' was the first European book to contain an illustration of the potato.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "Some people rejected the potato on religious grounds.", "answer": "TRUE" },
+            { "q": 6, "text": "Frederick the Great punished farmers who refused to grow potatoes.", "answer": "NOT GIVEN" },
+            { "q": 7, "text": "A story is told in which Parmentier deliberately allowed his potatoes to be stolen.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "notes",
+          "title": "The potato in Europe: benefits and disaster",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Why farmers came to value the potato",
+            "- gave more food than cereals from the same area of land",
+            "- needed no tool except a {8} to cultivate",
+            "- unlike cereals, did not have to be taken to a {9} before being cooked",
+            "- formed an almost complete diet when combined with {10}",
+            "- safer than other crops in wartime",
+            "# Ireland",
+            "- the poor relied on one {11} of potato, so the disease of 1845 could attack every plant",
+            "- during the famine, {12} was still being sent out of the country",
+            "# Afterwards",
+            "- 1880s: a spray made with {13} was found to protect the crop"
+          ],
+          "answers": { "8": ["spade"], "9": ["mill"], "10": ["milk"], "11": ["variety"], "12": ["grain"], "13": ["copper"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The intelligence of the octopus",
+      "letters": true,
+      "paras": [
+        "Intelligence, as the word is usually understood, belongs to animals with backbones: to apes, elephants and dolphins, and to birds such as crows and parrots. The octopus is a startling exception. It is a mollusc, a member of the group that includes snails, slugs and clams, none of them known for their wits. [[14|Yet the common octopus possesses some 500 million nerve cells]], far more than any invertebrate outside its own close relatives, the squid and the cuttlefish, and a number that stands comparison with many mammals. What such an animal does with so much nervous tissue, and how it came to have it, are questions of growing interest to biologists.",
+        "The layout of this nervous system is as unusual as its size. In a vertebrate, nerve cells are concentrated in the head. In an octopus, the central brain, which is wrapped around the oesophagus so that food passes through the middle of it, holds only a minority of them; roughly two-thirds lie in the eight arms. Each arm carries hundreds of suckers that register not only touch but [[21|taste]], and [[15|each deals with much of this information itself, without referring it to the brain]]. An arm that has been cut off will go on for some time reaching and grasping. Yet the brain is not a mere spectator: in experiments, octopuses have learned to steer one arm through a simple maze to food that they could locate only by sight, which shows that the brain can take charge when it needs to.",
+        "What octopuses do with this equipment has been studied for decades. In laboratories [[16|they find their way through mazes, tell shapes apart, and unscrew the lids of jars]] to reach the crabs inside. They appear to recognise people: in one aquarium study, octopuses came to behave quite differently towards a keeper who regularly fed them and one who regularly irritated them with a bristly stick, although the two were dressed alike. They are also notorious for escaping. An octopus has no bones; the only hard part of its body is its [[22|beak]], which resembles a parrot's, and it can pour itself through any opening wider than that. In 2016 an octopus named Inky, at the National Aquarium of New Zealand, climbed out of his tank at night and disappeared down a drainpipe that led to the sea. In the wild, octopuses in Indonesia have been filmed carrying the halves of discarded coconut shells across the sea bed and later fitting them together as a shelter, a kind of preparation for the future long thought to be beyond any invertebrate.",
+        "The octopus's most celebrated skill is that of disappearing. Its skin contains many thousands of tiny sacs of pigment, each of which can be stretched wide or squeezed to a point by muscles under the direct control of nerves, so that the whole animal can change colour in a fraction of a second. Other muscles raise the skin into bumps and spikes, giving a smooth octopus the roughness of rock or weed. [[17|What makes all this puzzling is that octopuses are, by every test so far devised, colour-blind]]: their eyes contain a single visual pigment, where human eyes have three. How an animal that cannot see colour manages to match the colours around it has not been settled. One clue is the discovery that its skin contains the same [[23|light]]-sensitive proteins as its eyes, so that the skin may in some sense see for itself, but nobody knows whether this accounts for the performance.",
+        "By rights, such an animal ought not to be clever at all. The leading explanation of intelligence in apes, dolphins and crows is that it is a response to the demands of living in a group, where allies and rivals must be remembered, and that a large brain repays its cost only over a long life in which the young learn from their elders. [[18|The octopus breaks every one of these rules.]] It is for the most part solitary. [[24|Most species live for only a year or two, and even the giant Pacific octopus rarely for more than five.]] The male dies soon after mating, and the female, having laid her eggs, guards them without feeding and [[25|dies at about the time they hatch]]. The young must discover for themselves everything they will ever know.",
+        "Why, then, did the octopus become intelligent? The most widely accepted answer begins with a loss. The distant ancestors of the octopus were protected, as the nautilus still is, by [[26|a shell]]. [[19|Giving it up brought speed, flexibility and access to the narrowest crevices, but it left a soft body]] that almost every predator in the sea finds good to eat. An animal without armour survives by not being noticed, by getting away, or by outwitting its enemies. The octopus is also a hunter, of crabs, shellfish and fish, each of which calls for a different technique. On this view its intelligence is the product not of society but of danger, and of a demanding search for food.",
+        "The octopus matters to science precisely because it is so distant from us. The last ancestor shared by octopuses and human beings lived more than 500 million years ago, and was probably a small, worm-like creature with only the simplest of nervous systems. The octopus brain therefore suggests that [[20|intelligence has arisen at least twice]], from different starting points and in bodies built on different plans. The conclusion has begun to have practical effects: in 2022 the United Kingdom extended to octopuses and their relatives a legal recognition previously reserved for animals with backbones, that they are sentient beings capable of feeling pain."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "A disguise that is still not understood",
+            "Why octopuses kept in tanks behave unnaturally",
+            "An unlikely owner of a large nervous system",
+            "More than one road to a mind",
+            "Learning, planning and a talent for getting away",
+            "A way of life that contradicts a well-known theory",
+            "Colour vision better than a human's",
+            "Control divided between the centre and the limbs",
+            "How the loss of a defence may have favoured intelligence",
+            "The lessons that the young learn from their parents"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iii" },
+            { "q": 15, "text": "Paragraph B", "answer": "viii" },
+            { "q": 16, "text": "Paragraph C", "answer": "v" },
+            { "q": 17, "text": "Paragraph D", "answer": "i" },
+            { "q": 18, "text": "Paragraph E", "answer": "vi" },
+            { "q": 19, "text": "Paragraph F", "answer": "ix" },
+            { "q": 20, "text": "Paragraph G", "answer": "iv" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 23,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "As well as feeling the things they hold, the suckers on an octopus's arm are sensitive to their {21}.",
+            "An octopus can get through any hole that is bigger than its {22}.",
+            "Researchers have found that an octopus's skin, like its eyes, contains substances that react to {23}."
+          ],
+          "answers": { "21": ["taste"], "22": ["beak"], "23": ["light"] }
+        },
+        {
+          "type": "tfng",
+          "from": 24,
+          "to": 26,
+          "mode": "TRUE",
+          "items": [
+            { "q": 24, "text": "Octopuses kept in aquariums generally live longer than those in the sea.", "answer": "NOT GIVEN" },
+            { "q": 25, "text": "A young octopus is taught how to hunt by its mother.", "answer": "FALSE" },
+            { "q": 26, "text": "The animals from which the octopus is descended had a hard outer covering.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "What are zoos for?",
+      "intro": "Zoos say that they conserve, educate and advance science. How well do these claims stand up?",
+      "paras": [
+        "People have kept wild animals in captivity for thousands of years, and the reasons given for doing so have altered repeatedly. The zoological gardens founded in European cities in the nineteenth century, such as London's, which opened in 1828 for the use of scientists and admitted the general public only later, were presented as places of study. In the later twentieth century, as the public grew uneasy about cages and wild populations collapsed, zoos began to describe themselves as 'arks' in which threatened species could be preserved. Today almost every major zoo states that it exists for conservation, education and research. [[27|Through all these changes of purpose, the central activity, that of exhibiting animals to people who pay to see them, has remained much what it always was.]]",
+        "The conservation claim rests on some celebrated cases. The Arabian oryx, had been hunted to extinction in the wild by the early 1970s; animals bred in zoos were released in Oman a decade later, and their descendants now live wild in several countries of the region. The California condor was reduced by 1987 to fewer than thirty birds, all of them in captivity; there are now several hundred, most of them flying free. Przewalski's horse survived for decades only in zoos before being returned to the grasslands of Mongolia in the 1990s. [[32|None of these animals would exist today had zoos not bred them]], and no honest critic denies it.",
+        "The difficulty is that such cases are few. [[33|Only a minority of the species kept in zoos are threatened with extinction at all]], and of those only a handful have ever been returned to the wild. [[37|Reintroduction is slow and costly, and attempts have failed more often than they have succeeded]]: animals raised by keepers may not know how to find food or avoid predators. Above all, the selection is distorted. Zoos are full of big cats, apes, bears and giraffes, because those are what visitors expect. Amphibians, of which a greater proportion are threatened than of mammals or birds, and which could be kept in large numbers at little cost, are given far less room. [[28|The ark, it seems, selects its passengers for their power to draw a crowd, not for the urgency of their need.]]",
+        "The educational claim is harder to assess. Zoos receive hundreds of millions of visits every year, [[34|many of them from families and school parties]]. Whether these teach much is another matter. Observers who time visitors find that they typically spend no more than a minute or two in front of an enclosure. Zoo associations point to surveys in which visitors report leaving with a greater understanding of wildlife and a greater concern for it, but [[38|such surveys record only what people say about themselves]] at the gate, and seldom return later to discover whether anyone's behaviour has changed. Defenders reply that the sight, sound and smell of a living tiger rouse a feeling that no film can match, and that such feeling is where concern for nature begins. [[29|This is a reasonable belief. It is, as yet, a belief and not a finding.]]",
+        "Of the three claims, research is the one on which the modern zoo was founded, and it has some substance. But [[39|most of what is studied in zoos concerns the keeping of zoo animals]]: their diet, their diseases, their breeding. Even so, the work is not without wider value. [[35|Methods of anaesthetising, treating and breeding animals that were worked out in zoos are now used by vets and biologists working with wild populations.]]",
+        "The most serious charge against zoos concerns none of these claims, but the animals themselves. Here generalisation is unwise. Many small animals appear to live at least as well in a good zoo as in the wild, and often for longer, since they are spared hunger, predators and disease. Others plainly do not. A study published in 2008 found that female elephants in European zoos died much younger than those in a protected wild population in Kenya. Polar bears are among the animals most likely to spend their days pacing the same short path. [[30|What such species have in common is that in nature they cover enormous distances]], and no enclosure that a city zoo can afford will reproduce that.",
+        "The strongest answer that zoos can make to their critics may be financial. Collectively they give hundreds of millions of dollars each year to conservation projects in the wild. Critics object that [[40|this is a small fraction of what zoos take in]], and that the cost of keeping one large animal in a city would protect many of its kind in their own habitat. The arithmetic is right, but the conclusion drawn from it is naive. [[36|People who buy a ticket to see a gorilla would not, if the zoo closed, send the price of the ticket to a forest reserve instead.]] The money exists because the animals are on show.",
+        "Where does this leave the zoo? [[31|The case for zoos is good enough to keep them, and not good enough to leave them as they are.]] A zoo that took its own claims seriously would hold fewer species and choose them differently: those that thrive in captivity, and those whose survival really does depend on captive breeding, however small and unexciting. It would give up animals, such as elephants, whose needs it cannot meet. It would pass a far larger share of its income to the protection of habitat. And it would be frank that what it sells is entertainment, which is no disgrace so long as the animals do not suffer for it and the profits serve the wild."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make in the first paragraph?",
+              "options": [
+                "The earliest zoos were set up to protect animals in danger of dying out.",
+                "The reasons zoos give for existing have changed more than what they actually do.",
+                "Zoos have always depended on the support of scientists.",
+                "Public interest in zoos has fallen steadily since the nineteenth century."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "What is the writer's main objection to the range of species found in zoos?",
+              "options": [
+                "It contains too many species that can never be released.",
+                "It includes too few of the larger mammals.",
+                "It is too expensive for most zoos to maintain.",
+                "It reflects what the public likes to look at rather than what is most at risk."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "What is the writer's attitude to the idea that zoos educate their visitors?",
+              "options": [
+                "It is plausible, but has not so far been supported by firm evidence.",
+                "It has been disproved by studies of how visitors behave.",
+                "It applies to schoolchildren but not to adult visitors.",
+                "It was once true, but wildlife films have made it out of date."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "The writer refers to elephants and polar bears in order to show that",
+              "options": [
+                "zoos have failed to breed the animals most in need of protection.",
+                "large animals cost more to keep than small ones.",
+                "species that travel widely in nature are poorly suited to captivity.",
+                "the animals most popular with visitors are the ones that live longest in zoos."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's view of zoos?",
+              "options": [
+                "They should be closed, since the claims made for them have proved false.",
+                "They deserve more public money than they receive at present.",
+                "They have already become the conservation bodies they say they are.",
+                "They can be defended, provided they change both what they keep and how they use their income."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "Certain species owe their survival to breeding programmes in zoos.", "answer": "YES" },
+            { "q": 33, "text": "Most of the species kept in zoos are in danger of dying out.", "answer": "NO" },
+            { "q": 34, "text": "Children learn more from a visit to a zoo than adults do.", "answer": "NOT GIVEN" },
+            { "q": 35, "text": "Work done in zoos has been of some benefit to animals living in the wild.", "answer": "YES" },
+            { "q": 36, "text": "If zoos closed, the money now spent on visiting them would be given to conservation.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "depend on what people report about themselves.",
+            "have increased sharply in recent years.",
+            "account for only a small part of zoos' income.",
+            "are unsuccessful in the majority of cases.",
+            "are paid for largely by governments.",
+            "deal chiefly with the care of animals in captivity.",
+            "are opposed by most of the people who visit zoos."
+          ],
+          "items": [
+            { "q": 37, "text": "Attempts to release zoo-bred animals into the wild", "answer": "D" },
+            { "q": 38, "text": "Studies of what visitors gain from zoos", "answer": "A" },
+            { "q": 39, "text": "Scientific investigations carried out in zoos", "answer": "F" },
+            { "q": 40, "text": "Payments made by zoos to projects in the wild", "answer": "C" }
+          ]
+        }
+      ]
+    }
+  ]
+}

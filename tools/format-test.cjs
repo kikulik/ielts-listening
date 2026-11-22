@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 
 const DIR = path.join(__dirname, '..', 'data', 'tests');
+const READING = path.join(__dirname, '..', 'data', 'reading');
 const WIDTH = 150;
 const pad = n => String(n).padStart(2, '0');
 
@@ -39,8 +40,11 @@ function formatFile(file) {
   return text.split('\n').length;
 }
 
+/* "7" is listening test 07; "r7" is reading test 07. */
+const dirOf = a => (/^r/i.test(a) ? READING : DIR);
+const every = dir => (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter(f => /^\d\d\.json$/.test(f)).map(f => path.join(dir, f));
 const args = process.argv.slice(2);
 const list = args.length
-  ? args.map(a => path.join(DIR, `${pad(Number(a))}.json`))
-  : fs.readdirSync(DIR).filter(f => /^\d\d\.json$/.test(f)).map(f => path.join(DIR, f));
-for (const file of list) console.log(`${path.basename(file)}: ${formatFile(file)} lines`);
+  ? args.map(a => path.join(dirOf(a), `${pad(Number(a.replace(/^r/i, '')))}.json`))
+  : [...every(DIR), ...every(READING)];
+for (const file of list) console.log(`${path.relative(path.join(DIR, '..'), file)}: ${formatFile(file)} lines`);

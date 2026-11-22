@@ -1,0 +1,250 @@
+{
+  "id": 10,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "John Harrison and the problem of longitude",
+      "paras": [
+        "On a foggy night in October 1707, a British fleet [[1|on its way home from the Mediterranean]] struck the rocks of the Isles of Scilly, off the south-western tip of England. Four ships went down and well over a thousand men were drowned, among them the admiral, Sir Cloudesley Shovell. It was one of the worst disasters the Royal Navy had ever suffered, and it drew public attention to a problem that had troubled sailors for centuries: at sea, no one could tell with any certainty how far east or west a ship had travelled.",
+        "A ship's latitude, its distance north or south of the equator, [[2|was readily found by measuring the height of the sun at noon]]. Longitude was a different matter. Because the Earth turns through fifteen degrees every hour, a navigator who knows what time it is at his home port at the moment when it is noon where he is can calculate how far east or west he has come: a difference of one hour means fifteen degrees. The difficulty was to carry the time of the home port to sea. The best clocks of the period were regulated by a pendulum, which is useless on a rolling deck, and heat, cold and damp affected every timekeeper then made. An error of only four minutes amounts to a whole degree of longitude, which at the equator is nearly seventy miles.",
+        "In 1714 Parliament passed the Longitude Act, which promised £20,000 to anyone who could find a ship's longitude to within half a degree, with smaller sums for less exact methods. A body known as the Board of Longitude was set up to judge the proposals. Most men of science expected the answer to come from astronomy, by measuring the position of the moon against the stars, and few believed that any clock would ever be good enough.",
+        "[[3|When the Act was passed, John Harrison was a twenty-one-year-old carpenter]] in a Lincolnshire village. The son of a carpenter, he had never been apprenticed to a clockmaker and had taught himself the trade. His early clocks were built almost entirely of wood, and for some of the moving parts he chose [[4|a tropical wood which is naturally greasy, so that no oil had to be applied]]. By 1730 he had drawn up plans for a clock that would keep time at sea, and he took them to London. Edmond Halley, the Astronomer Royal, sent him to George Graham, the most respected clockmaker in the country. [[5|Graham was so impressed that he lent Harrison money]] to begin the work.",
+        "The first sea clock, now known as H1, was finished in 1735. It was a brass machine weighing more than thirty kilograms, in which the pendulum was replaced by two heavy balances joined by [[8|springs]], so that any movement of the ship that disturbed one of them was cancelled by the other. In 1736 it was carried on a naval vessel to Lisbon and back. On the return voyage Harrison used it to show that the ship was some sixty miles further west than her master supposed. The Board was sufficiently impressed to give him £500 towards a better model.",
+        "H2, larger and heavier, was ready within a few years but never went to sea. Britain was by then at [[9|war]] with Spain, and the machine was thought too valuable to be exposed to capture; Harrison, in any case, had discovered a fault in its design. He then spent nearly nineteen years on H3. It contained inventions that are still in use, among them a strip of two different metals fastened together, which bends as the [[10|temperature]] changes and so keeps the clock accurate in any climate. Yet H3 never satisfied him.",
+        "The answer, he came to see, lay not in large machines but in a small one. H4, completed in 1759, looked like a [[11|watch]] of unusual size, only thirteen centimetres across, with a balance that beat so rapidly that the motion of a ship hardly affected it. Harrison was by now too old for a long voyage, so in 1761 it was his [[12|son]], William, who took the timekeeper to Jamaica. On arrival it was found to be only about five seconds slow. The Board, however, suggested that this might have been luck and insisted on another test. In 1764 William sailed with H4 to [[13|Barbados]], and again it performed far better than the Act required.",
+        "Even now the money was not paid in full. The Board, among whose most influential members was the new Astronomer Royal, Nevil Maskelyne, a supporter of the rival lunar method, agreed in 1765 to hand over half of the prize, but only after Harrison had taken the timekeeper apart in front of a committee of experts and explained how it worked. For the remainder he was told to make further examples, to prove that the design could be repeated. A copy made by another London craftsman, Larcum Kendall, [[6|sailed with Captain James Cook on his second voyage]] to the Pacific, and Cook wrote of it with great admiration.",
+        "Harrison, by then in his late seventies, appealed to King George III, who had a fifth timekeeper tested at his private observatory and was convinced of its accuracy. With the king's support, Harrison petitioned Parliament, which in 1773 voted him £8,750. [[7|The Board itself never declared the prize won.]] Harrison died three years later, on his eighty-third birthday. Within a few decades the marine chronometer, as his invention came to be called, was carried by ships of every seafaring nation, and it remained in use until radio signals and satellites took over its work."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The fleet that was wrecked in 1707 was sailing back to England at the time.", "answer": "TRUE" },
+            { "q": 2, "text": "Navigators of the period had difficulty in working out how far north or south they were.", "answer": "FALSE" },
+            { "q": 3, "text": "Harrison heard about the longitude prize as soon as it was offered.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Harrison made clocks in which lubrication was unnecessary.", "answer": "TRUE" },
+            { "q": 5, "text": "Graham proposed some changes to Harrison's plans for a sea clock.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "Captain Cook had H4 itself on board during his second Pacific voyage.", "answer": "FALSE" },
+            { "q": 7, "text": "The Board of Longitude finally announced that Harrison was the winner of its prize.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "notes",
+          "title": "Harrison's four sea clocks",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# H1 (1735)",
+            "- instead of a pendulum, had a pair of balances connected by {8}",
+            "- tested on a voyage to Lisbon",
+            "# H2",
+            "- kept on land because of a {9} and a mistake in the design",
+            "# H3",
+            "- took almost nineteen years",
+            "- included a metal strip that changed shape when the {10} rose or fell",
+            "# H4 (1759)",
+            "- similar in appearance to a very big {11}",
+            "- 1761: accompanied to Jamaica by Harrison's {12}",
+            "- 1764: a further trial, on a voyage to {13}, was just as successful"
+          ],
+          "answers": { "8": ["springs"], "9": ["war"], "10": ["temperature"], "11": ["watch"], "12": ["son"], "13": ["Barbados"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The banana under threat",
+      "letters": true,
+      "paras": [
+        "The banana is so ordinary a part of the modern diet that it is easy to forget how remarkable its position is. It is among the most widely eaten fruits on Earth, and in parts of Africa and Asia it is not a snack but a staple: varieties that are cooked before being eaten provide hundreds of millions of people with a large share of their daily energy. Only a small proportion of the world's harvest ever crosses a border. Yet [[14|the fruit that fills supermarket shelves from Toronto to Tokyo faces a threat that its growers have so far been unable to stop]], and the reasons lie in the peculiar biology of the plant itself.",
+        "Wild bananas are barely edible, for their flesh is packed with seeds as hard as small stones. At some point several thousand years ago, farmers in South-East Asia came across plants whose fruit developed without being fertilised and so contained no seeds at all, only the tiny dark specks that can be seen in a banana today. Such plants usually carry three sets of chromosomes instead of the normal two, which makes them sterile. A plant that sets no seed cannot be sown; instead it is raised from the [[21|suckers]] that sprout at the foot of the parent plant, which are cut away and replanted. The result is that [[15|each new plant is genetically identical to the one it came from]]. A plantation of a single variety is in effect one individual repeated millions of times, and whatever kills one plant can kill them all.",
+        "This weakness has already brought the export trade to its knees once. Until the middle of the twentieth century, nearly every banana sold in Europe and North America was of a variety called Gros Michel, valued for its rich taste and for a thick skin that survived rough handling. Then came Panama disease, named after the country where it did some of its earliest damage. It is caused by a fungus that lives in the soil, invades the plant through its [[22|roots]] and blocks the vessels that carry water up the stem, so that the leaves turn yellow and the plant collapses. No chemical proved able to control it, and the fungus survives in the ground for decades. The fruit companies could only abandon infected land and clear fresh forest, until, by the 1960s, [[16|Gros Michel had all but vanished from international trade]].",
+        "The industry was rescued by a variety it had previously ignored. The Cavendish banana takes its name from the family of the Duke of Devonshire, in whose glasshouse at Chatsworth, in central England, it was grown in the 1830s from plants that had originated in southern China. It was immune to the strain of fungus that had destroyed Gros Michel, and it produced heavy crops. But [[17|it was nobody's first choice]]. Many who remembered the old fruit judged the new one bland, and its thin skin bruised so easily that, whereas Gros Michel had travelled as whole bunches hung in a ship's hold, Cavendish had to be packed in [[23|boxes]] before it left the plantation. Today it accounts for nearly half of all the bananas grown and for almost every banana exported.",
+        "History is now repeating itself. A new form of the fungus, known as Tropical Race 4 or TR4, emerged in Asia in the second half of the twentieth century, and Cavendish has no defence against it. It has since spread through China, the Philippines and northern Australia and has reached Africa and the Middle East; in 2019 it was confirmed in [[24|Colombia]], its first appearance in Latin America, the region from which most exported bananas come. [[18|It moves in particles of soil clinging to boots, tools and tyres]], and in young plants carried from one farm to another, so that a single careless visitor can infect an entire estate. Growers have responded with fences, disinfectant footbaths and strict limits on who may enter, measures that slow the fungus but have not eliminated it.",
+        "The obvious remedy, breeding a resistant banana, is made extraordinarily difficult by the very quality that makes the fruit pleasant to eat. Conventional breeders must pollinate thousands of flowers by hand and then sift through great quantities of pulp in the hope of finding an occasional [[25|seed]]; a new variety can take decades. [[19|Researchers have therefore turned to the laboratory.]] In Taiwan, Cavendish plants multiplied in culture were screened for chance mutations, and some showed partial resistance. In Australia, a gene taken from a wild banana that is untroubled by the fungus has been inserted into Cavendish, and in field trials on infected ground some of the modified plants remained healthy. Whether shoppers will accept a genetically modified banana is another question.",
+        "Some scientists argue that a resistant Cavendish, however it is produced, would merely postpone the next crisis. More than a thousand kinds of banana exist, red or yellow, long or stubby, sweet or starchy, and samples of most of them are preserved as tiny plants in test tubes at a university in [[26|Belgium]], home of the world's largest collection. Few would suit the present system of long-distance shipping, but [[20|a trade built on several varieties rather than one would not be exposed to a single disease]]. That would require exporters to change their methods and consumers to accept fruit that differs in size, colour and flavour from what they know. The alternative is to go on relying on one plant, and the story of Gros Michel shows how that ends."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "A substitute with shortcomings of its own",
+            "Chemicals that have brought the fungus under control",
+            "Why every plant is a copy of its neighbour",
+            "The argument for growing more than one kind",
+            "A fresh outbreak and the ways in which it travels",
+            "The place of the banana in a healthy diet",
+            "The collapse of an earlier favourite",
+            "A familiar food with an uncertain future",
+            "How shoppers' preferences have changed over time",
+            "Scientific routes to a plant that can defend itself"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "viii" },
+            { "q": 15, "text": "Paragraph B", "answer": "iii" },
+            { "q": 16, "text": "Paragraph C", "answer": "vii" },
+            { "q": 17, "text": "Paragraph D", "answer": "i" },
+            { "q": 18, "text": "Paragraph E", "answer": "v" },
+            { "q": 19, "text": "Paragraph F", "answer": "x" },
+            { "q": 20, "text": "Paragraph G", "answer": "iv" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 23,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Farmers obtain new banana plants by removing {21} from the base of a mature one.",
+            "The fungus responsible for Panama disease gets into a banana plant by way of its {22}.",
+            "Because Cavendish fruit is easily damaged, it has to be put into {23} for transport."
+          ],
+          "answers": { "21": ["suckers"], "22": ["roots"], "23": ["boxes"] }
+        },
+        {
+          "type": "gap",
+          "from": 24,
+          "to": 26,
+          "layout": "short",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Which was the first Latin American country where TR4 was found? {24}",
+            "What do traditional breeders search for in the fruit of plants they have fertilised by hand? {25}",
+            "Which country holds the biggest collection of banana varieties? {26}"
+          ],
+          "answers": { "24": ["Colombia"], "25": ["seed", "seeds"], "26": ["Belgium"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The price of a holiday",
+      "intro": "Is mass tourism good for the places it visits?",
+      "paras": [
+        "In 1950 some 25 million tourists crossed an international border; by 2019 the figure was close to one and a half billion. Cheaper flights and rising incomes have turned foreign travel from a luxury into an ordinary expectation of life in the richer countries. For decades this growth was welcomed almost without reservation. Tourism was praised as an industry without chimneys, which brought in money and took nothing away. The mood has since changed. In a number of European cities visitors now find slogans on the walls inviting them to go home, and a new word, 'overtourism', has entered the language. [[27|Each of these pictures, the harmless benefactor and the invading horde, leaves out most of what matters.]]",
+        "The case in favour is a strong one. By the usual estimates, travel and tourism account for about a tenth of the world's economic output and a similar share of its jobs. For small island states, and for poor countries with little else to sell abroad, visitors are a principal source of foreign currency. The industry employs large numbers of people, many of them women and the young, who have few formal qualifications. In several African countries the fees charged to those who come to see wild animals meet much of the cost of the national parks in which the animals live. [[32|When travel stopped in 2020, that money stopped with it, an unwelcome proof of how much the protection of wildlife owes to the people who come to look at it.]]",
+        "Yet the headline figures flatter. [[28|When a holiday is sold as a package by a company in the visitor's own country, flown by a foreign airline and spent in a hotel owned by an international chain, a large part of the price never arrives in the destination at all.]] Economists call this loss 'leakage', and it is greatest in small economies that must import most of what their guests consume. The work that tourism provides is, moreover, [[33|often poorly paid and lasts only for the season]]. And success has costs of its own: where visitors compete with residents for land, water and food, the price of all three tends to rise.",
+        "It is in historic cities that the strain is most visible. The old centre of Venice had about 175,000 inhabitants in the early 1950s and has fewer than 50,000 today, while its visitors number many millions a year. Bakers and hardware shops give way to sellers of masks and ice cream, and [[34|a flat let to tourists by the night earns far more than the same flat let to a family by the year, so that rents climb beyond the reach of those who work in the city]]. It should be said, however, that [[29|Venetians began leaving for the mainland in search of modern housing and industrial jobs long before the crowds reached their present size]]; tourism has accelerated a decline that it did not begin.",
+        "The environmental account is harder still to balance. A study published in 2018 attributed roughly eight per cent of the world's greenhouse gas emissions to tourism, with transport the largest element, and [[35|no rule made in the place visited can do anything about the flight that brought the visitor there]]. Local damage, by contrast, can be dealt with. Maya Bay in Thailand, a small beach made famous by a film, was receiving thousands of people a day when the authorities closed it in 2018; much of its coral had been destroyed by boats and swimmers. [[30|When it reopened in 2022, with numbers restricted and boats kept out of the bay, coral was growing again and sharks had returned to the shallows.]]",
+        "Faced with such pressures, a growing number of destinations have tried to limit arrivals. Bhutan has for many years required most foreign visitors to pay a substantial daily fee. [[36|Venice began in 2024 to charge day visitors five euros]] on its busiest days; Barcelona has announced that licences for tourist flats will not be renewed; Machu Picchu in Peru admits visitors only with a ticket for a fixed hour. Charges and quotas are not equivalent, however. [[37|A fee of a few euros will not alter the plans of anyone who has already paid for a flight and a hotel]], while [[38|one set high enough to keep people away turns a visit to a place that belongs to the common heritage of humanity into a privilege of the rich]]. A fixed number of places, booked in advance, seems to me the more defensible method: the student may obtain a ticket as readily as the millionaire, [[39|though the traveller who plans months ahead will always do better than the one who arrives on impulse]].",
+        "The deeper difficulty is that tourists are not too numerous so much as too concentrated. They want the same few square kilometres in the same few weeks of the year, while towns an hour away stand half empty. [[40|Policies that direct visitors towards other places and other seasons relieve the pressure without telling anyone to stay at home.]] Equally important is the question of who decides. Residents are seldom asked how many hotels or cruise ships they are prepared to accept, and where the profits flow to distant shareholders they have little reason to be tolerant. Where local people own the guest houses, keep the taxes and set the limits, tourism is more often regarded as a blessing than as a burden. [[31|The useful question, then, is not how many tourists the world can bear, but where they go, who gains from them, and who is allowed to say that enough is enough.]]"
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about attitudes to tourism in the first paragraph?",
+              "options": [
+                "They have become hostile in every country that receives tourists.",
+                "They were better informed in the past than they are now.",
+                "Neither the earlier favourable view nor the recent critical one is adequate.",
+                "They differ between people who travel and people who do not."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "The writer refers to package holidays in order to show that",
+              "options": [
+                "much of what tourists pay may bring no benefit to the country they visit.",
+                "tourists who travel in this way spend less than independent travellers.",
+                "foreign companies offer better working conditions than local ones.",
+                "official counts of tourist numbers cannot be relied on."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "What does the writer say about the fall in the number of people living in central Venice?",
+              "options": [
+                "It is the result of tourism and of nothing else.",
+                "It is less serious than the figures suggest.",
+                "It has recently started to be reversed.",
+                "It had causes that were not connected with tourism."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "The writer uses the example of Maya Bay to show that",
+              "options": [
+                "local people often oppose the closure of tourist sites.",
+                "a natural site can recover when access to it is controlled.",
+                "films are responsible for much of the damage done by tourism.",
+                "limits on visitor numbers are impossible to enforce."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's overall view?",
+              "options": [
+                "Tourism does more harm than good and should be reduced worldwide.",
+                "The economic benefits of tourism are too great for limits to be justified.",
+                "The effects of tourism depend on how it is distributed and on who profits from and controls it.",
+                "The problems of tourism will be solved only when travel becomes more expensive."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 32,
+              "text": "The interruption of travel in 2020 demonstrated the extent to which conservation relies on tourists.",
+              "answer": "YES"
+            },
+            { "q": 33, "text": "Governments have taken steps to make employment in tourism less seasonal.", "answer": "NOT GIVEN" },
+            {
+              "q": 34,
+              "text": "Renting homes to tourists for short stays has had little influence on housing costs for local people.",
+              "answer": "NO"
+            },
+            { "q": 35, "text": "Regulations at tourist destinations are powerless to cut the emissions caused by flying to them.", "answer": "YES" },
+            { "q": 36, "text": "The charge for day visitors to Venice has raised less money than the city expected.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "leaves a destination open mainly to the wealthy.",
+            "has been opposed by residents wherever it has been introduced.",
+            "eases overcrowding while letting as many people travel as before.",
+            "is not enough to make most travellers change their minds.",
+            "increases the proportion of tourist spending that goes abroad.",
+            "works to the advantage of people who organise their trips early.",
+            "has been shown to harm the local environment."
+          ],
+          "items": [
+            { "q": 37, "text": "A small charge for entry to a popular place", "answer": "D" },
+            { "q": 38, "text": "A large charge for entry to a popular place", "answer": "A" },
+            { "q": 39, "text": "A limited supply of tickets that must be reserved beforehand", "answer": "F" },
+            { "q": 40, "text": "A policy of steering tourists to quieter places and times of year", "answer": "C" }
+          ]
+        }
+      ]
+    }
+  ]
+}

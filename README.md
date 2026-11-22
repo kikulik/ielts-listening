@@ -1,4 +1,26 @@
-# IELTS Listening Practice
+# IELTS Listening and Reading Practice
+
+The home screen has two papers to choose from: **Listening** and **Reading**.
+
+## Reading
+
+Full IELTS Academic Reading practice tests in the real exam format: three passages, 40 questions,
+60 minutes. The passage stays beside its questions, as in the computer-delivered test. Afterwards
+you get the band score, marks by passage and by question type, every answer against the key, and
+the passages with each answer highlighted where it is found.
+
+- **Exam mode**: 60 minutes on the clock; the test ends when the time is up.
+- **Practice mode**: no time limit; the clock shows the time taken.
+- Question types: True / False / Not Given, Yes / No / Not Given, matching headings, matching
+  information, matching features, sentence endings, note, table, flow-chart, sentence and summary
+  completion (typed, or from a box of words), short answers, multiple choice and choose two.
+- Marking follows the exam: typed answers are words from the passage, spelling counts, capitals
+  don’t, word limits apply. The band uses the usual Academic Reading conversion.
+
+The tests are in `data/reading/NN.json`; [docs/AUTHORING-READING.md](docs/AUTHORING-READING.md)
+is the guide to writing one.
+
+## Listening
 
 Thirty full IELTS Listening practice tests in the real exam format: four parts, 40 questions,
 about 30–33 minutes each. The recording plays once, with the narrator’s instructions, 30 seconds
@@ -48,11 +70,14 @@ functions) and `tests/check-tests.cjs` (every test, see below) first, and stops 
 | `js/player.js` | Plays the recordings and times the pauses |
 | `js/console.js`, `js/exam.js` | The exam screen: status bar, navigator, final check, submit |
 | `js/results.js`, `js/transcript.js` | The result screen |
-| `js/home.js`, `js/picker.js`, `js/app.js` | Home and intro screens, start-up |
-| `data/tests/NN.json` | The tests: transcripts, questions, answer keys ([format](docs/AUTHORING.md)) |
-| `data/catalog.json` | The test list (made by `tools/catalog.cjs`) |
+| `js/home.js`, `js/picker.js`, `js/app.js` | Home (Listening or Reading) and intro screens, start-up |
+| `js/reading.js`, `css/reading.css` | The reading paper: passage beside its questions, instructions, the passages on the result screen |
+| `js/clock.js` | The 60-minute clock of a reading test |
+| `data/tests/NN.json` | The listening tests: transcripts, questions, answer keys ([format](docs/AUTHORING.md)) |
+| `data/reading/NN.json` | The reading tests: passages, questions, answer keys ([format](docs/AUTHORING-READING.md)) |
+| `data/catalog.json`, `data/reading-catalog.json` | The test lists (made by `tools/catalog.cjs`) |
 | `audio/NN/*.mp3` | The recordings; `audio/NN/index.json` holds their lengths |
-| `tests/check-tests.cjs`, `tests/checks/` | Checks every test |
+| `tests/check-tests.cjs`, `tests/checks/` | Checks every test, listening and reading |
 | `tests/lint.cjs` | Code-size and duplication gate |
 | `tools/say.cjs`, `tools/speech.cjs`, `tools/audio/synth.py` | Making the recordings |
 | `tools/format-test.cjs` | Tidies a test file’s layout |
@@ -72,6 +97,15 @@ functions) and `tests/check-tests.cjs` (every test, see below) first, and stops 
 - part lengths, and nothing in the transcript the voices can’t say
 - the pace rules: every voice at 0.9 of its speed or slower, map talks and spelling at 0.8 or
   slower, and at least 0.45 s after every spelled letter
+
+For a reading test (`node tests/check-tests.cjs r3` for one):
+
+- 3 passages, questions 1–13, 14–26, 27–40; passage lengths
+- every question has a marker in its passage; for matching headings and matching information the
+  marker is in the paragraph the key names
+- every typed answer is exactly the words marked in the passage and keeps to the word limit
+- letters, headings and True / False / Not Given answers are valid
+- the answer key scores 40/40 through the same marking code the page uses
 
 ## Making the recordings
 

@@ -1,8 +1,18 @@
-# IELTS Listening Practice
+# IELTS Listening and Reading Practice
 
-Thirty IELTS Listening practice tests with recordings, made for one learner preparing for the exam.
-The recordings must sound like the Cambridge IELTS tests. README.md describes the files and
-commands; docs/AUTHORING.md is the guide to writing tests and the speech rules.
+Thirty IELTS Listening practice tests with recordings, and Academic Reading tests, made for one
+learner preparing for the exam. Both must be like the Cambridge IELTS tests. README.md describes
+the files and commands; docs/AUTHORING.md is the guide to writing listening tests and the speech
+rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
+
+## Reading tests
+
+- `data/reading/NN.json`: three passages, questions 1–13, 14–26, 27–40, 60 minutes. No audio.
+- The same marking and question code as listening (`js/score.js`, `js/render-*.js`); the paper is
+  `js/reading.js`. A test with `"skill": "reading"` is a reading test.
+- Passages are original and their facts must be true. Each question has exactly one answer, and a
+  `[[q|words]]` marker in the passage where it is found.
+- After changing one: `node tests/check-tests.cjs rN && node tools/format-test.cjs rN && node tools/catalog.cjs`.
 
 ## Rules for the recordings (always)
 

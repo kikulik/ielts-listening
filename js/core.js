@@ -23,6 +23,7 @@ window.IL = window.IL || {};
 
   IL.show = id => {
     IL.$$('.screen').forEach(s => { s.hidden = s.id !== id; });
+    document.body.dataset.screen = id;
     window.scrollTo(0, 0);
   };
 
@@ -36,26 +37,44 @@ window.IL = window.IL || {};
     }
   };
 
-  IL.MODES = {
-    exam: { name: 'Exam', hint: 'Like the real test: each recording plays once and cannot be paused or replayed.' },
-    practice: { name: 'Practice', hint: 'Pause, go back 10 seconds, or skip the reading pauses. Your score is still saved.' }
+  IL.MODES = { exam: { name: 'Exam' }, practice: { name: 'Practice' } };
+  /* The two papers. key(id) is the name a test's results are saved under; part is what its sections are called. */
+  IL.SKILLS = {
+    listening: {
+      name: 'Listening', part: 'Part', title: id => `Test ${id}`, key: id => `${id}`, hash: 'test',
+      catalog: 'data/catalog.json', file: id => `data/tests/${IL.pad(id)}.json`,
+      modes: {
+        exam: 'Like the real test: each recording plays once and cannot be paused or replayed.',
+        practice: 'Pause, go back 10 seconds, or skip the reading pauses. Your score is still saved.'
+      }
+    },
+    reading: {
+      name: 'Reading', part: 'Passage', title: id => `Reading Test ${id}`, key: id => `r${id}`, hash: 'reading',
+      catalog: 'data/reading-catalog.json', file: id => `data/reading/${IL.pad(id)}.json`,
+      modes: {
+        exam: 'Like the real test: 60 minutes for the three passages, and the test ends when the time is up.',
+        practice: 'No time limit. The clock shows how long you have taken. Your score is still saved.'
+      }
+    }
   };
+  IL.skillOf = test => (test.skill === 'reading' ? 'reading' : 'listening');
   IL.REVIEWS = {
     2: { name: '2 minutes', hint: 'As in the computer-delivered test: two minutes to check all your answers.' },
     10: { name: '10 minutes', hint: 'As in the paper test, where this is the time to copy answers onto the answer sheet. Use it to check spelling.' }
   };
   const valid = {
     mode: v => Object.hasOwn(IL.MODES, v),
+    skill: v => Object.hasOwn(IL.SKILLS, v),
     review: v => Object.hasOwn(IL.REVIEWS, String(v)),
     volume: v => typeof v === 'number' && v >= 0 && v <= 1
   };
-  const DEFAULTS = { mode: 'exam', review: 2, volume: 0.9 };
+  const DEFAULTS = { skill: 'listening', mode: 'exam', review: 2, volume: 0.9 };
   IL.prefs = {
     get(k) { const v = IL.store.get(k, DEFAULTS[k]); return valid[k](v) ? v : DEFAULTS[k]; },
     set(k, v) { if (valid[k](v)) IL.store.set(k, v); }
   };
 
-  /* Results per test: { "7": [{ at, raw, band, mode }] }, newest last. */
+  /* Results per test: { "7": [{ at, raw, band, mode }], "r7": [...] }, newest last. A reading test is saved under r + its id. */
   IL.history = {
     all: () => IL.store.get('history', {}),
     of: id => (IL.store.get('history', {})[id] || []),

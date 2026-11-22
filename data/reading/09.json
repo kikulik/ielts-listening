@@ -1,0 +1,238 @@
+{
+  "id": 9,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The marathon: from legend to modern race",
+      "paras": [
+        "Few sporting events come with a story as old as that of the marathon. In 490 BC a small Athenian army defeated a much larger Persian force on the plain of Marathon, on the east coast of Greece. According to legend, a messenger named Pheidippides then ran all the way to Athens, announced the victory and fell dead. It is a stirring tale, but its foundations are weak. The historian Herodotus, who wrote within living memory of the battle, [[1|says nothing of any such run]]. In his account Pheidippides was a professional courier who was sent, before the fighting began, from Athens to Sparta to ask for help, a journey of some 240 kilometres which he is said to have completed by the day after he set out. The run from the battlefield to Athens first appears in authors who lived more than five hundred years later, and [[2|they do not agree on what the runner was called]].",
+        "The legend nevertheless appealed strongly to the nineteenth century, and it was a French scholar, Michel Bréal, who turned it into a sporting event. Bréal was a friend of Pierre de Coubertin, the founder of the modern Olympic Games, and when the first Games were being planned for Athens in 1896 [[3|he proposed a race from Marathon to the city]], offering a silver cup to the winner. The organisers agreed. On 10 April seventeen runners, all but four of them Greek, set off along some forty kilometres of dusty road. [[4|The host nation had so far failed to win a single athletics event]], and expectation was intense. The winner, in a little under three hours, was Spyridon Louis, a [[8|water carrier]] from a village near Athens, who became a national hero overnight.",
+        "Among those who had been in Athens were athletes from the American city of Boston, which held a marathon of its own in April 1897; it is now the oldest annual marathon in the world. For some years afterwards, however, a 'marathon' was simply a long road race of roughly forty kilometres, and its exact length varied from one course to the next.",
+        "The figure now familiar to every runner was the product of local convenience. For the London Olympics of 1908 the organisers arranged for the race to start at [[9|Windsor Castle]], a royal residence to the west of the capital, and to finish in the new stadium at White City, in front of the royal box. The route from the castle to the stadium measured twenty-six miles, and the part of a lap needed to reach the royal box added a further 385 yards. The race itself was the most dramatic of the Games. The first man into the stadium, the Italian Dorando Pietri, was exhausted and confused. He turned the wrong way, fell several times and [[5|was at last helped across the line by officials, for which he was disqualified]]. [[6|The gold medal went to the American Johnny Hayes]], but Pietri's courage made him famous, and on the following day Queen Alexandra presented him with a gilded cup. At the two Olympic Games which followed, the course was a different length again, and [[7|it was only in 1921 that the sport's international governing body settled the matter]] by adopting the London distance, 42.195 kilometres, as the standard.",
+        "For most of the twentieth century half the population was shut out of the event. At the Amsterdam Olympics of 1928 women ran 800 metres for the first time, and newspaper reports, since shown to have been greatly exaggerated, described the finishers collapsing on the track. Officials responded by dropping the event, and until 1960 no Olympic race for women was longer than [[10|200]] metres. Distance running, it was claimed, was a danger to female health. Women set out to prove otherwise. In 1966 Roberta Gibb hid in some [[11|bushes]] close to the start of the Boston Marathon, slipped into the field without a number and finished ahead of about two-thirds of the runners. A year later Kathrine Switzer obtained an official number by entering under her [[12|initials]], and photographs of an angry official trying to drag her off the course were published around the world. Boston formally admitted women in 1972, and in 1984, in Los Angeles, the American Joan Benoit won the first Olympic marathon for women.",
+        "By then the marathon was changing from a contest for a few specialists into a mass event. The first New York City Marathon, in 1970, consisted of laps of Central Park; 127 runners started and fewer than half of them finished. In 1976 the organisers moved the race onto the streets, on a course which passed through all five of the city's boroughs, and the number of entries multiplied. Chicago followed in 1977 and London in 1981, where the race was founded by Chris Brasher, a former Olympic champion, after he had run in New York. Today the largest city marathons have more than 50,000 finishers. Most of them care less about their time than about completing the distance, and a great many are running to collect money for [[13|charity]].",
+        "At the front of the field, meanwhile, times continue to fall. In 2019 the Kenyan Eliud Kipchoge covered the distance in Vienna in under two hours, although the event had been specially arranged for the purpose and the time could not count as a record. A race which began with a doubtful legend, and which owes its length to the position of a royal box, has become one of the most widely shared experiences in sport."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Herodotus described how a messenger carried news of the victory at Marathon to Athens.", "answer": "FALSE" },
+            { "q": 2, "text": "The ancient writers who told of the run to Athens gave different names for the man who made it.", "answer": "TRUE" },
+            { "q": 3, "text": "Bréal travelled to Athens to watch the race he had suggested.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Greece had no victories in athletics at the 1896 Games before the marathon was run.", "answer": "TRUE" },
+            { "q": 5, "text": "Pietri lost the 1908 race because another runner overtook him inside the stadium.", "answer": "FALSE" },
+            { "q": 6, "text": "Hayes completed the London course in a faster time than Louis had run in Athens.", "answer": "NOT GIVEN" },
+            {
+              "q": 7,
+              "text": "More than ten years passed after the London Games before the marathon was given an official length.",
+              "answer": "TRUE"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 9,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "What was the occupation of the man who came first in the 1896 marathon? {8}",
+            "At which building did the runners begin the 1908 marathon? {9}"
+          ],
+          "answers": { "8": ["water carrier"], "9": ["Windsor Castle"] }
+        },
+        {
+          "type": "gap",
+          "from": 10,
+          "to": 13,
+          "layout": "notes",
+          "title": "The marathon opens up",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# Women",
+            "- after 1928, and until 1960: the greatest distance women could race at the Olympics was {10} metres",
+            "- 1966: Gibb waited in {11} near the start line in Boston, then joined the race unofficially",
+            "- 1967: Switzer was given a number because she had signed up using only her {12}",
+            "- 1984: first Olympic marathon for women",
+            "# City marathons",
+            "- 1970: New York race held inside a park",
+            "- 1976: course moved to the streets; many more people took part",
+            "- today: a large proportion of runners take part in order to raise funds for {13}"
+          ],
+          "answers": { "10": ["200"], "11": ["bushes"], "12": ["initials"], "13": ["charity"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The return of the wolf to Yellowstone",
+      "letters": true,
+      "paras": [
+        "When Yellowstone was created in 1872, as the first national park in the world, nobody supposed that its protection should extend to wolves. Like coyotes and cougars, they were regarded as vermin which preyed on more desirable animals such as elk and deer, and for decades they were shot, trapped and poisoned as a matter of official policy. The campaign was thorough. [[24|In 1926 park rangers killed two wolf pups]], the last members of the last known pack, and for the following seven decades the park, an area of almost 9,000 square kilometres in the Rocky Mountains, had no resident wolves at all.",
+        "The consequences took time to show themselves. Freed from their main predator, the elk of the park's northern range multiplied, and for many years the park's own staff tried to control them by shooting them or by trapping them for removal elsewhere. [[15|Public protest brought this practice to an end in 1968]], after which the herd was left to find its own level. By the mid-1990s it numbered some 19,000 animals. Elk browsed the young willow and cottonwood along the streams, and researchers later established that on the northern range almost no [[20|aspen]] had managed to grow to full height since the 1920s. The older trees were dying of age with nothing coming up to replace them.",
+        "The law, meanwhile, had changed. The grey wolf was among the species protected under the Endangered Species Act of 1973, which required the federal government to plan for its recovery, and Yellowstone was the obvious place to begin. [[25|Ranchers on the surrounding land, who feared for their cattle and sheep]], resisted the scheme for years, but in January 1995 fourteen wolves captured in the Canadian province of Alberta were brought to the park. [[14|They were held for some weeks in large fenced enclosures]], so that they would grow used to their surroundings and not simply set off for home, and were then released. Seventeen more, from British Columbia, followed in 1996. The newcomers found abundant prey and no rivals of their own kind, and within a decade well over a hundred wolves were living in the park.",
+        "The elk were the first to feel the difference. The northern herd shrank steadily, and by 2010 fewer than 5,000 animals were counted. Two researchers from Oregon State University, William Ripple and Robert Beschta, argued that the wolves were doing more than reducing numbers. In their view the survivors had changed their behaviour: elk now spent less time in places where a predator was hard to see or to escape from, above all beside [[21|streams]]. [[18|Plants growing in such places would thus be spared even though the animals which fed on them had not been killed.]] Ripple and Beschta wrote of an 'ecology of fear', and they reported that young willow, cottonwood and aspen were at last growing taller in parts of the northern range.",
+        "Findings of this kind were soon being presented as a textbook example of a 'trophic cascade', the term ecologists use for the process by which the influence of a predator passes down the food chain, through the animals it hunts to the plants which those animals eat, and so to everything that depends on the plants. In Yellowstone the chain was said to be a long one. Taller willows gave shelter to songbirds. Beavers, which need willow both as food and as material for their [[22|dams]], began to return, and the ponds they created made homes for fish, frogs and ducks. [[16|A short film released on the internet in 2014, 'How Wolves Change Rivers', has been watched tens of millions of times]]; it claims that the regrowth of vegetation steadied the river banks and so altered the course of the rivers themselves.",
+        "Many scientists who work in the park regard this account as far too tidy. Matthew Kauffman and his colleagues, who measured aspen across the northern range, reported in 2010 that [[26|the young trees were not recovering, even in the places where elk were at greatest risk from wolves]]. In a long-running experiment on willows led by Tom Hobbs of Colorado State University, fencing the plants off from elk was not enough to restore them; they grew tall only where artificial dams had also raised the [[23|water table]]. During the decades without wolves, streams abandoned by beavers had cut deeper channels and the ground beside them had dried out, a change which wolves cannot quickly undo. Nor are wolves the only explanation for the decline of the elk. The same years brought severe drought and continued shooting by hunters outside the park boundary, while [[17|grizzly bears and cougars, which also kill elk, were growing more numerous]].",
+        "Hardly anyone now disputes that the return of the wolf has affected Yellowstone; the disagreement is over the size of the effect, and over how far it can be separated from everything else that has changed. The more cautious researchers accept that some stands of willow and aspen have recovered, but they describe the pattern as patchy and the wolf as one cause among several. What the debate has made plain is that an ecosystem which has spent seventy years without its chief predator does not simply spring back when the predator is restored. [[19|It is a great deal easier to keep such an animal than to make good the consequences of losing it]], and that conclusion has implications far beyond the boundaries of one American park."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "items": [
+            { "q": 14, "text": "a description of a measure intended to stop the animals from leaving at once", "answer": "C" },
+            { "q": 15, "text": "a reference to a practice that was halted in response to objections from the public", "answer": "B" },
+            { "q": 16, "text": "mention of a popular account of what the wolves have achieved", "answer": "E" },
+            { "q": 17, "text": "a reference to other meat-eating animals whose populations have increased", "answer": "F" },
+            { "q": 18, "text": "the idea that vegetation may benefit without the death of the animals that feed on it", "answer": "D" },
+            { "q": 19, "text": "the view that prevention is simpler than cure", "answer": "G" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 20,
+          "to": 23,
+          "layout": "sentences",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "From the 1920s onwards, hardly any young {20} on the northern range survived to become mature trees.",
+            "Ripple and Beschta believed that elk had started to keep away from {21}, where an attack was more difficult to avoid.",
+            "Beavers rely on willow both for something to eat and for building {22}.",
+            "The work of Hobbs's team showed that willows could not reach a good height unless the {23} was higher."
+          ],
+          "answers": { "20": ["aspen"], "21": ["streams"], "22": ["dams"], "23": ["water table"] }
+        },
+        {
+          "type": "tfng",
+          "from": 24,
+          "to": 26,
+          "mode": "TRUE",
+          "items": [
+            { "q": 24, "text": "The last of Yellowstone's original wolves died at the hands of people employed by the park.", "answer": "TRUE" },
+            { "q": 25, "text": "Farmers close to Yellowstone have lost large numbers of animals to wolves since 1995.", "answer": "NOT GIVEN" },
+            {
+              "q": 26,
+              "text": "Kauffman's team found that aspen had grown back best where wolves were the greatest threat to elk.",
+              "answer": "FALSE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Pen or keyboard?",
+      "intro": "As screens replace paper in the classroom, what does the evidence say about how writing should be taught?",
+      "paras": [
+        "In classrooms around the world the pen is giving ground to the keyboard. Essays are typed, homework is submitted online, and a growing number of examinations are taken on screen. When Finland introduced a new national curriculum in 2016, schools were no longer required to teach joined-up handwriting, and the time saved was to be given to typing. [[27|Newspapers abroad announced that Finnish children would no longer learn to write by hand at all, which was untrue]]: they continue to be taught to print letters with a pencil. In the United States, the common standards adopted by most states from 2010 made no mention of joined handwriting, yet a number of states have since passed laws restoring it. The public argument surrounding such decisions is often confused, because it runs together three separate questions: whether children should learn a joined script or a printed one, whether they should first meet letters through the hand or through the keyboard, and which tool older students should use when they take notes.",
+        "The best-known study of note-taking was published in 2014 by the psychologists Pam Mueller and Daniel Oppenheimer. University students watched recorded lectures, taking notes either on a laptop or in a notebook, and were then tested on what they had heard. On questions of simple fact the two groups performed about equally well. On questions which required them to apply the ideas in the lecture, those who had written by hand did markedly better. The researchers found their explanation in the notes themselves. The laptop users, typing quickly, had produced far more text, much of it a word-for-word record of the lecture. [[28|Those writing by hand could not keep pace with the speaker and so were forced to choose, compress and rephrase]]; they had, in other words, begun to think about the material while it was still being delivered. Strikingly, when laptop users in a further experiment were warned against copying the lecturer's words, they went on doing so.",
+        "The study was reported around the world, and some university teachers responded by banning laptops from their lecture rooms. [[29|That was to ask more of the evidence than it could bear.]] [[32|Later attempts to repeat the experiment have produced weaker and less consistent results]], and in any case what the original work demonstrated was not that keyboards damage learning but that mechanical copying does. The fault lies in a habit which the keyboard makes easy, and habits can be changed by teaching.",
+        "Where young children are concerned, the case for the pen rests on firmer ground. In a French study published in 2005, Marieke Longcamp and her colleagues taught letters to children of nursery-school age, some of whom copied them by hand while others typed them; when tested afterwards, [[33|the older children who had used a pencil recognised the letters more reliably]] than those who had typed. In 2012 the American psychologist Karin James went further. She asked five-year-olds who had not yet learned to read to produce letters in one of three ways: drawing them freehand, tracing over a dotted outline, or pressing a key. The children then looked at the same letters while their brains were scanned. Only in those who had drawn the letters freehand did the scans show activity in the areas on which reading depends in adults. James's explanation is persuasive. A child who forms a letter stroke by stroke produces a slightly different, and usually clumsy, shape each time, and [[30|it is from this variety that the child discovers what all examples of the letter have in common]].",
+        "None of this disposes of the practical case for the keyboard, which is considerable. Almost all the writing that adults do is now typed. Typed text can be read by anyone, and it can be [[37|corrected without mess and rearranged at will]]. [[38|A competent typist produces words considerably faster than anyone can write them by hand.]] For [[39|pupils with dyslexia or poor physical coordination]], to whom forming letters is a daily struggle, a keyboard can remove the barrier between what they know and what they are able to show. And [[40|as tests in schools and universities move onto the screen]], pupils who cannot type fluently will be at a disadvantage. [[34|These are strong arguments, and it would be foolish to dismiss them]]. It should be noticed, however, that every one of them concerns writers who already know their letters; none bears on how those letters are best learned in the first place.",
+        "A different objection is often raised against the laptop in the lecture room: that it distracts. Researchers have found that students who use a laptop during a class for purposes unconnected with it learn less, and that so do those sitting near enough to see their screens. This is true and important, but [[35|it is a complaint about the internet connection, not about the keyboard]], and it should not be allowed to settle a question about writing.",
+        "The sensible conclusion is that the choice between pen and keyboard is a false one. Children should learn their letters by hand, because the evidence that this helps them is as good as educational research usually provides. Once they write with ease, [[31|they should be taught to type, and taught thoroughly]]; at present, [[36|in many school systems typing receives little systematic attention, and children are left to pick it up with two fingers]]. Older students should be shown how to make notes that summarise instead of copying, since that skill matters more than the tool in their hands. As for whether handwriting should be joined, the evidence either way is thin, and it is much the least important of the three."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about the change made in Finland in 2016?",
+              "options": [
+                "It was modelled on a decision already taken in the United States.",
+                "It was wrongly described in other countries.",
+                "It has since been reversed by law.",
+                "It brought the teaching of handwriting to an end."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "According to the researchers, the students who wrote by hand in the 2014 study had an advantage because they",
+              "options": [
+                "had recorded more of what the lecturer said.",
+                "had been told not to copy the lecturer's exact words.",
+                "remembered the facts of the lecture more accurately.",
+                "had been obliged to decide what was worth writing down."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "What is the writer's main criticism of the way the 2014 study was received?",
+              "options": [
+                "More was concluded from it than its findings justified.",
+                "Its authors were given too little credit for their work.",
+                "It attracted attention only among university teachers.",
+                "It was used to defend the use of laptops in lectures."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "The writer accepts the view that forming letters by hand helps young children because",
+              "options": [
+                "it requires them to follow an outline with care.",
+                "it activates the same areas of the brain as tracing does.",
+                "their imperfect attempts reveal the essential features of each letter.",
+                "they have usually begun to read before they start to write."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's overall position?",
+              "options": [
+                "Keyboards should take the place of handwriting once tests are held on screen.",
+                "Handwriting and typing both deserve proper teaching, at different stages.",
+                "The research is too weak to offer schools any guidance.",
+                "Schools should return to teaching joined handwriting to every child."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "Subsequent research has fully confirmed the findings of the 2014 study.", "answer": "NO" },
+            {
+              "q": 33,
+              "text": "The advantage gained by children who learn letters by hand can still be measured when they are adults.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 34, "text": "The practical reasons given for using keyboards deserve to be taken seriously.", "answer": "YES" },
+            { "q": 35, "text": "The fact that laptops distract students shows that the keyboard is a poor tool for writing.", "answer": "NO" },
+            { "q": 36, "text": "Teachers are generally unwilling to give lessons in typing.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "The practical case for the keyboard",
+          "options": ["memory", "revision", "habits", "speed", "cost", "difficulties", "attention", "assessment"],
+          "rows": [
+            "Supporters of the keyboard point out that very little of what adults write is produced with a pen. A typed text is legible to everybody, and its author can carry out {37} of it cleanly, changing words or moving them about. Someone who has learned to type well also gains in {38} compared with a person using a pen. For children who have certain {39}, for example in reading or in controlling their movements, typing offers a way of showing what they have learned. Finally, since {40} in education is increasingly carried out on computers, those who type badly will suffer unfairly."
+          ],
+          "answers": { "37": "B", "38": "D", "39": "F", "40": "H" }
+        }
+      ]
+    }
+  ]
+}

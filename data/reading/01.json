@@ -1,0 +1,233 @@
+{
+  "id": 1,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The lighthouses of the Eddystone",
+      "paras": [
+        "Some fourteen miles south-west of the port of Plymouth, on the south coast of England, a ridge of hard red rock rises from the floor of the English Channel. At high tide the Eddystone reef is almost entirely hidden; at low tide the sea boils around its jagged points. For centuries it lay directly in the path of vessels making for one of the country's busiest harbours, and it destroyed them in large numbers. Its reputation did damage of another kind too. Captains who steered far to the south in order to give the reef a wide berth sometimes [[1|ran instead onto the coast of France]] or the Channel Islands.",
+        "The first person to do something about the reef was neither a sailor nor an engineer. Henry Winstanley was an artist and showman. He was also an investor in shipping, and when two vessels in which he had a share were lost on the Eddystone, he [[2|offered to build a lighthouse there at his own expense]]. Work began in 1696. Conditions were appalling: the reef could be reached only in summer, and even then the workmen often made the long journey from Plymouth only to find that they could not land. England was at war with France at the time, and in 1697 a French ship carried Winstanley off as a prisoner. [[3|The French king, Louis XIV, ordered him to be set free]], remarking that he was at war with England, not with humanity.",
+        "Winstanley's tower, an ornate wooden structure anchored to the rock with iron bars, showed its first light, from a cluster of candles, in November 1698. After one winter its builder realised that it was too low and too weak, and he enlarged and strengthened it the following year. He became so sure of the result that he said he hoped to be inside the lighthouse during the greatest storm there had ever been. In November 1703 he had his wish. Winstanley was on the reef supervising repairs when the most violent storm in England's recorded history struck; by morning the tower and everyone in it had disappeared. Yet the idea had been proved. During the five years in which the light had shone, [[4|no wreck had been recorded on the Eddystone]].",
+        "The second lighthouse was also the work of an amateur: John Rudyerd, a London silk merchant. Rudyerd abandoned ornament altogether. His tower, completed in 1709, was a plain, smooth cone that offered the waves nothing to grip, and he had it built by shipwrights from the naval dockyard, who sealed the joints between its oak planks just as they would those of a hull. [[5|Courses of granite were laid inside the lower part]] to give the structure weight. It stood for almost half a century, and might have stood longer had it not been made largely of timber. One night in December 1755 [[6|fire broke out in the lantern, the room at the top]] which held the light. The three keepers fought the flames for hours with buckets of seawater before retreating to the rock, from which they were rescued by boat. Within days the tower had burned down to its stone core.",
+        "For a replacement, the owners of the light turned for advice to the Royal Society, Britain's leading scientific body, [[7|which recommended a Yorkshireman named John Smeaton]]. Smeaton, a maker of scientific instruments, would later be the first person to describe himself as a 'civil engineer', and his Eddystone tower shows why. He decided at once that it must be built of stone, and he took its outline from the trunk of an [[8|oak]]: broad at the base and narrowing in a curve as it rose, so that its weight was concentrated low down. The granite blocks were cut so that each one locked into its neighbours, as pieces of furniture are joined by a carpenter, and the courses were pinned to one another with pegs of [[9|marble]]. Smeaton also needed a mortar that the sea would not wash away before it hardened. After testing limes from many parts of the country, he produced one that would set even under [[10|water]], a discovery that led in time to modern cement. To avoid errors on the reef, where working time was short, every course was first assembled on [[11|land]], then taken apart and shipped out. The light, from twenty-four candles, was first shown in October 1759.",
+        "Smeaton's tower stood for more than 120 years and was copied by lighthouse builders around the world. By the 1870s, however, its keepers were reporting that it shook whenever a heavy sea struck. The fault lay not in the stonework but in the [[12|ledge]] on which it had been built, which the waves had steadily hollowed out. James Douglass, chief engineer of Trinity House, the body responsible for English lighthouses, built a fourth tower on a neighbouring part of the reef between 1878 and 1882. It was more than twice the height of Smeaton's, and its blocks were locked not only to those beside them but also to those above and below.",
+        "The people of Plymouth were unwilling to see the old lighthouse lost. They paid for its upper section to be taken down stone by stone and rebuilt on Plymouth Hoe, the open ground overlooking the harbour, where it remains a popular landmark. The base proved too solid to move and still stands on the reef beside its successor. Douglass's tower has changed with the times: oil lamps and then electricity replaced candles, in 1980 a [[13|helicopter]] platform was built above the lantern, and two years later it became the first lighthouse on an offshore rock in Britain to operate without keepers. Four towers in three centuries may look like a record of failure. In fact each builder learned from the one before, and the lessons of the Eddystone shaped lighthouses on dangerous rocks everywhere."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Fear of the Eddystone reef led to shipwrecks in other places.", "answer": "TRUE" },
+            { "q": 2, "text": "The cost of building the first lighthouse was met by the government.", "answer": "FALSE" },
+            { "q": 3, "text": "Winstanley spent several months as a prisoner in France.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "No ships are known to have been wrecked on the reef while Winstanley's light was working.", "answer": "TRUE" },
+            { "q": 5, "text": "Rudyerd's lighthouse was constructed entirely of wood.", "answer": "FALSE" },
+            { "q": 6, "text": "The fire that destroyed Rudyerd's lighthouse began in its highest part.", "answer": "TRUE" },
+            { "q": 7, "text": "Smeaton's lighthouse cost more to build than Rudyerd's.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "notes",
+          "title": "The third and fourth Eddystone lighthouses",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Smeaton's tower (1759)",
+            "- its shape was copied from part of an {8} tree",
+            "- stone blocks fitted into one another; layers held together by pieces of {9}",
+            "- Smeaton created a mortar able to harden under {10}",
+            "- each layer of blocks was put together on {11} before being sent to the reef",
+            "- replaced because the sea had worn away the {12} beneath it",
+            "# Douglass's tower (1882)",
+            "- much taller than Smeaton's",
+            "- 1980: a platform for a {13} was added at the top",
+            "- 1982: the keepers were withdrawn"
+          ],
+          "answers": { "8": ["oak"], "9": ["marble"], "10": ["water"], "11": ["land"], "12": ["ledge"], "13": ["helicopter"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "How do birds find their way?",
+      "letters": true,
+      "paras": [
+        "Every autumn an Arctic tern leaves its breeding grounds in the far north and flies to the edge of Antarctica, returning the following spring: a round trip that can exceed 70,000 kilometres. A bar-tailed godwit fitted with a satellite tag has been tracked flying from Alaska to New Zealand, more than 11,000 kilometres in a single flight lasting over a week. Most striking of all is the young cuckoo. Raised by foster parents of another species, and abandoned by its own parents, who leave for Africa weeks before it can fly, it nevertheless sets off alone and arrives in the same part of Africa as they did. [[14|How birds find their way across oceans and deserts they have never seen]] is a question that biologists have been trying to answer for well over half a century.",
+        "Part of the answer is that the young bird does not need to learn everything. Songbirds reared by hand become restless in their cages at exactly the season when wild birds depart, and they hop towards the side of the cage that faces the direction of migration. A direction, and a rough idea of how long to keep flying, seem to be inherited. What inheritance cannot supply was shown in the 1950s by the Dutch ornithologist Albert Perdeck. He caught some 11,000 starlings as they passed through the Netherlands on their way to winter in Britain and northern France, [[24|carried them by aeroplane to Switzerland]], and released them there. The young birds carried on in their original south-westerly direction and ended up in Spain. The adults, which had made the journey before, changed course and reached their usual winter quarters. [[15|An experienced bird, it appeared, possesses not just a compass but something like a map.]]",
+        "A compass must take its bearings from something, and the first source to be identified was the sun. The German biologist Gustav Kramer noticed that caged starlings pointed in their migration direction when the sun was visible but lost their bearings on heavily overcast days. When he used [[25|mirrors]] to change the apparent position of the sun, the birds turned by a corresponding amount. The difficulty with the sun is that it moves across the sky by about fifteen degrees every hour. [[16|A bird can use it to hold a steady course only if it knows what time it is]], and later experiments confirmed this: birds whose internal clocks had been reset by keeping them under artificial lighting made exactly the errors that the theory predicted.",
+        "Most small songbirds, however, migrate at night. In the 1960s the American Stephen Emlen placed indigo buntings in a planetarium, where the night sky could be projected onto the ceiling and altered at will, and found that they oriented by the stars. They were not, as had been supposed, born knowing the constellations. Emlen raised young buntings under an artificial sky that he made rotate around the bright star Betelgeuse instead of the Pole Star, and when autumn came these birds treated Betelgeuse as north. [[22|What a nestling learns is the point around which the whole sky appears to turn]]; the individual stars matter only as markers of that point. [[17|Birds that saw no rotating sky in their first weeks failed to develop a star compass at all.]]",
+        "Neither sun nor stars can help under thick cloud, yet birds continue to migrate in such conditions. In Frankfurt, Wolfgang Wiltschko [[21|kept European robins in a closed room from which the sky could not be seen]] and found that they still headed in the appropriate direction. When he surrounded the cage with electric coils and turned the magnetic field around them, the robins turned as well. The birds' magnetic compass proved to be a strange one. [[18|A ship's compass distinguishes north from south. A robin's does not]]: it responds instead to the angle at which the lines of the Earth's magnetic field meet the ground, which is steep near the poles and flat at the equator. The bird can therefore tell 'towards the pole' from 'towards the equator', but not which pole it is heading for.",
+        "How the magnetic field is detected remains disputed. One proposal is that tiny particles of an iron mineral in the upper beak act like compass needles and pull on nearby nerves. This idea suffered a setback when the iron-rich cells that had been found in pigeons' beaks were shown to belong to the [[26|immune]] system and to have nothing to do with nerves. The other proposal is that the sense is located in the eye, where light striking a particular protein starts a chemical reaction whose outcome is affected by the direction of the field, so that the bird may in some sense see magnetism. [[19|Neither theory has yet been proved]], but the second received unexpected support when Henrik Mouritsen, working in Germany, found that his robins could not orient in wooden huts on a university campus. [[23|The cause turned out to be weak electromagnetic 'noise' from electrical equipment]]; once the huts were screened with aluminium, the birds' sense of direction returned. Interference so faint should not disturb a particle of iron, but it could well disturb a delicate chemical reaction.",
+        "It is now clear that a migrating bird does not rely on any single system. It has several compasses and, crucially, [[20|checks them against one another]]. Thrushes fitted with radio transmitters and exposed to a false magnetic field at dusk flew off in the wrong direction that night, but corrected themselves on the following evening, apparently having reset their magnetic compass by the pattern of light in the sky at sunset. What remains most obscure is the map. A compass tells a bird which way it is facing, not where it is, and the adult starlings released in Switzerland evidently knew where they were. Smell, the strength of the magnetic field and remembered landmarks have all been suggested, and each may play a part, but no one has yet shown how a bird carried to a place it has never visited works out the way home."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "A compass that works differently from a human one",
+            "The dangers that migrating birds face",
+            "Feats that call for an explanation",
+            "A guide that is useless without a sense of time",
+            "Cross-checking, and a problem still unsolved",
+            "What is inherited and what only travel can teach",
+            "A pattern that must be learned early in life",
+            "Two rival accounts of an invisible sense",
+            "Why birds raised in cages behave abnormally",
+            "The effect of the weather on the routes birds choose"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iii" },
+            { "q": 15, "text": "Paragraph B", "answer": "vi" },
+            { "q": 16, "text": "Paragraph C", "answer": "iv" },
+            { "q": 17, "text": "Paragraph D", "answer": "vii" },
+            { "q": 18, "text": "Paragraph E", "answer": "i" },
+            { "q": 19, "text": "Paragraph F", "answer": "viii" },
+            { "q": 20, "text": "Paragraph G", "answer": "v" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 21,
+          "to": 24,
+          "lead": "Look at the following findings (Questions 21–24) and the list of researchers below. Match each finding with the correct researcher, A–E.",
+          "boxTitle": "List of Researchers",
+          "options": ["Albert Perdeck", "Gustav Kramer", "Stephen Emlen", "Wolfgang Wiltschko", "Henrik Mouritsen"],
+          "items": [
+            { "q": 21, "text": "Birds with no view of the sky were still able to choose the right direction.", "answer": "D" },
+            { "q": 22, "text": "Birds learn from the movement of a pattern as a whole, not from particular objects in it.", "answer": "C" },
+            { "q": 23, "text": "Something produced by human activity can stop birds from finding their direction.", "answer": "E" },
+            { "q": 24, "text": "Wild birds were transported a long way to see where they would go afterwards.", "answer": "A" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 26,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "In one experiment, starlings altered their direction when {25} made the sun seem to be in a different place.",
+            "Cells in the beak that were once thought to detect magnetism are in fact part of the {26} system."
+          ],
+          "answers": { "25": ["mirrors"], "26": ["immune"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The commons reconsidered",
+      "intro": "A famous essay claimed that shared resources are bound to be destroyed. Was it right?",
+      "paras": [
+        "In December 1968 the American biologist Garrett Hardin published a short essay in the journal Science under the title 'The Tragedy of the Commons'. It went on to become one of the most frequently quoted scientific papers of the twentieth century. Hardin asked his readers to imagine a pasture open to all. Each herdsman who grazes animals on it, he argued, will reason in the same way: if I add one more cow to my herd, the whole of the profit comes to me, whereas the damage done to the grass is shared among everyone. So each adds another animal, and then another, until the pasture is destroyed. 'Freedom in a commons,' Hardin wrote, 'brings ruin to all.' His actual subject was the growth of the world's population, which he believed would have to be limited by law. But [[27|it was the ruined pasture that people remembered, long after they had forgotten what it was meant to prove]].",
+        "The story was attractive for several reasons. It was simple; it seemed to account for everything from empty fishing grounds to polluted rivers; and it pointed to just two possible cures. Either the state must take control of the resource and ration its use, or the resource must be divided into private property, so that each owner bears the cost of his own carelessness. [[28|Those who trusted governments could quote Hardin in support of regulation, and those who trusted markets could quote him in support of privatisation.]] For a generation his essay shaped the advice given to governments, particularly in poorer countries, where state forest departments were set up and shared grazing lands were divided into plots. It is now clear that such measures sometimes [[32|swept away local arrangements that had been working perfectly well]].",
+        "What is remarkable is how little evidence lay behind all this. Hardin had studied no actual pasture. His herdsmen [[33|were taken from a pamphlet written in 1833]] by an English economist, William Forster Lloyd, and they were an exercise in logic, not a description of anything that had happened. [[34|Historians of agriculture pointed out]] that the common land of medieval England had never been open to all. Only the inhabitants of a particular village could use it; the number of animals each household might graze was fixed by rules known as 'stints'; and those who broke the rules were fined by a village court. Commons run in this way survived for centuries. When they finally vanished, the cause was not overgrazing but enclosure, the process by which landowners, with the approval of Parliament, fenced the land for their own use.",
+        "The fullest reply to Hardin came from Elinor Ostrom, a political scientist at Indiana University. Over several decades Ostrom and her colleagues assembled hundreds of studies of resources held in common: mountain pastures in Switzerland, where one village's written rules for its summer grazing date from 1483; irrigation canals in Spain, where farmers have for centuries settled disputes over water at a weekly open-air court; village forests in Japan; and canal systems built and maintained by farmers in Nepal and the Philippines. She did not pretend that communities always get it right. [[29|Her files contained plenty of commons that had collapsed]], and her aim, set out in her 1990 book Governing the Commons, was to discover what the survivors had that the failures lacked.",
+        "Her answer was a list of features that successful commons tend to share. It is clear who is entitled to use the resource and who is not. The rules are [[37|matched to local circumstances]]: how much grass or water there is, and at what season. The people affected by the rules have a voice in changing them. Behaviour is monitored, either by the users themselves or by guards who answer to them. Someone who breaks a rule for the first time receives only [[38|a light punishment]], which becomes heavier if the offence is repeated. There are quick and cheap ways of [[39|settling quarrels]]. And, finally, [[40|government officials do not challenge the community's right]] to make its own rules. Set beside this list, the weakness of Hardin's model is obvious. [[30|His herdsmen never speak to one another.]] Real people who depend on the same resource talk, bargain, make promises and keep an eye on their neighbours. Laboratory experiments tell the same story: when the players in a game modelled on Hardin's pasture are allowed simply to communicate, they overuse the resource far less, even though nothing compels them to keep their word.",
+        "It would be a mistake, however, to replace one simple story with another. Almost all of Ostrom's successes were small in scale, with a stable membership of people who expected to be dealing with one another for many years. The atmosphere and the oceans are commons of a quite different kind, shared by billions of users who will never meet, and [[35|nobody has shown that village methods can be scaled up to manage them]]. Ostrom knew this, and in her later work argued for action at many levels at once, from the city to the international treaty, rather than waiting for a single global agreement. None of this lessens her achievement, which was recognised in 2009 when she became [[36|the first woman to be awarded the Nobel Prize in economics]]. Hardin himself, late in life, conceded that his essay ought to have been called 'The Tragedy of the Unmanaged Commons'. The lesson of the debate is not that communities are always wiser than states or markets, but that [[31|no one form of management suits every resource]], and that anyone proposing a cure should first look carefully at how the patient is actually living."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about Hardin's essay in the first paragraph?",
+              "options": [
+                "It was mainly concerned with the management of farmland.",
+                "Its central image became better known than the argument it was meant to support.",
+                "It was not widely read until long after it was published.",
+                "It reached a conclusion that Hardin himself had not expected."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "According to the writer, one reason for the essay's influence was that",
+              "options": [
+                "it offered governments a solution that would cost them little.",
+                "it was supported by a large body of statistics.",
+                "people with opposing political opinions could both make use of it.",
+                "it predicted events that took place soon afterwards."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 29,
+              "stem": "What point does the writer make about Ostrom's research?",
+              "options": [
+                "It concentrated on communities in wealthy countries.",
+                "It relied on experiments more than on observation.",
+                "It was designed from the start to prove Hardin wrong.",
+                "It took account of commons that had been badly managed."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "The writer suggests that the main weakness of Hardin's model is that the herdsmen in it",
+              "options": [
+                "do not communicate with one another.",
+                "have no interest in the long-term future.",
+                "own different numbers of animals.",
+                "receive no help from any outside authority."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's conclusion?",
+              "options": [
+                "Communities manage shared resources better than states or markets do.",
+                "Hardin's essay no longer has anything to teach us.",
+                "Different kinds of shared resource call for different kinds of management.",
+                "Environmental problems on a global scale cannot be solved."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 32,
+              "text": "Following Hardin's ideas sometimes led to the loss of systems that had been functioning effectively.",
+              "answer": "YES"
+            },
+            { "q": 33, "text": "Hardin was the first writer to use the example of the overgrazed pasture.", "answer": "NO" },
+            { "q": 34, "text": "Historians were slow to publish their objections to Hardin's account.", "answer": "NOT GIVEN" },
+            { "q": 35, "text": "Ostrom's conclusions can be applied with equal confidence to global environmental problems.", "answer": "NO" },
+            { "q": 36, "text": "The decision to give Ostrom the Nobel Prize was criticised by some economists.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "What successful commons have in common",
+          "options": ["penalty", "authorities", "conditions", "reward", "disagreements", "membership", "profits", "scientists"],
+          "rows": [
+            "Ostrom found that commons which last share a number of features. Everyone knows who has the right to use the resource, and the rules reflect local {37}. Those who use the resource can help to alter the rules, and they or people responsible to them check that the rules are kept. A person who breaks a rule for the first time is given only a mild {38}. There are inexpensive means of resolving {39}, and the group's right to run its own affairs is accepted by the {40}."
+          ],
+          "answers": { "37": "C", "38": "A", "39": "E", "40": "B" }
+        }
+      ]
+    }
+  ]
+}

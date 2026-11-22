@@ -19,8 +19,10 @@
   function init(t, mode, h) {
     test = t;
     lastText = '';
-    $('#c-test').textContent = `Test ${t.id}`;
-    $('#c-controls').hidden = mode !== 'practice';
+    const reading = IL.skillOf(t) === 'reading';
+    $('#c-test').textContent = IL.SKILLS[IL.skillOf(t)].title(t.id);
+    $('#c-controls').hidden = reading || mode !== 'practice';
+    $('#c-volume').closest('label').hidden = reading;
     $('#c-skip').hidden = true;
     $('#c-volume').value = IL.prefs.get('volume');
     $('#c-volume').oninput = e => h.volume(Number(e.target.value));
@@ -39,7 +41,16 @@
     return [`Listening: questions ${IL.span(sec.from, sec.to)}`, 'play'];
   }
 
+  /* Reading: the time left, in red for the last five minutes. With no limit, the time taken. */
+  function clockTick(pos, total, left) {
+    if (total) status(left <= 300 ? 'Last five minutes' : 'Time left', left <= 300 ? 'check' : 'play', IL.clock(left));
+    else status('No time limit · time taken', 'wait', IL.clock(pos));
+    $('#c-time').textContent = total ? `${IL.clock(pos)} / ${IL.clock(total)}` : '';
+    bar(total ? pos / total : 0);
+  }
+
   function tick({ pos, total, step, left, paused }) {
+    if (step.kind === 'clock') { clockTick(pos, total, left); return; }
     const [text, cls] = label(step);
     status(paused ? `Paused · ${text}` : text, paused ? 'wait' : cls, step.kind === 'wait' ? IL.clock(left) : '');
     $('#c-time').textContent = `${IL.clock(pos)} / ${IL.clock(total)}`;
@@ -48,7 +59,7 @@
     bar(total ? pos / total : 0);
   }
 
-  const part = n => { $('#c-part').textContent = `· Part ${n}`; };
+  const part = n => { $('#c-part').textContent = `· ${IL.SKILLS[IL.skillOf(test)].part} ${n}`; };
 
   function review(left) {
     status('Check your answers, then submit', 'check', IL.clock(left));

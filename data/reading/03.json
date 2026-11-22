@@ -1,0 +1,236 @@
+{
+  "id": 3,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The building of the Panama Canal",
+      "paras": [
+        "At the Isthmus of Panama only a narrow strip of land separates the Atlantic Ocean from the Pacific. Yet for centuries a ship sailing from New York to San Francisco had to go round Cape Horn, at the southern tip of South America; a passage through the isthmus would shorten the voyage by some 13,000 kilometres. In the middle of the nineteenth century, travellers hurrying to the goldfields of California were willing to pay well to cross the isthmus, and [[1|a railway from coast to coast was opened in 1855]]. A canal for ocean-going ships, however, was a far greater undertaking.",
+        "The first to attempt it was Ferdinand de Lesseps, the Frenchman celebrated across Europe for the Suez Canal, which had opened in 1869. De Lesseps was a retired diplomat [[2|with no training in engineering]], but his success in Egypt had given him great confidence, and at an international congress held in Paris in 1879 he insisted that the new canal, like Suez, should be cut at sea level from ocean to ocean, without locks. Work began in 1881. But Panama was not Egypt. At Suez the route had crossed flat, dry desert. In Panama it had to pass through a range of hills covered in rainforest, in one of the wettest climates on Earth, and to cross the River Chagres, which in the rainy season could turn within hours into a destructive flood. At Culebra, where the hills were highest, the sides of the cutting slid back into the trench almost as fast as they were dug out.",
+        "Worse than the mud was disease. Yellow fever and malaria killed labourers and engineers alike, and [[3|it is estimated that more than 20,000 people died during the French years]]. Nobody then knew that both illnesses are carried by mosquitoes; they were blamed on poisonous air rising from the swamps. In the French hospitals, which were otherwise well run, [[4|the legs of the beds were stood in bowls of water to keep ants away from the patients, and the mosquitoes bred in the bowls]]. As costs rose and progress slowed, de Lesseps at last accepted in 1887 that locks would be needed, and [[5|engaged Gustave Eiffel, who was then building his famous tower in Paris, to design them]]. It was too late. In 1889 the company collapsed, and hundreds of thousands of investors lost their money.",
+        "The United States had long wanted a canal of its own, and in 1903 the opportunity came. With American support Panama declared its independence from Colombia, and the new republic granted the United States control of a strip of land across the isthmus. The Americans bought the French company's equipment and excavations for 40 million dollars and resumed work in 1904. [[6|The first year came close to repeating the French disaster.]] When yellow fever broke out in 1905, large numbers of the American staff took the first ship home. The chief engineer resigned.",
+        "His successor, John Stevens, was a builder of railways, and he saw that the task was above all one of transport: the difficulty lay less in digging rock than in carrying it away. He stopped the digging altogether until proper [[7|housing]] had been built for the workforce, and he rebuilt the old [[8|railway]] so that an unbroken procession of trains could remove the waste from the cutting. He also gave his full support to the army doctor William Gorgas. Research in Cuba had recently shown that yellow fever is spread by a mosquito, and in Panama Gorgas's teams fumigated houses, fitted screens to windows and drained the pools in which the insects bred; standing water that could not be drained was sprayed with [[9|oil]]. By the end of 1906 yellow fever had disappeared from the canal zone. Malaria was never eliminated, but far fewer workers died of it than before.",
+        "It was Stevens, too, who persuaded President Theodore Roosevelt and the American Congress, in 1906, to give up the idea of a canal at sea level. Instead of fighting the Chagres, the engineers would use it. A huge [[10|dam]] of earth and rock was built across the river at Gatun, and the valley behind it slowly filled to form Gatun Lake, at that time the largest artificial lake in the world, its surface 26 metres above the sea. Ships would cross much of the isthmus on the lake itself. At each end a flight of locks, built of concrete, would lift them up to the lake or lower them from it in three steps. Each lock chamber is 305 metres long and 33.5 metres wide. Nothing is pumped: water runs from the lake into the chambers, and from the chambers down to the sea, by [[11|gravity]] alone. Electric [[12|locomotives]] running on tracks beside the locks hold each vessel in the centre of the chamber.",
+        "Stevens resigned in 1907 and the work was completed under George Goethals, an army engineer. The canal opened on 15 August 1914, when the steamship Ancon made the passage from ocean to ocean, but the event received little attention, for war had broken out in Europe less than two weeks earlier. The American years had cost about 5,600 recorded lives, most of them those of labourers recruited from the islands of the Caribbean. The United States ran the canal until the last day of 1999, when it was handed over to Panama. It has one weakness that its builders could not remove. Every ship that passes through sends about 200 million litres of fresh water from the lake down to the sea, and the lake can be refilled only by [[13|rainfall]]."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "It was possible to cross Panama by train before the French attempt to build a canal began.", "answer": "TRUE" },
+            { "q": 2, "text": "De Lesseps was a qualified engineer.", "answer": "FALSE" },
+            { "q": 3, "text": "Most of the people who died during the French period had come from France.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "A step taken in French hospitals for the comfort of patients helped disease to spread.", "answer": "TRUE" },
+            { "q": 5, "text": "The locks designed by Eiffel were later used as a model by the Americans.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "The Americans avoided serious outbreaks of disease from the start of their project.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 13,
+          "layout": "notes",
+          "title": "The American canal",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# John Stevens (chief engineer from 1905)",
+            "- excavation halted while {7} was put up for the labourers",
+            "- the existing {8} was improved in order to take away waste rock",
+            "# William Gorgas (medical officer)",
+            "- water where mosquitoes bred was removed or covered with {9}",
+            "- yellow fever gone by the end of 1906",
+            "# The design",
+            "- a {10} on the River Chagres created Gatun Lake",
+            "- no pumps: water enters and leaves the locks by {11}",
+            "- electric {12} keep each ship in the middle of the lock",
+            "# The canal today",
+            "- the water lost each time a ship crosses can be replaced only by {13}"
+          ],
+          "answers": { "7": ["housing"], "8": ["railway"], "9": ["oil"], "10": ["dam"], "11": ["gravity"], "12": ["locomotives"], "13": ["rainfall"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Life without sunlight",
+      "intro": "The discovery of hot springs on the ocean floor changed biologists' ideas about what living things need.",
+      "letters": true,
+      "paras": [
+        "In February 1977 the research submersible Alvin descended some 2,500 metres to the floor of the Pacific Ocean near the Galapagos Islands. The expedition had been planned by geologists. The theory of plate tectonics predicted that where the plates of the Earth's crust are pulling apart, seawater should seep down into the cracked rock, be heated and gush out again as hot springs. The springs were duly found. [[14|What nobody had predicted was what surrounded them]]: clams the size of dinner plates, mussels, crabs and thickets of worms in white tubes as tall as a person, crowded together in water that shimmered with heat. There was not a single biologist on the expedition.",
+        "To understand the astonishment this caused, it is necessary to know how the deep sea floor was then regarded. No plant can grow in the darkness of the deep ocean, and the animals of the deep seabed must live on what falls from above: a thin drizzle of dead plankton and waste particles which oceanographers call 'marine [[21|snow]]'. Such a diet supports life, but only sparsely; the creatures of the deep plains are few, small and slow-growing. Around the Galapagos springs, by contrast, animals were packed together as densely as in the richest shallow waters. [[15|They were plainly not living on scraps from the surface.]] There had to be another source of food.",
+        "The source proved to be chemical. The water that pours from the vents is loaded with dissolved minerals and gases; at the hottest sites, the 'black smokers' first seen off the coast of Mexico in 1979, it emerges at around 350°C, kept from boiling only by the enormous [[22|pressure]] at such a depth. Among the gases is hydrogen sulphide, which is poisonous to most animals. Certain bacteria obtain energy by combining it with oxygen, and use that energy to build sugars from carbon dioxide, much as green plants do with the energy of light. No one had imagined that this process, known as chemosynthesis, could feed an entire community. [[16|At the vents, bacteria take the place of plants.]] Even so, this world is not wholly independent of the sun: the oxygen on which both bacteria and animals rely was produced by photosynthesis far above.",
+        "The strangest inhabitant of the vents is the giant tube worm, which can reach two metres in length. The adult has no mouth and no gut, and for some time nobody could explain how it fed. The puzzle was solved in the early 1980s. [[17|Much of the body consists of an organ that houses billions of chemosynthetic bacteria.]] The worm's feathery plume, coloured bright red by [[23|haemoglobin]], takes in oxygen, carbon dioxide and hydrogen sulphide from the water, and the blood delivers all three to the bacteria. In return the bacteria supply the worm with all its nourishment. A young worm begins life with a mouth and a gut. Only when it has acquired its bacteria from its surroundings does its digestive system wither away.",
+        "A way of life so closely tied to one spot carries a serious risk. A vent may flow for a few years or a few decades before its channels become blocked with minerals or an eruption buries it under lava, and when the water stops, the animals around it die. [[18|A species survives only if it can colonise another vent]], which may be tens or even hundreds of kilometres away. Vent animals therefore release enormous numbers of [[24|larvae]], which drift on the deep currents; nearly all are lost. Those that do arrive waste no time. Tube worms settling at a new vent have been recorded reaching a length of a metre and a half in less than two years and within a few years of an eruption a bare site can hold a complete community.",
+        "Soon after the vents were discovered, [[19|some scientists proposed that life itself had begun in such places]]. Vents offered shelter, energy and chemical raw materials. The obvious objection was that black smokers are hot enough to destroy the delicate molecules on which life depends. Interest revived in 2000 with the discovery in the [[25|Atlantic]] of a vent field of quite a different kind, which was named the Lost City. Its water is warm, not scalding, strongly alkaline and rich in hydrogen and methane. Supporters of the theory argue that the tiny pores in its tall mineral towers could have concentrated simple organic molecules, and that the chemical contrast between the fluid inside them and the sea outside resembles the one that living cells use to generate energy. Critics reply that the building blocks of life link into long chains most readily when they are repeatedly dried out, which can happen in pools on land but never on the sea floor. The question remains open.",
+        "Whatever the outcome of that argument, the vents have altered the search for life beyond the Earth. It used to be assumed that a living world must lie at just the right distance from its star, with liquid water and sunlight on its surface. [[20|The vents showed that rock, water and chemical energy may be enough.]] Europa, a moon of Jupiter, has an ocean beneath its shell of ice. [[26|Enceladus]], a small moon of Saturn, sprays jets of water vapour and ice into space, and when the spacecraft Cassini flew through them it detected hydrogen and tiny grains of silica, both of them signs that hot water is reacting with rock on the floor of a hidden sea. That the question can be asked seriously is the legacy of a dive made by geologists who were not looking for life at all."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "How vent animals withstand extreme heat",
+            "A food chain that starts with chemistry instead of light",
+            "New thinking about where else life might exist",
+            "The technical problems of exploring the deep ocean",
+            "Why such abundance seemed impossible",
+            "A theory about how life started, and the case against it",
+            "A find that nobody on board had been looking for",
+            "Survival in a habitat that soon disappears",
+            "An animal fed by the organisms living inside it",
+            "The commercial value of minerals on the sea floor"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "vii" },
+            { "q": 15, "text": "Paragraph B", "answer": "v" },
+            { "q": 16, "text": "Paragraph C", "answer": "ii" },
+            { "q": 17, "text": "Paragraph D", "answer": "ix" },
+            { "q": 18, "text": "Paragraph E", "answer": "viii" },
+            { "q": 19, "text": "Paragraph F", "answer": "vi" },
+            { "q": 20, "text": "Paragraph G", "answer": "iii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The dead material that sinks towards the deep sea floor is given the name marine {21}.",
+            "Water leaving the hottest vents is prevented from turning to steam by the {22} on the ocean floor.",
+            "The plume of the giant tube worm owes its colour to the presence of {23}.",
+            "Vent species spread to new sites when their {24} are carried there by the movement of the water."
+          ],
+          "answers": { "21": ["snow"], "22": ["pressure"], "23": ["haemoglobin", "hemoglobin"], "24": ["larvae"] }
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 26,
+          "layout": "short",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "In which ocean is the vent field called the Lost City? {25}",
+            "Which moon was found, by a spacecraft passing through the material it gives off, to show signs of hot water acting on rock? {26}"
+          ],
+          "answers": { "25": ["Atlantic"], "26": ["Enceladus"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "In defence of boredom",
+      "intro": "Boredom is usually treated as something to be got rid of as fast as possible. Is that wise?",
+      "paras": [
+        "In 2014 a team of psychologists led by Timothy Wilson at the University of Virginia reported a series of experiments in which volunteers were asked to do nothing. Each sat alone in a bare room for between six and fifteen minutes and was told simply to occupy the time with his or her own thoughts. Most did not enjoy it. In one of the experiments the volunteers were also able to press a button that gave them a mild electric shock, one which they had already felt and had said they would pay to avoid. Two-thirds of the men and a quarter of the women pressed it at least once. The result was reported around the world as proof that modern people can no longer bear their own company. [[27|That is more than the experiments show, since nobody had put earlier generations in the same room]]; but they illustrate vividly how far people will go to escape an empty quarter of an hour.",
+        "Boredom is not the same thing as having nothing to do. An idle person may be perfectly content, and a busy one bored. In 2012 John Eastwood and his colleagues at York University in Toronto defined it as 'the aversive experience of wanting, but being unable, to engage in satisfying activity'. The important word is 'wanting'. [[28|Boredom is a restless desire that has no object, and this separates it both from relaxation and from apathy, in which the desire itself is missing.]] It has a bad reputation, and [[32|not without reason]]: people who are easily and frequently bored are more likely than others to gamble, to drink heavily, to drive dangerously and to report being depressed.",
+        "In recent years, however, a number of psychologists have argued for a kinder view, and their favourite comparison is with pain. Pain is disagreeable, but a person who cannot feel it is in constant danger. Boredom, on this account, is a signal that whatever we are doing has ceased to deserve our attention, and [[29|its unpleasantness is exactly what makes it effective]]: it pushes us to look for something better. [[33|The signal, though, says nothing about what should be done next.]] It may drive one person to a book or a new project and another, just as easily, to the biscuit tin or the bottle. Boredom in itself is neither good nor bad; everything depends on the response.",
+        "The boldest claim made for boredom is that it makes us creative. In a study published in 2014, Sandi Mann and Rebekah Cadman of the University of Central Lancashire gave volunteers the tedious job of copying numbers out of a telephone directory and then asked them to think of as many uses as they could for a pair of plastic cups. These volunteers produced more ideas than a group who had not done the copying, and [[34|a further group, who had merely read the numbers, did better still]]. The explanation offered is that a mind with nothing to hold it begins to daydream, and that daydreaming throws up unexpected connections. Other experiments on mind-wandering point the same way. Caution is needed, all the same. The experiments are small and the tasks artificial, and listing uses for a cup is a long way from writing a symphony. Strictly speaking, moreover, [[30|the credit belongs not to boredom but to the daydreaming it permits. Boredom merely opens the door.]]",
+        "What matters, then, is what happens once the door is open, and here the world has changed. Until recently a bored person in a queue or a railway carriage had little choice but to stare out of the window. Today [[37|a telephone full of diversions is always in the pocket]], ready to silence the signal within seconds. The trouble is twofold. In the first place, the mind is never left to itself for long enough to wander, and [[38|the daydream never begins]]. In the second, the remedy does not work. Researchers at the University of Toronto reported in 2024 that [[39|volunteers who were free to skip from one short video to another]] ended up more bored, not less, than those who had to watch a single video to the end. [[40|Constant switching prevents the absorption in a task]] which alone drives boredom away.",
+        "None of this would have surprised the philosopher Bertrand Russell. In 'The Conquest of Happiness', published in 1930, [[35|well before television reached ordinary homes]], he warned that 'a generation that cannot endure boredom will be a generation of little men'. Russell held that the ability to endure a more or less monotonous life ought to be acquired in childhood, and he blamed parents who supplied their children with too many passive amusements.",
+        "A defence of boredom must not, however, become sentimental. It is easy for those whose days are crowded to praise empty hours. For people who are in no position to act on the signal, such as [[36|the worker on a monotonous production line]], the prisoner or the pupil in a dull classroom, boredom brings no gift at all. The signal is useful only to those who are free to answer it.",
+        "What can be defended, then, is not boredom itself but a willingness to put up with it for a while. This does not mean seeking out tedium as a kind of discipline. It means that when the feeling arrives, one [[31|does not reach at once for the nearest distraction, but stays with the restlessness long enough to find out what it wants]]. Sometimes the answer will be trivial. Occasionally it will be a thought that would not otherwise have come. The volunteers in Virginia were not weak; they had simply had no practice."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make about the experiments carried out in Virginia?",
+              "options": [
+                "The volunteers did not know beforehand what the shock would feel like.",
+                "The periods the volunteers spent alone were too short to be meaningful.",
+                "Men and women reacted to being alone in much the same way.",
+                "They have been taken to prove more than they actually do."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 28,
+              "stem": "According to the second paragraph, a bored person differs from an apathetic one in",
+              "options": [
+                "having no task to carry out.",
+                "still wishing to be occupied in a rewarding way.",
+                "being more willing to take risks.",
+                "finding it impossible to rest."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 29,
+              "stem": "The writer refers to physical pain in order to show that",
+              "options": [
+                "a feeling may be useful precisely because it is disagreeable.",
+                "boredom can do as much harm to health as an injury.",
+                "some people are far more sensitive to boredom than others.",
+                "people deal with boredom and with pain in similar ways."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What is the writer's view of the research linking boredom with creativity?",
+              "options": [
+                "It shows that dull tasks are a good preparation for artistic work.",
+                "It is contradicted by what is known about mind-wandering.",
+                "It suggests that the benefit comes from something boredom makes possible.",
+                "It is worthless because too few people took part."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's conclusion?",
+              "options": [
+                "People should deliberately set aside time for dull activities.",
+                "Boredom is worth tolerating briefly instead of being escaped immediately.",
+                "Boredom benefits everyone, whatever their circumstances.",
+                "Modern technology has made real boredom a thing of the past."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "The poor opinion that people have of boredom is entirely undeserved.", "answer": "NO" },
+            { "q": 33, "text": "The feeling of boredom gives no indication of what a person ought to do instead.", "answer": "YES" },
+            {
+              "q": 34,
+              "text": "Mann and Cadman had predicted that the volunteers who only read the numbers would have the most ideas.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 35, "text": "Russell's warning about boredom was a reaction to the arrival of television in people's homes.", "answer": "NO" },
+            { "q": 36, "text": "Boredom among factory workers is more widespread now than it used to be.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "Boredom and constant stimulation",
+          "options": ["control", "anxiety", "entertainment", "effort", "reflection", "hunger", "involvement", "patience"],
+          "rows": [
+            "The writer argues that the way people deal with boredom has changed. Because a source of {37} is now always within reach, the feeling can be ended almost immediately. One result is that the mind is never unoccupied, so the aimless kind of {38} that can lead to new ideas does not take place. Another is that the cure fails. In a recent study, people who were given {39} over which videos they watched, and for how long, felt more bored than people who were given none. According to the writer, frequent changes rule out the deep {40} in a single activity that is the only real answer to boredom."
+          ],
+          "answers": { "37": "C", "38": "E", "39": "A", "40": "G" }
+        }
+      ]
+    }
+  ]
+}

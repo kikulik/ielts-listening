@@ -1,0 +1,233 @@
+{
+  "id": 5,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The invention of the barcode",
+      "paras": [
+        "In 1948 Bernard Silver, a graduate student at the Drexel Institute of Technology in Philadelphia, happened to overhear a conversation in a corridor. The president of a local chain of food stores was urging one of the deans to set up a research project: what he wanted was a way of recording automatically, at the checkout, which products each customer was buying. [[1|The dean turned the request down]], but Silver was intrigued and described what he had heard to a friend and fellow student, Norman Joseph Woodland. Woodland's first idea was to mark products with patterns in an ink that would glow under ultraviolet light. The two men built a device to test it, and [[2|it worked, but the ink faded and was expensive to produce]].",
+        "Convinced that the problem could be solved, Woodland left Drexel and [[3|went to stay in his grandfather's apartment in Miami Beach]], Florida, to think it over. The only code he knew was Morse, which he had learned as a boy scout. Sitting on the beach one day, he drew its dots and dashes in the sand and then, almost without thinking, pulled his fingers downwards through them, so that the dots became narrow lines and the dashes wide ones. Here was a pattern of marks that a machine might be able to read. He then bent the lines round into a set of concentric circles, like the target used in archery, reasoning that a symbol of this shape [[4|could be read whichever way it happened to be facing]].",
+        "Woodland and Silver applied for a patent on 20 October 1949, and it was granted three years later. By then Woodland had joined the computer company IBM, where he hoped that his idea would be taken up. The reading device that the two men built was the size of a desk. It relied on a 500-watt [[7|bulb]], which grew alarmingly hot, and on a light-sensitive tube of the kind then used to read the soundtracks of cinema films. It proved that the principle was sound, but nothing so bulky could be installed in a shop, and the computers that would be needed to process the information were still enormous and rare. [[5|IBM offered to buy the patent, but for less than the inventors thought it worth]], and [[6|they eventually sold it to the electronics company Philco]] for $15,000, the only money that either of them ever made from it. Silver died in 1963, at the age of thirty-eight, long before the code appeared in any shop.",
+        "What the system lacked was a small, intense source of light, and this arrived in 1960, when the first working [[8|laser]] was demonstrated in California. A thin beam of this kind could be swept across a symbol many times a second and its reflections picked up by a sensor; together with the cheaper and more compact computers of the 1960s, it made a practical scanner possible. Another electronics company, RCA, which had by then acquired the Woodland and Silver patent, developed a bull's-eye system and in 1972 began a trial of it in a Kroger supermarket in Cincinnati. The scanners themselves performed well. The weakness lay in the [[9|printing]]: the presses tended to smear ink in the direction in which the paper was travelling, and a circular symbol that was smudged on one side could not be read.",
+        "Meanwhile the American grocery trade had grown impatient. Its profits were small, queues at the checkout were long, and every price had to be keyed in by hand. In 1970 the industry set up a committee to agree on a single code that all manufacturers and all shops would use, and equipment makers were invited to submit designs. At IBM the task was given to an engineer named George Laurer. He was expected to refine the bull's-eye; instead he rejected it and proposed a [[10|rectangle]] of vertical bars. If ink was smeared along the length of the bars, they simply became a little taller, and the symbol could still be read. His design, which represents a number of twelve digits, was adopted in 1973 as the Universal Product Code.",
+        "The first item bearing the new code to be sold was scanned on the morning of 26 June 1974 at a Marsh supermarket in Troy, Ohio, a town chosen because it lay close to the [[11|headquarters]] of NCR, the firm that had designed the checkout equipment. The item was a pack of Wrigley's chewing gum, priced at 67 cents.",
+        "Success was far from immediate. Scanners were costly, and shops saw no reason to buy them until most products carried the code, while manufacturers were reluctant to redesign their packaging until most shops had scanners. Consumer groups objected too, fearing that if prices were no longer marked on each item, shoppers would be [[12|overcharged]] without noticing. Two years after the first scan, a business magazine was describing the supermarket scanner as a failure. As large retail chains took up the system in the 1980s, however, suppliers had little choice but to follow. What finally won retailers over was not so much the time saved at the till as the information the code provided: a precise record of what had been sold, hour by hour, which allowed them to manage their [[13|stock]] far more accurately.",
+        "Woodland received the National Medal of Technology from the American president in 1992 and died in 2012 at the age of ninety-one. The pattern he first traced in the sand, straightened into bars by a colleague, is now scanned billions of times every day."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The dean refused to take up the project that the food retailer proposed.", "answer": "TRUE" },
+            { "q": 2, "text": "Woodland and Silver gave up their special ink because their machine was unable to detect it.", "answer": "FALSE" },
+            { "q": 3, "text": "Woodland's grandfather encouraged him to continue working on the idea.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Woodland chose circles so that the direction in which a symbol pointed would not matter.", "answer": "TRUE" },
+            { "q": 5, "text": "IBM became the owner of Woodland and Silver's patent.", "answer": "FALSE" },
+            { "q": 6, "text": "Philco attempted to build a scanning system based on the patent.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 9,
+          "layout": "short",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "What provided the light in the reading device that Woodland and Silver built? {7}",
+            "Which invention later supplied a compact and powerful light for scanners? {8}",
+            "Which stage in the production of bull's-eye labels caused them to fail in the supermarket trial? {9}"
+          ],
+          "answers": { "7": ["bulb"], "8": ["laser"], "9": ["printing"] }
+        },
+        {
+          "type": "gap",
+          "from": 10,
+          "to": 13,
+          "layout": "notes",
+          "title": "The Universal Product Code",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Design (1973)",
+            "- George Laurer's symbol: upright lines forming a {10}",
+            "- smeared ink only made the lines longer",
+            "# First use (1974)",
+            "- Troy, Ohio: selected because the company that designed the checkout system had its {11} nearby",
+            "# Slow progress",
+            "- shops and manufacturers each waited for the other to act",
+            "- some people worried that customers would be {12} once goods no longer showed a price",
+            "- eventual benefit to retailers: detailed sales records gave them better control of their {13}"
+          ],
+          "answers": { "10": ["rectangle"], "11": ["headquarters"], "12": ["overcharged"], "13": ["stock"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "What sleep does for memory",
+      "letters": true,
+      "paras": [
+        "For most of history sleep was regarded as a blank, a period in which the brain, like a lamp, was simply switched off. The first hint that it might do something for memory came in 1924, when the American psychologists John Jenkins and Karl Dallenbach asked two students to learn lists of meaningless syllables and tested them at intervals afterwards. The students remembered far more when they had slept during the interval than when they had spent it awake. Jenkins and Dallenbach did not conclude that sleep strengthened memories. [[19|In their view it merely sheltered them]]: a sleeping person takes in nothing new, so there is nothing to interfere with what has just been learned. This modest explanation [[17|satisfied most psychologists for decades]].",
+        "The picture began to change in 1953, when researchers in Chicago noticed that at certain times during the night a sleeper's eyes dart about beneath their closed lids while the brain becomes almost as active as it is in waking life. Sleep, it turned out, has a structure. A night consists of cycles of about ninety minutes, in each of which the sleeper passes through light sleep into deep 'slow-wave' sleep, so called because of the large, slow electrical waves that sweep across the brain, and then into rapid eye movement (REM) sleep, the stage in which the most vivid dreams occur. The cycles are not identical: [[14|slow-wave sleep is concentrated in the first half of the night, and REM sleep in the second]].",
+        "To see why this matters, it is necessary to know something of how memories are formed. In 1953 a young American, Henry Molaison, underwent an operation for severe [[23|epilepsy]] in which most of the hippocampus, a curved structure deep in the brain, was removed on both sides. His condition improved, but for the remaining fifty-five years of his life he was unable to retain a new fact or event for more than a few moments. [[18|Yet he could still recall his childhood]]. Evidently the hippocampus is needed in order to lay down memories of facts and events, but it is not the place where they are finally kept. The prevailing theory holds that it acts as a [[24|temporary]] store, holding the experiences of the day until they can be passed to the [[25|cortex]], the outer layer of the brain, for permanent keeping. This gradual transfer is known as consolidation.",
+        "Direct evidence that consolidation takes place during sleep came from rats. In 1994 Matthew Wilson and Bruce McNaughton, then at the University of Arizona, recorded the activity of 'place cells' in the hippocampus, each of which fires when the animal is at one particular spot. As a rat ran along a [[26|track]], different cells became active in turn, according to where it was. When the animal later fell into slow-wave sleep, the cells that had been active together during the run became active together again, as though the brain were rehearsing the journey. Later studies found that such sequences are [[16|replayed at many times their original speed]].",
+        "Whether replay of this kind actually improves memory in people was tested by Jan Born and his colleagues in Germany. In one study, volunteers learned the positions of pairs of picture cards while the scent of roses was released into the room. [[20|When the same scent was delivered again during slow-wave sleep]], they remembered the positions better the next morning; delivering it during REM sleep, or while they were awake, made no difference. Born's group also showed that sleep can do more than preserve what has been learned. Volunteers were given a long series of number problems that could be solved quickly by anyone who spotted a hidden rule. Among those who slept before being tested again, more than twice as many discovered the rule as among those who had stayed awake.",
+        "What happens when sleep is withheld? Robert Stickgold of Harvard University trained volunteers on a task that required them to detect a pattern flashed briefly on a screen. People normally perform better at this task on the days after training, without any further practice. Those who were kept awake on the first night showed no improvement at all, even when they were tested after two full nights of recovery sleep: [[21|the opportunity, once missed, could not be made up]]. A lack of sleep before learning is equally damaging. Matthew Walker and his colleagues kept one group of students awake for a night and asked them, the following day, to memorise a set of pictures while their brains were scanned. Compared with students who had rested, [[22|they later recognised considerably fewer pictures]], and the scans showed that the hippocampus had been much less active while they were studying them.",
+        "Not everyone accepts that replay is the whole story. Giulio Tononi and Chiara Cirelli of the University of Wisconsin argue that the chief business of slow-wave sleep is not to strengthen the connections between nerve cells but to weaken them. Learning during the day strengthens connections throughout the brain, a process that is costly in energy and space and cannot continue indefinitely. Sleep, in their view, turns the strength of all connections down, so that the feeblest fade away and the important ones stand out by contrast. [[15|The two accounts are not necessarily incompatible]], since connections that are replayed during the night might be spared while the rest are reduced. What is no longer in doubt is that Jenkins and Dallenbach were too cautious. Sleep is not simply a shelter for memory; it is the time when the brain works on what it has learned."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "an account of how the pattern of sleep alters as the night goes on", "answer": "B" },
+            { "q": 15, "text": "a suggestion that two competing explanations may both be right", "answer": "G" },
+            { "q": 16, "text": "a reference to events being repeated more quickly than they first took place", "answer": "D" },
+            { "q": 17, "text": "mention of a long period during which one opinion was generally accepted", "answer": "A" },
+            { "q": 18, "text": "a case showing that old and new memories do not depend on the same part of the brain", "answer": "C" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 19,
+          "to": 22,
+          "lead": "Look at the following statements (Questions 19–22) and the list of researchers below. Match each statement with the correct researcher or researchers, A–F.",
+          "boxTitle": "List of Researchers",
+          "options": ["Jenkins and Dallenbach", "Wilson and McNaughton", "Jan Born", "Robert Stickgold", "Matthew Walker", "Tononi and Cirelli"],
+          "items": [
+            { "q": 19, "text": "Sleep helps memory only because nothing fresh is learned while it lasts.", "answer": "A" },
+            { "q": 20, "text": "A signal linked to earlier learning strengthens memory if it is given at the right stage of sleep.", "answer": "C" },
+            { "q": 21, "text": "Sleep lost straight after practising a skill cannot be compensated for later.", "answer": "D" },
+            { "q": 22, "text": "A night without sleep makes it harder to learn things on the following day.", "answer": "E" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 23,
+          "to": 26,
+          "layout": "summary",
+          "title": "From experience to lasting memory",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The case of a man who had surgery to treat {23} showed that the hippocampus is essential for forming memories of facts and events. It is thought to offer storage that is only {24}: what a person experiences during the day is held there before being moved to the {25}, where it is kept for good. Support for the idea that this happens during sleep came from an experiment in which the brain cells of a rat were recorded as it moved along a {26}; the same cells were later seen to become active again while the animal slept."
+          ],
+          "answers": { "23": ["epilepsy"], "24": ["temporary"], "25": ["cortex"], "26": ["track"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The open-plan office reconsidered",
+      "intro": "Office walls came down in the name of collaboration. Has the evidence supported the idea?",
+      "paras": [
+        "Walk into the headquarters of almost any large company today and the scene is much the same: long tables or clusters of desks, a few glass-walled meeting rooms, and scarcely a private office in sight. The arrangement is so familiar that it is easy to forget that it was once a radical proposal, and easier still to overlook the fact that [[27|it has rarely been asked to prove itself]]. Those who commission such offices speak of openness, energy and the free exchange of ideas. Whether the evidence supports them is another matter.",
+        "Large rooms full of desks are not new. The clerks of the early twentieth century sat in ranks under the eye of a supervisor, in an arrangement borrowed frankly from the factory. The modern open plan, however, descends from a more idealistic source. In the late 1950s a firm of German consultants, the Quickborner Team, proposed what it called the Bürolandschaft, or 'office landscape'. Walls and corridors were abolished; desks were scattered in irregular groups, screened by potted plants, and [[28|positioned according to who needed to talk to whom rather than who outranked whom]]. Managers were to sit among their staff. [[32|The aim was not economy but communication]], and by the standards of the time it was strikingly egalitarian.",
+        "The idea crossed the Atlantic and was promptly transformed. In the 1960s Robert Propst, working for the American furniture maker Herman Miller, designed a system of movable panels and work surfaces that he called the Action Office. It was intended to give each employee a flexible territory that could be rearranged at will. What purchasers noticed was that the panels could be set at right angles and packed tightly together. The result was the cubicle, which Propst lived to deplore. When, in the 1990s and afterwards, technology firms tore the panels down in favour of shared tables, they presented the change as a liberation. It was also, [[33|as few of them said aloud]], cheaper: the fewer the partitions, the more people a floor will hold.",
+        "The claim that proximity breeds collaboration is not baseless. In the 1970s Thomas Allen of the Massachusetts Institute of Technology recorded how often engineers in research laboratories spoke to one another, and found that the frequency fell steeply as the distance between their desks grew; people seated more than a few dozen metres apart hardly communicated at all. But Allen's finding concerns distance, not walls. It does not show that they should be able to see and hear one another all day, and [[29|to use it in defence of open plan is to stretch it further than it will go]].",
+        "The first objection that occupants raise is noise, and here the laboratory evidence is unusually consistent. [[37|The loudness of a sound matters less than might be supposed]]: the steady hum of a ventilation system is soon ignored. [[30|What disrupts mental work is speech that can be understood]]. Experiments on what psychologists call the 'irrelevant speech effect' show that people who are asked to hold a list of items in mind make more errors when a voice is audible in the background, even if it is quiet and even if they have been told to pay no attention to it, whereas a steady noise at the same level does far less harm. An open office is, of course, a room which ensures that intelligible speech reaches as many ears as possible.",
+        "Surveys of the people who work in such rooms tell a similar story. In 2013 Jungsoo Kim and Richard de Dear of the University of Sydney [[34|analysed questionnaires completed by more than 40,000 office workers]]. Those in enclosed private offices were [[38|the most satisfied with their workspace overall]]. Those in open-plan layouts complained most often of a lack of 'sound privacy': the sense that one can neither speak without being overheard nor avoid overhearing others. The researchers concluded that whatever was gained in ease of interaction was outweighed by what was lost in quiet and privacy.",
+        "It might still be argued that satisfaction is beside the point if people do in fact collaborate more. In 2018 Ethan Bernstein and Stephen Turban of Harvard Business School put this to a direct test. At two large companies that were about to move staff into fully open offices, employees wore electronic badges which recorded, before and after the move, when they were speaking face to face. In both firms the time spent in face-to-face conversation did not rise; [[39|it fell by about 70 per cent]], while the number of [[40|emails and instant messages]] that people sent went up. The authors' explanation is that [[31|people who are permanently on view take steps to protect themselves]]: they put on headphones, look busy and avoid conversations that the whole room would hear.",
+        "None of this means that every worker should be returned to a private room behind a closed door. That would be expensive, and it would ignore the value of chance meetings and of the junior employee who learns by listening to more experienced colleagues, a value that is [[35|hard to measure but hardly imaginary]]. The reasonable conclusion is that an office should offer a variety of settings, quiet rooms for concentration as well as shared space for discussion, and should let people move between them as their work demands. Above all, organisations should be honest about their motives. An open floor adopted to save rent [[36|may be a defensible business decision]]. An open floor adopted to save rent and described as a gift to creativity is something else, and employees, who are rarely fooled, are likely to resent the pretence more than the noise."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What is the writer's main point about the open-plan office in the first paragraph?",
+              "options": [
+                "It has become normal without having been properly tested.",
+                "It is still thought of as a daring idea.",
+                "It is found chiefly in companies of one particular kind.",
+                "Those who order such offices no longer give reasons for doing so."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 28,
+              "stem": "What does the writer say about the Bürolandschaft?",
+              "options": [
+                "It copied the way in which factories were laid out.",
+                "It kept senior staff apart from the people they managed.",
+                "It arranged people by their working relationships instead of their rank.",
+                "It used movable panels to divide up the floor."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 29,
+              "stem": "The writer refers to Thomas Allen's research in order to",
+              "options": [
+                "show that belief in the benefits of sitting close together has no factual basis.",
+                "argue that a sound finding has been applied more widely than it deserves.",
+                "demonstrate that engineers work together less than other professionals.",
+                "prove that being visible to colleagues leads to more conversation."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 30,
+              "stem": "According to the writer, laboratory studies of noise indicate that",
+              "options": [
+                "the most harmful sounds are words that the listener can follow.",
+                "the louder a background sound is, the worse people perform.",
+                "people who are instructed to disregard a voice are able to do so.",
+                "workers gradually stop noticing the conversations of their colleagues."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 31,
+              "stem": "How did Bernstein and Turban account for what they found?",
+              "options": [
+                "Written messages turned out to be quicker than speech.",
+                "Wearing the badges made staff unwilling to talk.",
+                "Employees were angry that they had not been consulted about the move.",
+                "People who can always be observed look for ways of withdrawing."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 32,
+              "text": "The modern open-plan office grew out of a wish to help people exchange information, not to save money.",
+              "answer": "YES"
+            },
+            { "q": 33, "text": "The technology firms that got rid of cubicles were frank about the savings involved.", "answer": "NO" },
+            { "q": 34, "text": "Kim and de Dear had expected open-plan workers to be the least content.", "answer": "NOT GIVEN" },
+            { "q": 35, "text": "Unplanned encounters at work bring real benefits, even if these are difficult to quantify.", "answer": "YES" },
+            { "q": 36, "text": "A company that chooses an open-plan layout to cut its costs is bound to be acting wrongly.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "What the research shows",
+          "options": ["reduction", "equipment", "contentment", "intensity", "criticism", "correspondence", "growth", "speed"],
+          "rows": [
+            "Laboratory research suggests that the {37} of a sound has less effect on concentration than is often assumed. In a very large survey, the greatest {38} was reported by people who had rooms of their own, while open-plan workers were chiefly troubled by being unable to talk in private. A study using electronic badges found that a move to open plan was followed by a sharp {39} in direct conversation, and that employees turned instead to written {40}."
+          ],
+          "answers": { "37": "D", "38": "C", "39": "A", "40": "F" }
+        }
+      ]
+    }
+  ]
+}

@@ -6,12 +6,14 @@
   const letterList = k => (k === 3 ? 'A, B or C' : k === 4 ? 'A, B, C or D' : `A–${L(k - 1)}`);
   const fromBox = (n, k, range) => `Choose <b>${IL.count(n)}</b> answers from the box, <b>A–${L(k - 1)}</b>, for questions ${range}.`;
 
+  const TASK = { sentences: 'Complete the sentences below.', short: 'Answer the questions below.' };
+  const gapTask = g => TASK[g.layout] || `Complete the ${NOUN[g.layout]} below.`;
+
   /* The instruction lines above a group, worded as in the exam. */
   function instruction(g) {
     const n = g.to - g.from + 1, range = IL.span(g.from, g.to);
     if (g.type === 'gap') {
-      const what = g.layout === 'sentences' ? 'Complete the sentences below.' : `Complete the ${NOUN[g.layout]} below.`;
-      return [what, g.options ? fromBox(n, g.options.length, range) : `Write <b>${IL.esc(g.limit)}</b> for each answer.`];
+      return [gapTask(g),g.options ? fromBox(n, g.options.length, range) : `Write <b>${IL.esc(g.limit)}</b> for each answer.`];
     }
     if (g.type === 'mcq') return [`Choose the correct letter, <b>${letterList(Math.max(...g.items.map(i => i.options.length)))}</b>.`];
     if (g.type === 'multi') return [`Choose <b>${IL.count(n)}</b> letters, <b>A–${L(g.options.length - 1)}</b>.`];
@@ -67,5 +69,5 @@
     root.onchange = e => { if (e.target.matches('select, input[type=radio], input[type=checkbox]')) onChange(update(root, e.target, responses)); };
   }
 
-  IL.questions = { render, bind, instruction, partRange };
+  IL.questions = { render, bind, instruction, partRange, gapTask, letterList };
 })(window.IL);

@@ -1,0 +1,260 @@
+{
+  "id": 4,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The first underground railway",
+      "paras": [
+        "By the middle of the nineteenth century London was the largest city in the world, and its streets could no longer cope. The main-line railways built since the 1830s delivered enormous numbers of travellers to the capital every day, but they set them down at stations around the edge of the built-up area, because [[1|the authorities had refused to let the companies bring their lines into the centre]]. Anyone arriving at Paddington or King's Cross who had business in the City, the commercial district to the east, had to finish the journey on foot or in a horse-drawn cab or omnibus.",
+        "The man who argued longest for a remedy was Charles Pearson, the chief legal officer of the City of London. From the 1840s onwards Pearson urged that a railway should be built beneath the streets to connect the northern stations with the City. [[2|He hoped that cheap trains would enable working people to leave the overcrowded slums of the centre for healthier homes on the outskirts.]] Parliament approved such a line in 1854, but the Metropolitan Railway, the company formed to build it, struggled for years to raise the money, and [[3|it was largely Pearson who persuaded the City authorities to invest in it]]. He did not live to travel on the line: he died in September 1862, four months before it opened.",
+        "The company's engineer, John Fowler, used a method that became known as 'cut and cover'. A broad trench was dug, its sides were lined with brick walls, a brick arch was built across the top, and the surface was then relaid above it. Demolishing buildings was expensive, so [[4|for most of its length the line was placed beneath existing roads]], chiefly the wide New Road that ran along the northern side of central London. The method was far cheaper than boring a tunnel, but for almost three years it turned major streets into building sites. There were accidents too. In June 1862 the Fleet, an old river that had long been covered over and used as a sewer, [[5|burst into the workings and flooded them]], and the opening had to be put back by several months.",
+        "The line opened to the public on 10 January 1863. It ran for a little under four miles between Paddington in the west and Farringdon Street on the edge of the City, and some 38,000 people travelled on it on the first day. [[6|At first the trains were supplied and run by the Great Western Railway]], whose main line ended at Paddington, but the two companies quarrelled within months and the Metropolitan soon acquired locomotives and carriages of its own.",
+        "The great weakness of the railway was its air. The trains were pulled by steam locomotives, and in a tunnel the smoke had nowhere to go. Fowler had hoped to avoid the difficulty with a locomotive that needed no fire while it was under ground, drawing its heat instead from bricks made hot beforehand, but it failed its trials and never entered service. Instead, the engines were fitted with equipment that turned their waste steam back into water in tanks rather than releasing it. [[7|This dealt with the steam but not with the smoke]], and in time openings were cut in the [[8|roof]] of the tunnels to let the fumes escape into the streets above. Passengers complained of the choking atmosphere, yet they kept coming: more than nine million journeys were made in the first year.",
+        "Success brought imitation. The Metropolitan was extended at both ends, and a second company, the Metropolitan District, built a line that lay partly within the new embankment along the north bank of the [[9|Thames]]. In 1884 the two were joined to form a continuous loop around central London, the origin of today's Circle line. But cut and cover had reached its limit. It could follow roads, but it could not pass under the crowded buildings of the centre without ruinous expense.",
+        "The answer lay deeper. Beneath much of London is a thick bed of [[10|clay]], soft enough to dig easily yet firm enough not to collapse at once. The engineer James Henry Greathead developed a tunnelling shield, an iron cylinder that was pushed forward as the miners dug in front of it, while the tunnel behind was lined with rings of cast iron. Using such shields, the City and South London Railway was built far below the streets and opened in 1890 between the City and Stockwell, south of the Thames. Steam was out of the question at such a depth, and this was the world's first deep-level electric railway. Passengers were carried down to the platforms by hydraulic [[11|lift]] and rode in carriages whose [[12|windows]] were mere slits set high in the sides, since it was thought that there was nothing to see; the public called the carriages 'padded cells'.",
+        "The Central London Railway followed in 1900, running beneath Oxford Street and charging a single [[13|fare]] of two pence however far the passenger travelled. It was soon nicknamed the 'Twopenny Tube', and the word 'tube' has been attached to London's underground railways ever since. Electricity then returned to the lines where it had all begun: in 1905 electric trains started running on the central sections of the Metropolitan and the District, and the smoke that had filled the tunnels for more than forty years at last cleared. The cut-and-cover tunnels of 1863 are still in daily use."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            {
+              "q": 1,
+              "text": "The main-line railway companies had been prevented from extending their tracks into central London.",
+              "answer": "TRUE"
+            },
+            {
+              "q": 2,
+              "text": "Pearson believed that an underground railway would help to improve the living conditions of workers.",
+              "answer": "TRUE"
+            },
+            { "q": 3, "text": "Pearson put some of his own money into the Metropolitan Railway.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "The greater part of the first line passed underneath houses and shops.", "answer": "FALSE" },
+            { "q": 5, "text": "Several workmen lost their lives when the works were flooded in 1862.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "The Metropolitan Railway used its own locomotives from the day the line opened.", "answer": "FALSE" },
+            { "q": 7, "text": "The equipment fitted to the locomotives removed only part of what polluted the tunnels.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "table",
+          "title": "London's early underground lines",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Line", "How it was built", "Trains and passengers"],
+            ["Metropolitan (1863)", "in a trench, mostly under roads", "steam engines; fumes eventually let out through gaps made in the tunnel {8}"],
+            ["Metropolitan District", "partly inside an embankment beside the {9}", "linked with the Metropolitan in 1884"],
+            [
+              "City and South London (1890)",
+              "bored through {10} at a great depth with the help of a shield",
+              "electric trains; platforms reached by {11}; carriages with very small {12}"
+            ],
+            ["Central London (1900)", "under Oxford Street", "the same {13} for a journey of any length"]
+          ],
+          "answers": { "8": ["roof"], "9": ["Thames"], "10": ["clay"], "11": ["lift"], "12": ["windows"], "13": ["fare"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Mangrove forests",
+      "letters": true,
+      "paras": [
+        "With every tide, along sheltered coasts throughout the tropics, the sea rises among the trunks of a forest and then drains away again, leaving the trees standing in grey mud. The water is salty enough to kill most land plants, the mud contains almost no oxygen, and the ground is soft and constantly shifting. The trees that grow here are known as mangroves, but [[14|the name describes a habit rather than a family]]. The seventy or so species belong to several groups of plants that are not closely related; each made the move to the shore separately, and each arrived at remarkably similar answers to the problems it met there.",
+        "The first of these problems is salt. Seawater would draw the moisture out of an ordinary plant. [[15|Mangroves have dealt with this in more than one fashion.]] The red mangroves filter the water as it enters: membranes in their roots hold back more than nine-tenths of the salt, so that what rises to the leaves is far less salty than the sea. The grey mangroves let more of the salt in and then pump it out through glands in their leaves, where it dries into white [[22|crystals]] that the rain washes away.",
+        "The mud presents a different difficulty. Roots need oxygen, and waterlogged mud holds almost none. Mangroves therefore keep part of their root system in the open air. Red mangroves stand on arching stilt roots that spring from the trunk and branches, [[16|propping the tree up in the yielding ground and taking in air through pores in their bark]]. Grey mangroves send up thousands of pencil-like roots from below. Even the seeds are adapted to the conditions. In many species they sprout while still attached to the parent tree and fall as long, spear-shaped seedlings, ready to take root quickly before the tides can wash them away; those that are carried off can float for months and still grow when they come ashore.",
+        "The tangle of roots that results is one of the most crowded habitats on any coast. Oysters, barnacles and sponges attach themselves to the roots below the high-tide mark, and young fish and prawns hide among them from predators until they are large enough for open water. Above the water the forests shelter nesting birds, monkeys and, in the Sundarbans of India and Bangladesh, the largest mangrove forest on Earth, tigers. [[17|The forest feeds as well as protects.]] The leaves that the trees shed all year round are dragged into burrows and shredded by [[23|crabs]], and what the crabs leave is broken down by bacteria and fungi into food for the small animals on which fish feed.",
+        "People living behind mangroves benefit in a more direct way. The dense roots and trunks act as a brake on moving water: [[18|waves passing through a belt of mangroves lose much of their height and force]], and the surge of water driven ashore by a tropical storm is slowed. The roots also trap the silt carried by rivers and tides, so that the shore is built up rather than worn away. Mangroves cannot stop the very largest waves, but against the ordinary storm they are a sea wall that costs nothing and repairs itself.",
+        "A less visible service has attracted attention more recently. Like all plants, mangroves take carbon dioxide from the air as they grow. What sets them apart is what happens afterwards. Because the mud lacks oxygen, dead roots and fallen wood decay extremely slowly, and in many forests they have built up over thousands of years into [[24|peat]] several metres deep. [[19|Hectare for hectare, mangrove forests hold several times as much carbon as most forests on dry land, and the greater part of it lies below ground.]] The store is secure only while it stays waterlogged. When a forest is cleared and the soil is drained or dug out, the carbon in it begins to return to the atmosphere.",
+        "Yet cleared they have been, and on a large scale. [[20|By the end of the twentieth century a large share of the world's mangroves, by some estimates as much as a third, had disappeared within a few decades.]] Some were cut for timber and charcoal or drained for rice fields, towns and ports, but a leading cause, particularly in South-East Asia, was the digging of ponds in which to farm prawns for export. Many of these ponds were profitable only briefly: disease and pollution built up, and after a few years the farmers moved on. Since 2000 the rate of loss has fallen considerably, as governments have come to see what a standing forest is worth, though it has not ceased.",
+        "[[21|Attempts to put the forests back have had mixed results.]] For many years restoration meant planting, and some very large planting schemes have left little behind them. A common mistake was to [[25|plant seedlings on bare mudflats low on the shore]], where land was available and nobody objected, but where the sea covers the ground for too many hours a day for any mangrove to survive. Another was to plant only red mangroves, whose long seedlings are easy to collect and push into the mud, whether or not they suited the site. More successful projects start by asking why no trees are growing in a place already. Often the answer is that an embankment or a road has cut off the tides. [[26|Once the walls of an abandoned pond are breached and the water flows as it used to, seedlings frequently arrive with the tide]], and the forest returns without a single tree being planted."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 21,
+          "options": [
+            "A natural defence for coastal communities",
+            "The commercial value of mangrove timber",
+            "Different origins, one habitat",
+            "Lessons from failed attempts at repair",
+            "Two solutions to a chemical problem",
+            "How young plants reach distant shores",
+            "A home and a larder for other species",
+            "The scale and causes of a decline",
+            "Coping with ground that is soft and airless",
+            "The risks of relying on a single species",
+            "A hidden store, safe only under certain conditions"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iii" },
+            { "q": 15, "text": "Paragraph B", "answer": "v" },
+            { "q": 16, "text": "Paragraph C", "answer": "ix" },
+            { "q": 17, "text": "Paragraph D", "answer": "vii" },
+            { "q": 18, "text": "Paragraph E", "answer": "i" },
+            { "q": 19, "text": "Paragraph F", "answer": "xi" },
+            { "q": 20, "text": "Paragraph G", "answer": "viii" },
+            { "q": 21, "text": "Paragraph H", "answer": "iv" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 22,
+          "to": 24,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "In grey mangroves, unwanted salt leaves the plant through the leaves and can be seen on them in the form of {22}.",
+            "Leaves that drop from the trees are first torn up by {23}, after which smaller organisms complete the process.",
+            "Where oxygen is absent, plant remains have accumulated over a very long period to form thick layers of {24}."
+          ],
+          "answers": { "22": ["crystals"], "23": ["crabs"], "24": ["peat"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about the restoration of mangroves are made in the passage?",
+          "options": [
+            "Seedlings have often been set in ground that is under water for too much of the day.",
+            "Planting schemes have generally failed through a shortage of money.",
+            "Red mangroves are awkward to plant by hand.",
+            "A forest may recover unaided once the normal movement of the tides is restored.",
+            "Local people have frequently opposed the planting of mudflats."
+          ],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Who should keep the past?",
+      "intro": "Museums are under growing pressure to return objects to the countries they came from. How strong are the arguments on each side?",
+      "paras": [
+        "Two of the best-known displays in the British Museum in London consist of objects that their countries of origin would like to have back. The marble sculptures from the Parthenon in Athens were taken down and shipped to England in the early nineteenth century by agents of Lord Elgin, the British ambassador to the Ottoman Empire, which then ruled Greece, under a permission whose validity has been disputed ever since. The brass plaques and sculptures known as the Benin Bronzes were seized in 1897, when a British military expedition captured Benin City, in what is now Nigeria, and looted its royal palace; they were afterwards sold to museums across Europe and North America. [[27|One collection was acquired through diplomacy of a doubtful kind and the other by open force, yet both now raise the same question]]: when an object has been carried far from the place where it was made, who ought to keep it?",
+        "For a long time the great museums gave a confident answer. In 2002 the directors of a group of leading museums in Europe and North America issued a joint declaration in defence of what they called the 'universal museum'. Collections of this kind, they argued, [[37|serve not the citizens of one country alone but the people of every nation]]. The idea deserves more respect than its critics allow. There is real value in a place where a visitor can walk from Assyria to Egypt to China in an afternoon and see what human societies have in common. [[28|Yet it is hard to overlook the fact that the museums which signed the declaration all stand in Europe or North America.]] A student from Lagos who wishes to see the finest works of his own ancestors needs a visa and an air ticket; a student from London needs only a bus fare.",
+        "A second argument is that the objects are safer where they are. Whatever force this once had, [[32|it has lost much of it]]. Greece answered it in 2009 by opening the [[33|Acropolis Museum]], with a gallery designed to receive the missing sculptures. Nor is the record of the holding institutions spotless: in the 1930s the surface of the Parthenon sculptures was damaged when they were cleaned with metal tools in London, and in 2023 the British Museum admitted that some two thousand items were missing, stolen or damaged from its own storerooms.",
+        "The third defence is legal. The objects, it is said, were acquired lawfully by the standards of their day, and in Britain the British Museum Act of 1963 [[38|forbids the trustees to dispose of anything in the collection except in a few narrow circumstances]]. But a law records what a country has decided; it is not a reason for the decision. French law likewise treated the national collections as property that could never be given up, and [[29|when France wished to send back twenty-six royal objects that its troops had taken in 1892 from what is now the Republic of Benin, its parliament simply passed an act in 2020 to permit it]].",
+        "Behind these arguments lies a fear: that to grant one request is to invite thousands, until the galleries stand empty. The fear is exaggerated. The great museums own millions of objects and show only a small fraction of them at any one time. Most of what they hold was bought, given, or excavated under agreements with the governments concerned, and [[30|no one has asked, or is likely to ask, for it back]]. Claims centre on a relatively small number of things that matter intensely to those who lost them.",
+        "The case for return begins with how the things were taken. Property seized by soldiers would not be regarded as lawfully acquired today. It continues with what the objects mean. The Benin plaques once covered the pillars of the royal palace and recorded the history of the kingdom, its rulers and its ceremonies; [[34|to the people of Benin they are less works of art than an archive]]. A report written for the French president in 2018 [[39|recommended that objects taken without consent during the colonial period should be returned permanently]] if the countries concerned asked for them, and observed that the greater part of the heritage of Africa south of the Sahara is now held outside the continent.",
+        "None of this makes return simple. The states that make claims today are not the societies that made the objects: Nigeria did not exist in 1897. In Nigeria itself there has been disagreement about whether returned bronzes should go to the national museums or to the Oba, the traditional ruler of Benin, from whose predecessor's palace they were taken. Such questions are real, but [[35|they are for the receiving country to settle; they do not entitle the present holder to keep the objects until everyone else agrees]].",
+        "Recent events suggest a way forward. In 2022 Germany signed an agreement transferring to Nigeria the ownership of more than a thousand Benin objects in its museums, [[40|while providing that some of them would remain in Germany on loan]]. The arrangement shows that ownership and location need not go together.",
+        "The sensible test, then, is [[31|not where an object was made but how it left]]. What was taken by violence, or from people in no position to refuse, should go back when it is asked for; what was fairly bought or freely given may fairly stay. Nor need the ideal of the universal museum be abandoned. [[36|What is needed is for museums in every continent to lend to one another far more freely than they do]]; a visitor in Lagos or Athens could then have what the visitor in London has long enjoyed."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make by describing two cases in the first paragraph?",
+              "options": [
+                "Objects seized in war are harder to defend keeping than any others.",
+                "Although the objects left their homelands in different ways, the same issue arises.",
+                "Greece has a stronger claim to its sculptures than Nigeria has to its bronzes.",
+                "Museums have only recently discovered how the objects were obtained."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "What is the writer's view of the idea of the 'universal museum'?",
+              "options": [
+                "It was invented purely as a means of resisting claims.",
+                "It fails because visitors rarely compare one culture with another.",
+                "It is more convincing now than when it was first put forward.",
+                "It has genuine merits, but not everyone is equally able to enjoy them."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "The writer refers to the act passed in France in 2020 in order to show that",
+              "options": [
+                "legal barriers to return can be removed where the will exists.",
+                "France has given back more objects than any other country.",
+                "French museums have always been freer than British ones to part with objects.",
+                "the objects taken in 1892 had been acquired lawfully."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "The writer regards the fear of empty galleries as exaggerated because",
+              "options": [
+                "most requests for return are eventually withdrawn.",
+                "the law prevents museums from agreeing to them.",
+                "the bulk of what museums hold was obtained in ways that nobody disputes.",
+                "objects that are handed back are soon replaced by gifts."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's overall position?",
+              "options": [
+                "The manner in which an object was acquired should chiefly decide whether it is returned.",
+                "Everything in a museum that was made abroad should be sent home.",
+                "Disputes over ownership are best left to the courts.",
+                "Objects should be kept wherever the largest number of people can see them."
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 32,
+              "text": "The claim that objects are more secure in the museums that now hold them is less persuasive than it used to be.",
+              "answer": "YES"
+            },
+            { "q": 33, "text": "The Acropolis Museum now receives more visitors than the British Museum.", "answer": "NOT GIVEN" },
+            { "q": 34, "text": "The Benin plaques are valued by the people of Benin mainly for their artistic quality.", "answer": "NO" },
+            {
+              "q": 35,
+              "text": "Uncertainty within a country about who should receive returned objects is a sound reason for delaying their return.",
+              "answer": "NO"
+            },
+            { "q": 36, "text": "There should be a greater exchange of objects on loan between museums worldwide.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "was approved by a parliament so that a particular group of objects could be sent home.",
+            "allowed certain objects to stay for the time being in the country that had held them.",
+            "maintained that great collections exist for the benefit of all peoples.",
+            "resulted in the construction of a gallery for sculptures not yet received.",
+            "made it illegal in most cases for a museum's governors to part with objects.",
+            "called for things removed against their owners' will to be handed back for good.",
+            "proved that the objects in question had been lawfully obtained."
+          ],
+          "items": [
+            { "q": 37, "text": "The declaration issued by museum directors in 2002", "answer": "C" },
+            { "q": 38, "text": "The British Museum Act of 1963", "answer": "E" },
+            { "q": 39, "text": "The report written for the French president in 2018", "answer": "F" },
+            { "q": 40, "text": "The agreement signed by Germany in 2022", "answer": "B" }
+          ]
+        }
+      ]
+    }
+  ]
+}

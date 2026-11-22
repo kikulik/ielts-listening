@@ -1,0 +1,231 @@
+{
+  "id": 7,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The beginnings of weather forecasting",
+      "paras": [
+        "For most of human history, tomorrow's weather was a matter for proverbs, almanacs and the aching joints of old sailors. Even those who studied the atmosphere seriously faced an obstacle that no amount of care could remove. Weather travels: a storm that strikes one coast today will reach another tomorrow. Yet until the middle of the nineteenth century news moved no faster than a horse or a ship, so that [[1|a report of a storm could never arrive ahead of the storm itself]]. The electric telegraph, which spread across Europe and North America in the 1840s, removed the obstacle. Readings taken at the same hour in places hundreds of miles apart could now be gathered in a single office within minutes.",
+        "The man who saw most clearly what this made possible was a British naval officer, Robert FitzRoy. He is best remembered today as [[2|the captain of HMS Beagle]], the survey ship on which the young Charles Darwin sailed round the world in the 1830s. In 1854 FitzRoy was put in charge of a small new department of the Board of Trade, the branch of government concerned with commerce. [[3|Forecasting was no part of its work.]] With a staff of three, he was to collect records of wind and weather from the logbooks of ships' captains and to turn them into charts that would help sailing vessels to choose the quickest routes. From this modest office grew the Met Office, the national weather service of the United Kingdom.",
+        "FitzRoy wanted to do more than compile statistics. He was convinced that a falling barometer gave warning of a gale, and he designed a strong, simple instrument that was [[4|lent without charge to fishing villages]], where it was displayed at the harbour for crews to consult before they put to sea. Then, in October 1859, a violent storm struck the western coasts of Britain. The Royal Charter, a steam clipper [[5|nearing the end of a voyage from Australia to Liverpool]], was driven onto the rocks of Anglesey, in north Wales, and more than 400 of those on board were drowned. FitzRoy examined the observations made in the days before the disaster, argued that the approach of the storm could have been detected in time, and obtained permission to set up a warning service.",
+        "The service began in 1861. Each morning observers at stations around the coast telegraphed their readings of pressure, temperature and wind to FitzRoy's office in London, where the figures were entered on a [[8|chart]] so that the state of the weather over the whole country could be taken in at a glance. If a gale seemed likely, a telegram was sent to the ports in its path. There large cones and drums were hoisted on a [[9|mast]] in view of every vessel in the harbour, and the way in which a cone pointed showed the direction from which the gale was expected.",
+        "In August of the same year The Times newspaper [[6|began to print FitzRoy's opinion of the weather to be expected]] over the following two days. He chose a new word for these statements. They were not prophecies, he insisted, but 'forecasts': opinions reached by calculation from the facts. The forecasts were eagerly read, and when they were wrong they were just as eagerly mocked. Men of science objected that FitzRoy's methods rested on [[10|experience]] and not on any established laws of physics. In 1863 he set out his ideas for the general reader in The Weather Book, but the attacks continued. Exhausted by overwork and wounded by criticism, he took his own life in April 1865.",
+        "After his death a committee appointed to examine the work of his department concluded that the forecasts had no sound scientific basis. They were dropped, and in 1866 the storm warnings were suspended as well. The reaction came not from scientists but from the coast. [[7|Those who worked at sea and in the ports protested so strongly that the warnings were restored the following year.]] Forecasts for the general public took longer to return and did not reappear until 1879.",
+        "FitzRoy's critics had a point: his forecasts were judgements, and no two forecasters need have reached the same one. Early in the twentieth century the Norwegian physicist Vilhelm Bjerknes argued that prediction ought instead to be treated as a problem in physics. If the present state of the atmosphere were known, the laws governing the motion of air and the flow of heat should yield its future state. The English mathematician Lewis Fry Richardson put the idea to the test. Working by [[11|hand]], he calculated how the pressure over central Europe ought to have changed in six hours on a day for which good records existed. The task occupied him for weeks, and the answer was wildly wrong. Undiscouraged, he published his method in 1922 and described what he called a forecast 'factory': an enormous [[12|hall]] in which 64,000 people, each responsible for the arithmetic of one small part of the globe, would together keep pace with the weather.",
+        "What Richardson lacked was speed. In 1950 a team in the United States ran a simplified version of the equations on ENIAC, an early electronic [[13|computer]], and produced forecasts that bore a recognisable likeness to what had actually happened, though each forecast for the next twenty-four hours took about as long as that to calculate. Forecasts made in this way were soon being issued by national weather services, and their accuracy has risen steadily ever since. The daily forecast that FitzRoy was ridiculed for attempting is now the work of some of the most powerful machines in the world."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            {
+              "q": 1,
+              "text": "Before the telegraph was introduced, there was no way of telling a distant place in time that bad weather was approaching.",
+              "answer": "TRUE"
+            },
+            { "q": 2, "text": "FitzRoy's interest in the weather began during his years in command of the Beagle.", "answer": "NOT GIVEN" },
+            { "q": 3, "text": "The department that FitzRoy led from 1854 was created in order to predict storms.", "answer": "FALSE" },
+            { "q": 4, "text": "Fishing communities had to buy the barometers that FitzRoy designed.", "answer": "FALSE" },
+            { "q": 5, "text": "The Royal Charter had almost completed its journey when it was wrecked.", "answer": "TRUE" },
+            { "q": 6, "text": "The Times paid FitzRoy for the forecasts that it published.", "answer": "NOT GIVEN" },
+            { "q": 7, "text": "The storm warnings were brought back because of complaints from the people who had relied on them.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "notes",
+          "title": "From storm warnings to calculated forecasts",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# FitzRoy's warning service (from 1861)",
+            "- coastal observers sent their measurements to London by telegraph every morning",
+            "- in London the measurements were recorded on a {8}",
+            "- when a gale was expected, shapes were raised on a {9} at the ports at risk",
+            "- scientists complained that his methods depended on {10}, not on physical laws",
+            "# Forecasting by calculation",
+            "- Bjerknes: future weather could be worked out from the laws of physics",
+            "- Richardson did the sums for a six-hour forecast by {11}; the result was badly wrong",
+            "- he pictured a 'factory' in the form of a huge {12} holding 64,000 people",
+            "- 1950: forecasts were produced in the United States on ENIAC, an early electronic {13}"
+          ],
+          "answers": { "8": ["chart"], "9": ["mast"], "10": ["experience"], "11": ["hand"], "12": ["hall"], "13": ["computer"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Reading the climate in ice cores",
+      "letters": true,
+      "paras": [
+        "The great ice sheets of Greenland and Antarctica are archives. Over their interiors the snow that falls each year does not melt. It is buried by the snow of the following year, and under the growing weight it is slowly pressed into solid ice. In places the ice is now more than three kilometres thick, and the lowest layers of the Antarctic sheet fell as snow hundreds of thousands of years ago. Each layer holds traces of the world in which it formed: the dust and salt carried on the wind, the fallout of distant volcanoes and, most valuable of all, small samples of the air itself. To read this archive, scientists must first bring it to the surface.",
+        "This is done by drilling. The first core to pass through an entire ice sheet was recovered in 1966 at Camp Century, an American base in Greenland, where the drill met rock at a depth of nearly 1,400 metres. A hollow drill, lowered on a cable, cuts out a cylinder of ice about ten centimetres across, which is hauled up a few metres at a time. Work is possible only during the brief polar [[20|summer]], so that a deep core takes several years to complete; and because the pressure of the surrounding ice would gradually squeeze a deep hole shut, [[16|the hole has to be kept filled with a liquid that does not freeze]]. The sections of core are kept frozen and flown to laboratories for analysis.",
+        "A layer of ice is of little use unless its age is known. In central Greenland, where snowfall is heavy, the layers laid down in successive years can be told apart, because snow that falls at different seasons contains different amounts of [[21|dust]], and they can simply be counted downwards from the surface. Further down, however, [[14|the layers have been squeezed so thin by the weight above them that counting is no longer possible]], and ages must be estimated from calculations of how the ice has flowed. Volcanoes provide a useful check. A great eruption of known date, such as that of Tambora in Indonesia in 1815, leaves a thin band of acid that fixes the age of the ice around it. In the interior of Antarctica so little snow falls that separate years cannot be distinguished at all. For the same reason, however, the oldest records come from there: a metre of Antarctic ice represents far more years than a metre from Greenland.",
+        "The temperature at which the snow originally fell is recorded in the water itself. A small proportion of water molecules contain a heavier form of [[22|oxygen]] than the rest. Such molecules evaporate from the sea less readily and fall as rain or snow more readily, and the colder the air through which moisture travels towards the ice sheet, the fewer of them complete the journey. The proportion of heavy molecules in a sample of ice therefore serves as a thermometer for the time when it formed. [[19|The method goes back to the 1950s, when the Danish scientist Willi Dansgaard]] showed that the proportion in rain and snow varies with temperature and suggested that old ice might be examined in the same way.",
+        "It is the air, however, that makes ice cores unique. The upper part of an ice sheet is not solid ice but compacted snow, a porous material known as [[23|firn]], through which air from the surface can still circulate. Only at a depth of 50 to 100 metres are the spaces between the grains finally sealed, and the air inside them trapped as bubbles. [[15|When a piece of old ice is crushed or melted in a vacuum, the gas that escapes can be collected]] and its composition measured. No other natural record is known to preserve actual samples of the ancient atmosphere, with its carbon dioxide and methane.",
+        "The results have been striking. A European project at Dome C in Antarctica recovered a core more than three kilometres long that reaches back about 800,000 years. Over that time the Earth passed through [[24|eight]] cycles in which long cold periods alternated with shorter warm ones. Throughout, the carbon dioxide in the bubbles rose and fell in step with temperature, from about 180 parts per million in the coldest periods to between 280 and 300 in the warmest, and [[25|methane]] followed the same pattern. The air today contains more than 420 parts per million of carbon dioxide, far outside the range of the whole record. The Greenland cores, though they cover a much shorter period, added a surprise of their own: during the last cold period, [[17|temperatures there repeatedly jumped by ten degrees or more within a few decades]].",
+        "The method has its limits. [[18|Because the bubbles are sealed only after the snow has been buried for a long time, the air in them is younger than the ice that encloses it]], by a few hundred years in Greenland and by several thousand in the driest parts of Antarctica. This uncertainty makes it hard to say which changed first at the end of a cold period, temperature or carbon dioxide. Before it is sealed in, moreover, the air mixes, so that a bubble holds an average over many years and brief events are blurred. The lowest ice is often folded as it flows over the rock beneath, or has melted away. And a core records conditions at one cold and remote spot, so that its evidence has to be set beside records from elsewhere, such as the [[26|sediments]] of the ocean floor. Finally, there is the limit of time itself, and drilling teams are now searching for ice more than a million years old."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "items": [
+            { "q": 14, "text": "a reason why the age of some ice cannot be found by counting", "answer": "C" },
+            { "q": 15, "text": "a description of how ancient air is removed from a sample", "answer": "E" },
+            { "q": 16, "text": "a mention of what is done to prevent a drill hole from closing", "answer": "B" },
+            { "q": 17, "text": "evidence that the climate can alter greatly within a human lifetime", "answer": "F" },
+            { "q": 18, "text": "a statement that the gas in the ice is not as old as the ice around it", "answer": "G" },
+            { "q": 19, "text": "a reference to the person who first suggested how ice could reveal past temperatures", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 20,
+          "to": 23,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Drilling teams can work on the ice for only a short part of each year, during the {20}.",
+            "Yearly layers in Greenland ice can be recognised because the quantity of {21} in them varies with the season.",
+            "Past temperatures are worked out from the share of water molecules that contain a heavy kind of {22}.",
+            "Air is still able to move through {23}, the compressed snow that lies above the solid ice."
+          ],
+          "answers": { "20": ["summer"], "21": ["dust"], "22": ["oxygen"], "23": ["firn"] }
+        },
+        {
+          "type": "gap",
+          "from": 24,
+          "to": 26,
+          "layout": "short",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "How many cycles of cold and warm periods are recorded in the Dome C core? {24}",
+            "Apart from carbon dioxide, which gas was found to vary in line with temperature? {25}",
+            "What material from the sea bed is mentioned as another source of evidence about past climates? {26}"
+          ],
+          "answers": { "24": ["eight", "8"], "25": ["methane"], "26": ["sediments"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "When a language dies",
+      "intro": "Thousands of the world's languages are falling out of use. Does it matter, and can anything be done?",
+      "paras": [
+        "Languages do not usually end with a catastrophe. They end quietly, when an old man or woman dies in a village where the children speak something else. About 7,000 languages are in use in the world today, but they are very far from equal in size. [[27|A few dozen of them are the mother tongues of more than half of humanity, while thousands are spoken by communities of a few thousand people or fewer.]] Linguists commonly estimate that at least half of the present total will have fallen silent by the end of this century. Languages have always died, but [[32|the present rate of loss is almost certainly without precedent]], and it raises two questions: what exactly is lost, and whether anyone has the right, or the duty, to prevent it.",
+        "A language seldom disappears because its speakers have died out. A small community comes into closer contact with [[37|larger and more powerful neighbours]]. The grandparents speak only the old language; the parents speak both; the children understand the old language but answer in the new one; and their own children hear the old one only at funerals. The parents who set this process in motion are not acting out of [[39|contempt for what they have inherited]]. They have observed that the new language is the one used in the classroom, the office and the market, and they want [[38|their sons and daughters to get on in life]].",
+        "It would be wrong, however, to describe every such change as a free decision. In the nineteenth and twentieth centuries, governments in North America and Australia [[40|took indigenous children away from their families]] and placed them in [[33|boarding schools where they were punished for using their mother tongue]]. Even where no force is used, a language that is laughed at in the street and excluded from courts, schools and radio is hardly given up freely: its speakers have been made to feel that it is worthless, which is a different thing from deciding that it is.",
+        "What disappears with a language? Its defenders usually point to three things. The first is knowledge. A people that has lived in one place for many generations has names for its plants, animals and seasons which store a detailed understanding of them, most of it never written down. The second is art: songs, stories and jokes that survive translation only in part. The third is evidence about the human mind. Speakers of Guugu Yimithirr, an Aboriginal language of north-eastern Australia, do not describe the position of things as 'left' or 'right'. They say that the cup is to the north of the plate, and so must know at every moment which way they are facing. [[28|Had languages of this kind vanished before anyone described them, it would have been natural to assume that all human beings think about space in the same way.]]",
+        "Sceptics reply that a world with fewer languages would be a world in which people understood one another better and perhaps fought one another less; that the money spent on recording languages with a dozen speakers would do more good in clinics; and that [[29|nobody is obliged to remain a living exhibit for the benefit of linguists and tourists. The last of these objections deserves respect]]. The first does not. [[34|A common language has never been a guarantee of peace]]: history offers many examples of civil wars fought between people who understood each other perfectly.",
+        "The sceptics' case also rests on a false assumption, namely that a community must choose between its own language and a larger one. Most of the world's people use more than one language in their daily lives, and [[35|young children acquire two without apparent difficulty]]. Nor is decline always final. Hebrew, which for many centuries was used chiefly in prayer and study, became an everyday language again in the late nineteenth and twentieth centuries and is now the mother tongue of millions; but [[30|it was revived in circumstances so unusual that few other peoples can hope to repeat them]]. More instructive are the humbler cases. The long decline of Welsh has been checked by schools that teach through the language, by broadcasting and by official status. In New Zealand, 'language nests' were set up from the 1980s in which older speakers of Māori look after young children and talk to them in nothing else. Such schemes cost public money, and they succeed only where the community itself is determined that they should.",
+        "For a language that survives only in the memories of a few elderly people, revival is hardly realistic, and the most that can be done is to record it in dictionaries, grammars and sound recordings. The work is worth doing. [[36|In several cases the descendants of a community have used records made generations earlier to begin learning their ancestral language again.]] But an archive is not a language, any more than a pressed flower is a meadow.",
+        "My own view is that both the enthusiasts and the sceptics claim too much. It is not for linguists to decide that a community must keep its language; to insist on that is as presumptuous as it once was to insist that the language be abandoned. [[31|The decision belongs to the speakers. What governments and scholars can properly do is to make sure that it is a real decision]]: to remove the penalties and the ridicule, to offer schooling in the language where parents want it. But indifference should not be mistaken for neutrality. When a language dies that nobody chose to give up, something that took many centuries to make has been lost within two or three generations, and it cannot be made again."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make about the world's languages in the first paragraph?",
+              "options": [
+                "Their total number is higher than was once believed.",
+                "The great majority of them are used by only a small share of the world's people.",
+                "Linguists are unable to agree on how many of them will survive.",
+                "The smallest of them have already ceased to be spoken."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "The writer refers to Guugu Yimithirr in order to show that",
+              "options": [
+                "a language lost without being studied may take with it proof of how varied human thinking is.",
+                "the languages of Australia are in greater danger than those elsewhere.",
+                "people who speak small languages find their way more easily than other people.",
+                "poetry and song cannot be carried over from one language into another."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "Which of the sceptics' arguments does the writer regard as having some merit?",
+              "options": [
+                "People communicate more easily when fewer languages are spoken.",
+                "The funds used to record languages ought to go to medical care.",
+                "Communities should not be expected to preserve their languages for the sake of outsiders.",
+                "Languages with very few speakers are of no interest to science."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 30,
+              "stem": "What does the writer say about the revival of Hebrew?",
+              "options": [
+                "It took place more quickly than anyone had expected.",
+                "It depended on financial support from the state.",
+                "It shows that any language can be brought back into daily use.",
+                "It is unlikely to serve as a model for other languages."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best expresses the writer's overall position?",
+              "options": [
+                "Every endangered language ought to be kept alive, whatever the cost.",
+                "The future of a language is for its speakers to settle, and others should see that they are free to do so.",
+                "The disappearance of small languages is regrettable but cannot be prevented.",
+                "Efforts to save languages should be led by linguists, not by governments."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "Languages are going out of use more quickly now than in any earlier period.", "answer": "YES" },
+            {
+              "q": 33,
+              "text": "The schools that punished children for speaking their own language were harsher in Australia than in North America.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 34, "text": "There would be less fighting if everybody spoke the same language.", "answer": "NO" },
+            { "q": 35, "text": "Growing up with two languages puts a strain on a child.", "answer": "NO" },
+            {
+              "q": 36,
+              "text": "Material collected in the past has helped some groups to take up a language that their ancestors spoke.",
+              "answer": "YES"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "How a language is given up",
+          "options": ["ancestors", "health", "influence", "isolation", "pride", "prospects", "relatives", "respect", "scorn", "teachers"],
+          "rows": [
+            "A language rarely dies out because all the people who speak it die. More commonly, a small community finds itself living alongside a group with greater {37}, and over several generations the old language falls out of use. The parents who begin this change are thinking of their children's {38}, and their choice should not be taken as a sign of {39} for their heritage. The writer stresses, however, that the change has not always been freely made. In some countries, children were removed from their {40} and sent to schools where their own language was forbidden."
+          ],
+          "answers": { "37": "C", "38": "F", "39": "I", "40": "G" }
+        }
+      ]
+    }
+  ]
+}
