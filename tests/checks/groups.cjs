@@ -6,7 +6,7 @@ const S = require('../../js/score.js');
 const { checkMap } = require('./map.cjs');
 const { PART_RANGE } = require('./structure.cjs');
 
-const LAYOUTS = ['form', 'notes', 'table', 'flow', 'sentences', 'summary', 'short'];
+const LAYOUTS = ['form', 'notes', 'table', 'flow', 'sentences', 'summary', 'short', 'diagram'];
 const PREFIX = /^[A-H][.)]\s*\S/;
 const isLetter = (l, n) => typeof l === 'string' && /^[A-Z]$/.test(l) && l.charCodeAt(0) - 65 < n;
 const strings = (a, min, max) => Array.isArray(a) && a.length >= min && a.length <= max && a.every(s => typeof s === 'string' && s.trim());
@@ -65,6 +65,7 @@ function checkGap(g, marks, where, r) {
   const want = S.range(g.from, g.to);
   if ([...nums].sort((a, b) => a - b).join() !== want.join()) r.err(`${where}: answer boxes {n} should be ${want.join(', ')}, each once (found ${nums.join(', ')})`);
   if (['sentences', 'short'].includes(g.layout) && Array.isArray(g.rows)) g.rows.forEach(row => { if (M.gaps(row).length !== 1) r.warn(`${where}: sentence "${row}" should hold one gap`); });
+  if (g.layout === 'diagram') checkMap(g, where, r, { labels: want.map(String), compass: false });
   if (g.options) {
     checkOptions(g.options, 5, 12, where, r);
     const used = want.map(q => g.answers && g.answers[q]);
@@ -105,8 +106,8 @@ function checkMatch(g, where, r) {
 }
 
 function checkMapGroup(g, where, r) {
-  if (!['map', 'plan'].includes(g.kind)) r.err(`${where}: "kind" must be "map" or "plan"`);
-  const letters = checkMap(g, where, r);
+  if (!['map', 'plan', 'diagram'].includes(g.kind)) r.err(`${where}: "kind" must be "map", "plan" or "diagram"`);
+  const letters = checkMap(g, where, r, { compass: g.kind !== 'diagram' });
   checkItems(g, where, r, (it, w) => {
     if (typeof it.text !== 'string' || !it.text.trim()) r.err(`${w}: needs "text"`);
     if (!letters.includes(it.answer)) r.err(`${w}: "answer" ${it.answer} is not a letter on the map`);

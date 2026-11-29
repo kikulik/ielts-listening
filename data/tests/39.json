@@ -1,0 +1,336 @@
+{
+  "id": 39,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Adopting a dog",
+      "context": "a woman talking to a member of staff at an animal rescue centre about adopting a dog",
+      "speakers": { "A": { "name": "Simon", "g": "m", "accent": "gb" }, "B": { "name": "Lauren", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 4,
+          "lines": [
+            ["A", "Good morning, welcome to Brookfield Animal Rescue. Are you here to see the dogs, or is there something I can help you with?"],
+            ["B", "Both, I hope. I'm thinking about adopting a dog. I've been looking at your website for weeks, and my husband's finally agreed, but I've never adopted from a rescue centre before. We only moved here from Ohio last spring, so I don't really know how things work in this country."],
+            ["A", "Well, it's not complicated. I'll talk you through it. The first thing people usually ask about is the fee, which covers some of what we spend on each animal. For puppies under six months, it's £250, because they need more trips to the vet, and for an adult dog, it's [[1|£185]]."],
+            ["B", "OK, that's fine. Do I need to bring anything with me, like ID?"],
+            ["A", "Something with your address on it, like a bank statement. And if you rent your home, we'll need a letter giving you permission to keep a dog. That has to come from your [[2|landlord]]."],
+            ["B", "Our apartment's managed by an agency. Couldn't the letting agent just send you an email? We never actually deal with the owner."],
+            ["A", "I'm afraid it does have to be the landlord. Agencies don't always have the right to agree to pets, and we've had dogs returned to us because of it, which is awful for the dog."],
+            ["B", "That makes sense. I'll ask him this week. So what happens after that?"],
+            ["A", "You come and meet the dog, usually two or three times, so you can take them for a walk round our field and see how you get on. Then, if everyone's happy, one of our team will come round and do a [[3|home visit]]. Mostly we check that the garden fence is high enough and that there's a quiet place where the dog can sleep."],
+            ["B", "Sure. And what about shots? Vaccinations, I mean."],
+            ["A", "They're all included. Every dog's vaccinated before it goes, and microchipped, and neutered. We'll give you a small bag of the food it's been eating here, enough for a couple of days. And the fee covers [[4|insurance]] for the first four weeks, so you've got time to choose a policy of your own."],
+            ["B", "That's great. OK, so can I tell you which dog I'd like to meet?"],
+            ["A", "Please do."]
+          ]
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "lines": [
+            ["B", "There's a black and white one on your website, about the size of a Labrador but thinner, with one ear that sticks up. I'm pretty sure it said she was a spaniel."],
+            ["A", "Oh, I know exactly who you mean. She's a [[5|collie]] cross, not a spaniel, though you're not the first person to think so. It's the ears, I think. There may be a bit of spaniel in her somewhere, but it's the collie you notice when she runs."],
+            ["B", "And what's her name? It wasn't on the page."],
+            ["A", "We call her [[6|Marlow]]. That's M-A-R-L-O-W, like the town on the River Thames."],
+            ["B", "Marlow. That's cute. She looked pretty young in the photos."],
+            ["A", "She's two, we think. She came to us in the spring. Her owner was a [[7|farmer]] up on the moors, and when he retired and moved into a flat in town, he couldn't take her with him."],
+            ["B", "A former what?"],
+            ["A", "Farmer. A sheep farmer."],
+            ["B", "Oh, farmer! I'm still getting used to the accents here. So she's a working dog?"],
+            ["A", "She was meant to be, but she was never much good with the sheep, apparently. She's far happier with people."],
+            ["B", "Well, we have a house with a fair-sized yard. A garden, sorry, I keep forgetting. Is she OK with other animals? And kids? My sister's two boys stay with us a lot."],
+            ["A", "She's lovely with children, and she's met plenty of other dogs on her walks without any trouble at all. The only thing she really can't cope with is [[8|cats]]. She chases them, so we couldn't let her go to a home with one, I'm afraid."],
+            ["B", "That's no problem, we don't have any pets. How long can she be left on her own? We both work, though I'm home three days a week."],
+            ["A", "That's an important question with Marlow, because she does get anxious. We'd say no more than [[9|three]] hours at a time, at least for the first few months."],
+            ["B", "Three? I thought your website said four hours was fine."],
+            ["A", "For most of our adult dogs, it is. With Marlow, it really has to be three. When she's been left for longer than that, she's chewed the door frame."],
+            ["B", "OK, good to know. So what's the next step? I'd really like my husband to meet her."],
+            ["A", "We'd need him to anyway. Everyone who lives in the house has to meet the dog before we go any further. When would suit you both?"],
+            ["B", "He gets off work early on Thursdays, so could we come in on [[10|Thursday]] afternoon?"],
+            ["A", "Let me check the diary. Tuesday afternoon, yes, I can do Tuesday at half past two."],
+            ["B", "Not Tuesday, Thursday. He has meetings all day on Tuesdays."],
+            ["A", "Oh, I do apologise. Thursday. Yes, half past two on Thursday is free as well. Just ask for me at reception. I'm Simon."],
+            ["B", "Great, thank you so much. And I'll bring that letter from the landlord."],
+            ["A", "Perfect. Oh, and wear old clothes. She does like to jump up when she's excited."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "layout": "sentences",
+          "title": "How adoption works at Brookfield",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "The fee for a dog over six months old is £{1}.",
+            "Tenants need written permission from their {2}.",
+            "Before the dog leaves, there is a {3} to make sure it will be safe and comfortable.",
+            "Adopters receive free {4} for the dog's first month at home."
+          ],
+          "answers": { "1": ["185"], "2": ["landlord"], "3": ["home visit"], "4": ["insurance"] }
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 10,
+          "layout": "notes",
+          "title": "The dog Lauren would like to adopt",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# The dog",
+            "- type: {5} cross",
+            "- name: {6}",
+            "- age: about two",
+            "- came from a {7} who gave up work",
+            "# Her needs",
+            "- must not live with {8}",
+            "- not to be left alone for more than {9} hours",
+            "# Next step",
+            "- second visit, with Lauren's husband: {10} at 2.30 pm"
+          ],
+          "answers": { "5": ["collie"], "6": ["Marlow"], "7": ["farmer"], "8": ["cats"], "9": ["three", "3"], "10": ["Thursday"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A toy museum",
+      "context": "the curator of a toy museum talking to a group of visitors",
+      "speakers": { "C": { "name": "Frances", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["C", "Good morning, everyone, and welcome to the Ashcombe Museum of Childhood. My name's Frances Hale, and I'm the curator here. Before you set off, I'd like to tell you a little about how the museum began and give you some practical information. Then I'll explain how the galleries are laid out, because the building can be a bit of a maze."],
+            ["C", "Almost everything you'll see today was collected by one man, Walter Dunning, who lived in Ashcombe all his life and worked as a signalman on the railway. He was never wealthy, yet for more than fifty years he spent his weekends, and most of his spare money, searching junk shops and jumble sales for old toys. The one that started it all was a [[11|clockwork train]], given to him for his seventh birthday, and you'll find it in the case just inside the door. It isn't the oldest toy we have. That's a wooden doll made around 1750, which is upstairs. The train, though, was the one Walter loved most."],
+            ["C", "When Walter died, he left the whole collection to the town, and the museum opened here, in the old Corn Exchange, in 1992. As you can see, it's a tall building, with galleries on three floors. Normally there's a lift, and visitors have always been able to take pushchairs up in it. This month, though, the lift is being replaced, and pushchairs won't fit on the staircase, so you'll need to leave them [[12|under the stairs]]. They'll be quite safe there, because the front desk is always staffed."],
+            ["C", "There's plenty going on today. At eleven, one of our volunteers will show you how a Victorian magic lantern works, in the education room on the first floor. And out [[13|in the garden]], at two o'clock, there'll be a puppet show, as long as the weather stays fine. If it does rain, we'll squeeze everyone into the café instead."],
+            ["C", "The café is run by volunteers, and every penny it makes goes back into the museum. For the last few years, that money has been spent on new toys for the collection. This year, we've decided it's more important to look after the toys we already have, so it's all going towards restoring our [[14|rocking horse]], who stands in the entrance hall. He's about a hundred and fifty years old, and he's lost most of his mane and his tail, so do give generously."],
+            ["C", "And finally, for younger visitors, there's a trail with a small prize at the end. This month, it's all about animals, so you'll spend a good while looking at our Noah's Ark, which has over two hundred carved wooden animals, in pairs, of course. In Victorian times, many families put children's ordinary toys away on Sundays. An ark was allowed, because the story comes from the Bible, and so toys like this were often known as [[15|Sunday toys]]."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["C", "Right, the galleries. On this floor, through the door on my left, is the Nursery, which is set out as a child's bedroom from about 1880, and that's where the Noah's Ark is. People are often surprised by how big the room feels, and they ask whether we've extended it. We haven't. It's just the high ceiling. Now, I know how tempting it is to pick things up in a museum, and [[16|in the Nursery you're welcome to, because the toys on the rug are copies, made for playing with]]. The originals are in the cases round the walls."],
+            ["C", "Next to the Nursery is the Tin Toy Room. Before the First World War, Germany made more toys than any other country, and many of the tin toys in here come from workshops in the south of Germany. The star of the room is the clockwork battleship in the centre, which was made in about 1905. Walter found it at a car boot sale for a few pounds, and [[17|it's now worth more than everything else in the museum put together]]."],
+            ["C", "Then go up the stairs to the first floor, where you'll find the Games Room. Many people don't realise that the first jigsaw puzzles were made in England, in the 1760s, by a London mapmaker called John Spilsbury. He stuck maps onto thin wooden boards and cut round the borders of the countries, so that children could learn geography. Unlike the Nursery, I'm afraid, everything in this room is behind glass. School groups use it most weekday mornings, but it's never closed to other visitors. And [[18|the case by the window shows a different game every month]], chosen by our visitors, so do vote for your favourite before you leave."],
+            ["C", "Next door is the Dolls' House Gallery. Many of the earliest dolls' houses, made in Germany and Holland, weren't toys at all. They were made for wealthy adults, to show off their possessions. When you go in, [[19|you'll find the lights are kept very low, to stop the tiny curtains and carpets from fading]], so give your eyes a moment to adjust. Lots of visitors assume that our oldest dolls' house, from around 1760, must be the most valuable thing in the museum. In fact, it's worth a fraction of that battleship downstairs."],
+            ["C", "And finally, right at the top of the building, there's the Attic, which is full of toys from the 1960s, 70s and 80s: space hoppers, Rubik's Cubes, early computer games. You might expect the children to love it most, but [[20|it's the grown-ups who get excited in the Attic]]. Children tend to wander through quite quickly, while parents and grandparents stop at every case and say, I had one of those! Right, off you go, and enjoy your visit."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 15,
+          "layout": "short",
+          "limit": "NO MORE THAN THREE WORDS",
+          "rows": [
+            "What was the first item in Walter Dunning's collection? {11}",
+            "Where should visitors leave pushchairs this month? {12}",
+            "Where is the puppet show due to take place? {13}",
+            "What will this year's profits from the café be spent on repairing? {14}",
+            "What name was often given to toys like the Noah's Ark in the nineteenth century? {15}"
+          ],
+          "answers": {
+            "11": ["clockwork train", "a clockwork train"],
+            "12": ["under the stairs"],
+            "13": ["in the garden", "the garden", "garden"],
+            "14": ["rocking horse", "the rocking horse"],
+            "15": ["Sunday toys", "Sunday toy", "a Sunday toy"]
+          }
+        },
+        {
+          "type": "match",
+          "from": 16,
+          "to": 20,
+          "lead": "What does the curator say about each of the following galleries?",
+          "boxTitle": "Comments",
+          "options": [
+            "It has recently been made bigger.",
+            "It is kept quite dark.",
+            "Visitors may handle some of the toys.",
+            "It contains the museum's most valuable item.",
+            "It is sometimes closed to the public.",
+            "Part of its display changes regularly.",
+            "Adults enjoy it more than children do."
+          ],
+          "items": [
+            { "q": 16, "text": "The Nursery", "answer": "C" },
+            { "q": 17, "text": "The Tin Toy Room", "answer": "D" },
+            { "q": 18, "text": "The Games Room", "answer": "F" },
+            { "q": 19, "text": "The Dolls' House Gallery", "answer": "B" },
+            { "q": 20, "text": "The Attic", "answer": "G" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Musicians and streaming",
+      "context": "two students discussing their presentation on how musicians earn money from streaming",
+      "speakers": { "R": { "name": "Rory", "g": "m", "accent": "gb" }, "J": { "name": "Jake", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["R", "OK, Jake, shall we go through the slides for the first half? I think we need to start by explaining how the money actually gets from a listener to a musician, because I bet most of the seminar group haven't got a clue."],
+            ["J", "I certainly didn't, before I started reading for this. So the first slide is where the money comes from."],
+            ["R", "Right. You pay your monthly subscription, or you listen free and put up with the adverts, and all of that money goes into one big pot. Then each month the service works out what share of all the streams belonged to each rights holder, and pays them that share of the pot. Nearly all the big services do it this way. It's known as the [[21|pro-rata]] model."],
+            ["J", "Hasn't Spotify switched to the user-centric model, though? I'm sure I read that somewhere."],
+            ["R", "No, that was SoundCloud, back in 2021. Spotify's still pro-rata. User-centric means your own subscription is only shared between the artists you actually listen to. We'll come back to that in the second half, because I think it's one of our strongest points."],
+            ["J", "OK. Then slide two is who actually gets paid. I'd always assumed the money went straight to the artist."],
+            ["R", "Not for the recording itself. That payment goes to whoever owns the [[22|master recording]]."],
+            ["J", "The master tapes, you mean?"],
+            ["R", "Well, nobody uses tapes any more. Master recording is the proper term. And in most cases, it's the record label that owns it, not the artist."],
+            ["J", "So then the label passes some of it on to the artist."],
+            ["R", "Eventually. The artist gets a royalty, a percentage of whatever the label receives. The catch is that they don't see any of it until they've paid back their [[23|advance]]."],
+            ["J", "Their balance?"],
+            ["R", "Advance. The money the label gives you up front when you sign a deal. You pay it back out of your royalties, and plenty of artists never earn enough to do that."],
+            ["J", "Right. And the songwriters? That's a completely separate payment, isn't it?"],
+            ["R", "Yes. The song itself earns money, quite apart from the recording, and that's gathered up by an organisation that then pays the songwriter and the publisher."],
+            ["J", "We'd better say what kind of organisation. Is it a royalty agency, or something like that?"],
+            ["R", "It's called a [[24|collecting society]]. Most countries have one. PRS is the one in Britain."],
+            ["J", "Collecting society. Got it. And the last slide in this half is session musicians, which honestly was the part that shocked me most."],
+            ["R", "The people who are hired to play on a record but aren't actually in the band."],
+            ["J", "Exactly. I'd always thought they got a small royalty as well, but apparently not from streaming. One article said they get nothing at all. Should we just put that?"],
+            ["R", "That's not quite fair, though. They are paid, when they do the recording session. It's just a [[25|one-off fee]]. However many millions of times the track's streamed afterwards, they never see another penny. In Britain, at least."],
+            ["J", "OK, a one-off fee. That's clearer."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["R", "Right, the second half is our own views. Doctor Hayes said we should be clear about where we agree and where we don't. Shall we start with the free versions of the services?"],
+            ["J", "Go ahead."],
+            ["R", "Well, I think the free tier, the one paid for by adverts, is a big part of the problem. People get used to paying nothing, so why would they ever subscribe? [[26|If it were up to me, I'd get rid of it altogether]]."],
+            ["J", "I can't go along with that. Loads of people start on the free version and end up paying for a subscription. And before streaming, a lot of those people were downloading music illegally, so musicians got nothing at all from them."],
+            ["R", "Fair enough. We'll present it as something we disagree on."],
+            ["J", "Then the user-centric model. I'm completely sold on that. If I spend all month listening to one small folk band, why should most of my subscription end up with the biggest pop stars in the world?"],
+            ["R", "[[27|I'm with you on that one. It's the artists with a small but really loyal following who'd gain most]]. Some studies suggest it wouldn't make much difference to most musicians' incomes, mind you."],
+            ["J", "Maybe not, but it's still fairer, and I'd argue for it anyway."],
+            ["R", "So would I."],
+            ["J", "Next is the rule Spotify brought in, that a track has to be streamed a thousand times in a year before it earns anything."],
+            ["R", "I think that's really unfair on people who are just starting out."],
+            ["J", "Really? [[28|I think it's perfectly reasonable]]. Those tracks were only earning a few pence a month each. And the money isn't kept by Spotify. It goes back into the pot for everyone else."],
+            ["R", "I'm still not convinced. For a teenager recording songs in their bedroom, those pennies matter."],
+            ["J", "Then session musicians. I think they should get a share every time a track's streamed, the way they already do when it's played on the radio."],
+            ["R", "[[29|Absolutely. That's the point I feel most strongly about]]. Some of them played on huge hits and get nothing from them. And the last slide is about what musicians can do for themselves."],
+            ["J", "Right. Honestly, [[30|for most bands, I think selling directly to fans matters far more than streaming]]. Vinyl, T-shirts, tickets. My band makes more from one gig than from a whole year of streams."],
+            ["R", "That works for your band, because you play live all the time. For a lot of musicians, though, I don't think it's realistic. I'd rather we said the services should pay more. Let's put both views."],
+            ["J", "Fine by me. Shall we meet on Thursday to practise?"]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 25,
+          "layout": "summary",
+          "title": "How streaming pays",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Most major streaming services divide their income using a {21} model. Money from subscriptions and advertising is pooled, and each rights holder receives a share based on its proportion of all the streams. The payment for a recording is made to the owner of the {22}, which is normally the record label. Artists receive royalties only after they have repaid their {23}.",
+            "The song itself earns money separately. This is collected by a {24} and shared between the songwriter and the publisher. Session musicians, on the other hand, are usually given just a {25} for their work."
+          ],
+          "answers": { "21": ["pro-rata"], "22": ["master recording"], "23": ["advance"], "24": ["collecting society"], "25": ["one-off fee"] }
+        },
+        {
+          "type": "match",
+          "from": 26,
+          "to": 30,
+          "lead": "Who expresses each of the following opinions?",
+          "boxTitle": "Students",
+          "options": ["Rory only", "Jake only", "both Rory and Jake"],
+          "items": [
+            { "q": 26, "text": "Free versions of streaming services should be withdrawn.", "answer": "A" },
+            { "q": 27, "text": "A system based on each subscriber's own listening would be fairer.", "answer": "C" },
+            { "q": 28, "text": "It is acceptable that tracks with very few plays earn nothing.", "answer": "B" },
+            { "q": 29, "text": "Session musicians should be paid whenever a track is streamed.", "answer": "C" },
+            { "q": 30, "text": "For most bands, selling directly to fans is more important than streaming income.", "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Endangered languages",
+      "context": "part of a lecture on endangered languages and how some have been revived",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. Today I want to talk about endangered languages: why languages stop being spoken, why that matters, and what some communities have done to bring their languages back."],
+            ["L", "There are around seven thousand languages spoken in the world today, and by most estimates, about four in ten of them are endangered. Some have a few hundred speakers, some just a handful. Numbers, however, can be misleading. A language with fifty thousand speakers can be in greater danger than one with five thousand. What linguists pay closest attention to is the age of the [[31|youngest fluent speakers]], rather than how many speakers there are altogether. If the youngest people who can hold a conversation in a language are already grandparents, then unless something changes, that language may have only one generation left."],
+            ["L", "So why do people stop speaking a language? In the past, it was often because they were forced to. In some Welsh schools in the nineteenth century, a child heard speaking Welsh had a piece of wood hung round their neck, which was then passed on to the next child caught doing the same. This was known as the [[32|Welsh Not]]: that's N-O-T, like the word not, rather than a knot in a rope. In Hawaii, a law passed in 1896 made English the only language allowed for teaching in schools. Today, the pressure is usually quieter. Very often, it's parents who decide not to pass a language on, because they believe their children will do better at school and at work in the majority language."],
+            ["L", "Why should this concern us? A language isn't just a collection of words. It carries a community's songs and stories, its humour, its sense of who it is. It can also hold knowledge that exists nowhere else. Take [[33|medicinal plants]]. A study published in 2021 looked at how indigenous communities in North America, the Amazon and New Guinea use plants to treat illness, and found that about three-quarters of those uses were known in only one language. When that language disappears, the knowledge is likely to go with it."],
+            ["L", "Linguists have responded in two main ways. The first is documentation: recording the last speakers as they tell stories or explain how they fish or build a house, and using those recordings to write dictionaries and grammars. This is essential work. On its own, though, a recording doesn't keep a language alive."],
+            ["L", "The second response is revitalisation, which means helping a community to start using its language again. Very often, this begins with a group that's easy to overlook. These are people who understand a language well, since they heard it all around them as children, though they've never spoken it themselves. Linguists call them [[34|passive speakers]], and with the right encouragement, they can often become confident speakers far more quickly than complete beginners."],
+            ["L", "Let's look at some revivals. The best-known is Hebrew. For many centuries, Hebrew was used mainly in prayer, study and writing, but it wasn't anybody's everyday language. In the 1880s, Eliezer Ben-Yehuda, who had settled in Jerusalem, decided that his family would speak only Hebrew at home, and his son grew up as perhaps the first native speaker of Hebrew in modern times. Ben-Yehuda also spent the rest of his life working on an enormous [[35|dictionary]], which had to include new words for things that hadn't existed in the ancient world."],
+            ["L", "Ben-Yehuda usually gets the credit for the revival, but many historians now think the real turning point came in the [[36|schools]]. From the late nineteenth century, schools in the new Jewish farming settlements began teaching every subject in Hebrew. The children's parents had come from many different countries, and Hebrew became the one language the children all shared. By 1922, it was one of the official languages of Palestine under British rule."],
+            ["L", "Hebrew was unusual, though, because it had never stopped being read and written. For most endangered languages, a different approach has been needed. In 1982, Māori communities in New Zealand, worried that very few children were growing up with the language, opened the first language nests. These are pre-schools where young children spend the day with [[37|elders]], fluent speakers who talk to them only in Māori. The parents, many of whom had never learned the language themselves, are encouraged to study it alongside their children."],
+            ["L", "The idea travelled fast. [[38|Hawaii]] was next, and within two years, parents there had opened a language nest of their own, at a time when fewer than fifty children in the islands could speak Hawaiian."],
+            ["L", "There are even cases where no speakers were left at all. The Wampanoag language of Massachusetts hadn't been spoken for well over a century when, in the 1990s, a Wampanoag woman called Jessie Little Doe Baird began working to bring it back. With nobody to learn from, she turned to written records: letters, wills and land deeds written in Wampanoag by members of the community in the seventeenth and eighteenth centuries, and a translation of the [[39|Bible]] that was printed in the 1660s. Her own daughter became the first child in more than a hundred years to grow up speaking the language."],
+            ["L", "So how do we know whether a revival is working? Speaker numbers matter, and so does official recognition. The real test, though, as many linguists would say, is whether children use the language in the [[40|playground]], and not just in lessons when a teacher's listening. When children choose to argue, joke and play in a language, it has a future."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 34,
+          "layout": "short",
+          "limit": "NO MORE THAN THREE WORDS",
+          "rows": [
+            "Whose age do linguists see as the best guide to a language's future? {31}",
+            "In some nineteenth-century schools, what was the name of the object a child had to wear if heard speaking Welsh? {32}",
+            "Which type of local knowledge was the focus of a study published in 2021? {33}",
+            "What name is given to people who can follow a language but do not use it? {34}"
+          ],
+          "answers": {
+            "31": ["youngest fluent speakers", "youngest speakers", "the youngest speakers"],
+            "32": ["Welsh Not", "the Welsh Not"],
+            "33": ["medicinal plants"],
+            "34": ["passive speakers"]
+          }
+        },
+        {
+          "type": "gap",
+          "from": 35,
+          "to": 40,
+          "layout": "notes",
+          "title": "Reviving languages",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Hebrew",
+            "- Ben-Yehuda: raised his son in Hebrew; worked for decades on a {35}",
+            "- many historians: the turning point came in {36} that gave all lessons in Hebrew",
+            "# Language nests (New Zealand, from 1982)",
+            "- young children are cared for by {37} who speak to them only in Māori",
+            "- idea copied two years later in {38}",
+            "# Wampanoag (Massachusetts)",
+            "- revived from old documents, including a seventeenth-century version of the {39}",
+            "# Measuring success",
+            "- the real test: children using the language in the {40}, not only in class"
+          ],
+          "answers": { "35": ["dictionary"], "36": ["schools"], "37": ["elders"], "38": ["Hawaii", "Hawai'i"], "39": ["Bible"], "40": ["playground"] }
+        }
+      ]
+    }
+  ],
+  "say": { "I'm sure I read that": "I'm sure I red that", "Wampanoag": "Wampa-no-ag" }
+}

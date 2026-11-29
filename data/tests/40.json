@@ -1,0 +1,412 @@
+{
+  "id": 40,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Applying for a parking permit",
+      "context": "a woman applying for a resident's parking permit at a council office",
+      "speakers": { "C": { "name": "Clerk", "g": "m", "accent": "gb" }, "R": { "name": "Rachel", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["C", "Good morning. Who's next? Come on over. How can I help?"],
+            ["R", "Hi. I moved here a couple of weeks ago, and I need a resident's parking permit for my street. I tried to apply on the council website, but it kept asking me for a reference number that I haven't got."],
+            ["C", "That'll be your council tax reference. It comes in a letter after you register for council tax, so if you've only just moved in, it probably hasn't reached you yet. Don't worry, we can do the whole application here. Can I start with your name?"],
+            ["R", "Yes, it's Rachel Hendry."],
+            ["C", "And your address?"],
+            ["R", "Flat 4, 22 Wexford Road."],
+            ["C", "Wexford Road. Let me bring it up on the screen. Right, your road comes under [[1|Northgate]], which covers all the streets between the railway station and the river. So with your permit, you'll be able to park anywhere in that area, not just in your own road."],
+            ["R", "Oh, that's useful. My sister's flat is near the station, so I'll be able to park outside hers when I visit."],
+            ["C", "Exactly. I'll need some details about the vehicle next."],
+            ["R", "Well, there are two of us in the flat, my partner and me. He drives a white van for his job, and he always leaves that at the depot overnight, so it's only my car that needs a permit. It's a Honda Jazz, [[2|dark green]]."],
+            ["C", "That's lucky, because in Northgate we can only give one permit to each address. And the registration number?"],
+            ["R", "It's [[3|LM19 KPT]]."],
+            ["C", "LN19?"],
+            ["R", "No, L-M. M for Mike. And then K-P-T."],
+            ["C", "Got it, thanks. And is the car registered at Wexford Road?"],
+            ["R", "Not yet. The logbook still has my old address in Leeds on it. I've sent off for a new one, but it hasn't come yet."],
+            ["C", "That's all right. I'll explain what to do about that in a minute. What I do need to see today is something that proves you live at the flat. It has to have your name and the address on it, and it can't be more than three months old."],
+            ["R", "I've brought a few things. There's a gas bill, my bank statement and my tenancy agreement."],
+            ["C", "Let's have a look. The bank statement's been sent to your old address, I'm afraid, so I can't accept that. And the gas bill's in your partner's name. The [[4|tenancy agreement]] is fine. It has both your names on it, and it's dated last month."],
+            ["R", "Great. And how much is the permit?"],
+            ["C", "A permit lasts twelve months, and for one car it costs [[5|£72]]."],
+            ["R", "Seventy-two? I read in the local paper that it was going up to ninety."],
+            ["C", "That was suggested, yes. The councillors voted against it, so it's still seventy-two, for this year at least."],
+            ["R", "That's a relief. Can I pay by card?"],
+            ["C", "Of course. One other thing. If you have friends or family to stay, and they come by car, they'll need visitor permits. You can buy those at the [[6|library]] on Castle Street, in books of ten. People often come to this desk for them, but we don't sell them here."],
+            ["R", "Good to know. My parents are coming for Christmas, so I'll pick some up."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["R", "So do I get the permit today?"],
+            ["C", "Not the proper one, no. Let me explain what happens next. Before you go, I'll print you a temporary paper permit to leave on your dashboard. These used to last for a week, but the checks were often taking longer than that, so they're now valid for [[7|21]] days."],
+            ["R", "And in the meantime, you check everything?"],
+            ["C", "That's right. I'll scan all your documents, and the parking team at the town hall will go through them, usually within a few days. Once they've approved it, they'll contact you. Shall I put down a text to your mobile?"],
+            ["R", "Could they [[8|email]] me? I don't always notice texts when I'm at work."],
+            ["C", "Email it is. Once you've had that message, the permit's on our system, and you won't get a paper one at all. The wardens' handheld machines just read your number plate, so you can throw the temporary one away."],
+            ["R", "And what about the logbook? You said there was something I needed to do."],
+            ["C", "Yes. When the new one arrives with your Wexford Road address on it, we'll need to see it. You'd normally bring it in here."],
+            ["R", "Could I send a [[9|photo]] of it? I'm working in Manchester most weeks, so it's hard for me to get here in office hours."],
+            ["C", "A photocopy? Yes, that's fine."],
+            ["R", "No, I mean a photo, one I've taken on my phone."],
+            ["C", "Oh, I see. Yes, that's fine too, as long as we can read every detail. Just reply to the email and attach it."],
+            ["R", "Great. And then that's it until next year?"],
+            ["C", "More or less. You don't need to remember when it runs out, because we'll remind you. The first reminder goes out [[10|six]] weeks before the end date, and if you haven't renewed by the time it's nearly up, you'll get a second one a week before."],
+            ["R", "Perfect. Right, here's my card."],
+            ["C", "Thanks. I'll just print your temporary permit, and then you're all done."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "form",
+          "title": "RESIDENT'S PARKING PERMIT APPLICATION",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "Name: Rachel Hendry",
+            "Address: Flat 4, 22 Wexford Road",
+            "Parking zone: {1}",
+            "# Vehicle",
+            "Make and colour: Honda Jazz, {2}",
+            "Registration number: {3}",
+            "Logbook: still shows previous address",
+            "# Documents and payment",
+            "Proof of address: {4}",
+            "Cost of a 12-month permit: £{5}",
+            "Visitor permits: sold at the {6} on Castle Street"
+          ],
+          "answers": { "1": ["Northgate"], "2": ["dark green"], "3": ["LM19 KPT", "LM19KPT"], "4": ["tenancy agreement"], "5": ["72"], "6": ["library"] }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "flow",
+          "title": "What happens next",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Rachel is given a temporary paper permit, valid for {7} days",
+            "The parking team at the town hall checks her documents",
+            "Approval is sent to her by {8}; nothing to display after that",
+            "When the new logbook arrives, she sends a {9} of it",
+            "The first reminder to renew comes {10} weeks before the permit ends"
+          ],
+          "answers": { "7": ["21", "twenty-one"], "8": ["email", "e-mail"], "9": ["photo", "photograph"], "10": ["six", "6"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A harbour boat trip",
+      "context": "a guide speaking to passengers at the start of a boat trip around a harbour",
+      "speakers": { "G": { "name": "Dan", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["G", "Good morning, everybody, and welcome aboard the Kittiwake. My name's Dan, and I'll be looking after you for the next hour and a quarter. Some of you may be wondering about my accent. I grew up on the coast of Maine, in the United States, and I came to Kestlemouth on holiday twelve years ago and never went home. So I've had plenty of time to get to know this harbour, and I hope that by the end of the trip, you'll like it as much as I do."],
+            ["G", "First, a little about the boat. The Kittiwake has had quite a career. She's been a fishing boat, and for nearly twenty years she took day trippers out to the islands. She was even in a television drama once, painted bright red. The job she was built for, back in 1962, was taking [[11|harbour pilots]] out to the big cargo ships, so they could guide them safely in past the rocks."],
+            ["G", "A few safety points before we go. The life jackets are in the lockers under the benches, and there's a picture on the wall showing how to put one on. Please stay in your seat while we're moving, and keep children away from the rail. If you'd like a good view, the best seats are on the [[12|upper deck]]. The cabin down here is warmer, of course, but once we're past the harbour wall, the windows get covered in spray, so you won't see very much from inside."],
+            ["G", "We'll be keeping an eye out for wildlife, and the star of the show is the grey seal. I'm often asked whether the seals have left the sandbanks since the new marina opened, and gone over to the rocks under West Head. They haven't. When the tide's low, you'll still see twenty or thirty of them lying out on the [[13|sandbanks]] at the mouth of the harbour. We keep well back from them, because if seals are frightened, they rush into the water and waste energy they need."],
+            ["G", "We've got binoculars on board, too. The small ones for children are in a box at the bottom of the stairs. The bigger pairs for adults are kept in the [[14|wheelhouse]] with the skipper, so if you'd like to borrow one, just knock on the door."],
+            ["G", "And before we set off, take a look back at the quay. The long stone building with the clock tower was the town's fish market for over a hundred years. The fishing fleet is much smaller these days, and the market closed in the 1990s. Now it's an [[15|art gallery]], and it's well worth a visit when we get back."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["G", "Right, if you'd like to look at the map on the back of your ticket, I'll show you where we're going. We're at the end of the pier, which runs out from the middle of the town quay, on the south side of the harbour."],
+            ["G", "When we leave the pier, we'll head east first, towards East Cliff. [[16|In the shallow water in the corner, where the cliff meets the quay]], you'll see rows of wooden posts sticking up out of the water. Those are the oyster beds. People sometimes expect them to be further north, up against the harbour wall, but the water's much too deep there. Oysters have been farmed in that corner for nearly two hundred years."],
+            ["G", "Then we'll follow the inside of the harbour wall westwards, past the lighthouse at the end of it, and out through the harbour mouth into the open sea. Once we're outside, we'll turn right and come back along the other side of the wall. At low tide, you can sometimes see the ribs of an old wooden ship sticking out of the water there. That's the wreck of the Margaret Ann, a coal ship that hit the wall in a storm in 1891. [[17|She lies just off the seaward side of the wall, about halfway along]], so you can't see her at all from inside the harbour."],
+            ["G", "From the wreck, we'll turn round and head for Gull Rock, the small island north of the harbour mouth. It's named after the gulls, of course, but the birds I'd really like you to see are the cormorants. They're large black birds, and you'll often see them standing with their wings held out to dry. You might expect them to nest on the cliffs of West Head, which are much higher, but they prefer the island, where foxes can't reach their eggs. [[18|They nest at the eastern end of Gull Rock]], the end closest to the harbour wall."],
+            ["G", "Then we'll come back in through the harbour mouth and run down the west side of the harbour, close to West Head. Up on the very tip of the headland, you'll see the ruins of the old lifeboat station, which was built there in the 1860s. It faced the open sea, which made launching the boat in a storm extremely dangerous. The modern station is much better placed. [[19|It's down at the foot of West Head, inside the harbour, just north of the beach]], where the water's always calm."],
+            ["G", "And finally, as we come back alongside the pier, have a look along the quay. [[20|The sailing club is the white building just to the east of the pier]], with the flags outside. Please don't confuse it with the café on the other side of the pier, which has a flagpole too. The club runs taster sessions for beginners every Saturday morning in the summer, if anyone fancies a go. Right, the skipper's ready, so let's cast off."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 15,
+          "layout": "notes",
+          "title": "Harbour trip on the Kittiwake",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "# The boat",
+            "- built in 1962 to carry {11}",
+            "- for the best views, sit on the {12}",
+            "# Wildlife",
+            "- grey seals can be seen on the {13} at low tide",
+            "- binoculars for adults: ask in the {14}",
+            "# The quay",
+            "- the former fish market is now an {15}"
+          ],
+          "answers": {
+            "11": ["harbour pilots", "pilots", "harbor pilots"],
+            "12": ["upper deck"],
+            "13": ["sandbanks", "sand banks"],
+            "14": ["wheelhouse", "wheel house"],
+            "15": ["art gallery"]
+          }
+        },
+        {
+          "type": "map",
+          "from": 16,
+          "to": 20,
+          "kind": "map",
+          "title": "Kestlemouth Harbour",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "water" },
+              { "k": "zone", "x": 0, "y": 28, "w": 115, "h": 372, "fill": "grass" },
+              { "k": "zone", "x": 0, "y": 330, "w": 600, "h": 70, "fill": "paving" },
+              { "k": "zone", "x": 470, "y": 120, "w": 130, "h": 210, "fill": "grass" },
+              { "k": "zone", "x": 115, "y": 300, "w": 115, "h": 30, "fill": "sand", "label": "Beach" },
+              {
+                "k": "path",
+                "pts": [[470, 135], [258, 135]],
+                "w": 14,
+                "fill": "road",
+                "label": "Harbour wall"
+              },
+              { "k": "round", "x": 252, "y": 135, "rx": 9, "ry": 9, "fill": "building" },
+              { "k": "label", "x": 205, "y": 150, "text": "Lighthouse" },
+              {
+                "k": "path",
+                "pts": [[330, 330], [330, 268]],
+                "w": 14,
+                "fill": "road"
+              },
+              { "k": "label", "x": 355, "y": 312, "text": "Pier" },
+              { "k": "you", "x": 330, "y": 264 },
+              { "k": "round", "x": 200, "y": 50, "rx": 55, "ry": 22, "fill": "sand" },
+              { "k": "label", "x": 180, "y": 50, "text": "Gull Rock" },
+              { "k": "label", "x": 58, "y": 190, "text": "West Head" },
+              { "k": "label", "x": 535, "y": 230, "text": "East Cliff" },
+              { "k": "label", "x": 150, "y": 375, "text": "Town Quay" },
+              { "k": "label", "x": 420, "y": 40, "text": "open sea" },
+              { "k": "spot", "x": 145, "y": 268, "letter": "A" },
+              { "k": "spot", "x": 265, "y": 360, "letter": "B" },
+              { "k": "spot", "x": 410, "y": 165, "letter": "C" },
+              { "k": "spot", "x": 362, "y": 102, "letter": "D" },
+              { "k": "spot", "x": 238, "y": 50, "letter": "E" },
+              { "k": "spot", "x": 440, "y": 295, "letter": "F" },
+              { "k": "spot", "x": 60, "y": 55, "letter": "G" },
+              { "k": "spot", "x": 420, "y": 360, "letter": "H" }
+            ]
+          },
+          "items": [
+            { "q": 16, "text": "Oyster beds", "answer": "F" },
+            { "q": 17, "text": "Wreck of the Margaret Ann", "answer": "D" },
+            { "q": 18, "text": "Cormorant nests", "answer": "E" },
+            { "q": 19, "text": "Lifeboat station", "answer": "A" },
+            { "q": 20, "text": "Sailing club", "answer": "H" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Finding a summer internship",
+      "context": "two students talking to a careers adviser about summer internships",
+      "kind": "discussion",
+      "speakers": {
+        "A": { "name": "Adviser", "g": "f", "accent": "gb" },
+        "C": { "name": "Callum", "g": "m", "accent": "gb" },
+        "J": { "name": "Jenna", "g": "f", "accent": "us" }
+      },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["A", "Come in, both of you, and have a seat. So, you're both thinking about internships for next summer?"],
+            ["C", "That's right. We're both second-year Geography students, and we'd like some experience with environmental organisations. We're just not sure where to start."],
+            ["J", "Yeah, I've just been applying to things pretty much at random. I've sent off about twelve applications already, and I haven't heard back from any of them."],
+            ["A", "That's very common. It usually means you're casting the net too wide. Let's go through it step by step. The first stage is deciding where to apply. What have you done so far, Jenna?"],
+            ["J", "Well, I made a spreadsheet of every company I could find that does anything connected with the environment. It's got about sixty names on it."],
+            ["A", "That's a good start in one way, because you've done some research. But sixty is far too many to do properly. I'd go through it and narrow it down to eight or ten organisations you'd genuinely like to work for. [[21|Put those on a separate list, and concentrate on them]]."],
+            ["C", "Only ten? Doesn't that make it less likely that we'll get anything?"],
+            ["A", "Not at all. Ten careful applications will get you much further than sixty rushed ones. Then, once you've got your list, you need to research each organisation properly."],
+            ["C", "You mean read up on their history, that kind of thing?"],
+            ["A", "That's less useful than you'd think. Employers want to see that you understand [[22|what they're working on at the moment]]. So look at the news section of their website, or their latest annual report, and find out what they're actually doing this year."],
+            ["J", "OK. And then we write the application?"],
+            ["A", "Not quite yet. This is the step most students miss out. The university has an alumni network: people who studied here and are happy to talk to current students. [[23|If you can find someone from your own course who works for one of the organisations on your list, get in touch with them]]. They can tell you things you'd never find on a website."],
+            ["J", "Should I ask my tutor for a reference at this point, too? Just so it's ready?"],
+            ["A", "There's no need. Employers usually only ask for references once they've decided to offer you a place. Most of them want a CV and a covering letter, and the letter is where people tend to go wrong. When you've written it, don't send it straight away. [[24|Bring it in here, and one of us will go through it with you and tell you what's working and what isn't]]."],
+            ["C", "That would really help. And if we get through to the next stage, is it a normal interview?"],
+            ["A", "Sometimes. For a lot of the bigger schemes, though, the first round is done online. [[25|You're sent a link, and you record your answers to a set of questions on your laptop]], without anyone on the other end. It can feel very strange, so it's worth practising."],
+            ["C", "I wondered whether I'd need to put together a portfolio of my work, like the architecture students do."],
+            ["A", "Not for the kind of thing you're applying for. That's really only for design and architecture."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["A", "Callum, you said you've only been looking at the big consultancies. Have you thought about smaller organisations?"],
+            ["C", "Not really. I assumed the big firms would pay more, and that they'd be more likely to offer me a job when I graduate."],
+            ["A", "Well, on pay, there's often very little difference. And it's true that some large firms use their internships to find future graduates, so you're right about that, up to a point. But the main reason I'd suggest a small organisation is what you'd actually be doing. [[26|In a small team, interns are often given real work, and sometimes a whole project to run themselves]]. In a big firm, you might spend the summer filing and making coffee."],
+            ["A", "And Jenna, is there anything that might affect when you're available?"],
+            ["J", "Well, I don't have to retake anything, thank goodness, so I'm free as soon as the exams finish in June. And I gave up my job at the café last month, so that's not a problem either. The only thing is that [[27|my sister's getting married back home in Chicago in August, so I'll be away for three weeks]]."],
+            ["A", "That's fine. Plenty of internships only last six or eight weeks, so you could fit one into June and July. Or there's another option: a remote internship, where you work online from home."],
+            ["J", "I've wondered about those. Don't employers think they're kind of second best?"],
+            ["A", "That used to be the case, but not any more. Most employers see them as perfectly good experience. And they're usually just as long as office-based ones."],
+            ["C", "So what's the catch?"],
+            ["A", "[[28|What you miss out on is the chance to get to know people]]. In an office, you chat to colleagues over lunch, you meet people from other departments, and that's often how interns hear about jobs later on. It's much harder to do that through a screen."],
+            ["J", "Hmm. I think I'd still rather be in an office, if I can."],
+            ["C", "Can I ask what the biggest mistake is that people make in their applications? I bet it's spelling mistakes."],
+            ["A", "Those certainly don't help, but most people check their spelling pretty carefully. And you'd be surprised how little employers worry about experience. References hardly come into it at this stage, as I said. No, the thing I see again and again is [[29|a covering letter that could have been sent to any company at all, with nothing in it about why the student wants to work for that particular organisation]]. Right, so what are you both going to do next?"],
+            ["C", "Is there a workshop we could go to? I saw a poster for one on interviews."],
+            ["A", "There's one on video interviews next Thursday, but I'm afraid it's been fully booked for weeks. And the careers fair isn't until February, which is too late for some of the deadlines."],
+            ["J", "So should we just come back and see you?"],
+            ["A", "I think that would be best. Make your lists this week, and then [[30|book a one-to-one appointment with me for the week after]]. Bring a draft covering letter for at least one organisation, and we'll work on it together."],
+            ["C", "Great. We'll do that. Thanks very much."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 25,
+          "layout": "flow",
+          "title": "Applying for a summer internship",
+          "options": ["current projects", "feedback", "graduate", "portfolio", "recorded interview", "reference", "shortlist", "spreadsheet"],
+          "rows": [
+            "Make a {21} of about ten organisations",
+            "Find out about each organisation's {22}",
+            "Contact a {23} who works there for an informal chat",
+            "Write a CV and covering letter, and get {24} from the careers service before sending",
+            "Prepare for a {25}"
+          ],
+          "answers": { "21": "G", "22": "A", "23": "C", "24": "B", "25": "E" }
+        },
+        {
+          "type": "mcq",
+          "from": 26,
+          "to": 30,
+          "items": [
+            {
+              "q": 26,
+              "stem": "Why does the adviser suggest that Callum considers small organisations?",
+              "options": ["They usually pay more.", "Interns are given more responsibility.", "They are more likely to offer a permanent job."],
+              "answer": "B"
+            },
+            {
+              "q": 27,
+              "stem": "What might limit Jenna's availability next summer?",
+              "options": ["a family occasion abroad", "an exam she has to take again", "a part-time job"],
+              "answer": "A"
+            },
+            {
+              "q": 28,
+              "stem": "According to the adviser, the main drawback of remote internships is that",
+              "options": ["employers value them less.", "they tend to be shorter.", "it is harder to form relationships with colleagues."],
+              "answer": "C"
+            },
+            {
+              "q": 29,
+              "stem": "What does the adviser say most often weakens an application?",
+              "options": ["spelling mistakes", "a lack of work experience", "poor references", "not explaining the choice of employer"],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "What do the students agree to do next?",
+              "options": ["attend a workshop on video interviews", "make an appointment with the adviser", "go to the careers fair"],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Holding back the sea",
+      "context": "part of a lecture on how the Netherlands protects itself from the sea",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. Today's subject is a country that depends on keeping water out: the Netherlands. About a quarter of it lies below sea level, and without its defences, cities such as Amsterdam and Rotterdam would regularly flood. I'll look at some of the ways the Dutch have held back the sea, from the oldest to the newest."],
+            ["L", "The earliest defences weren't walls at all. More than two thousand years ago, people along the northern coast began to build mounds of earth, known as terps, and put their houses on top, so they stayed dry when the sea flooded the land. We know something of life there because [[31|the Roman writer Pliny the Elder, who served as a soldier in northern Europe, visited the area and described it]]. He wrote that when the tide came in, the people looked like sailors on ships, and when it went out, like the survivors of a shipwreck."],
+            ["L", "Jump forward to the twentieth century. The Zuiderzee, a large, shallow bay of the North Sea, had flooded the land around it for centuries, and after a bad flood in 1916, the government decided to close it off. The result was the Afsluitdijk, a dam thirty-two kilometres long, completed in 1932. It was long described as the longest dam of its kind, though that title now belongs to a sea wall in South Korea. [[32|Cut off from the sea and fed by rivers, the salty bay behind it gradually became a freshwater lake]], the IJsselmeer, now an important source of fresh water."],
+            ["L", "The real turning point came in 1953, when a storm combined with a very high tide broke through the dikes in the south-west, and more than 1,800 people died. The response was the Delta Works, a programme of dams and barriers to close off the river mouths of the south-west. For the Eastern Scheldt, the original plan was a solid dam. That would have turned it into a freshwater lake as well, and the oyster and mussel farms there, which depend on salt water, would have been lost. [[33|Fishermen and environmental groups campaigned against the plan, and eventually the government agreed to a completely different design]]: a barrier with sixty-two enormous steel gates, finished in 1986. People often imagine that the gates stay shut all winter. In fact, they normally stand open, so the tide can flow in and out, and they're only lowered when a dangerous storm is forecast."],
+            ["L", "Rivers are the other half of the problem. In 1995, the Rhine and the Meuse rose so high that about a quarter of a million people were evacuated. Traditionally, the answer had been to build the dikes higher, but the government decided this couldn't go on for ever, and launched a programme called Room for the River. At more than thirty sites, engineers dug side channels, lowered the land beside the rivers, and in some places moved the dikes further back, so the water would have more space to spread out safely. [[34|Some farms and houses were in the way, and a number of families had to move]]."],
+            ["L", "My next example is very recent. Along most of the Dutch coast, the first line of defence is a row of sand dunes, and to stop the sea wearing them away, sand is regularly pumped onto the beaches. In 2011, engineers near The Hague tried something different. They piled more than twenty million cubic metres of sand against the shore in one go, forming a huge hook-shaped peninsula. It's called the Sand Motor, and [[35|the idea is that the waves, the wind and the currents will slowly carry the sand along the coast]], so that nature does the work of spreading it."],
+            ["L", "To finish, I'd like to look at one structure in more detail: the Maeslant barrier near Rotterdam, completed in 1997 as the final part of the Delta Works. Rotterdam is the biggest port in Europe, so the waterway leading to it can't simply be dammed. Instead, there are two enormous gates, each about as long as two football pitches, which are kept out of the way until a storm threatens."],
+            ["L", "So what happens when a storm is on its way? Well, the decision to shut the barrier isn't made by a person at all. It's made by a [[36|computer]], which follows the weather, the tides and the river levels. If it predicts that the water in Rotterdam will rise three metres or more above its normal level, it starts the closing procedure. You might think an engineer would have to approve such an important decision, especially since closing the port is extremely expensive. Not here. The designers believed a computer would be more reliable than a person under pressure, so it has the final say."],
+            ["L", "The gates are normally kept out of the waterway altogether. They sit in [[37|dry docks]], one on each bank, rather than in the water, where they'd be in the way of ships. Once ships have been told to wait, water is let into the docks, and the hollow gates float."],
+            ["L", "Each gate is fixed to a long steel arm. There are three main parts on each side: the gate itself, the framework of the arm, and, at the shore end, a [[38|ball joint]] about ten metres across, the largest in the world. That's what allows the arm to swing out across the waterway, until the two gates meet in the middle."],
+            ["L", "Once the gates are in position, water is let into them as well, and they gradually sink until they're resting on the [[39|river bed]], forming a wall more than twenty metres high."],
+            ["L", "When the danger has passed, the process is reversed. The gates are [[40|pumped out]], so they rise to the surface again, and they're floated back into their docks. The barrier was first closed for a real storm in 2007, and as sea levels rise, it will have to close more and more often. Next week, we'll look at what may come after it."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 31,
+          "to": 35,
+          "lead": "What does the lecturer say about each of the following?",
+          "boxTitle": "Comments",
+          "options": [
+            "relies on natural processes to do its work",
+            "was described by a visitor from abroad",
+            "is kept closed throughout the winter",
+            "made it necessary for some people to move house",
+            "is still the longest structure of its type",
+            "was redesigned as a result of a campaign",
+            "changed salt water into fresh water"
+          ],
+          "items": [
+            { "q": 31, "text": "terps", "answer": "B" },
+            { "q": 32, "text": "the Afsluitdijk", "answer": "G" },
+            { "q": 33, "text": "the Eastern Scheldt barrier", "answer": "F" },
+            { "q": 34, "text": "Room for the River", "answer": "D" },
+            { "q": 35, "text": "the Sand Motor", "answer": "A" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "flow",
+          "title": "How the Maeslant barrier closes",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "A {36} decides that the barrier must be shut",
+            "Ships are told to wait, and the {37} are flooded so that the gates float",
+            "Each gate moves out into the waterway, its arm swinging on a {38}",
+            "The gates fill with water and settle on the {39}",
+            "When the storm is over, the gates are {40} and return to the docks"
+          ],
+          "answers": { "36": ["computer"], "37": ["dry docks"], "38": ["ball joint"], "39": ["river bed", "riverbed"], "40": ["pumped out"] }
+        }
+      ]
+    }
+  ],
+  "say": {
+    "I read in the local paper": "I red in the local paper",
+    "IJsselmeer": "Eisselmeer",
+    "Afsluitdijk": "Afsloutdike",
+    "Zuiderzee": "Zyderzee",
+    "Maeslant": "Mahslant",
+    "Meuse": "Merz",
+    "LM19 KPT": "LM19 K-P-T"
+  }
+}

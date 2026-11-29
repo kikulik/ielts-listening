@@ -22,16 +22,18 @@ is the guide to writing one.
 
 ## Listening
 
-Thirty full IELTS Listening practice tests in the real exam format: four parts, 40 questions,
-about 30–33 minutes each. The recording plays once, with the narrator’s instructions, 30 seconds
+Forty full IELTS Listening practice tests in the real exam format: four parts, 40 questions,
+about 30–33 minutes each. Tests 31–40 are each built to a different plan (who is speaking, where,
+which tasks, which word limits), so they cannot be answered from habits learned on tests 1–30. The recording plays once, with the narrator’s instructions, 30 seconds
 to read before each section (45 before Part 4), 30 seconds to check after each part, and 2 or 10
 minutes to check everything at the end. Afterwards you get the band score, marks by part and by
 question type, every answer against the key, and the transcript with each answer highlighted.
 
 - **Exam mode**: like the real test, no pausing.
 - **Practice mode**: pause, back 10 seconds, skip the reading pauses.
-- Question types: form, note, table, flow-chart, sentence and summary completion, multiple
-  choice, choose two, matching, and map and plan labelling.
+- Question types: form, note, table, flow-chart, sentence and summary completion, short
+  answers, multiple choice (three or four options), choose two or three, matching and
+  classification, and map, plan and diagram labelling.
 - Marking follows the exam: spelling counts, capitals don’t, word limits apply.
   The band uses the usual Listening conversion of the mark out of 40.
 
@@ -81,6 +83,7 @@ functions) and `tests/check-tests.cjs` (every test, see below) first, and stops 
 | `tests/lint.cjs` | Code-size and duplication gate |
 | `tools/say.cjs`, `tools/speech.cjs`, `tools/audio/synth.py` | Making the recordings |
 | `tools/format-test.cjs` | Tidies a test file’s layout |
+| `tools/variety.cjs` | How predictable tests are: answers straight after “but”, the build of each part, parts two tests build alike |
 | `tools/map-preview.html` | Every map with its answer key, for checking drawings |
 | `tools/share-card.html` | Source of `img/share.png`, the link preview picture |
 
@@ -92,7 +95,8 @@ functions) and `tests/check-tests.cjs` (every test, see below) first, and stops 
 - every question has a marker in the transcript, inside its own section, and answers are heard
   in question order
 - every typed answer is exactly the words marked in the transcript and keeps to the word limit
-- letters, options, matching boxes and map letters are valid; maps stay on the canvas
+- letters, options, matching boxes and map letters are valid; maps, plans and diagrams stay on
+  the canvas, and a diagram’s numbered points match its questions
 - the answer key scores 40/40 through the same marking code the page uses
 - part lengths, and nothing in the transcript the voices can’t say
 - the pace rules: every voice at 0.9 of its speed or slower, map talks and spelling at 0.8 or
@@ -138,7 +142,7 @@ written down. These are rules, written out in
 `synth.py` makes `tools/audio/models/kokoro-v1.0-timed.onnx` from the model the first time it
 runs (the same model, also reporting when each sound is spoken, to place the pauses in spelling).
 
-Only files whose text changed are recorded again. All 30 tests take about an hour and a half on a
+Only files whose text changed are recorded again. All 40 tests take about two hours on a
 24-core CPU (`--workers 6 --threads 4`). `tools/say.cjs` turns prices, times, years, phone
 numbers, codes and spelled names into words the voices read correctly. Words spelled one way
 but said two ways (*lead* the metal, *read* in the past) go in a test’s `"say"` list; see

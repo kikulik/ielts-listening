@@ -1,6 +1,6 @@
 # IELTS Listening and Reading Practice
 
-Thirty IELTS Listening practice tests with recordings, and Academic Reading tests, made for one
+Forty IELTS Listening practice tests with recordings, and Academic Reading tests, made for one
 learner preparing for the exam. Both must be like the Cambridge IELTS tests. README.md describes
 the files and commands; docs/AUTHORING.md is the guide to writing listening tests and the speech
 rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
@@ -13,6 +13,13 @@ rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
 - Passages are original and their facts must be true. Each question has exactly one answer, and a
   `[[q|words]]` marker in the passage where it is found.
 - After changing one: `node tests/check-tests.cjs rN && node tools/format-test.cjs rN && node tools/catalog.cjs`.
+
+## Variety (listening)
+
+- Tests 1–30 share one mould and the learner knows it. From test 31 on, every test is built to a
+  different plan: settings, speakers, tasks, word limits, and how each answer is reached
+  (docs/AUTHORING.md, "Variety"). `node tools/variety.cjs N`: at most 30% of typed answers straight
+  after a correction word, and no part built like the old tests.
 
 ## Rules for the recordings (always)
 

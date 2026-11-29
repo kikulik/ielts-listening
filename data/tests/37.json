@@ -1,0 +1,415 @@
+{
+  "id": 37,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Volunteering for a river clean-up",
+      "context": "a man phoning to ask about volunteering with a river clean-up group",
+      "speakers": { "H": { "name": "Hannah", "g": "f", "accent": "gb" }, "G": { "name": "Greg", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["H", "Hello, Wendle River Keepers, Hannah speaking."],
+            ["G", "Oh, hi. I saw one of your posters in the library, about the river clean-ups. I'd like to volunteer, if you're still looking for people."],
+            ["H", "Lovely, we're always looking for people. Have you done anything like this before?"],
+            ["G", "Not on a river, no. Back in California I did a few beach clean-ups. I only moved here in January, and it seemed a good way to meet people."],
+            ["H", "A lot of it's the same as a beach, just with more mud. We go out once a month, on the second Saturday. So the next one would be on the 17th of May."],
+            ["G", "The 17th? I took a photo of the poster on my phone. Hang on. Yes, it says Saturday the [[1|10th]]."],
+            ["H", "Oh, you're quite right. The 17th is the committee meeting. I was looking at the wrong line."],
+            ["G", "No problem. So where do I go?"],
+            ["H", "We meet in the car park at Penwick Mill, on the north bank, just past the old railway bridge."],
+            ["G", "Fenwick, with an F?"],
+            ["H", "No, with a P. [[2|Penwick]]. P-E-N-W-I-C-K. It's signposted from the main road."],
+            ["G", "Got it. And what time do you start?"],
+            ["H", "That depends on the time of year. In the winter we don't start until ten, because it's so cold first thing, and the light's poor. From April to the end of October we start at [[3|9.30]], and we try to be finished by lunchtime."],
+            ["G", "OK. And how long does it go on for?"],
+            ["H", "About three hours, though nobody minds if you have to leave a bit early."],
+            ["G", "Three? The woman in the library said it was a couple of hours."],
+            ["H", "She was probably thinking of our litter picks in Victoria Park. Those are shorter. The river ones always last [[4|three]], because it takes a while to get everyone kitted out and down the bank."],
+            ["G", "That's fine. I don't have any equipment, though. What should I bring?"],
+            ["H", "Not much. We've got a big box of gloves in all sizes, and litter-pickers, and we lend everyone a high-visibility jacket so the people in the boat can see where you are. People always ask about [[5|wellingtons]]. We'd love to keep a supply, but where would we put sixty pairs of boots? So you'll need your own, I'm afraid."],
+            ["G", "Wellingtons. Those are the tall rubber boots, right?"],
+            ["H", "That's right. Wellies. The taller the better."],
+            ["G", "OK. And what happens to all the rubbish you collect?"],
+            ["H", "It goes into bags, and the council collects them from the car park on the Monday. Before that, every bag is [[6|weighed]], and we send the totals to the council, so they can see how much is coming down the river."],
+            ["G", "Weighed? I thought groups like yours counted everything, every bottle and every can."],
+            ["H", "Some groups do. We tried that once, and it took longer than the clean-up itself. So it's the scales for us."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["G", "That makes sense. So, is there anything I need to do before the 10th?"],
+            ["H", "A couple of things. There's no membership fee or anything like that. The water company gives us a grant for the equipment and the insurance. But the insurance only covers people we know about, so [[7|you'll need to fill in the registration form on our website]]. It only takes five minutes."],
+            ["G", "Sure."],
+            ["H", "The other thing, and this is important with river water, is to [[8|make sure your tetanus jab is up to date]]. If you can't remember when you last had one, it's worth asking your doctor."],
+            ["G", "I had one before I left the States, so I should be fine. Is there any training?"],
+            ["H", "We used to run a training morning for new volunteers, but hardly anyone came, so we stopped. These days everyone gets a safety talk at the start of each clean-up. There's also a short safety video on the website. It's worth watching if you've got ten minutes, but nobody's going to check whether you've seen it."],
+            ["G", "I'll probably watch it anyway. And apart from the clean-ups, are there other ways to help?"],
+            ["H", "Oh, lots. In August we have a stall at the town show, to tell people what we do."],
+            ["G", "August's no good, I'm afraid. I'm going home to see my family for most of the month."],
+            ["H", "Never mind. Then there's the boat crew. We've got a little flat-bottomed boat for reaching the rubbish in the middle of the river, but you have to do a two-day course first."],
+            ["G", "I'm not much of a swimmer, so I'll stay on the bank for now."],
+            ["H", "Fair enough. Something that needs no experience at all is the balsam pulling. Himalayan balsam is a plant that was brought here from Asia, and it's spread along the banks of a lot of rivers, crowding out the native plants. In June and July we go out on Wednesday evenings and pull it up before it can drop its seeds."],
+            ["G", "That actually sounds kind of satisfying. [[9|Put me down for that]]. Wednesdays are fine for me."],
+            ["H", "Brilliant. And if you're interested in the science side, once a month a small team checks how healthy the river is by counting the tiny creatures on the riverbed. Some of them can only survive in clean water, so they tell you a lot."],
+            ["G", "Oh, [[10|I'd love to do that]]. I studied biology in college, so that's exactly my kind of thing."],
+            ["H", "You'd need a day's training, but it's free. And the last thing is our newsletter. We're always looking for people to write for it."],
+            ["G", "Writing's really not my strong point, I'm afraid."],
+            ["H", "No problem at all. Right, I'll text the link for the registration form to this number, and I'll see you at Penwick Mill on the 10th."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "notes",
+          "title": "Wendle River Keepers: volunteering",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# Next clean-up",
+            "- date: Saturday {1} May",
+            "- meeting point: the car park at {2} Mill",
+            "- work begins at {3} am",
+            "- length of session: about {4} hours",
+            "# Equipment",
+            "- volunteers must bring their own {5}",
+            "# The rubbish",
+            "- bags are {6} before the council takes them away"
+          ],
+          "answers": {
+            "1": ["10th", "10", "tenth"],
+            "2": ["Penwick"],
+            "3": ["9.30", "9.30am"],
+            "4": ["three", "3"],
+            "5": ["wellingtons", "wellies"],
+            "6": ["weighed"]
+          }
+        },
+        {
+          "type": "multi",
+          "from": 7,
+          "to": 8,
+          "stem": "Which TWO things must Greg do before his first clean-up?",
+          "options": [
+            "pay a membership fee",
+            "complete a form online",
+            "go to a training morning",
+            "watch a safety video",
+            "check that his tetanus protection is current"
+          ],
+          "answer": ["B", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 9,
+          "to": 10,
+          "stem": "Which TWO activities does Greg agree to take part in?",
+          "options": [
+            "removing a plant that is spreading along the river",
+            "helping on a stall at the town show",
+            "training to join the boat crew",
+            "a monthly survey of river wildlife",
+            "writing for the newsletter"
+          ],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Four food markets",
+      "context": "part of a podcast in which a food writer describes four local markets",
+      "speakers": { "M": { "name": "Martin", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["M", "Hello, and welcome back to The Northcombe Table, the podcast about food in and around the city. I'm Martin Kerr. Last month a lot of you wrote in asking about markets, so this week I'm going to talk about the four I think are really worth your time: the Corn Exchange in the city centre, the Quayside Night Market, the farmers' market at Abbotsfield, and Grange Road Market. Rather than describe them one by one, I'm going to work through the questions you sent in most often."],
+            ["M", "The first was simply where to find them, and there's some news here. The Quayside Night Market started life in the car park behind the ferry terminal, but last autumn [[11|the traders moved into the old tea warehouse on the other side of the dock]], so don't go looking for them in the car park. The Corn Exchange is in the same building it's always been in, although it was closed for two years while it was being restored. And Grange Road has been talking about a move for as long as I can remember, but nothing's been decided."],
+            ["M", "Several of you asked which market is easiest to get to without a car. Abbotsfield is lovely, but it's out in the country, and as it's held on Sundays, when there are no buses, you really need to drive or cycle. The night market is on the tram line, which sounds ideal, but the last tram leaves at half past ten, just as things are getting lively. So for public transport, [[12|it has to be the Corn Exchange, which is directly opposite the bus station]], with buses coming in from every part of the city."],
+            ["M", "Then there's price. People tend to assume the night market is a cheap night out, and the portions are generous, but once you've had a main dish, a dessert and a drink, you've spent nearly as much as you would in a restaurant. Abbotsfield isn't cheap either, though you're paying for quality there. If you're feeding a family on a tight budget, [[13|Grange Road is where I'd go. The fruit and vegetables there cost about half what you'd pay in a supermarket]], and the traders will often throw in something extra."],
+            ["M", "Lots of you asked about local food. Most of the cooks at the night market buy their ingredients locally, but there's no rule about it, and the Corn Exchange has stalls selling cheese and wine from all over Europe. At Abbotsfield there's a strict rule. [[14|Every stallholder has to have grown, reared or made what they sell within thirty miles of the market]], and someone from the organising committee visits each farm to check."],
+            ["M", "Timing matters, too. The Corn Exchange is open six days a week, and late afternoon is a good time to go there, because that's when the fish and the bread are reduced. Abbotsfield is the opposite. [[15|By eleven o'clock the eggs and the bread and the best of the meat have usually gone]], so if you want the pick of what's on offer, get there when it opens at nine."],
+            ["M", "And finally, a few people asked where they could learn to cook. The night market has cookery demonstrations during its summer festival, but you only watch, you don't get to cook anything yourself. Above Grange Road Market, though, [[16|there's a community kitchen that runs evening classes]], where traders from a dozen different countries teach their own dishes, and you take home whatever you've made."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["M", "Before I go, I want to tell you a bit more about the Corn Exchange, because since it reopened in March, it's become my favourite building in the city. It was built in 1866, when the grain trade was the main business here. Every Thursday, farmers from the surrounding villages would come in carrying small bags of wheat and barley, just samples, and tip them out onto long wooden tables for the [[17|flour millers]] to look at. If a miller liked what he saw, he'd buy the whole harvest, and the farmer would deliver it later."],
+            ["M", "If you look up, you'll see that most of the roof is glass. That wasn't just for show. The buyers needed good, even daylight to judge the [[18|colour]] of the grain, which told them a great deal about how good it was. The weight they could check on the big scales by the door."],
+            ["M", "By the 1930s the grain trade had moved elsewhere, and the hall became a covered market. Then, in the 1970s, the council laid concrete over the entire floor. When the restorers broke it up, they found all sorts of things underneath: old coins, clay pipes, a few horseshoes, even a pair of children's boots. The real treasure, though, was the hall's original [[19|tiled floor]], red and black, and hardly damaged at all. It's been cleaned and relaid, and it really is beautiful."],
+            ["M", "The other big change is upstairs. The gallery that runs round the hall used to hold the offices of the company that managed the building, and for years after that it was only used for storage. Now it's been turned into a [[20|shared kitchen]], which small food businesses can rent by the hour. Several of the stalls downstairs started out there, and I'm told there's already a waiting list. Right, that's all for this week. Next time, I'll be looking at the best places in the city for a Sunday lunch."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 11,
+          "to": 16,
+          "lead": "Which market does Martin say each statement describes?",
+          "boxTitle": "Markets",
+          "options": ["the Corn Exchange", "Quayside Night Market", "Abbotsfield Farmers' Market", "Grange Road Market"],
+          "items": [
+            { "q": 11, "text": "It has moved to a different site.", "answer": "B" },
+            { "q": 12, "text": "It is the best choice for people using public transport.", "answer": "A" },
+            { "q": 13, "text": "It has the lowest prices.", "answer": "D" },
+            { "q": 14, "text": "Everything sold there comes from the local area.", "answer": "C" },
+            { "q": 15, "text": "It is best to arrive early.", "answer": "C" },
+            { "q": 16, "text": "It offers cookery lessons.", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 17,
+          "to": 20,
+          "layout": "summary",
+          "title": "The Corn Exchange",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "The Corn Exchange opened in 1866. On market days, farmers brought small amounts of grain for {17} to examine. Daylight came in through the glass roof, so that buyers could check the {18} of the grain, which was a sign of its quality.",
+            "In the 1970s, concrete was laid throughout the hall. When this was removed during the restoration, workers found the building's {19} in excellent condition. Upstairs, the gallery is now a {20} which new food businesses can hire."
+          ],
+          "answers": { "17": ["flour millers", "millers"], "18": ["colour", "color"], "19": ["tiled floor"], "20": ["shared kitchen"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A rainwater system for a school garden",
+      "context": "two engineering students and their tutor discussing their design for a rainwater-harvesting system for a school garden",
+      "kind": "discussion",
+      "speakers": {
+        "T": { "name": "Dr Hughes", "g": "m", "accent": "gb" },
+        "K": { "name": "Kayla", "g": "f", "accent": "us" },
+        "I": { "name": "Imogen", "g": "f", "accent": "gb" }
+      },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["T", "Come in, both of you. So this is the second version of your rainwater system for Ashgrove Primary School. Talk me through the drawing, starting from the roof."],
+            ["K", "Sure. So, the rain runs off the flat roof of the school hall into the gutter, and then down the downpipe at the corner of the building. In our first version, we had the leaf filter right at the top of the downpipe, where it joins the gutter."],
+            ["T", "Which I wasn't keen on. The caretaker would need a ladder every time it got blocked."],
+            ["I", "Yes, and you were right, so we've moved it. [[21|It's on top of the tank now, at the point where the pipe goes in]]. The caretaker can reach it from a step, and the children can see what it's caught."],
+            ["T", "Good. Then, between the downpipe and the tank, there's something hanging down from the pipe."],
+            ["K", "That's the first-flush diverter. [[22|It's the short pipe, closed at the bottom, that hangs straight down from the horizontal section]]. When it starts to rain, the first water off the roof is the dirtiest, because it washes off all the dust and leaves and bird droppings. That water fills the diverter first. Once it's full, a floating ball rises up and seals the top, and the rest of the water carries on into the tank."],
+            ["T", "And how does the diverter empty again?"],
+            ["I", "There's a tiny hole in the cap at the bottom, so it drips empty over a day or so, ready for the next shower."],
+            ["T", "Fine. Now, the tap. Last time, it was in the middle of the base of the tank, wasn't it?"],
+            ["K", "It was. We wanted to be able to use every last drop. But you pointed out that the bottom is exactly where the sludge collects, so [[23|the tap is on the left-hand side of the tank, the side facing the hall, just above the bottom]]. We lose a few litres, but the water's much cleaner."],
+            ["T", "And is there room for a watering can underneath it?"],
+            ["I", "That's one of the reasons for the brick stand. It lifts the whole tank, so a full-sized can fits under the tap. And the height gives us enough pressure for the drip line, so we don't need a pump any more."],
+            ["T", "Ah, I wondered where the pump had gone. That's a sensible change. So where does the drip line start?"],
+            ["K", "On the opposite side, the right. It comes out of the tank near the bottom and runs along the top of the raised bed. [[24|We've fitted the timer at the very start of the line, where it leaves the tank]], so all the water for the bed goes through it. We did think about putting it at the far end of the bed, but it wouldn't control anything there."],
+            ["T", "Quite. And what happens when the tank's full?"],
+            ["I", "That's what the overflow's for. [[25|It comes out of the right-hand side of the tank, just below the top]], runs along above the raised bed, and then goes straight down into the ground."],
+            ["T", "Into the school's drains?"],
+            ["K", "No, the nearest drain's on the other side of the hall. [[26|It goes into a soakaway in the bottom right-hand corner, which is just a pit filled with gravel, under the ground]], so the water can seep slowly into the soil."],
+            ["T", "That all makes sense."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["T", "Right. A few other things before you write the final report. First, the stand itself."],
+            ["I", "We were a bit worried that the younger children might try to climb on it."],
+            ["T", "They're never out there without a teacher, so I wouldn't worry about that. What concerns me is the load. A litre of water weighs a kilogram, so when that tank's full, you've got a tonne of water sitting on those bricks, plus the tank itself. [[27|Loose bricks on soft ground won't carry that for long. You'll need a concrete slab under the stand]], or the whole thing could start to lean."],
+            ["K", "That'll add to the cost, won't it?"],
+            ["T", "A little, but the parents' association has offered to pay for any extras, so money isn't really the issue. Next, the timer. The head teacher asked me about it, because it's one of the more expensive parts. What should I tell her?"],
+            ["K", "Well, it means the bed gets watered early in the morning, when less of the water evaporates, so that's a bonus."],
+            ["I", "And the caretaker won't have to remember to do it, although he did say he wouldn't mind. But the real reason is the summer holidays. [[28|The school's closed for six weeks, and that's exactly when the garden needs the most water]]. Without the timer, everything in the bed would be dead by September."],
+            ["K", "Some of the teachers hoped it would stop the children flooding the bed, too. But they'll still be using watering cans for the rest of the garden, so that won't change much."],
+            ["T", "I'll pass that on. Then there's the educational side. Have you talked to the teachers about how they'll use it?"],
+            ["K", "Yes, we met the Year 5 teacher. She's going to use it in science, for testing the water."],
+            ["I", "Well, not testing, exactly. She said that would need equipment the school hasn't got. [[29|What she's keen on is the measuring. Every Monday the children will check the level in the tank with a dipstick and work out how many litres the roof has collected]], and then compare that with the rainfall figures for the week."],
+            ["T", "That's a nice bit of maths. And the planting?"],
+            ["K", "The children designed that themselves last term, so that's all done."],
+            ["T", "Good. Finally, the report itself. Your cost comparison with mains water is very clear, and the photos of the site are useful. You've included a risk assessment, which is good, though you'll need to add the slab to it. What I couldn't find was anything about looking after the system. [[30|Somebody has to clean the filter, check that the diverter's draining, and empty out the sludge once a year, and you need to set out when each of those jobs should be done]], and who's going to do them."],
+            ["I", "That's a good point. We'll add a section on maintenance."],
+            ["K", "The gardening club could probably take on the weekly jobs."],
+            ["T", "Excellent. Send me the new draft by next Friday."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "map",
+          "from": 21,
+          "to": 26,
+          "kind": "diagram",
+          "title": "Rainwater system for Ashgrove Primary School",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 334, "w": 600, "h": 66, "fill": "grass" },
+              { "k": "zone", "x": 10, "y": 60, "w": 150, "h": 274, "fill": "building", "label": "School hall" },
+              { "k": "zone", "x": 520, "y": 352, "w": 72, "h": 40, "fill": "sand" },
+              { "k": "zone", "x": 468, "y": 297, "w": 100, "h": 37, "fill": "field", "label": "raised bed" },
+              { "k": "zone", "x": 292, "y": 308, "w": 156, "h": 26, "fill": "building", "label": "brick stand" },
+              { "k": "zone", "x": 300, "y": 180, "w": 140, "h": 128, "fill": "plain" },
+              { "k": "zone", "x": 303, "y": 222, "w": 134, "h": 83, "fill": "water", "label": "Storage tank" },
+              { "k": "zone", "x": 241, "y": 156, "w": 18, "h": 118, "fill": "plain" },
+              {
+                "k": "path",
+                "pts": [[156, 66], [198, 66]],
+                "w": 10,
+                "fill": "corridor"
+              },
+              {
+                "k": "path",
+                "pts": [[192, 66], [192, 160], [330, 160], [330, 180]],
+                "w": 12,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[440, 195], [585, 195], [585, 362]],
+                "w": 10,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[440, 292], [565, 292]],
+                "w": 8,
+                "fill": "road",
+                "label": "drip line"
+              },
+              { "k": "label", "x": 85, "y": 46, "text": "flat roof" },
+              { "k": "label", "x": 182, "y": 46, "text": "gutter" },
+              { "k": "label", "x": 232, "y": 110, "text": "downpipe" },
+              { "k": "label", "x": 60, "y": 367, "text": "ground" },
+              { "k": "spot", "x": 452, "y": 292, "letter": "A" },
+              { "k": "spot", "x": 192, "y": 84, "letter": "B" },
+              { "k": "spot", "x": 250, "y": 232, "letter": "C" },
+              { "k": "spot", "x": 556, "y": 374, "letter": "D" },
+              { "k": "spot", "x": 370, "y": 292, "letter": "E" },
+              { "k": "spot", "x": 330, "y": 170, "letter": "F" },
+              { "k": "spot", "x": 287, "y": 288, "letter": "G" },
+              { "k": "spot", "x": 456, "y": 195, "letter": "H" }
+            ]
+          },
+          "items": [
+            { "q": 21, "text": "Leaf filter", "answer": "F" },
+            { "q": 22, "text": "First-flush diverter", "answer": "C" },
+            { "q": 23, "text": "Tap", "answer": "G" },
+            { "q": 24, "text": "Timer", "answer": "A" },
+            { "q": 25, "text": "Overflow pipe", "answer": "H" },
+            { "q": 26, "text": "Soakaway", "answer": "D" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What is the tutor's main concern about the brick stand?",
+              "options": [
+                "Young children may try to climb on it.",
+                "It may not support the weight of a full tank.",
+                "It will cost more than the students expected."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "According to the students, the main reason for including a timer is",
+              "options": [
+                "to water the bed when less water evaporates.",
+                "to reduce the caretaker's workload.",
+                "to stop pupils from using too much water.",
+                "to water the bed while the school is closed."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "How will the Year 5 pupils use the system in their lessons?",
+              "options": ["to calculate how much rain the roof collects", "to test how clean the water is", "to plan what to grow in the raised bed"],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What does the tutor say is missing from the students' report?",
+              "options": ["a comparison with the cost of mains water", "photographs of the site", "a timetable for maintenance tasks", "a risk assessment"],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Choice overload",
+      "context": "part of a psychology lecture on what happens when people have too many choices",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. Today's topic has attracted a lot of attention in psychology over the last twenty-five years. Most of us assume that the more choice we have, the better off we are, and that assumption runs through a lot of traditional economics. An extra option can't make you worse off, the argument goes, because if you don't want it, you're perfectly free to [[31|ignore]] it. Yet most of us know the feeling of facing a shelf of forty shampoos and walking away with nothing. Psychologists call this choice overload."],
+            ["L", "The study that put the idea on the map was published in 2000 by Sheena Iyengar and Mark Lepper. They ran their first experiment in an upmarket [[32|supermarket]] in California, not in a laboratory, with ordinary shoppers who had no idea they were in a study. At some times, a tasting stand offered twenty-four different jams; at others, it offered just six."],
+            ["L", "The larger display was certainly better at catching people's attention. Sixty per cent of passing shoppers stopped at it, compared with forty per cent at the smaller one. When it came to buying, though, the picture was reversed. Only about one in thirty of the people who'd stopped at the big display went on to buy a jar, whereas at the small display it was nearly [[33|one in three]]."],
+            ["L", "The same paper reported two experiments with students. In the first, they were offered the chance to write an extra essay for additional credit. Some were given a list of six possible titles, and others a list of thirty. More of the students with the shorter list decided to write the essay, and when the essays were marked, theirs turned out to be of higher [[34|quality]]."],
+            ["L", "In the second, students picked one chocolate from a selection of either six or thirty, ate it, and said how much they'd enjoyed it. Those with the smaller selection were more satisfied with the one they'd chosen. And at the end, they were offered a choice of payment for taking part: five dollars in cash, or a box of chocolates worth the same amount. The ones who'd chosen from six were far more likely to take the [[35|chocolates]] than the money."],
+            ["L", "So why should more options make people less likely to choose, and less happy with what they do choose? Part of the answer is effort: comparing options is hard work, and the work grows quickly as the number rises. There's also the fear of getting it wrong. With six jams, if you pick a poor one, you can shrug it off. With twenty-four, it's hard not to think that the perfect jar was there somewhere, and you missed it."],
+            ["L", "The American psychologist Barry Schwartz built on this idea in his book The Paradox of Choice. Some people, he argued, are maximisers: they need to be sure they've made the best possible choice, so they keep on searching and comparing. Others are satisficers, who are happy to stop as soon as they find something that's good enough. You'll often see the word satisficing credited to Schwartz, but it's actually much older. It was coined in the 1950s by [[36|Herbert Simon]], an American scientist who went on to win the Nobel Prize in economics."],
+            ["L", "Schwartz and his colleagues found that maximisers tend to be less happy than satisficers, and more likely to feel regret. That isn't because they make worse decisions. One study followed students in their final year at university as they looked for their first job. On almost every measure of how they felt, the maximisers did worse. They were more anxious and more stressed during the search, and less satisfied with the job they finally accepted. The one area in which they came out ahead was their [[37|starting salaries]], which were about twenty per cent higher than those of the satisficers."],
+            ["L", "A related finding concerns our wish to keep our options open. In a study by the psychologist Daniel Gilbert and a colleague, students on a photography course printed their two best photographs and were told they could keep only one. Some were told that their choice was final. Others were told they could [[38|change their minds]] at any time over the next few days. When people are asked in advance, most say they'd prefer to be in the second group. Yet it was the students whose decision was final who ended up liking their photograph more."],
+            ["L", "I should add a warning here. Choice overload is not as solid as the jam study makes it look. When other researchers tried to repeat these experiments, many found no effect at all. In 2010, a team combined the results of fifty experiments and found that, on average, the effect of offering more options was close to [[39|zero]]. Close to zero? Surely, you might think, it must have been at least a small negative effect. It wasn't. Some studies had found that more choice put people off, while others had found that people were happier, and more likely to choose, when there were more options. On average, the two cancelled each other out."],
+            ["L", "So when does choice overload happen? A later review, in 2015, suggested that it's most likely when the options are hard to compare, when people are short of time, and when they don't already know what they want."],
+            ["L", "Let me finish with pensions. When Iyengar and her colleagues looked at the pension schemes that American employers offer, they found that the more investment funds a scheme offered, the less likely employees were to join it at all. Britain has taken much of the decision out of people's hands. Until 2012, most workers had to choose to join a workplace pension, and many never got round to it. From then on, employers were gradually required to enrol their staff automatically, and anyone who doesn't want to be in the scheme has to [[40|opt out]]. Relatively few people do, and the number saving for retirement has risen by several million."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "sentences",
+          "title": "Choice overload",
+          "limit": "NO MORE THAN THREE WORDS",
+          "rows": [
+            "Many economists have believed that people can simply {31} any options they have no use for.",
+            "Iyengar and Lepper's first experiment was carried out in a Californian {32}.",
+            "When only six jams were on display, roughly {33} of those who stopped made a purchase.",
+            "Students who were offered fewer essay titles produced work of better {34}.",
+            "Students who had chosen from fewer chocolates were more likely to accept {35} as payment.",
+            "The word 'satisficing' was invented by {36}.",
+            "In a study of students looking for work, maximisers did better than satisficers only in their {37}.",
+            "In a photography study, students who were allowed to {38} ended up liking their photograph less.",
+            "A review of fifty experiments found that the average effect of extra choice was almost {39}.",
+            "Under the system introduced in Britain from 2012, workers who do not want a workplace pension must {40}."
+          ],
+          "answers": {
+            "31": ["ignore"],
+            "32": ["supermarket", "upmarket supermarket"],
+            "33": ["one in three", "1 in 3"],
+            "34": ["quality"],
+            "35": ["chocolates", "the chocolates", "box of chocolates"],
+            "36": ["Herbert Simon"],
+            "37": ["starting salaries", "salaries"],
+            "38": ["change their minds", "change their mind"],
+            "39": ["zero", "0"],
+            "40": ["opt out"]
+          }
+        }
+      ]
+    }
+  ],
+  "say": { "Iyengar": "Eye-yengar", "satisficing": "satisfycing", "satisficers": "satisfysers" }
+}

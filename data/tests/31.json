@@ -1,0 +1,396 @@
+{
+  "id": 31,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Finding a room near the university",
+      "context": "a student talking to an adviser at a university accommodation office",
+      "speakers": { "A": { "name": "Dominic", "g": "m", "accent": "gb" }, "B": { "name": "Kayla", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["A", "Hello, come and take a seat. I'm Dominic, one of the housing advisers. What can I do for you?"],
+            ["B", "Hi, I'm Kayla. I'm starting a Master's here in January, and I've just found out the university halls are full. Someone on reception said you could help me find a room in town."],
+            ["A", "We can certainly try. Halls are full until September, I'm afraid, but we keep a list of private rooms, and we've inspected all of them ourselves. What sort of thing are you looking for?"],
+            ["B", "Just a room of my own, really. I'm happy to share a kitchen, and I'd like to be able to walk to the campus, or at least get there easily by bus."],
+            ["A", "Let me see what's on the list. Right, there are three that might suit you. The first is in Kingsmead, which is the area just north of the campus. It's a room in a house with three other students. The house is right beside the [[1|cricket ground]], so there's a lovely open view from the back. The advert says it's near the river as well, though that's a good fifteen minutes' walk, so I wouldn't count on it."],
+            ["B", "That sounds nice. What's the rent?"],
+            ["A", "It's £115 a week, and that covers all your bills, so gas, electricity and the internet. And the room has its own shower, which is unusual at that price."],
+            ["B", "That's good. Is there a catch?"],
+            ["A", "Well, the kitchen's been done up recently, with a new cooker and a dishwasher, and there's a garden with a shed for bikes. The one thing the house hasn't got is a [[2|washing machine]], so you'd have to take your clothes to the launderette on the corner. Some people don't mind that, of course."],
+            ["B", "Hmm. I'm not sure I'd want to do that every week. What's the second one?"],
+            ["A", "That's over in Hatton, on the other side of the city centre, in a street called Brindle Road."],
+            ["B", "Brimble Road?"],
+            ["A", "Brindle. I'll spell it for you. It's [[3|Brindle]]. B-R-I-N-D-L-E."],
+            ["B", "Got it, thanks. Isn't Hatton quite a long way out?"],
+            ["A", "It's about twenty minutes on the bus, but the number 12 stops at the end of the road every ten minutes. The owners have just turned the house into four rooms for students, so everything in it is brand new. It's £104 a week, again with bills included. The only drawback is the [[4|shared bathroom]]. All four of you would be using the same one."],
+            ["B", "Wasn't there going to be a second bathroom? I'm sure the website said something about that."],
+            ["A", "They applied for permission to put one in, and it was turned down, so it's still one bathroom between four."],
+            ["B", "OK. And the third?"],
+            ["A", "The third is a bit different. It's a room in the home of a retired couple in Elm Park, which is about ten minutes' walk from the main library. What they charge depends on how long you stay. For a full twelve months it's £95 a week, and for anything shorter, it's £110. How long is your course?"],
+            ["B", "It's a year. The classes end in June, but I'll be here over the summer writing my dissertation, so I'd need somewhere until next December."],
+            ["A", "Then you'd pay the yearly rate, so that's [[5|£95]] a week."],
+            ["B", "And are bills included?"],
+            ["A", "They are, and you'd get meals too, in a way. Mrs Okoro used to cook breakfast for her students, but these days she does an [[6|evening meal]] instead, five nights a week."],
+            ["B", "That would be a real help. Is there anything else I should know?"],
+            ["A", "Only that the couple are quite strict about visitors. Friends are welcome during the day, but nobody's allowed to stay the night."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["B", "That's fine. I'd like to see that one first, and maybe the house in Hatton too. How do viewings work?"],
+            ["A", "I'll phone the owners and arrange them for you. When you go, take your [[7|student card]] with you. The landlords on our list will only show rooms to people who can prove they're studying here. You'll need your passport as well at some point, but not until you're ready to sign."],
+            ["B", "OK. Is there anything I should check while I'm there? I've never rented in this country before."],
+            ["A", "A few things. Open the windows and run the taps, look for damp in the corners of the rooms, and make sure there's a smoke alarm. And ask to see the [[8|gas safety certificate]]. Any landlord with gas appliances has to have them checked every year, and they should be able to show you the paperwork."],
+            ["B", "And what about the contract? I'm a bit nervous about signing something I don't completely understand."],
+            ["A", "Very sensible. Before you sign, bring it to the [[9|advice centre]], downstairs on the ground floor of this building. They'll go through it with you, and it won't cost you anything."],
+            ["B", "The advice centre? I thought they only helped with things like visas and money problems."],
+            ["A", "No, housing is one of the main things they deal with. They check hundreds of contracts a year."],
+            ["B", "Great. So when would the viewings be?"],
+            ["A", "That depends on when you're free. Mr and Mrs Okoro are usually at home in the mornings."],
+            ["B", "Mornings are difficult this week, because I've got induction sessions every day. I'm free on [[10|Thursday afternoon]], though."],
+            ["A", "Tuesday afternoon. Let me just make a note of that."],
+            ["B", "No, Thursday. On Tuesday I'm meeting my course director."],
+            ["A", "Thursday afternoon, then. I'll try to fix both viewings for then, and text you the times."],
+            ["B", "Perfect. Thank you so much."],
+            ["A", "You're welcome. And if neither works out, come back and see me."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "table",
+          "title": "Private rooms",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "table": [
+            ["Room", "Area", "Rent a week", "Included in the rent", "Drawback"],
+            ["1", "Kingsmead, next to the {1}", "£115", "all bills; own shower", "no {2}"],
+            ["2", "Hatton, in {3} Road", "£104", "all bills", "a {4} for all four students"],
+            ["3", "Elm Park, near the main library", "£{5}", "all bills; {6} five nights a week", "no overnight guests"]
+          ],
+          "answers": {
+            "1": ["cricket ground"],
+            "2": ["washing machine"],
+            "3": ["Brindle"],
+            "4": ["shared bathroom"],
+            "5": ["95"],
+            "6": ["evening meal", "evening meals"]
+          }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "short",
+          "limit": "NO MORE THAN THREE WORDS",
+          "rows": [
+            "What should Kayla take with her when she views a room? {7}",
+            "Which document should she ask the landlord to show her? {8}",
+            "Which service will check her contract free of charge? {9}",
+            "When is Kayla free to view the rooms? {10}"
+          ],
+          "answers": {
+            "7": ["student card", "(her) student card", "a student card"],
+            "8": ["gas safety certificate"],
+            "9": ["advice centre", "(the) advice centre", "advice center"],
+            "10": ["Thursday afternoon", "(on) Thursday afternoon"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A repair café",
+      "context": "part of a local radio programme in which a presenter talks to the founder of a repair café",
+      "kind": "interview",
+      "speakers": { "P": { "name": "Joanna", "g": "f", "accent": "gb" }, "N": { "name": "Neil", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["P", "Good afternoon, and welcome back to Local Matters. With me in the studio today is Neil Castle, who started the Larchfield Repair Café three years ago. Welcome, Neil."],
+            ["N", "Thanks, Joanna. It's good to be here."],
+            ["P", "For anyone who hasn't come across one before, what exactly is a repair café?"],
+            ["N", "It's very simple, really. Once a month, we take over a hall for the afternoon, and people bring along things that are broken, a lamp, a jacket, a child's toy, and our volunteers help them to mend them, free of charge. The very first one was held in Amsterdam in 2009, and there are now thousands of them all over the world."],
+            ["P", "So what made you start one here? Had you heard about the one in Amsterdam?"],
+            ["N", "Not at that point, no. I only came across that later, when I was looking for advice on how to get going. People also assume I'd fallen out with a shop that refused to mend something for me, but that's not how it started either. And I'd always fixed things for the neighbours, but that was only ever the odd lamp or bike. What really did it was volunteering on Saturday mornings at the council recycling centre. I couldn't believe [[11|how many perfectly good things were being thrown into the skips]]. Toasters with nothing wrong except a blown fuse, bikes that only needed a new chain. After a few months of that, I thought somebody ought to do something about it."],
+            ["P", "And where did you hold the first sessions?"],
+            ["N", "In a meeting room at the public library. The library was very generous. They didn't charge us a penny, and although the room was a bit of a squeeze, we managed. The trouble was the hours. The library shuts at one on Saturdays, so [[12|we'd still have people queuing when we had to pack up and leave]]. After six months, we moved to St Anne's church hall, where we can stay until five."],
+            ["P", "What kind of things do people bring?"],
+            ["N", "Everyone imagines it's mostly electrical goods, toasters and kettles and so on, and we do get a lot of those. Bikes too, especially in the spring, and toys around Christmas, though not as many as you'd think. But [[13|the biggest single category, month after month, is clothes]]. Broken zips, mostly, and torn jeans. A lot of people have never learned to sew, so a hole in a pair of trousers means they go straight in the bin."],
+            ["P", "And do people just drop things off and come back for them later?"],
+            ["N", "No, and that's really important to us. We're not a free repair shop. [[14|You sit down with one of the volunteers and the two of you work on it together]], so that next time, you might be able to do it yourself. And we don't charge anything, though there's a jar for donations by the door. Most people put something in, which pays for the hall and for spare parts."],
+            ["P", "Who are your volunteers? Retired engineers, I imagine."],
+            ["N", "We've got a couple of those, but they're a real mix. There's a primary school teacher, a hairdresser, a nurse. The person who's best with a needle is a man in his eighties, and one of our electrical fixers is still at school. What they all have is patience. And [[15|hardly any of them learned their skills in a job or on a course. They picked them up on their own]], from books or videos, or by taking things apart. We don't ask for qualifications, except from the electrician."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["P", "Are there things you won't take on?"],
+            ["N", "Not many. We'll have a go at most things you can carry in: lamps, radios, hairdryers, even laptops. The one thing we ask people not to bring is [[16|microwaves]]. Even when they're unplugged, they can store enough electricity to give you a very nasty shock, so it just isn't worth the risk."],
+            ["P", "What about safety more generally? People must worry about taking home a kettle that might electrocute them."],
+            ["N", "We take that very seriously. Once something electrical has been mended, it goes over to Jan, who's a qualified electrician, and she puts it through a [[17|safety test]] before it's handed back. If it doesn't pass, it doesn't go home."],
+            ["P", "And I believe you keep records of everything that comes through the door."],
+            ["N", "We do. For each item, we write down what it was, what was wrong with it and whether we managed to fix it, and we also note its [[18|weight]]."],
+            ["P", "Its weight? Not what it's worth?"],
+            ["N", "No, the weight. Nobody's very interested in what an old toaster's worth. The council wants to know how much we've kept out of the bins, and last year it came to over two tonnes."],
+            ["P", "That's impressive. So what are your plans for the future?"],
+            ["N", "Next year, we're hoping to take the café into [[19|secondary schools]]. We've had requests from primary schools as well, which is lovely, though I think the children are a little young to be let loose with screwdrivers. Teenagers really get something out of it."],
+            ["P", "And if listeners would like to help?"],
+            ["N", "We're always short of people who can sew, so if that's you, please come along. We'd also love donations. We've got plenty of tools, thanks to a hardware shop on the high street. What we really need is an old [[20|sewing machine]] or two, so if you've got one in a cupboard, we'd be very happy to take it off your hands."],
+            ["P", "Neil Castle, thank you. The Larchfield Repair Café is open on the second Saturday of every month at St Anne's church hall, from one until five."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 15,
+          "items": [
+            {
+              "q": 11,
+              "stem": "What made Neil decide to start the repair café?",
+              "options": [
+                "learning about the first repair café in Amsterdam",
+                "a disagreement with a local shop",
+                "requests for help from his neighbours",
+                "seeing how much was being thrown away"
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 12,
+              "stem": "Why did the repair café move from the library?",
+              "options": ["It was not available for long enough.", "The room was too small.", "The library began to charge for the room."],
+              "answer": "A"
+            },
+            {
+              "q": 13,
+              "stem": "According to Neil, which items do people bring most often?",
+              "options": ["electrical goods", "bicycles", "clothing", "toys"],
+              "answer": "C"
+            },
+            {
+              "q": 14,
+              "stem": "What are visitors to the café expected to do?",
+              "options": ["work on the repair with a volunteer", "leave the item and collect it later", "pay a fixed charge for each repair"],
+              "answer": "A"
+            },
+            {
+              "q": 15,
+              "stem": "What does Neil say about most of the volunteers?",
+              "options": ["They used to work as engineers.", "They taught themselves how to repair things.", "They have formal qualifications."],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 16,
+          "to": 20,
+          "layout": "sentences",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "For safety reasons, the café will not repair {16}.",
+            "An electrician carries out a {17} on every electrical item before its owner takes it home.",
+            "The café keeps a note of the {18} of each item it mends.",
+            "Next year, the café hopes to run sessions in {19}.",
+            "Neil would like listeners to donate an unwanted {20}."
+          ],
+          "answers": {
+            "16": ["microwaves", "microwave ovens"],
+            "17": ["safety test"],
+            "18": ["weight"],
+            "19": ["secondary schools"],
+            "20": ["sewing machine", "sewing machines"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A project on noise in the library",
+      "context": "two students and their tutor discussing a project on noise in the university library",
+      "kind": "discussion",
+      "speakers": {
+        "T": { "name": "Dr Fenwick", "g": "f", "accent": "gb" },
+        "R": { "name": "Rory", "g": "m", "accent": "gb" },
+        "E": { "name": "Ethan", "g": "m", "accent": "us" }
+      },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["T", "Come in, both of you, and have a seat. So, you've decided to look at noise in the library for your research methods project. Remind me why you chose it."],
+            ["R", "Well, the library runs a satisfaction survey every year, and for the last three years, noise has been the thing students complain about most. And to be honest, we both find it hard to work in there sometimes."],
+            ["E", "Especially on the third floor. It's supposed to be the silent study area, but some days it's like a train station."],
+            ["T", "So what's your plan?"],
+            ["R", "We started off wanting to cover the whole building, all four floors, and compare them."],
+            ["E", "But when we worked out how many hours of observation that would mean, it was obviously too much for two people. So I said [[21|we should just take the third floor and do it properly]]. It took a while to persuade Rory."],
+            ["R", "It did. I still think the group study rooms on the ground floor would be interesting. But he's right, we'd never get through all of it."],
+            ["T", "I think that's very sensible. When were you thinking of collecting your data?"],
+            ["E", "Next month, over two or three weeks."],
+            ["T", "Hmm. Have you thought about how different the library is at different points in the year? It's fairly quiet in the first few weeks of term, and then it's packed in May. [[22|You could spend one week on it this month and another during the exam period, and see what changes]] when the place is full."],
+            ["R", "That's a really good idea. We'd have to get the second lot done in time, though."],
+            ["T", "The deadline isn't until the end of June, so there'd be time."],
+            ["R", "There's something else I wanted to bring up. When people talk about noise in the library, they always mean other students chatting, or phones going off. But I sat up there last week with my eyes shut for ten minutes, and a lot of what I could hear wasn't people at all. [[23|It was the air conditioning, the lift, the doors banging. I think we should include all that]] as well."],
+            ["E", "I wasn't sure about that at first, but I've come round to it. If the building's half the problem, the library ought to know."],
+            ["T", "I agree. It would make the project much more useful to them."],
+            ["E", "We'd also planned a questionnaire for students."],
+            ["T", "Good. And what about the people who work there? [[24|The library assistants walk round those floors every day. It would be well worth asking them what they've noticed]], and what they've already tried."],
+            ["R", "I hadn't thought of that. They'd know which times are worst, too."],
+            ["T", "And how will you show your results at the end? You're going to have an awful lot of numbers."],
+            ["R", "We thought tables, and a few bar charts."],
+            ["E", "I've been thinking about that, actually. [[25|What if we drew a plan of the third floor and coloured each area according to how loud it was]]? Red for the noisiest parts, green for the quietest. People could see straight away where the problem spots are."],
+            ["T", "I like that, Ethan. Rory?"],
+            ["R", "Yes, it's much clearer than a table. Let's do that."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["T", "Right, let's look at your methods. You've got three in your proposal: readings with a sound meter, an online questionnaire, and observation. In your write-up, I want you to be clear about what each one does well and where it falls down. Let's start with the meter."],
+            ["E", "We've booked one from the engineering department for the whole of next month."],
+            ["R", "And the big advantage is that the readings are reliable."],
+            ["T", "Are they? Those meters have to be set up carefully, and if you hold one too close to a wall or a window, the reading jumps around. I wouldn't call that reliable. The point is that they're [[26|objective]]. They measure the sound itself, whatever anyone happens to think about it."],
+            ["R", "OK. That's a better way of putting it."],
+            ["E", "The problem I can see is the other students. If we put a meter on a desk, people are going to think we're recording what they say. They'll be worried about their, oh, what's the word?"],
+            ["R", "Their [[27|privacy]]?"],
+            ["E", "Exactly. Even though it only measures how loud things are."],
+            ["T", "That's a fair point. Put a notice on the desk saying what the meter does and doesn't do, and you should be fine. Now, the questionnaire."],
+            ["E", "That's the part I'm most interested in. A meter can't tell you anything about people. With a questionnaire, we can find out how much the noise affects their [[28|concentration]]."],
+            ["R", "Their conversation?"],
+            ["E", "Concentration. Whether they can keep their mind on their work."],
+            ["R", "Right. And it's easy to send out to hundreds of students at once. The trouble is, who's going to fill it in? It'll be the people who are already [[29|annoyed]]. The ones who don't mind the noise won't bother."],
+            ["E", "I'm not so sure. Plenty of people fill in surveys if there's a free coffee at the end of it."],
+            ["T", "Maybe, but Rory has a point. People who feel strongly about something are always more likely to reply, and you'll need to say so in your write-up."],
+            ["E", "Fair enough."],
+            ["T", "And finally, observation."],
+            ["R", "That's where one of us sits in the silent area for an hour at a time and writes down every noise we hear, and what made it."],
+            ["T", "That's the great strength of it. The meter only gives you a number. And the weakness?"],
+            ["E", "Well, it's boring."],
+            ["T", "Boring isn't really a problem for the research, though. What matters is that after about forty minutes, you get [[30|tired]], and you start missing things. I'd keep each session to half an hour, and take turns."],
+            ["R", "You're right. By the end of an hour last week, I was barely awake. So two short sessions instead of one long one."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 21,
+          "to": 25,
+          "lead": "Who suggests each idea?",
+          "boxTitle": "People",
+          "options": ["the tutor", "Rory", "Ethan"],
+          "items": [
+            { "q": 21, "text": "limiting the study to one floor", "answer": "C" },
+            { "q": 22, "text": "collecting data at two different times of year", "answer": "A" },
+            { "q": 23, "text": "including noise from equipment in the building", "answer": "B" },
+            { "q": 24, "text": "asking library staff for their views", "answer": "A" },
+            { "q": 25, "text": "showing the results on a plan", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "layout": "table",
+          "title": "Research methods",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Method", "Advantage", "Problem"],
+            ["sound meter readings", "results are {26}", "students may worry about their {27}"],
+            ["online questionnaire", "shows the effect of noise on students' {28}", "replies mainly from students who are {29}"],
+            ["observation", "the cause of each noise is noted", "observers become {30} and miss things"]
+          ],
+          "answers": { "26": ["objective"], "27": ["privacy"], "28": ["concentration"], "29": ["annoyed"], "30": ["tired"] }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The history of the umbrella",
+      "context": "a student giving a presentation on the history of the umbrella",
+      "kind": "presentation",
+      "speakers": { "S": { "name": "Grace", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["S", "Hi, everyone. For my presentation, I've chosen something that quite a few of you probably have in your bags today, given the weather: the umbrella. I got interested in it after I lost my third one this term, and I started to wonder how long people have been carrying them around. I'm going to talk about three things: who used umbrellas in the past, how they've been made, and the problems designers are trying to solve today."],
+            ["S", "The earliest umbrellas we know about appear in carvings and paintings from ancient Egypt, Assyria and China, and they were used to give shade from the sun, not shelter from the rain. They weren't something you carried yourself, either. A servant would hold one over a king or a high official, and in these societies, having a parasol held over your head was a mark of [[31|high rank]]. Ordinary people simply didn't have them."],
+            ["S", "It seems to have been in China that people first used them against the rain. The Chinese made what are known as oil-paper umbrellas. These had a frame of bamboo and a cover of paper which was brushed with [[32|oil]], so that the water would run straight off. They're still made by hand today, and they're beautiful things."],
+            ["S", "The word itself has an interesting history. Umbrella comes to us through Italian from the Latin umbra, which means [[33|shade]], and that tells you what it was originally for. Parasol is similar: it comes from Italian words meaning to keep off the sun. In ancient Greece and Rome, parasols were fashionable, but they were mostly carried by women, and in Europe that idea lasted a very long time."],
+            ["S", "That brings me to eighteenth-century London, where the umbrella finally became something for the rain, and something a man could carry. The person usually given the credit for this is Jonas Hanway, a merchant and traveller. From around 1750, he carried an umbrella whenever it rained, and he went on doing so for about thirty years. Most people thought he looked ridiculous. The ones who really hated it were the [[34|coach drivers]], who earned their living taking people through the streets on wet days and were afraid of losing their customers. They're said to have shouted insults at him as he walked past. Hanway took no notice, and umbrellas became so closely linked with him that for a while, people called them Hanways. By the end of the century, plenty of Londoners carried one."],
+            ["S", "Now, how umbrellas are made. An umbrella has three main parts: the cover, the ribs that hold the cover out, and the stick that runs up the middle. The covers of Hanway's time were usually oiled silk or cotton, which were heavy, especially when they were wet. For about two hundred years, those were the main choices, until after the Second World War, when silk and cotton gave way to [[35|nylon]], which was lighter and cheaper, and dried much more quickly."],
+            ["S", "The ribs are where the real story is. In Hanway's day, they were made of [[36|whalebone]]. And whalebone isn't really bone at all. It's a tough, flexible material that grows in the mouths of certain whales, which use it to strain tiny animals out of the seawater. It worked reasonably well, but it was expensive, it made the umbrella heavy, and the ribs broke quite easily."],
+            ["S", "The big change came in 1852, when a Yorkshire manufacturer called Samuel Fox designed a frame with steel ribs. The clever part was the shape. Each rib was a thin strip of steel, curved so that if you cut across it, the end would look like the letter U. [[37|That made the ribs much lighter than whalebone]], and [[38|a great deal less likely to snap]]. People sometimes assume his frame also folded up smaller, but it didn't. It was the same length as before, and it still had to be pushed open by hand. And steel rusts, of course, so you still had to dry your umbrella properly before you put it away. Fox called his design the Paragon, and it was a huge success. Frames based on it are still made today."],
+            ["S", "The twentieth century brought umbrellas that were smaller still. In the late 1920s, a German inventor came up with a telescopic umbrella that folded down small enough to go in a coat pocket or a handbag, and folding umbrellas have been popular ever since."],
+            ["S", "So, finally, what are designers working on today? Umbrellas are cheaper than they've ever been, and that's part of the problem, because huge numbers are thrown away every year. One problem designers are tackling is the wind. Anyone who's tried to use an umbrella on a stormy day knows how easily it turns inside out, and [[39|some newer designs have vents in the cover that let the wind through, or ribs made of fibreglass, which bend instead of breaking]]. The other is what happens at the end of an umbrella's life. Very few umbrellas are ever recycled, because the metal, the plastic and the fabric are so hard to pull apart, so [[40|some designers are working on frames that can be taken to pieces, so that each material can be recycled]]."],
+            ["S", "What nobody seems to be working on, sadly, is my own problem, which is how easily we lose them. You sometimes hear people say that umbrellas are too heavy to carry around, but a modern folding one weighs very little, so I don't think that's a real issue. And drips on shop floors are annoying, but that's hardly something a designer can fix. So, from the courts of ancient Egypt to something we leave behind on the bus, the umbrella has had quite a journey. Thanks for listening. Does anyone have any questions?"]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 36,
+          "layout": "notes",
+          "title": "The history of the umbrella",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "# Early umbrellas",
+            "- ancient Egypt, Assyria and China: used as protection from the sun",
+            "- having one held over you was a sign of {31}",
+            "- China: the first umbrellas for rain, with paper covers treated with {32}",
+            "- 'umbrella' comes from a Latin word meaning {33}",
+            "# Eighteenth-century London",
+            "- Jonas Hanway used one in wet weather for about 30 years",
+            "- shouted at by {34}, who feared losing business",
+            "# Materials",
+            "- covers: oiled silk or cotton, replaced by {35} after 1945",
+            "- ribs: at first made of {36}, which was costly and heavy"
+          ],
+          "answers": { "31": ["high rank"], "32": ["oil"], "33": ["shade"], "34": ["coach drivers"], "35": ["nylon"], "36": ["whalebone", "whale bone"] }
+        },
+        {
+          "type": "multi",
+          "from": 37,
+          "to": 38,
+          "stem": "Which TWO advantages did Samuel Fox's frame have over earlier frames?",
+          "options": ["It weighed less.", "It folded up smaller.", "It opened automatically.", "It was stronger.", "It did not rust."],
+          "answer": ["A", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 39,
+          "to": 40,
+          "stem": "Which TWO problems does the speaker say designers are trying to solve?",
+          "options": [
+            "umbrellas being easily lost",
+            "damage caused by strong winds",
+            "the weight of umbrellas",
+            "the difficulty of recycling umbrellas",
+            "water dripping onto floors"
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    }
+  ]
+}

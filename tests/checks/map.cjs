@@ -30,8 +30,9 @@ function checkShape(s, i, where, r) {
   if (['spot', 'label', 'gate', 'you'].includes(s.k) && !(num(s.x) && num(s.y) && inside(s.x, s.y))) r.err(`${where} ${s.k} ${i + 1}: off the canvas`);
 }
 
-/* Returns the letters on the map. */
-function checkMap(g, where, r) {
+/* Returns the letters on the map. A map or plan has letters A, B, C...; a diagram with typed labels
+   passes `labels`, the question numbers its pointers carry. Diagrams have no compass. */
+function checkMap(g, where, r, { labels, compass = true } = {}) {
   const shapes = g.map && g.map.shapes;
   if (!Array.isArray(shapes) || shapes.length < 6) {
     r.err(`${where}: "map.shapes" needs at least 6 shapes`);
@@ -39,11 +40,12 @@ function checkMap(g, where, r) {
   }
   shapes.forEach((s, i) => checkShape(s, i, where, r));
   const spots = shapes.filter(s => s && s.k === 'spot');
-  const letters = spots.map(s => s.letter);
-  const expect = letters.map((_, i) => String.fromCharCode(65 + i));
-  if ([...letters].sort().join('') !== expect.join('')) r.err(`${where}: map letters should be A, B, C... with none missing or repeated (found ${letters.join(', ')})`);
+  const letters = spots.map(s => String(s.letter));
+  const expect = labels || letters.map((_, i) => String.fromCharCode(65 + i));
+  const sorted = a => [...a].sort((x, y) => x.localeCompare(y, 'en', { numeric: true })).join();
+  if (sorted(letters) !== sorted(expect)) r.err(`${where}: the pointers should be ${expect.join(', ')}, none missing or repeated (found ${letters.join(', ')})`);
   spots.forEach((a, i) => {
-    if (a.x > COMPASS.x && a.y < COMPASS.y) r.err(`${where}: letter ${a.letter} sits under the compass (top-right corner)`);
+    if (compass && a.x > COMPASS.x && a.y < COMPASS.y) r.err(`${where}: letter ${a.letter} sits under the compass (top-right corner)`);
     spots.slice(i + 1).forEach(b => {
       if (Math.hypot(a.x - b.x, a.y - b.y) < MIN_GAP) r.err(`${where}: letters ${a.letter} and ${b.letter} are closer than ${MIN_GAP}`);
     });

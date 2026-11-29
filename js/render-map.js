@@ -78,15 +78,16 @@
 
   const DRAW = { zone, round, path, spot, gate, you, label: free };
 
-  /* Returns SVG markup. Letters are drawn last so roads and labels never cover them. */
-  function svg(map, title) {
+  /* Returns SVG markup. Letters are drawn last so roads and labels never cover them.
+     A diagram (withCompass false) has no compass: north means nothing on a drawing of a machine. */
+  function svg(map, title, withCompass = true) {
     const shapes = (map && map.shapes) || [];
     const body = shapes.filter(s => s.k !== 'spot').map(s => (DRAW[s.k] ? DRAW[s.k](s) : '')).join('');
     const letters = shapes.filter(s => s.k === 'spot').map(spot).join('');
     return `<svg class="map" viewBox="0 -12 ${W} ${H + 12}" role="img" aria-label="${esc(title || 'Map')}" font-family="Atkinson Hyperlegible, system-ui, sans-serif">` +
-      `<rect x="0" y="-12" width="${W}" height="${H + 12}" fill="#FFFFFF"/>${body}${letters}${compass()}</svg>`;
+      `<rect x="0" y="-12" width="${W}" height="${H + 12}" fill="#FFFFFF"/>${body}${letters}${withCompass ? compass() : ''}</svg>`;
   }
-  const letters = map => ((map && map.shapes) || []).filter(s => s.k === 'spot').map(s => s.letter).sort();
+  const letters = map => ((map && map.shapes) || []).filter(s => s.k === 'spot').map(s => String(s.letter)).sort();
 
   IL.map = { svg, letters };
 })(typeof self !== 'undefined' ? self : globalThis);

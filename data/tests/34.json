@@ -1,0 +1,435 @@
+{
+  "id": 34,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "A survey about the town's parks",
+      "context": "a researcher asking a man in the street about the town's parks",
+      "speakers": { "R": { "name": "Researcher", "g": "f", "accent": "gb" }, "M": { "name": "Man", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 5,
+          "lines": [
+            ["R", "Excuse me. Have you got five minutes to answer a few questions? I'm doing a survey for Holbridge Town Council about the parks in the town."],
+            ["M", "Oh, sure. My bus isn't due for another ten minutes, so go ahead."],
+            ["R", "Thank you. The council's writing a new plan for its parks, and they'd like to hear from the people who actually use them. First of all, do you live in Holbridge?"],
+            ["M", "I do. We moved here from Ohio about three years ago, my wife and I and our two kids."],
+            ["R", "Lovely. And which of the town's parks would you say you go to most often?"],
+            ["M", "Well, Castle Gardens is the nearest to us, but it's tiny, just a few flower beds and a war memorial, so I hardly ever go in there. When the kids were small, we were always at Victoria Park, because it has the big playground. These days, though, [[1|we're at Holm Meadows, down by the river, pretty much every weekend]]."],
+            ["R", "OK, so Holm Meadows. The rest of my questions are about that park, then. There's a café by the main gate there. Have you ever used it?"],
+            ["M", "Sure, lots of times."],
+            ["R", "And is there anything about it you'd like to see changed?"],
+            ["M", "Let me think. The prices are fine, about what you'd pay in town. And they've got a pretty good menu, sandwiches, soups, cakes, so no complaints there. What gets me is that [[2|they lock the doors at three o'clock, even in the middle of summer]], and that's exactly when parents come down after school and the kids all want ice creams."],
+            ["R", "I'll make a note of that. Now, the council is thinking about bringing in parking charges at the Holm Meadows car park. How would you feel about that?"],
+            ["M", "Well, it wouldn't stop us going, because we always cycle down there anyway. And I understand the council has to raise money from somewhere. I still think it's a mistake, though, because [[3|people will just leave their cars in the streets around the park to avoid paying, and those streets are already jammed on a Sunday]]."],
+            ["R", "Right. I just need to fill in the main part of the form now. How long would you say you usually spend in the park?"],
+            ["M", "It depends on the day. During the week I sometimes take the dog down there after work, and that's only forty minutes or so. At weekends we make a morning of it with the kids, so [[4|three hours]], I'd say, a bit longer if we take a picnic."],
+            ["R", "And what do you like most about Holm Meadows?"],
+            ["M", "Oh, there's a lot to like. I guess the thing that keeps us coming back is the [[5|wildflower meadow]] at the far end. My daughter's crazy about insects, and she could spend all day in there with her notebook, counting butterflies."]
+          ]
+        },
+        {
+          "from": 6,
+          "to": 10,
+          "lines": [
+            ["R", "And is there anything you don't like about the park? Anything that needs improving?"],
+            ["M", "The [[6|toilets]], definitely. They're in a terrible state."],
+            ["R", "Really? I thought they'd been done up quite recently."],
+            ["M", "You're thinking of Victoria Park. They got brand-new ones there last year. The ones at Holm Meadows haven't been touched in years, and half the time they're locked anyway."],
+            ["R", "OK, I'll put that down. The council also has a small budget for new things in the parks next year. If you could choose one thing to add at Holm Meadows, what would it be?"],
+            ["M", "That's easy. More benches along the river path. My parents came over from the States last summer, and my dad's got a bad knee, and there was nowhere for him to sit down for about a mile."],
+            ["R", "More bins. Right."],
+            ["M", "No, [[7|benches]]. Seats. There are plenty of bins down there already."],
+            ["R", "Oh, benches. Got it. Next summer the council is also hoping to hold some events in the park. There might be a craft fair, a food market, an open-air concert or a fun run. Which of those would you be most likely to go to?"],
+            ["M", "The [[8|food market]], for sure. We'd probably go every time. An evening concert would be hard with the kids, and I'm not a runner, so the fun run's out."],
+            ["R", "Lovely. Nearly done. I just need a couple of details about you. Which street do you live on? It's so the council can see which parts of town people are coming from."],
+            ["M", "[[9|Tolland]] Road. It's just off the High Street, behind the library."],
+            ["R", "Is that T-O-L-A-N-D?"],
+            ["M", "Almost. There's a double letter in the middle. T-O-L-L-A-N-D."],
+            ["R", "Thank you. And the last thing. The council's holding some discussion groups at the town hall in January, for people who'd like to say more about the plan. They're on Monday, Wednesday and Thursday evenings, at half past seven. Would you be interested in coming to one?"],
+            ["M", "Sure, I'd like that. Let me see. On Mondays I coach my son's soccer team, so that's no good. Wednesday's my late night at the office, I'm never home before nine. So [[10|Thursday]] would be the one I could make."],
+            ["R", "Great. I'll put you down for that, and here's a card with the address and the time on it. Thank you very much for your help."],
+            ["M", "No problem. Good luck with the rest of the survey."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 1,
+          "to": 3,
+          "items": [
+            {
+              "q": 1,
+              "stem": "Which park does the man go to most often?",
+              "options": ["Victoria Park", "Holm Meadows", "Castle Gardens"],
+              "answer": "B"
+            },
+            {
+              "q": 2,
+              "stem": "What does the man criticise about the café?",
+              "options": ["It closes too early.", "Its prices are too high.", "It has a limited choice of food."],
+              "answer": "A"
+            },
+            {
+              "q": 3,
+              "stem": "What does the man think about the idea of parking charges?",
+              "options": ["They would stop him going to the park.", "They are a sensible way to raise money.", "They would cause problems in nearby streets."],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 4,
+          "to": 10,
+          "layout": "form",
+          "title": "Holbridge Parks Survey",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "# Holm Meadows",
+            "Usual length of a weekend visit: {4}",
+            "Best feature: the {5}",
+            "Most in need of improvement: the {6}",
+            "Suggestion: more {7} beside the river",
+            "Event he would most probably attend: {8}",
+            "# About the respondent",
+            "Street: {9} Road",
+            "Can attend a discussion group on: {10} evening"
+          ],
+          "answers": {
+            "4": ["three hours", "3 hours"],
+            "5": ["wildflower meadow"],
+            "6": ["toilets"],
+            "7": ["benches"],
+            "8": ["food market"],
+            "9": ["Tolland"],
+            "10": ["Thursday", "Thursdays"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Heritage open days",
+      "context": "part of a local radio programme in which a presenter talks to one of the organisers of this year's heritage open days",
+      "kind": "interview",
+      "speakers": { "P": { "name": "Presenter", "g": "m", "accent": "gb" }, "J": { "name": "Joanna", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["P", "Good morning, and welcome back to Haddingley Today. This weekend, some of the town's most interesting buildings will open their doors to the public, free of charge, for the heritage open days. With me is Joanna Pryce, who's organised the weekend here for the last six years. Good morning, Joanna."],
+            ["J", "Good morning. Thanks for having me."],
+            ["P", "So, how many buildings are taking part this year?"],
+            ["J", "Fourteen altogether, which is the most we've ever had. They're all in the free leaflet, which you can pick up at the library or the tourist information centre, so I'll just pick out a few highlights."],
+            ["P", "Go on, then. Where should people start?"],
+            ["J", "Well, the one I'm most excited about is the Guildhall, in the Market Square. For years, all we've been able to show people there is the main hall, with its painted ceiling. It's lovely, but most people have seen it. This year, for the first time, the council has agreed to let small groups climb up into the [[11|clock tower]], so you can watch the mechanism working and look out over the rooftops."],
+            ["P", "And do people need to book for that?"],
+            ["J", "No, it's first come, first served, and the Guildhall's open from ten till four on both days."],
+            ["P", "Lovely. What else?"],
+            ["J", "On the Sunday, there's a rare chance to go inside the Brook Street almshouses. They were built in the 1680s for elderly people in the town, and people still live in them today, so normally they're closed to visitors. This year, though, the trust that runs them has set aside one of the cottages and furnished it as it would have been in about 1900. It's very small, so there are only ten places on each visit, and you do need to book. You can do that through the [[12|town library]]."],
+            ["P", "Not the tourist information centre? I thought they took the bookings for everything."],
+            ["J", "For most events they do, but the almshouse trust has always worked with the library, so that's where to go, either in person or by phone."],
+            ["P", "And when are the visits?"],
+            ["J", "There's only one, at [[13|2.15]] on the Sunday afternoon."],
+            ["P", "Two fifty?"],
+            ["J", "Two fifteen. Quarter past two. It lasts about forty-five minutes."],
+            ["P", "Right. Now, I know a lot of our listeners love anything with an engine. Is there something for them?"],
+            ["J", "There certainly is. The old pumping station on Mill Lane will be open on the Saturday. It supplied the town's water from the 1870s right up until the 1950s, and the volunteers who look after it have spent years restoring it. What you'll see working are the two [[14|steam engines]], which are absolutely enormous. The electric pumps that took over from them are in the building next door, and they aren't part of the visit. There's no need to book, and it's open from eleven till three."],
+            ["P", "And what about the Old Courthouse? I've heard that's always popular."],
+            ["J", "Yes, it is. Most people head straight for the courtroom itself, with the judge's chair and the wooden dock. Underneath it, down a flight of stone steps, are the old [[15|prison cells]], where people were held while they waited for their trials, and those are what visitors seem to remember. On the Saturday the building's open from ten until four. On Sunday morning there's a private event there, so it won't open until [[16|1.30]], and then it stays open until five."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["P", "That all sounds wonderful. Now, how did last year's open days go?"],
+            ["J", "Really well. We had just over 6,000 visits across the weekend, which was up on the year before. We'd always assumed that most of our visitors were tourists, and there were certainly some who'd come from further afield. When we looked at the feedback forms, though, [[17|about three quarters of them turned out to live in Haddingley itself]]. Lots of them told us they'd walked past these buildings all their lives and never been inside."],
+            ["P", "And is there anything new this year?"],
+            ["J", "There is. We've always printed a map of all the buildings, and we'll still have that, of course. A few years ago we tried guided walks between them, but they weren't very popular, so we dropped the idea. What we've got this year is [[18|a free minibus, which will go round all fourteen buildings, stopping at each one every half hour]]. That should really help people who find walking difficult, because some of the buildings are quite spread out."],
+            ["P", "That's a great idea. And is there anything our listeners can do to help?"],
+            ["J", "Yes, please. We've got plenty of stewards this year, thanks to everyone who's volunteered, so we're fine there. And we won't be handing out questionnaires this year, because last year's feedback forms told us most of what we needed to know. What we'd really love is for people to [[19|look through their family albums, and if they've got any old photographs of these buildings, bring them in to the library so that we can copy them]]. We're planning an exhibition for next year, and people's own pictures often show things that the official records never mention."],
+            ["P", "And finally, any advice for people planning to go up the clock tower?"],
+            ["J", "Well, children of any age are welcome, as long as there's an adult with them. And even though it's first come, first served, there's very rarely a queue, so there's no need to get there early. The main thing is the stairs. There are ninety-two of them, they're stone, and they're very worn in places, so [[20|please wear flat shoes with a good grip, nothing with a heel]]."],
+            ["P", "That's really useful. Joanna Pryce, thank you very much, and enjoy the weekend."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 16,
+          "layout": "table",
+          "title": "Heritage open days: some of the buildings",
+          "limit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+          "table": [
+            ["Building", "What visitors can see", "Booking", "Opening times"],
+            ["Guildhall", "a first chance to go up the {11}", "not needed", "Saturday and Sunday\n10 am–4 pm"],
+            ["Brook Street almshouses", "a cottage furnished as in about 1900", "essential: through the {12}", "Sunday only, one visit at {13}"],
+            ["Pumping station", "two {14} in action", "not needed", "Saturday only\n11 am–3 pm"],
+            ["Old Courthouse", "the {15} below the courtroom", "not needed", "Saturday 10 am–4 pm\nSunday from {16}"]
+          ],
+          "answers": {
+            "11": ["clock tower"],
+            "12": ["town library", "library"],
+            "13": ["2.15", "2.15pm", "2.15 pm", "quarter past two"],
+            "14": ["steam engines"],
+            "15": ["prison cells", "cells"],
+            "16": ["1.30", "1.30pm", "1.30 pm", "half past one"]
+          }
+        },
+        {
+          "type": "mcq",
+          "from": 17,
+          "to": 20,
+          "items": [
+            {
+              "q": 17,
+              "stem": "What did the organisers learn about last year's visitors?",
+              "options": ["Fewer of them came than in the previous year.", "Most of them were tourists.", "Most of them were local people."],
+              "answer": "C"
+            },
+            {
+              "q": 18,
+              "stem": "What is new at this year's open days?",
+              "options": ["a free bus service", "guided walks between the buildings", "a printed map"],
+              "answer": "A"
+            },
+            {
+              "q": 19,
+              "stem": "What does Joanna ask listeners to do?",
+              "options": ["volunteer as stewards", "lend old photographs", "complete a questionnaire"],
+              "answer": "B"
+            },
+            {
+              "q": 20,
+              "stem": "What advice does Joanna give about the clock tower?",
+              "options": ["It is not suitable for young children.", "Visitors should wear suitable shoes.", "Visitors should arrive early."],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Results of a plant experiment",
+      "context": "a tutor and two students discussing the results of an experiment on plants grown under coloured light",
+      "kind": "discussion",
+      "speakers": {
+        "T": { "name": "Dr Hammond", "g": "m", "accent": "gb" },
+        "K": { "name": "Kayla", "g": "f", "accent": "us" },
+        "F": { "name": "Freya", "g": "f", "accent": "gb" }
+      },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["T", "Come in, both of you. So, the coloured light experiment's finished. How did it go?"],
+            ["F", "Pretty well, we think. We just wanted to talk through the results before we start writing them up."],
+            ["T", "Good. Remind me exactly what you did."],
+            ["K", "So, we grew radish seedlings in four boxes, each one lit by a lamp of a different colour. Red, blue and green, and then white light as our control. Twelve plants in each box, for three weeks."],
+            ["T", "Why radishes, as a matter of interest?"],
+            ["K", "Well, the seeds were cheap, but honestly, so are most seeds. We did look at a study that used lettuce, and we thought about copying it. The thing is, [[21|radishes come up in just a few days, and then they grow really fast]], and we only had the lab for three weeks."],
+            ["F", "Lettuce would have taken far too long."],
+            ["T", "Fair enough. Now, there's one thing in your method that worries me."],
+            ["F", "Is it the number of plants? We did wonder whether twelve in each box was enough."],
+            ["T", "No, twelve is fine for a project like this. And you recorded the temperature, which never varied by more than a degree, so that's not a worry either."],
+            ["K", "We were really careful with the watering, too. We weighed every pot each morning."],
+            ["T", "Yes, that was well done. No, what concerns me is that [[22|you set all four lamps to the same power and assumed that meant they were giving out the same amount of light]]. It doesn't. Lamps of different colours turn electricity into light with very different efficiency, so some of your boxes were almost certainly brighter than others."],
+            ["F", "Oh. So some of the differences might be down to brightness, not colour."],
+            ["T", "Possibly. It doesn't ruin the experiment, but you'll need to discuss it. So, what did you find?"],
+            ["K", "Well, the plants under the white light had the highest dry mass, which is what we'd expected. The blue ones were short and sturdy, with really dark leaves, and other studies had found the same thing. What really surprised us was the green box."],
+            ["F", "We thought the green ones would hardly grow at all. Leaves are green because they reflect green light, so we assumed the plants couldn't use it. [[23|In fact, they ended up with almost two-thirds of the dry mass of the white-light plants]]."],
+            ["T", "That surprises a lot of people. Leaves do reflect more green light than red or blue, which is why they look green, but they still absorb most of it and use it for photosynthesis. And the red ones? Your table shows they were the tallest by some way."],
+            ["K", "We were pretty excited about that. We thought red must be the best colour for growth."],
+            ["T", "Hmm. I'm sure you measured them accurately, but I'd be careful there. [[24|Height on its own can give you quite the wrong idea of how much a plant has grown]]. A seedling that's stretched up tall and thin hasn't necessarily made any more material than a short one. That's why dry mass is a better measure."],
+            ["F", "That's true. Their dry mass was lower than the white ones."],
+            ["T", "And you lost some plants, didn't you?"],
+            ["F", "Three, all in the blue box. They went brown at the base and fell over in the first week."],
+            ["T", "That sounds like damping off, which is caused by organisms in the soil. What are you going to do about them?"],
+            ["K", "We thought about sowing some new seeds to replace them, but they'd have been a week or so behind the others."],
+            ["F", "And I wondered about putting in a zero for each, but that would drag the average down for no reason."],
+            ["T", "I agree on both counts. The usual thing is to [[25|leave them out of the analysis altogether, and say clearly in your report what happened and why]]."],
+            ["K", "OK. That's what we'll do, then."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["T", "Right, let's think about the report itself. How are you going to show your results?"],
+            ["F", "I thought we'd put all the measurements into one big table, so the reader can see every figure."],
+            ["T", "You'll need that, but put it in an appendix. In the main text, the reader wants to see the pattern straight away."],
+            ["K", "So [[26|a graph would be better, with a bar for each colour showing the average dry mass]]."],
+            ["T", "Exactly. With the range marked on each bar, please."],
+            ["K", "And I really want to include [[27|the photos we took every Friday]]. You can see how differently the plants were shaped."],
+            ["F", "Didn't we decide to leave those out? The coloured light made everything look so strange."],
+            ["K", "No, we said we'd keep them, and just add a note explaining why the colours look odd."],
+            ["T", "Yes, keep them. A tall, floppy red seedling next to a short blue one says more than any number. Now, in the discussion, what have you said about the red-light plants?"],
+            ["F", "In our first draft, we said their leaves were weak, because they were quite pale. But now that we've looked at the photos again, we think the real problem was [[28|the stems. They were so thin that half the plants couldn't stand up]]."],
+            ["T", "I agree. Blue light is one of the signals that tells a seedling to stop stretching upwards, so without it, the stem just keeps getting longer and thinner."],
+            ["K", "Then there's the brightness problem. If we did it again, how could we check the light was the same in every box?"],
+            ["T", "Your phone has a light sensor, but it measures light the way the human eye sees it, and our eyes are most sensitive to green, so the readings would be misleading. Judging by eye is even worse, for the same reason. What you really want is [[29|a special meter that only measures the light plants can use for photosynthesis]]. There's one in the plant science lab you can borrow."],
+            ["F", "And if we had more time, I'd love to try mixing red and blue light, because that's what a lot of commercial growers use."],
+            ["T", "That would be interesting, though it's really a whole new experiment."],
+            ["K", "I think a simpler next step would be to [[30|repeat exactly what we did, but with a different kind of plant]]. Something slower-growing, like lettuce, to see if the pattern's the same."],
+            ["T", "Good. Let's leave the colour mixtures for another day, and put Kayla's idea in the report."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 25,
+          "items": [
+            {
+              "q": 21,
+              "stem": "Why did the students choose radishes for their experiment?",
+              "options": ["They develop rapidly.", "Their seeds are inexpensive.", "They were used in an earlier study."],
+              "answer": "A"
+            },
+            {
+              "q": 22,
+              "stem": "What does the tutor think was the main weakness of their method?",
+              "options": [
+                "The number of plants was too small.",
+                "The temperature was not the same in every box.",
+                "The plants were not watered consistently.",
+                "The boxes did not receive equal amounts of light."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 23,
+              "stem": "What surprised the students most about their results?",
+              "options": [
+                "the dry mass of the plants under white light",
+                "the appearance of the plants under blue light",
+                "the growth of the plants under green light"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 24,
+              "stem": "What does the tutor say about the plants grown under red light?",
+              "options": [
+                "They had grown more than any of the others.",
+                "Their height gives a misleading picture.",
+                "They may not have been measured accurately."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 25,
+              "stem": "What will the students do about the plants that died?",
+              "options": ["exclude them and explain the reason", "replace them with new seedlings", "record their mass as zero"],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "layout": "notes",
+          "title": "Writing up the experiment",
+          "options": ["stems", "colour", "graph", "phone", "photographs", "species", "table", "meter", "leaves"],
+          "rows": [
+            "# Results",
+            "- main text: show the average dry mass for each colour in a {26}",
+            "- include {27} taken at the end of each week",
+            "# Discussion",
+            "- explain why the plants under red light had weak {28}",
+            "# Improvements",
+            "- check the light in each box with a {29}",
+            "- next step: repeat the experiment with a different {30}"
+          ],
+          "answers": { "26": "C", "27": "E", "28": "A", "29": "H", "30": "F" }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Finding longitude at sea",
+      "context": "part of a lecture on how sailors learned to find their longitude at sea",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. Today's topic is one of the great scientific problems of the seventeenth and eighteenth centuries: how a navigator, out of sight of land, could work out his ship's longitude, that is, how far east or west it was."],
+            ["L", "Latitude, how far north or south of the equator a ship was, was never the real difficulty. By day, a navigator measured the height of the sun at midday. At night, in the northern hemisphere at least, he could do much the same with the [[31|Pole Star]], which hardly seems to move, because it lies almost directly above the North Pole."],
+            ["L", "Longitude is harder, because the Earth is turning. It rotates through 360 degrees every twenty-four hours, which is fifteen degrees an hour. So if you know the time where you are and, at the same moment, the time at your home port, the difference tells you how far east or west you've travelled. Local time was easy to find, since it's midday when the sun is at its highest. The hard part was knowing the time back home. That needed a clock that would stay accurate for months on a damp, rolling ship, and in the seventeenth century, no such clock existed."],
+            ["L", "So sailors relied on dead reckoning. They estimated the ship's speed, recorded its direction with a compass, noted the time that had passed, and worked out their position from those. The trouble was that small errors built up day after day. The most serious came from the [[32|currents]], rather than from the wind, which a sailor could at least feel and allow for. A current could carry a ship miles off course without anyone on board noticing."],
+            ["L", "Mistakes like these could be deadly. In 1707, a British fleet returning from the Mediterranean lost track of its position in bad weather, and four warships were wrecked on the Isles of Scilly, off the south-west tip of England. Well over a thousand sailors died. Disasters like this helped to persuade Parliament to pass the Longitude Act in 1714, which offered a prize of up to £20,000 for a practical method."],
+            ["L", "The best-known name in this story is John Harrison. He's often described as a clockmaker, and he became a brilliant one, but he never had any training in the trade. He grew up in a village in Lincolnshire and earned his living, like his father, as a [[33|carpenter]], teaching himself about clocks in his spare time."],
+            ["L", "Harrison spent more than thirty years building a series of sea clocks. A clock at sea had a whole list of enemies: the rolling of the ship, the damp, salt in the air, and changes in [[34|temperature]], which might be freezing one month and tropical the next. It was the last of these that led to one of his most lasting inventions, a strip of brass and steel fixed together. The two metals expand by different amounts as they warm up, so the strip bends, and Harrison used that movement to keep the clock accurate."],
+            ["L", "His first three sea clocks were large and heavy. The fourth, finished in 1759, was quite different. It was only about thirteen centimetres across, and it looked rather like an oversized [[35|pocket watch]]. On a voyage to Jamaica in 1761, it lost only about five seconds in more than eighty days. Even so, the Board of Longitude was slow to accept the result, and it was 1773, near the end of his life, before Parliament gave him a large payment."],
+            ["L", "Harrison was only one of many people who worked on the problem, so I'd like to finish with some of the others. Let's go back to the early seventeenth century, and to Galileo. After discovering that Jupiter has moons, he realised that their movements were so regular that, [[36|if they could be predicted, they would work as a kind of clock in the sky]], visible from anywhere on Earth. It worked on land, but on a rolling ship it was almost impossible to keep a telescope pointed at Jupiter."],
+            ["L", "Later that century, the Dutch scientist Christiaan Huygens, who had invented the pendulum clock, [[37|arranged for several of his clocks to be taken on sea voyages to see whether they could keep time]]. He's sometimes said to have been the first person to suggest that a clock could be used to find longitude, but that idea had been put forward over a century earlier, in 1530, by the mapmaker Gemma Frisius. In any case, Huygens's clocks never proved reliable, because a pendulum is easily disturbed by a ship's movement."],
+            ["L", "Meanwhile, astronomers were working on a different approach, the lunar distance method. The Moon moves quite quickly against the background of the stars, so by measuring the angle between the Moon and a particular star, a navigator could, in theory, work out the time at home. The problem was that the Moon's path is extremely complicated. The breakthrough came from the German astronomer Tobias Mayer, who in the 1750s [[38|worked out the Moon's movements so precisely that its position could be forecast accurately enough for use at sea]]."],
+            ["L", "Even with these tables, a navigator faced hours of difficult arithmetic. This is where Nevil Maskelyne comes in. Often remembered as Harrison's rival, he favoured the lunar method, but his great achievement was the Nautical Almanac, which was based on Mayer's tables. [[39|Published every year from 1766, it gave the distances already calculated]], saving navigators a great deal of time."],
+            ["L", "In the end, the clock won. When Captain James Cook set off on his second great voyage to the Pacific in 1772, he took with him a timekeeper made by the London watchmaker Larcum Kendall. [[40|It was a copy of Harrison's fourth clock]], made to show that the design could be reproduced, and Cook praised it highly. Over the following decades, makers such as John Arnold and Thomas Earnshaw simplified the design so that marine chronometers could be made in large numbers, and far more cheaply. That's all for today."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "notes",
+          "title": "Finding longitude at sea",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "# The problem",
+            "- latitude: measured from the sun at midday, or from the {31} after dark",
+            "- longitude: found by comparing local time with the time at the home port",
+            "- no clock could stay accurate on board ship",
+            "# Dead reckoning",
+            "- position calculated from speed, direction and time",
+            "- main cause of errors: {32}",
+            "# John Harrison",
+            "- originally a {33}, with no training in clockmaking",
+            "- his strip of two metals allowed for variations in {34}",
+            "- fourth sea clock, 1759: similar in shape to a big {35}"
+          ],
+          "answers": { "31": ["Pole Star"], "32": ["currents"], "33": ["carpenter"], "34": ["temperature", "temperatures"], "35": ["pocket watch", "watch"] }
+        },
+        {
+          "type": "match",
+          "from": 36,
+          "to": 40,
+          "lead": "What does the lecturer say about each of the following people?",
+          "boxTitle": "Contributions",
+          "options": [
+            "was the first to propose that a clock could solve the problem",
+            "made a timekeeper that went on a famous voyage",
+            "found a way to predict the Moon's movements accurately",
+            "suggested using the moons of another planet to tell the time",
+            "simplified a design so that it could be made in large numbers",
+            "had clocks with a swinging weight tested on ships",
+            "produced an annual publication for navigators"
+          ],
+          "items": [
+            { "q": 36, "text": "Galileo Galilei", "answer": "D" },
+            { "q": 37, "text": "Christiaan Huygens", "answer": "F" },
+            { "q": 38, "text": "Tobias Mayer", "answer": "C" },
+            { "q": 39, "text": "Nevil Maskelyne", "answer": "G" },
+            { "q": 40, "text": "Larcum Kendall", "answer": "B" }
+          ]
+        }
+      ]
+    }
+  ],
+  "say": { "Excuse me.": "Excuze me.", "Huygens": "Highguns", "Maskelyne": "Maskelin" }
+}

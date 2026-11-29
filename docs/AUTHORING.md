@@ -38,14 +38,59 @@ What makes real IELTS hard, and must be in every part:
 - **Answers come in question order** in the recording (except within a choose-two group).
   Leave 2–4 sentences between consecutive answers, more in Parts 3 and 4.
 
+## Variety: no two tests alike
+
+Tests 1–30 were written to one mould, and a learner who has done them can answer from the mould
+instead of from listening. Every Part 1 is a phone call with a form and ONE WORD AND/OR A NUMBER;
+question 1 is nearly always a surname spelled out; every Part 4 is notes with ONE WORD ONLY;
+multiple choice always has three options; and half of all typed answers come straight after
+“but”, “instead”, “now” or “used to”, so “write down whatever is said after the correction” works.
+Real tests (Cambridge, and the Longman *Practice Tests Plus* books) are far less regular. From
+test 31 on, each test is built to a different plan:
+
+- **Settings.** Part 1 is not always a phone call: someone at a counter or desk, a street
+  survey, two friends planning something, three people (a couple and an agent). Part 2 can be a
+  radio interview (two speakers), a guided walk, a museum talk, a briefing, a podcast. Part 3 can
+  be three people (two students and a tutor), and the student is not always “her”. Part 4 is
+  usually a lecture, but can be a student’s presentation or a talk to a society.
+- **Tasks.** Use the whole range in every part: short-answer questions, sentence and summary
+  completion, flow-charts, tables, classification (three options for five items), matching,
+  choose two or three, map, plan and diagram labelling. Multiple choice sometimes has four
+  options (A–D). Vary the section splits (1–4/5–10, 1–7/8–10, 11–16/17–20).
+- **Word limits.** At least three different limits in a test, NO MORE THAN TWO or THREE WORDS
+  (AND/OR A NUMBER) among them, also in Part 4.
+- **Spelling and numbers.** Spell something at a different question each time, not always the
+  caller’s surname at question 1: a street, a company, a dog’s name, a code.
+- **How the answer is reached.** Use many ways, none more than three times in a test:
+  1. the right answer first, the wrong one after it: “We’ll take the 14th; the 21st is too late.”
+     “It’s in the small hall, not the main one.”;
+  2. a query, and the first answer stands: “Wasn’t that moved to Friday?” “No, it’s still on
+     Thursday.”;
+  3. a mishearing put right by the other speaker: “Fifteen?” “Fifty. Five, oh.”;
+  4. two values for different things, and the question asks for one: adults and children,
+     weekdays and weekends, this branch and the other;
+  5. a list in which only one item fits the question’s condition, said in other words;
+  6. no distractor: said once, in the middle of a sentence, in words that paraphrase the
+     question;
+  7. the answer from the other speaker (in Part 1 the customer gives it, the agent repeats a
+     wrong version, the customer corrects);
+  8. the familiar correction (“It used to be X, but now it’s Y”), at most three times.
+- **Where the answer sits.** Not always at the end of the turn, nor straight after a correction
+  word.
+
+`node tools/variety.cjs 31-40` prints these habits for each test and the parts that two tests
+build the same way. Keep the share of typed answers right after a correction word (but, instead,
+now, actually, changed, used to, originally, last year, was going to, sorry, in the end) **at 30%
+or less**; tests 1–30 average 49%.
+
 ## Blueprint per part
 
 | Part | Who | Length (words) | Usual tasks |
 |---|---|---|---|
-| 1 | Two people, everyday transaction (phone call, enquiry, booking) | 750–950 | Form / note / table completion, ONE WORD AND/OR A NUMBER |
+| 1 | Two (or three) people, everyday transaction: a phone call, at a counter, a survey, friends planning | 750–950 | Form / note / table completion, sometimes with multiple choice, matching, sentence completion or short answers; ONE WORD AND/OR A NUMBER or up to TWO/THREE WORDS |
 | 2 | One speaker (sometimes introduced by a host), everyday social context: tour, talk, radio item | 750–950 | Multiple choice, map/plan labelling, matching, choose two, notes |
 | 3 | Two or three people, education or training: students and/or a tutor discussing an assignment | 850–1050 | Multiple choice, matching opinions, choose two, flow-chart, sentence completion |
-| 4 | One lecturer, academic subject, **no break** | 800–1000 | Note completion, ONE WORD ONLY (sometimes a table or a few MCQs) |
+| 4 | One speaker, academic subject (a lecture, a student’s presentation, a talk to a society), **no break** | 800–1000 | Note completion, ONE WORD ONLY, or a table, flow-chart, sentences, summary, diagram, matching, multiple choice, short answers, with other limits |
 
 Parts 1–3 have **two sections** (a break where the candidate reads the next questions);
 Part 4 has **one**. Section splits are usually 1–5/6–10 (or 1–6/7–10), 11–15/16–20,
@@ -222,6 +267,41 @@ the page says so. Items follow the recording order; options do not.
   between, at the far end, in the corner. A plan of a building uses `room` zones and
   `corridor` paths.
 
+### Diagrams: a machine, a building in cross-section, a piece of equipment
+
+Two forms, both drawn with the same shapes as a map but **without a compass** (keep the top-right
+corner free anyway, it reads better):
+
+- **Letters on the drawing** (“Label the diagram below. Choose the correct letter, A–H”): a `map`
+  group with `"kind": "diagram"`. The items are the parts named in the recording (`"text": "Filter"`).
+- **Typed labels** (“Label the diagram below. Write ONE WORD ONLY for each answer”): a `gap` group
+  with `"layout": "diagram"`, a `map` drawing, and `rows`. Each `spot` carries a question number
+  instead of a letter (`{ "k": "spot", "x": 300, "y": 110, "letter": "35" }`), one per question in
+  the group. The rows are the answer boxes, with any words that go with them:
+  `"rows": ["{35}", "{36} made of brick", "a layer of {37} on the floor"]`.
+
+```json
+{ "type": "gap", "from": 35, "to": 38, "layout": "diagram", "title": "An eighteenth-century ice house",
+  "limit": "ONE WORD ONLY",
+  "map": { "shapes": [
+    { "k": "zone", "x": 0, "y": 300, "w": 600, "h": 100, "fill": "field" },
+    { "k": "round", "x": 300, "y": 230, "rx": 230, "ry": 140, "fill": "grass" },
+    { "k": "round", "x": 300, "y": 250, "rx": 110, "ry": 120, "fill": "plain" },
+    { "k": "path", "pts": [[410, 240], [590, 240]], "w": 26, "fill": "corridor" },
+    { "k": "label", "x": 120, "y": 60, "text": "earth mound" },
+    { "k": "spot", "x": 300, "y": 110, "letter": "35" }, { "k": "spot", "x": 200, "y": 250, "letter": "36" },
+    { "k": "spot", "x": 500, "y": 240, "letter": "37" }, { "k": "spot", "x": 300, "y": 385, "letter": "38" }
+  ] },
+  "rows": ["{35}", "{36} walls", "{37} with several doors", "{38} at the bottom"],
+  "answers": { "35": ["dome"], "36": ["brick"], "37": ["passage"], "38": ["drain"] } }
+```
+
+The speaker goes round the drawing in question order (“at the very top… below that… on the right
+side…”), and what they say must be true of the coordinates, as for a map. Diagram sections are
+spoken at the slower map pace. To look at a drawing: serve the folder and open
+`tools/map-preview.html?t=N`, or render `IL.map.svg(map, title, false)` from `js/render-map.js` in
+Node into an HTML file and screenshot it with headless Chrome.
+
 ## Writing speech the voices can say
 
 The recording is made by a speech engine. Write exactly what the speaker says, with these
@@ -281,5 +361,7 @@ add a stray sound before a single letter said alone.
 2. Read each question against the transcript as a candidate would: exactly one option or word
    fits, the distractor is clearly rejected, and the answer is heard after the previous one.
 3. Every typed answer is in the recording, spelled as the key spells it, and keeps to the limit.
-4. Maps: walk the directions on the coordinates.
-5. `node tools/format-test.cjs N`.
+4. Maps and diagrams: walk the directions on the coordinates.
+5. `node tools/variety.cjs N`: no more than 30% of typed answers after a correction word, and
+   nothing in Part 1 or Part 4 flagged as built like the old tests.
+6. `node tools/format-test.cjs N`.

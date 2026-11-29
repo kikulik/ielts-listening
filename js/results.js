@@ -16,6 +16,8 @@
     flow: 'Flow-charts follow the order of a process. Listen for sequence words: first, then, after that, finally.',
     sentences: 'Sentence completion: the answer must fit the grammar of the sentence and keep to the word limit.',
     summary: 'Summary completion: read the whole summary first and predict the kind of word for each gap.',
+    short: 'Short-answer questions: underline the question word (what, where, how many) and listen for that kind of answer. Keep to the word limit.',
+    diagram: 'Diagram labelling: look at the drawing first and name to yourself what each part might be. The speaker goes round the drawing in order: top, bottom, inside, next to.',
     mcq: 'Multiple choice: usually every option is mentioned. Listen for the one that answers the exact question, and for words like “but”, “actually” and “in the end”.',
     multi: 'Choose two: cross out options as the speakers reject them. Each right letter is a mark, so always choose two.',
     match: 'Matching: read the box first and think of other ways to say each option. The speakers rarely use the same words.',

@@ -1,0 +1,421 @@
+{
+  "id": 35,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Joining clubs in a new city",
+      "context": "a woman phoning a friend for advice about joining clubs in the city she has just moved to",
+      "speakers": { "E": { "name": "Ellie", "g": "f", "accent": "gb" }, "D": { "name": "Dana", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 7,
+          "lines": [
+            ["E", "Hi, Dana, it's Ellie. Is this a good time?"],
+            ["D", "Ellie! Sure, I'm just walking home from work. How's the new flat?"],
+            ["E", "It's lovely, thanks. The trouble is, apart from you and the people in my office, I don't know anyone here. So I've decided to join a club or two, and as you've lived here for six years, you're the person to ask."],
+            ["D", "Good plan. That's how I met most of my friends when I came over from Boston. Got something to write on?"],
+            ["E", "Yes, I've got a notebook right here. Go ahead."],
+            ["D", "OK. The first one is the running club in Abbey Park. You ran a lot at university, didn't you?"],
+            ["E", "I did, though I'm horribly unfit these days."],
+            ["D", "That won't matter. They divide everybody into groups according to how fast they run, so nobody gets left behind. In the summer, they meet at the bandstand in the middle of the park. From October to March, when it gets dark so early, they meet at the [[1|boathouse]] by the lake, because there are lights outside and a room where you can leave your bag."],
+            ["E", "So it'll be the boathouse for me, at this time of year. And what day do they run?"],
+            ["D", "Wednesday evenings, at half past six."],
+            ["E", "Wednesdays? That's odd. A woman at work told me the Abbey Park runners go out on Mondays."],
+            ["D", "No, it's a [[2|Wednesday]] club, and it always has been. I went every week for two years. She's probably thinking of the athletics club at the stadium."],
+            ["E", "OK. What else have you got?"],
+            ["D", "Well, if you'd like something more creative, the arts centre on Mill Street runs evening classes. There's life drawing, printmaking and jewellery-making, and those are all really for people who've done some before. The one that takes complete beginners is [[3|pottery]]."],
+            ["E", "Oh, I've always wanted to have a go at that. Is it expensive?"],
+            ["D", "It's £90 for a ten-week course, and that includes all your clay. You don't have to sign up straight away, either. They'll let you come to one class for [[4|free]], so you can see whether you like it before you pay anything."],
+            ["E", "That's good of them. And when is it?"],
+            ["D", "Thursdays, from seven till nine. Then there's a board games evening I sometimes go to, at the Lantern Café, near the railway station. It's mostly long strategy games, not party games."],
+            ["E", "That sounds fun. When's that?"],
+            ["D", "Sundays, from about six. The café's tiny, though, so you have to book a table in advance with the woman who organises it. Her name's Gwen Haddow."],
+            ["E", "Gwen Haddon?"],
+            ["D", "No, [[5|Haddow]]. H-A-D-D-O-W. Her email address is on the café's website."],
+            ["E", "Got it. And the last one?"],
+            ["D", "If you want to get outdoors, there's a conservation group that works on the nature reserves around the city, clearing ponds and planting hedges. They go out every Saturday, and a minibus takes everyone to wherever they're working that week. It leaves from outside, oh, what's it called? That big old building at the top of Castle Hill, with the clock tower."],
+            ["E", "Do you mean the [[6|museum]]? I walked past it yesterday."],
+            ["D", "That's the one. It goes at nine sharp, and it won't wait for anyone."],
+            ["E", "And will I need to bring anything? I haven't got any proper boots."],
+            ["D", "Don't worry about boots. They have a whole cupboard full of them in every size, and they hand out gloves and tools as well. Just remember to take your own [[7|lunch]]. Don't bother taking anything to drink, because they make tea for everybody on a camping stove."],
+            ["E", "Brilliant."]
+          ]
+        },
+        {
+          "from": 8,
+          "to": 10,
+          "lines": [
+            ["E", "This is so helpful, Dana. I think I'll try all four. The thing is, I always feel awkward walking into a room full of strangers. Have you got any tips?"],
+            ["D", "Oh, everybody feels like that. The main thing is not to make up your mind too quickly. [[8|Go along to three or four different groups before you decide which one to stick with]], because nobody's first evening anywhere is typical."],
+            ["E", "That makes sense. The running club says you save £20 if you pay for the whole year at once. Is that worth doing?"],
+            ["D", "I wouldn't. You might not stay, and they don't give refunds. Pay by the month until you're sure."],
+            ["E", "OK. I was also thinking of asking Priya from work to come with me the first time, so I'm not on my own."],
+            ["D", "Hmm, I'd go by yourself, honestly. If you take a friend, the two of you just end up chatting to each other all evening. When you're on your own, you have to talk to new people."],
+            ["E", "I suppose so. I'm terrible at starting conversations, though."],
+            ["D", "Well, here's a trick. [[9|Get there ten minutes before things start]]. That's when everyone's standing around with nothing to do, so it's easy to say hello. If you turn up late, everyone's busy."],
+            ["E", "Good idea. And should I stick to clubs near my flat, do you think? Some of these are quite a long way from me."],
+            ["D", "I wouldn't let that put you off. The buses here are really good, even at weekends."],
+            ["E", "Oh, and someone said the noticeboard in the central library has posters for every club in the city."],
+            ["D", "It does, but half of them are years out of date. The council website has a much better list. And one last thing. Once you've been a few times, [[10|offer to help out, with making the tea, say, or putting the chairs away]]. It sounds silly, but having a job to do is the quickest way to get to know everybody."],
+            ["E", "Thanks, Dana, that's great advice. Coffee next weekend? I'll tell you how I've got on."],
+            ["D", "I'd love that. Good luck!"]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 7,
+          "layout": "table",
+          "title": "Clubs Dana recommends",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Activity", "Place", "Day", "Notes"],
+            ["running", "the {1}, Abbey Park (in the winter months)", "{2} evenings", "groups based on speed"],
+            ["{3} (no experience needed)", "arts centre, Mill Street", "Thursday", "trial class is {4}"],
+            ["board games", "Lantern Café, near the station", "Sunday", "book with the organiser, Gwen {5}"],
+            ["conservation work", "minibus from outside the {6}", "Saturday", "{7} not provided"]
+          ],
+          "answers": { "1": ["boathouse"], "2": ["Wednesday", "Wednesdays"], "3": ["pottery"], "4": ["free"], "5": ["Haddow"], "6": ["museum"], "7": ["lunch"] }
+        },
+        {
+          "type": "multi",
+          "from": 8,
+          "to": 10,
+          "stem": "Which THREE things does Dana advise Ellie to do?",
+          "options": [
+            "visit several clubs before committing to one",
+            "take a colleague to her first session",
+            "pay for a year's membership in advance",
+            "choose clubs that are close to her home",
+            "arrive before a session begins",
+            "find clubs on the library noticeboard",
+            "volunteer to do small jobs"
+          ],
+          "answer": ["A", "E", "G"]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A walk round a market town",
+      "context": "a guide talking to a group at the start of a walk round a historic market town",
+      "speakers": { "T": { "name": "Tom", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["T", "Good morning, everyone, and welcome to Wexley. My name's Tom, and I'll be your guide on this morning's walk. It takes about two hours, with a break for tea halfway round, and it's all on level ground, so there are no hills to worry about. Before we set off, I'd like to point out a few useful places on the map in your leaflet. The town centre is small, but the old streets can be confusing if you don't know them."],
+            ["T", "We're standing by the Market Cross, right in the middle of the Market Place, where there's been a market every Thursday for more than seven hundred years. The large building on the north side of the square is the Town Hall. Visitors looking for the toilets often try the door at the east end of the Town Hall, but that's the entrance to the council offices, and it's locked at weekends. [[11|The public toilets are round at the back of the building, on the side facing north]], so you'll need to walk all the way round the Town Hall to find them."],
+            ["T", "If you'd like a guidebook or a bus timetable later, the information centre is very close. [[12|Just cross the High Street, and you'll see it directly opposite the spot where we're standing]]. It's open until five, and the staff there are very friendly."],
+            ["T", "At about eleven o'clock, we'll stop for a break at the Copper Kettle tea room. To get there, you leave the square by Sheep Street, which runs east from the Market Place. You'll pass the car park on your left, and [[13|the tea room is on the right-hand side, directly across the street from the car park]]. If you get as far as the antique shop on the left, at the far end of the street, you've gone too far."],
+            ["T", "We'll finish the walk beside the river, in the riverside gardens. [[14|To find them, walk down Bridge Street, and they're on your left, just before you reach the bridge]]. There are plenty of benches there, and it's a lovely place to sit if the weather's kind to us."],
+            ["T", "And finally, if anyone needs to catch the bus back to the railway station afterwards, the stop you want is on the High Street. [[15|It's on this side of the road, just past the end of Church Lane, beside the churchyard wall]]. Please don't wait at the stop opposite, because buses from there go the other way, out to the villages."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["T", "Right. As we go round, I'll be telling you about some of the town's historic buildings. What I love about Wexley is that so many of its old buildings are still in use, though hardly any of them are doing the job they were built for. So here's a little preview of five of them."],
+            ["T", "Our first stop will be the library on Church Lane. Because of its tall arched doorways, a lot of visitors assume it was once a chapel. It wasn't, although there was a chapel further up the lane until the 1950s. The doorways are so wide because [[16|this was where the town kept its fire engine]], which was pulled by horses until the 1920s. The firemen moved to a new building in 1962, and the library opened here a few years later."],
+            ["T", "After that, we'll walk back to Sheep Street, where there's a wonderful second-hand bookshop. It's in the building with the grand stone front and the date 1874 carved above the door. Some people will tell you it was the town's first cinema, but that was the building next door, which is a supermarket today. [[17|For over a hundred years, local farmers came here to pay in their money and arrange loans]], and the bookshop's owners keep their most valuable books in the old safe, down in the basement."],
+            ["T", "Then we'll make our way along the High Street to Romano's, the Italian restaurant. Look out for the wide archway at the side of it. [[18|Before the railway arrived in the 1840s, the London coaches stopped here to change horses, and passengers could get a hot meal and a bed for the night]]. The horses were kept in the yard behind the archway, which is where the restaurant has its garden today."],
+            ["T", "Just beyond it, you'll see the doctors' surgery, which has a little bell tower on the roof. Again, people often take it for a place of worship, but [[19|the bell was rung every morning to call the town's children in for their lessons]], from 1850 right up to the 1960s, when a larger building was put up on the edge of town."],
+            ["T", "And our last building, just before we reach the river, is the youth hostel. It's a cheerful place these days, full of walkers and cyclists, but if you look closely at the windows on the ground floor, you'll see they still have iron bars. [[20|That's because for two hundred years this was the town gaol, where people were locked up to wait for their trial]]. Right, if everyone's ready, let's begin with the Town Hall."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "map",
+          "from": 11,
+          "to": 15,
+          "kind": "map",
+          "title": "Wexley town centre",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "plain" },
+              { "k": "zone", "x": 20, "y": 20, "w": 125, "h": 225, "fill": "grass" },
+              { "k": "zone", "x": 40, "y": 50, "w": 85, "h": 60, "fill": "building", "label": "St Peter's Church" },
+              { "k": "label", "x": 82, "y": 190, "text": "churchyard" },
+              {
+                "k": "path",
+                "pts": [[0, 360], [600, 360]],
+                "w": 26,
+                "fill": "water",
+                "label": "River Wend"
+              },
+              {
+                "k": "path",
+                "pts": [[165, 0], [165, 300]],
+                "w": 24,
+                "fill": "road",
+                "label": "Church Lane"
+              },
+              {
+                "k": "path",
+                "pts": [[410, 180], [600, 180]],
+                "w": 22,
+                "fill": "road",
+                "label": "Sheep Street"
+              },
+              {
+                "k": "path",
+                "pts": [[470, 300], [470, 400]],
+                "w": 22,
+                "fill": "road",
+                "label": "Bridge Street"
+              },
+              {
+                "k": "path",
+                "pts": [[0, 300], [600, 300]],
+                "w": 28,
+                "fill": "road",
+                "label": "High Street"
+              },
+              { "k": "zone", "x": 200, "y": 130, "w": 210, "h": 150, "fill": "paving", "label": "Market Place" },
+              { "k": "zone", "x": 235, "y": 55, "w": 140, "h": 55, "fill": "building", "label": "Town Hall" },
+              { "k": "zone", "x": 440, "y": 70, "w": 90, "h": 85, "fill": "parking", "label": "Car park" },
+              { "k": "you", "x": 300, "y": 230 },
+              { "k": "spot", "x": 130, "y": 332, "letter": "A" },
+              { "k": "spot", "x": 485, "y": 215, "letter": "B" },
+              { "k": "spot", "x": 300, "y": 30, "letter": "C" },
+              { "k": "spot", "x": 540, "y": 332, "letter": "D" },
+              { "k": "spot", "x": 115, "y": 268, "letter": "E" },
+              { "k": "spot", "x": 400, "y": 85, "letter": "F" },
+              { "k": "spot", "x": 300, "y": 332, "letter": "G" },
+              { "k": "spot", "x": 565, "y": 150, "letter": "H" }
+            ]
+          },
+          "items": [
+            { "q": 11, "text": "Public toilets", "answer": "C" },
+            { "q": 12, "text": "Information centre", "answer": "G" },
+            { "q": 13, "text": "Tea room", "answer": "B" },
+            { "q": 14, "text": "Riverside gardens", "answer": "D" },
+            { "q": 15, "text": "Bus stop for the station", "answer": "E" }
+          ]
+        },
+        {
+          "type": "match",
+          "from": 16,
+          "to": 20,
+          "lead": "What was each building used for in the past?",
+          "boxTitle": "Past uses",
+          "options": ["a bank", "a chapel", "a cinema", "a coaching inn", "a fire station", "a prison", "a school"],
+          "items": [
+            { "q": 16, "text": "the library", "answer": "E" },
+            { "q": 17, "text": "the bookshop", "answer": "A" },
+            { "q": 18, "text": "the Italian restaurant", "answer": "D" },
+            { "q": 19, "text": "the doctors' surgery", "answer": "G" },
+            { "q": 20, "text": "the youth hostel", "answer": "F" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Planning a survey on reading habits",
+      "context": "two students planning a survey on how young adults choose what to read",
+      "speakers": { "M": { "name": "Marcus", "g": "m", "accent": "us" }, "I": { "name": "Isla", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["I", "Marcus, have you got a minute? I'd like to sort out the plan for our survey before we see Dr Okoro on Friday."],
+            ["M", "Sure. I've been thinking about it too. So our question is how people between eighteen and twenty-five decide what to read next. We're agreed on that?"],
+            ["I", "Yes. And I've drafted most of the questionnaire. It's mainly multiple-choice, with two open questions at the end, where people can explain things in their own words."],
+            ["M", "Great. How long does it take to fill in?"],
+            ["I", "About eight minutes, I think. We won't know for certain until somebody tries it, which brings us to the next stage. Before it goes out, we need to pilot it. I'd like to try it on our [[21|flatmates]], rather than anyone from our seminar group. They've heard us talking about this project for weeks, so they'd know exactly what we're hoping to find."],
+            ["M", "Good point. Our flatmates won't care what the answers are. Then what? Can we just send it out?"],
+            ["I", "No, it has to be approved first, by the, oh, what's it called? The people who have to check every project that involves asking the public questions."],
+            ["M", "The [[22|ethics committee]]."],
+            ["I", "That's it. Dr Okoro says they can take up to two weeks, so we need to get it to them as soon as the pilot's finished."],
+            ["M", "OK. Then we've got to get people to fill it in. I think we should do it two ways, online and on paper. For the paper copies, I thought we could go along to the book swaps."],
+            ["I", "Bookshops? I don't think the shops would want us standing around with clipboards, scaring off their customers."],
+            ["M", "No, not bookshops. [[23|Book swaps]]. You know, those evenings where people bring along books they've finished and take home someone else's. There's one near us every month, and it gets loads of people our age."],
+            ["I", "Oh, I've heard of those. That's ideal, because everyone there reads."],
+            ["M", "Well, that's a problem in itself, isn't it? We'd only be reaching keen readers. That's why we need the online version as well, for people who don't read so much."],
+            ["I", "True. And when the results come in, I'd like to compare the answers from different age groups, say, eighteen to twenty-one and twenty-two to twenty-five."],
+            ["M", "Not men and women? I'd have thought that was the obvious comparison. Most of the studies we've read look at that."],
+            ["I", "No, I'd still go with [[24|age groups]]. That's what our question's really about, how people's choices change as they leave school and start work. And with only about a hundred responses, we can't split the data up in too many ways."],
+            ["M", "Fair enough. And the last stage is presenting what we've found. Last year's group had to give a talk to the whole department, didn't they?"],
+            ["I", "They did, but the module's changed this year. Now it's a [[25|poster]], at the research fair in June."],
+            ["M", "Good. I'd much rather stand next to a poster than give a talk."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["M", "There's something else I wanted to ask you about the questionnaire. What are we doing about audiobooks? Do they count as reading?"],
+            ["I", "I've been wondering about that. My first thought was to leave them out altogether, just to keep things simple."],
+            ["M", "But then we'd miss a lot of people. My cousin listens to three or four a month on her way to work, and she'd tell you she's a big reader."],
+            ["I", "That's true. I suppose we could ask about them in a separate survey later on."],
+            ["M", "We'll never have time for a second survey. [[26|I think we should count an audiobook in exactly the same way as any other book]]."],
+            ["I", "Yes, all right. It's the choosing we're interested in, not how people get through the book once they've chosen it."],
+            ["M", "OK. So what do you think the biggest influence will turn out to be? I'd guess friends, though that's not very exciting."],
+            ["I", "Friends will be up there, of course. I don't think newspaper reviews will count for much, because hardly anyone our age reads them. Bookshop staff can be brilliant, but you only talk to them once you're already in the shop. And prizes probably matter more to older readers. [[27|My bet is that short videos people post online about books they've loved will come out on top]]. My sister buys almost everything she's seen recommended that way."],
+            ["M", "We'll see. Then there's the question about how many books people read in a year."],
+            ["I", "Will people know what to count, though? Comics, say, or books they gave up on halfway?"],
+            ["M", "We explain that at the top of the page, so that shouldn't be a problem. And it's a quick question, so I doubt anyone will skip it. What worries me is that [[28|people like to seem well-read, so they'll push the number up]], probably by quite a lot."],
+            ["I", "Yes, that's a real risk. Maybe we should ask about the last month instead of the whole year. It's easier to be honest about a short period."],
+            ["M", "Good idea. And what about question twelve, where people buy their books? I'm not sure it belongs."],
+            ["I", "It isn't making the questionnaire too long. Even with it, the whole thing only takes eight minutes. And Dr Okoro didn't object to it when she saw the first draft."],
+            ["M", "No. And I know Hassan's group are researching bookshops, but they're surveying older people, so there's no overlap. My worry is that [[29|it's about buying, and our question is about choosing]]. Somebody might choose a book and then borrow it from the library."],
+            ["I", "You're right. It doesn't fit with what we're asking. Let's take it out. So, what's next? Should we start booking our visits to the book swaps?"],
+            ["M", "Not until the committee's approved it. And the literature review can wait until next week. [[30|I'd say we make these changes tonight and email the new version to Dr Okoro]], so she's had a chance to look at it before Friday."],
+            ["I", "Good idea. I'll do the edits this evening and send them to you first."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 25,
+          "layout": "flow",
+          "title": "Stages of the survey",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Write the questionnaire: mostly multiple-choice, with two open questions",
+            "Pilot the questionnaire with {21}",
+            "Get approval from the {22}",
+            "Hand out paper copies at {23}; share an online version",
+            "Look at how answers differ between {24}",
+            "Show the findings on a {25} at the research fair"
+          ],
+          "answers": { "21": ["flatmates", "our flatmates"], "22": ["ethics committee"], "23": ["book swaps"], "24": ["age groups"], "25": ["poster"] }
+        },
+        {
+          "type": "mcq",
+          "from": 26,
+          "to": 30,
+          "items": [
+            {
+              "q": 26,
+              "stem": "What do the students decide about audiobooks?",
+              "options": [
+                "They should be left out of the survey.",
+                "They should be the subject of a separate survey.",
+                "They should be counted like other books."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 27,
+              "stem": "What does Isla expect will have the most influence on young adults' choices?",
+              "options": ["reviews in newspapers", "advice from bookshop staff", "literary prizes", "recommendations in online videos"],
+              "answer": "D"
+            },
+            {
+              "q": 28,
+              "stem": "What problem does Marcus see with the question about the number of books read?",
+              "options": [
+                "People may give a figure that is higher than the truth.",
+                "People may be unsure what to include.",
+                "People may leave the question out."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "Why do the students decide to remove the question about where people buy books?",
+              "options": [
+                "It would make the questionnaire too long.",
+                "It is not relevant to their research question.",
+                "Their tutor advised against it.",
+                "Another group is already researching the topic."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 30,
+              "stem": "What will the students do next?",
+              "options": ["arrange their visits to the book swaps", "send their tutor an updated questionnaire", "work on their literature review"],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Building the London Underground",
+      "context": "part of a lecture on the building of the London Underground",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. Today we're looking at how the London Underground was built, from the first line in the 1860s to the first deep-level tube at the end of the nineteenth century. I'll focus on the engineering, but also on what it was like to travel on those early lines."],
+            ["L", "Let's start with the problem the Underground was meant to solve. By the 1850s, London's streets were among the most crowded in the world. The main-line railways had been kept out of the centre, so their stations were built round the edge, at places like Paddington, Euston and King's Cross. Passengers arriving there had to cross the city by horse-drawn bus or cab, and the traffic was often at a standstill. A City lawyer called Charles Pearson proposed a solution: a railway running underneath the streets."],
+            ["L", "The result was the Metropolitan Railway, which linked Paddington with Farringdon, on the edge of the City. Work started in 1860, and after nearly three years of digging, the first passengers travelled on it in January [[31|1863]]. Around 38,000 people rode on the line on the first day alone."],
+            ["L", "The method the engineers used is known as cut and cover. Gangs of labourers dug a deep trench, built brick walls along its sides, then roofed it over and put the surface back on top. It was far cheaper to dig under a road than under buildings, which the company would have had to buy and knock down, so for most of its length the trench followed the line of existing [[32|roads]], in particular the New Road, today's Marylebone Road and Euston Road."],
+            ["L", "Even so, cut and cover caused enormous disruption. Roads were closed for months, and every gas pipe, water main and sewer in the way had to be moved. One of these caused the worst setback of all. In 1862, the Fleet [[33|sewer]], which carried one of London's lost rivers, burst and flooded a long stretch of the works."],
+            ["L", "Then there was the smoke. The steam engines were designed to turn their used steam back into water in the tunnels, but the air underground was still thick with fumes. So wherever possible, gaps were left in the roof to let the smoke out. In Leinster Gardens, in Bayswater, two of the houses in an elegant terrace aren't houses at all, just a front wall with painted windows, hiding an open stretch of line where the engines could let off steam."],
+            ["L", "Cut and cover had another limitation: you can't dig a trench under a river, or under large buildings. For that, you need a proper tunnel, and the key invention here was the tunnelling shield. The first was designed by Marc Brunel, the father of Isambard Kingdom Brunel, to build the Thames Tunnel, which was finally completed in 1843 after nearly twenty years. His shield was a huge rectangular iron frame, and the tunnel behind it was lined with brick."],
+            ["L", "The next big step came in 1869, when an engineer called Peter Barlow and a young man named James Greathead built the Tower Subway, a small tunnel under the Thames near the Tower of London. They used a round shield, much smaller than Brunel's, and they lined the tunnel with [[34|rings]] of cast iron rather than brick. That made the work much faster, and the whole tunnel was dug in less than a year."],
+            ["L", "The Tower Subway also showed how much the ground mattered. It was dug through London [[35|Clay]], which lies under most of central and north London in a thick layer. It's firm, it's easy to cut, and very little water passes through it, so for tunnelling it's close to ideal. In much of south London, the clay is thinner, and there's far more wet sand and gravel, which is much harder to dig through. That's partly why there are so few tube lines south of the river, though competition from surface railways mattered at least as much."],
+            ["L", "The first true deep-level railway was the City and South London, which opened in 1890 and ran from the City, under the river, to Stockwell. Greathead was the engineer, and he used an improved version of his shield. The plan had been to pull the trains with a moving cable, as on the Tower Subway. But the firm that was going to supply the cable equipment went out of business, so the directors took a gamble on something completely new: [[36|electric]] locomotives. It was the world's first major electric railway."],
+            ["L", "Travelling on it was quite unlike using other railways. On most lines, you bought a ticket at a booking office, and a collector checked it at the end of your journey. The City and South London had neither. Everyone paid the same fare, twopence, however far they were going, and went through a [[37|turnstile]] at the entrance."],
+            ["L", "The platforms were deep underground, so the stations had lifts. Students often ask me whether there were escalators as well. There weren't. The first escalator on the Underground wasn't installed until 1911, at Earl's Court. So it was [[38|lifts]] that took passengers down to the trains and back up again."],
+            ["L", "The carriages were rather strange, too. Since there was nothing to see in a tunnel, the designers decided that windows weren't really necessary, so there were only narrow ones, up near the roof. With their high padded seats as well, the carriages were soon known as padded [[39|cells]]."],
+            ["L", "The line was a success, and in 1900 the Central London Railway opened, running from Shepherd's Bush to the Bank. It also charged a single fare of twopence, which is why it was nicknamed the Twopenny Tube. To begin with, its trains were pulled by heavy electric locomotives, and people living along the route complained that their houses shook whenever a train passed underneath. So in 1903, the company got rid of its locomotives, and the motors were placed underneath some of the [[40|carriages]] themselves, spreading the weight along the train. That's still how tube trains work today."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "table",
+          "title": "Two ways of building the Underground",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Method", "Early example", "How the work was done", "Notes"],
+            [
+              "cut and cover",
+              "Metropolitan Railway, opened in {31}",
+              "a trench was dug, mostly under {32}, then roofed over",
+              "works flooded in 1862 when a {33} burst"
+            ],
+            [
+              "tunnelling shield",
+              "Tower Subway, under the Thames",
+              "a round shield moved forward; the tunnel was lined with cast-iron {34}",
+              "suits London {35}, which is firm and keeps water out"
+            ]
+          ],
+          "answers": { "31": ["1863", "January 1863"], "32": ["roads"], "33": ["sewer"], "34": ["rings"], "35": ["Clay"] }
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "summary",
+          "title": "The first deep-level lines",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The City and South London Railway opened in 1890. Its trains were meant to be pulled by a cable, but the company used {36} locomotives. There were no tickets: everyone paid twopence at a {37}. Passengers reached the platforms in {38}, and because of their high seats and small windows, the carriages were called 'padded {39}'.",
+            "The Central London Railway opened in 1900. Its heavy locomotives shook houses above the line, so in 1903 they were replaced by motors fixed beneath the {40}."
+          ],
+          "answers": { "36": ["electric"], "37": ["turnstile"], "38": ["lifts", "lift"], "39": ["cells"], "40": ["carriages"] }
+        }
+      ]
+    }
+  ],
+  "say": {
+    "Leinster Gardens": "Lenster Gardens",
+    "Marylebone Road": "Marleybone Road",
+    "Brunel": "Broonell",
+    "twopence": "tuppence",
+    "Twopenny Tube": "Tuppenny Tube"
+  }
+}

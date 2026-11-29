@@ -106,8 +106,8 @@ function sectionSegs(lines, cast, say, map) {
   });
 }
 
-/* A section with map or plan labelling questions. */
-const isMap = (part, sec) => part.groups.some(g => g.type === 'map' && g.from <= sec.to && g.to >= sec.from);
+/* A section with map, plan or diagram labelling questions. */
+const isMap = (part, sec) => part.groups.some(g => (g.type === 'map' || g.layout === 'diagram') && g.from <= sec.to && g.to >= sec.from);
 
 const digest = segs => crypto.createHash('sha1').update(JSON.stringify({ VERSION, SPEED, segs })).digest('hex').slice(0, 16);
 

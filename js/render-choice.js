@@ -30,7 +30,7 @@
   }
 
   const match = g => IL.renderGap.optionBox(g.options, g.boxTitle) + grid(g.items, g.options.map((_, i) => L(i)));
-  const map = g => `${g.title ? `<p class="task-title">${IL.esc(g.title)}</p>` : ''}${IL.map.svg(g.map, g.title)}${grid(g.items, IL.map.letters(g.map))}`;
+  const map = g => `${g.title ? `<p class="task-title">${IL.esc(g.title)}</p>` : ''}${IL.map.svg(g.map, g.title, g.kind !== 'diagram')}${grid(g.items, IL.map.letters(g.map))}`;
 
   IL.renderChoice = { mcq, multi, match, map };
 })(window.IL);

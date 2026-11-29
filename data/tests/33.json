@@ -1,0 +1,371 @@
+{
+  "id": 33,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Choosing a campsite",
+      "context": "two friends deciding which campsite to book for a weekend",
+      "speakers": { "E": { "name": "Ellie", "g": "f", "accent": "gb" }, "J": { "name": "Josh", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 5,
+          "lines": [
+            ["E", "Josh, have you got a few minutes? I'm trying to book somewhere for our camping weekend, and I've got it down to three sites. I could do with a second opinion before I pay for anything."],
+            ["J", "Sure, go ahead. Which ones are they?"],
+            ["E", "Hollin Bank Farm, Kettle Beck and Larchwood. They're all about an hour and a half from here, so it really comes down to what they've got."],
+            ["J", "Okay. Well, I don't want to be driving to a supermarket every time we run out of milk. Can you buy food at any of them?"],
+            ["E", "Let me see. Hollin Bank looks like the best bet for that. [[1|They've turned the old dairy into a little shop, and they sell bread, eggs and milk]], and things like tins and matches as well. Kettle Beck had a shop by the entrance, but there's a notice on the website saying it's closed for good. And Larchwood's right in the middle of a forest, so you'd have to take everything with you."],
+            ["J", "Good. And what about fires? For me, the best part of camping is sitting round a fire after dark."],
+            ["E", "Hollin Bank's a definite no, I'm afraid. They don't allow fires of any kind, because of the hay in the barns. [[2|At Larchwood every pitch has its own fire pit]], and you're allowed to collect fallen wood in the forest. Kettle Beck lets you have a barbecue if it's raised off the grass, but no open fires."],
+            ["J", "Now that sounds great. What are the showers like? I'm not going two days without a shower."],
+            ["E", "Kettle Beck wins on that one. [[3|They've got a brand-new shower block, and the hot water's included in the price of the pitch]]. Hollin Bank has showers too, but they take coins: a pound for four minutes. And Larchwood hasn't got any. There are toilets and a cold tap, and that's it."],
+            ["J", "That's more like it. And can we park next to the tent? I'm bringing a lot of stuff."],
+            ["E", "Not at Larchwood. [[4|They don't let cars onto the field at all]]. You leave the car by the gate, and they lend you a wheelbarrow to take everything to your pitch. At the other two you can park right beside the tent."],
+            ["J", "A wheelbarrow? I kind of like that."],
+            ["E", "One more thing. The forecast for that weekend is really hot, so I'd love somewhere to swim."],
+            ["J", "Isn't Hollin Bank right next to a lake?"],
+            ["E", "It's next to a reservoir, and swimming's not allowed. There are signs all along the fence. Kettle Beck is the one for that. [[5|A stream runs along the bottom of the site, and there's a deep pool in it where people swim]]. There are photos of children jumping in off the rocks. Larchwood hasn't got any water nearby at all."],
+            ["J", "So Larchwood's got the fires, and Kettle Beck's got the swimming and the hot showers."],
+            ["E", "And I've just looked, and Larchwood's full that weekend anyway."],
+            ["J", "Well, that settles it, then. Kettle Beck."]
+          ]
+        },
+        {
+          "from": 6,
+          "to": 10,
+          "lines": [
+            ["E", "Right, I'm on their booking page. Two adults, two nights. For a Friday and a Saturday, it's [[6|£13]] each per night. It's only eleven pounds during the week, which is a shame."],
+            ["J", "Well, that's still pretty good for a weekend. Do we have to pay for the car?"],
+            ["E", "Two pounds a night. I'll pay that, since you're doing the driving."],
+            ["J", "Deal. What's next?"],
+            ["E", "It wants us to choose a field. There's Heron Field and Oak Field."],
+            ["J", "Oh, I read the reviews last night. Go for [[7|Oak]] Field. Everyone says it's flatter and quieter. Heron Field's right by the stream, which sounds lovely, but that's where all the families with small children go, and apparently it gets pretty noisy."],
+            ["E", "Oak Field, then. There we are. And it says there are trees along one side, so we'll get a bit of shade."],
+            ["J", "Perfect."],
+            ["E", "Right, I'm paying. And that's gone through. Oh, the confirmation's got something useful on it. The office closes at six, and after that the gate's locked, so if you arrive late you need a code for the keypad."],
+            ["J", "We'll definitely need that. I don't finish work until five on Friday."],
+            ["E", "The code is [[8|DN74]]."],
+            ["J", "Let me put it in my phone. DM74."],
+            ["E", "No, not M. It's N, for November."],
+            ["J", "DN74. Got it."],
+            ["E", "And on Sunday we have to be off the pitch by [[9|11]]."],
+            ["J", "Eleven? Are you sure? I thought it said twelve on their home page."],
+            ["E", "Let me check. No, it's eleven. It's in the booking conditions, and they charge you for an extra night if you're late."],
+            ["J", "Okay, eleven it is. We'll just have to pack up straight after breakfast."],
+            ["E", "So what are you bringing?"],
+            ["J", "Well, I've got the tent, my stove and two chairs. They sell gas and charcoal at the office, so there's no need to carry those. Could you do the food? And your [[10|mallet]], if you've still got it. The reviews say the ground in Oak Field is so hard you can't get the pegs in without one."],
+            ["E", "I have. It's in the cupboard with my old tent. Food and a mallet, then. I'll write it all down."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 1,
+          "to": 5,
+          "lead": "Which campsite has each of the following features?",
+          "boxTitle": "Campsites",
+          "options": ["Hollin Bank Farm", "Kettle Beck", "Larchwood"],
+          "items": [
+            { "q": 1, "text": "a shop selling food", "answer": "A" },
+            { "q": 2, "text": "campfires allowed", "answer": "C" },
+            { "q": 3, "text": "free hot showers", "answer": "B" },
+            { "q": 4, "text": "no cars beside the tents", "answer": "C" },
+            { "q": 5, "text": "a place to swim", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 6,
+          "to": 10,
+          "layout": "notes",
+          "title": "Camping weekend",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# Booking",
+            "- campsite: Kettle Beck, Friday and Saturday nights",
+            "- price per person per night: £{6}",
+            "- pitch in {7} Field",
+            "# Arriving",
+            "- office closes at 6 pm",
+            "- after that, keypad code for the gate: {8}",
+            "# Leaving",
+            "- Sunday: leave the pitch by {9} am",
+            "# To take",
+            "- Josh: tent, stove, chairs",
+            "- Ellie: food and a {10}"
+          ],
+          "answers": { "6": ["13"], "7": ["Oak"], "8": ["DN74"], "9": ["11", "11am", "eleven"], "10": ["mallet"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Safety on the mountain",
+      "context": "a ranger giving a safety talk at a mountain visitor centre",
+      "speakers": { "R": { "name": "Moira", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 13,
+          "lines": [
+            ["R", "Good morning, everyone, and welcome to the Haskett Pike visitor centre. I'm Moira, and I'm one of the rangers here. Before you set off up the mountain, I'd like to spend a few minutes on safety. I don't want to frighten anyone: thousands of people walk up the Pike every summer and come back with nothing worse than tired legs. Even so, our mountain rescue team, who are all volunteers, are called out around fifty times a year."],
+            ["R", "So, let's start with the weather. Most of you will have looked at a forecast on your phone this morning and seen a lot of sunshine. That forecast is almost certainly for the town. At the summit, nearly nine hundred metres higher, it's usually several degrees colder, the wind is much stronger, and cloud can come down very quickly. [[11|We put a forecast for the summit on the board by the door every morning, and I'd ask you all to read it before you go]]."],
+            ["R", "People often ask at the desk whether they need a GPS device. For the main path, the answer is no. A paper map and a compass will do the job perfectly well, as long as you know how to use them, and they don't run out of battery."],
+            ["R", "The next thing is important. [[12|Tell someone at home which route you're taking and roughly what time you expect to be back]], and agree what they should do if they haven't heard from you by then. Some walkers leave a note on the dashboard of their car. Please don't do that. Nobody checks the car park until the evening, and a note like that tells a thief the car will be empty all day. And unlike in some countries, there's no book here for walkers to sign, so that person at home really matters."],
+            ["R", "A few of you have asked about the guided walk to the summit at eleven. I'm afraid it's fully booked today, so that will have to wait for another visit."],
+            ["R", "And last of all, your phones. If something goes wrong up there, you may find you've got enough signal to send a text but not enough to make a call. In the UK you can text 999 in an emergency, but only if your phone has been registered for the service first. [[13|It only takes a couple of minutes: you send the word 'register' to 999 and then follow the instructions in the reply]]. You've still got a signal here in the car park, so please do it before you leave."]
+          ]
+        },
+        {
+          "from": 14,
+          "to": 20,
+          "lines": [
+            ["R", "Now, what should you do if something does go wrong? Say someone in your group slips and hurts an ankle, or you realise that one of you is missing. The first thing is to stop and think, because people in a hurry often get hurt themselves while they're trying to help."],
+            ["R", "Look at where everyone else is standing. There are no cliffs on the main path, and the only animals you'll meet are sheep. What can do real harm, on the steep section just below the summit, is [[14|loose rock]] that someone above you knocks down. So move the rest of the group somewhere safe before you do anything else."],
+            ["R", "If someone's hurt, don't move them unless they're in danger where they are, and keep them warm. Even on a summer day, a person lying still on a mountainside cools down surprisingly quickly, and a lot of their body heat is lost into the [[15|cold ground]]. So put something underneath them: a spare jacket, a sit mat or an empty rucksack."],
+            ["R", "Next, work out exactly where you are. The most useful thing you can give the rescue team is a [[16|grid reference]] from your map. Someone asked me last week whether a photo of the view would do just as well, since the team know the mountain so well. Would it? It might help, but a six-figure grid reference is still far better, because it puts you within a hundred metres."],
+            ["R", "Then phone 999, or 112, which works just as well. The operator will ask which service you need: fire, police, ambulance or coastguard. Even if someone's injured, the one to ask for is the [[17|police]], because in this country it's the police who call out mountain rescue. After the call, keep your phone switched on, as the team will almost certainly ring you back."],
+            ["R", "What if there's no signal at all? Then you use the international distress signal. In daylight, that's six long blasts on a whistle, then a minute's silence, then six more, and so on. After dark, you do the same with a [[18|torch]]: six flashes, then a pause. If someone has heard or seen you, they'll reply with three blasts or three flashes."],
+            ["R", "Sometimes the team will come by helicopter. If one comes over, the crew need to know whether you're the people who need help. Raise both [[19|arms]] above your head in a Y shape, which means yes. Don't stand with one arm up and the other down: that's the signal for no, we're fine, and they'll fly on."],
+            ["R", "And what if someone in your group goes missing? When I started this job, the advice was for everyone to spread out and search. We don't say that any more, because people get separated and you end up with two lost walkers instead of one. What we tell people now is to stay together and go back to wherever your friend was [[20|last seen]]. If there's no sign of them after a short search, ring 999, just as you would for an injury."],
+            ["R", "Right, that's the serious part over. Enjoy your walk."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 11,
+          "to": 13,
+          "stem": "Which THREE things does the ranger advise the walkers to do before they set off?",
+          "options": [
+            "buy a GPS device",
+            "check the weather forecast for the top of the mountain",
+            "leave a note in their car",
+            "book a place on the guided walk",
+            "tell someone when they expect to return",
+            "write their names in a book at the centre",
+            "set up their phones to send emergency texts"
+          ],
+          "answer": ["B", "E", "G"]
+        },
+        {
+          "type": "gap",
+          "from": 14,
+          "to": 20,
+          "layout": "flow",
+          "title": "If someone in your group is hurt or lost",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Stop. Make sure the rest of the group is safe from dangers such as {14}",
+            "If someone is injured, keep them warm, especially by insulating them from the {15}",
+            "Work out your exact position, ideally as a {16}",
+            "Phone 999 or 112 and ask for the {17}, who will contact mountain rescue",
+            "No signal? Six blasts on a whistle, then a minute's pause; after dark, six flashes of a {18}",
+            "If a helicopter arrives, show that you need help by raising both {19}",
+            "If someone is missing, keep together and return to the place where the person was {20}"
+          ],
+          "answers": {
+            "14": ["loose rock", "loose rocks"],
+            "15": ["cold ground", "ground"],
+            "16": ["grid reference"],
+            "17": ["police"],
+            "18": ["torch"],
+            "19": ["arms"],
+            "20": ["last seen"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Designing a children's playground",
+      "context": "two students discussing their presentation on the design of children's playgrounds",
+      "speakers": { "C": { "name": "Callum", "g": "m", "accent": "gb" }, "F": { "name": "Freya", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["F", "Right, Callum. We agreed the new playground in Millfield Park would be our main case study, so shall we go through the features we saw on Saturday and decide what we're going to say about each one?"],
+            ["C", "Good idea. Let's take them in the order you come to them, so the sandpit first."],
+            ["F", "I was quite surprised by the sandpit, to be honest. I'd assumed it would be for toddlers, but [[21|most of the children in it were eight or nine, and they stayed there for ages]]."],
+            ["C", "The park keeper said it's like that most days. I'd also expected them to have to clean it every day, with all the dogs in the park, but it's covered with a net at night, so they only need to rake it once a week."],
+            ["F", "That's a useful point for other councils."],
+            ["C", "Then there's the surface. The whole play area's covered in that soft rubber."],
+            ["F", "Which can't have been cheap. The council told us it cost about three times as much as bark chips would have."],
+            ["C", "It's an interesting choice, though. Do you remember the article by that safety researcher? [[22|He argues that when the ground feels soft, children try more dangerous things on the climbing frame]], so the surface may not prevent as many injuries as people think."],
+            ["F", "I'm not sure I agree with him, but it's definitely worth including. It'll get people talking. Then the water play. That was the part I was most looking forward to, with the hand pump and the little channels."],
+            ["C", "Was that one of the things the local children asked for? I thought I read that in the council's report."],
+            ["F", "No, that was the designer's idea. And it was a shame, because [[23|they turn the water off from October until Easter, so we didn't see it working at all]]."],
+            ["C", "We'll have to use the photos on the council's website, then. What did you make of the loose parts, the crates and planks and old tyres?"],
+            ["F", "They were my favourite thing. Some of the planks are too heavy for one child to lift, so [[24|they had to agree on what they were building and help each other carry things]]."],
+            ["C", "Yes, there was that group making a sort of bridge. It took about six of them to finish it."],
+            ["F", "And then the slide. I loved the way it's built into the side of the hill."],
+            ["C", "So did I, and it's a sensible idea. [[25|The designer told us it cost far less than a tower slide would have, because there's no tall frame to put up]]."],
+            ["F", "I'd thought the people in the houses next to it might complain about the noise, but the keeper said there haven't been any complaints at all."],
+            ["C", "And the last feature is the willow tunnel."],
+            ["F", "That one has the best story. [[26|When the council asked pupils at the local schools what they wanted, the answer that came up again and again was somewhere to hide]], and the tunnel was the result."],
+            ["C", "It looked a bit bare, though. Is it closed in the winter?"],
+            ["F", "No, it's open all year. It's just lost its leaves for the moment."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["C", "Okay. Next is the history section. How long do we want that to be?"],
+            ["F", "Short. Five minutes at the most, or we won't have enough time for the case study."],
+            ["C", "Agreed. Well, I think we have to start with the first adventure playground, the one in Denmark."],
+            ["F", "Emdrup, in 1943. Definitely. [[27|I love the story behind it: a landscape architect noticed that children ignored the playgrounds he'd designed and played on building sites instead]]. It's the perfect way in."],
+            ["C", "And what about Victorian playgrounds, with all that heavy iron equipment? I found some great old photographs."],
+            ["F", "They're fun, but I'd leave them out. They don't really connect with anything else we're saying."],
+            ["C", "Fair enough. We do need the London bomb sites, though."],
+            ["F", "[[28|Yes, that has to go in. That's how the idea reached Britain, when people started turning bomb sites into adventure playgrounds after the war]]."],
+            ["C", "And the 1980s and 90s, when a lot of councils took out their old equipment because of worries about safety?"],
+            ["F", "That's important, but it belongs in the section on risk, after the case study. It doesn't fit in the history."],
+            ["C", "Okay, I'll move it. And shall we show photos of the playgrounds we went to as children? Just for a bit of fun at the start?"],
+            ["F", "I'd rather not. We'll need every minute we've got."],
+            ["C", "Fine. The last thing is the weaknesses of our visit. Dr Hughes said we should be honest about them."],
+            ["F", "Well, the obvious one is that [[29|we only went once, on a Saturday morning, so we can't say what it's like on a weekday after school]]."],
+            ["C", "True. Should we mention the weather? It was freezing."],
+            ["F", "I don't think so. The keeper said it was actually busier than a normal November Saturday, so the cold didn't keep people away."],
+            ["C", "What about not being allowed to take pictures of the children?"],
+            ["F", "Nobody would expect us to photograph other people's children. And the designer's sent us plans we can show, so we're not really missing anything."],
+            ["C", "Okay. [[30|The parents are a real problem, though. We wanted to interview ten of them, and only three agreed to talk to us]]."],
+            ["F", "Yes, we have to mention that. Three people's opinions don't tell us very much."],
+            ["C", "And did we stay long enough? We were only there for two hours."],
+            ["F", "Two hours was plenty. We saw everything we needed to."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 21,
+          "to": 26,
+          "lead": "What do the students say about each of the following features of the playground?",
+          "boxTitle": "Comments",
+          "options": [
+            "Older children use it more than expected.",
+            "It has to be cleaned every day.",
+            "It cost less than the alternative.",
+            "It may encourage children to take more risks.",
+            "It encourages cooperation between children.",
+            "It cannot be used all year round.",
+            "It was requested by local children.",
+            "It has led to complaints from neighbours."
+          ],
+          "items": [
+            { "q": 21, "text": "the sandpit", "answer": "A" },
+            { "q": 22, "text": "the rubber surface", "answer": "D" },
+            { "q": 23, "text": "the water play area", "answer": "F" },
+            { "q": 24, "text": "the loose parts", "answer": "E" },
+            { "q": 25, "text": "the slide", "answer": "C" },
+            { "q": 26, "text": "the willow tunnel", "answer": "G" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 27,
+          "to": 28,
+          "stem": "Which TWO topics will the students include in the history section of their presentation?",
+          "options": [
+            "Victorian playgrounds",
+            "the first adventure playground",
+            "photographs of their own childhood playgrounds",
+            "playgrounds built on bomb sites",
+            "the removal of older equipment by councils"
+          ],
+          "answer": ["B", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 29,
+          "to": 30,
+          "stem": "Which TWO weaknesses of their visit will the students mention?",
+          "options": [
+            "the weather that day",
+            "not being allowed to photograph children",
+            "the day and time of the visit",
+            "the length of the visit",
+            "the number of parents interviewed"
+          ],
+          "answer": ["C", "E"]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "How sand dunes form and move",
+      "context": "part of a lecture on how sand dunes form and move",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. Last week we looked at how deserts form, and today I want to turn to the feature most people picture when they hear the word desert, and that's the sand dune. It's worth saying first that most of the world's deserts aren't sandy at all. Only about a fifth of the total desert area is covered by sand; the rest is mainly rock and gravel. And dunes aren't only found in deserts. You'll also see them along coasts, beside some rivers and lakes, and even, as we'll see, on Mars."],
+            ["L", "So, how does sand move? Once the wind reaches a certain speed, it starts to lift individual grains off the surface. A grain of sand is fairly heavy, so it doesn't stay up for long. It rises, travels forward a little way and falls back, and when it lands, it knocks other grains up into the air. So most of the sand moves in a series of short [[31|hops]], a process known as saltation."],
+            ["L", "These grains don't go very high. In fact, they rarely rise more than about a [[32|metre]] above the ground, whereas the fine dust that's picked up in a storm can be carried thousands of metres into the sky, and right across an ocean: dust from the Sahara regularly reaches the Caribbean. Grains that are too heavy to lift move too, though much more slowly. They're pushed along the surface by the grains landing on them, and this is called creep."],
+            ["L", "So how does a dune begin? Sand builds up wherever the wind slows down, and that usually happens behind an obstacle: a rock, a bush, even the remains of a dead animal. Behind the obstacle there's a sheltered area called the wind [[33|shadow]], where the air moves more slowly and can't carry as much sand, so grains drop out there and a small heap forms. The heap itself then slows the wind even more, so it traps more sand and keeps growing."],
+            ["L", "As it grows, the heap takes on the classic dune shape. The side facing the wind has a [[34|gentle]] slope, and the wind pushes grains steadily up it towards the crest. The other side, which is sheltered, is much steeper. Sand blown over the crest settles just beyond it, until the slope reaches a little over thirty degrees, which is the steepest angle dry sand can rest at. Then it gives way, and a small avalanche of sand runs down. That's why geologists call this steep side the slip face."],
+            ["L", "Each time that happens, sand has been taken from the windward side and added to the slip face. Repeat that millions of times and the whole dune moves slowly [[35|downwind]]. Students often ask me whether a dune can ever move against the wind. Over a day or two, if the wind changes, the crest can change shape a little. Taken over a whole year, however, the dune still moves downwind, in the direction of the strongest winds."],
+            ["L", "How fast does a dune move? It's the [[36|smallest]] dunes that travel fastest, not the largest, simply because they contain less sand. A dune a couple of metres high can move tens of metres in a year, while the really big ones may hardly seem to move at all."],
+            ["L", "And this happens on Mars, too. For a long time, many scientists assumed that the dunes on Mars were fossils, shaped long ago and now frozen in place, because the air there is so thin. But by comparing images taken from orbit a few years apart, researchers have now shown that many of them are [[37|active]]. Their slip faces collapse, and they move forward, just as dunes do on Earth."],
+            ["L", "The shape of a dune depends mainly on two things: how much sand there is, and how steady the wind direction is. Where sand is in short supply and the wind blows mostly from one direction, you get barchans. These are crescent-shaped, with two horns pointing downwind. Where the wind comes from two main directions at different times of year, you get linear dunes: long, straight ridges, some of which run for more than a hundred kilometres. And where the wind blows from many directions, you get star dunes, with several arms spreading out from a central peak."],
+            ["L", "Of these three types, barchans are the most mobile and linear dunes are the longest, while the greatest heights are reached by [[38|star]] dunes. Because the wind keeps pushing them first one way and then another, they hardly travel at all, and they grow upwards instead, sometimes to more than two hundred metres."],
+            ["L", "On coasts, plants play a much bigger part in building dunes. In Britain, the plant that does most of the work is [[39|marram]] grass, rather than the sand couch grass that's usually the first to appear at the top of the beach. You may not know the name: it's spelt M-A-R-R-A-M. Marram actually grows faster when sand is dumped on it, so as a dune gets higher, the grass grows up through it and holds it together."],
+            ["L", "For most of the twentieth century, the aim on many coasts was to stop dunes moving altogether, by planting marram, putting up fences and, in some places, planting whole forests of pine trees. However, a number of rare plants and insects depend on bare, shifting sand. So now, in parts of Wales and the Netherlands, conservationists are doing the opposite. They're removing [[40|vegetation]] from some of the dunes on purpose, so that the wind can pick the sand up and move it again."],
+            ["L", "Next time, we'll look at how coastal dunes protect the land behind them from storms."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "flow",
+          "title": "How a dune forms and moves",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Wind lifts grains of sand, which travel in short {31}, seldom more than about one {32} above the ground",
+            "Behind an obstacle, in the wind {33}, the air slows down and grains are dropped",
+            "The heap grows into a dune, with a {34} slope on its windward side",
+            "Sand is blown up and over the crest, then slides down the steep slip face",
+            "Repeated again and again, this makes the whole dune travel {35}"
+          ],
+          "answers": { "31": ["hops"], "32": ["metre", "meter"], "33": ["shadow"], "34": ["gentle"], "35": ["downwind"] }
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The {36} dunes move most quickly.",
+            "Photographs from spacecraft show that many Martian dunes are {37}.",
+            "The tallest dunes are usually {38} dunes.",
+            "In Britain, coastal dunes are mainly built up by {39} grass.",
+            "In parts of Wales, {40} has been deliberately cleared so that sand can blow freely again."
+          ],
+          "answers": { "36": ["smallest"], "37": ["active"], "38": ["star"], "39": ["marram"], "40": ["vegetation"] }
+        }
+      ]
+    }
+  ],
+  "say": {
+    "112": "one one two",
+    "999": "nine nine nine",
+    "barchan": "barkan",
+    "I read the reviews": "I red the reviews",
+    "I thought I read that": "I thought I red that",
+    "Emdrup": "Emmdrup",
+    "marram": "marrum",
+    "Marram": "Marrum"
+  }
+}

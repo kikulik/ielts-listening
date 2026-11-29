@@ -1,0 +1,406 @@
+{
+  "id": 38,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Presenting a community radio show",
+      "context": "a man talking to the manager of a community radio station about presenting a programme",
+      "speakers": { "C": { "name": "Carla", "g": "f", "accent": "us" }, "N": { "name": "Neil", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["C", "Hi, you must be Neil. I'm Carla, the station manager. Come on through and have a seat. Mind the cables, we're halfway through rewiring the office."],
+            ["N", "Thanks. It's good of you to see me. As I said in my email, I've been listening to Fernley Radio for years, and since I retired in the spring, I've been wondering whether I could have a go at presenting something myself."],
+            ["C", "Well, you've picked a good moment. Three of our presenters are leaving after Christmas, so we've got three slots coming free in January. Let me tell you about each one, and you can see which suits you. I'll fill in this sheet as we go, so you've got something to take home."],
+            ["N", "That would be great."],
+            ["C", "OK. The first slot is on [[1|Wednesday]] evenings, from eight o'clock till half past nine."],
+            ["N", "Wednesday? Isn't that when you have the live football?"],
+            ["C", "No, the football's on Saturday afternoons, when the town team's playing at home. There's nothing on a Wednesday evening that would clash."],
+            ["N", "And what sort of programme would it be?"],
+            ["C", "It's a [[2|quiz]] rather than a music show, though you'd play a couple of records each hour to give people time to think. Listeners text in their answers, and one of the shops on the high street gives a prize every week. It's very popular with families, because the children can join in before they go to bed."],
+            ["N", "I'm not sure I'd be much good at writing questions. What's the second one?"],
+            ["C", "That's the lunchtime phone-in on Fridays, where people ring in about local issues, things like parking, or the plans for the new supermarket."],
+            ["N", "Oh, I know that one. I often have it on in the car. It comes on at quarter past twelve, after the news."],
+            ["C", "Twelve o'clock, isn't it?"],
+            ["N", "No, the news is at twelve, and then there's the weather and the travel. By the time the first caller comes on, it's always [[3|12.15]]."],
+            ["C", "You're right, it is. I was thinking of the Saturday schedule. And it runs until two."],
+            ["N", "So who listens, would you say? Mostly retired people like me?"],
+            ["C", "Well, there are really two groups. The people who phone in are nearly all retired, because they've got time for a chat in the middle of the day. The listeners are quite a different crowd. When we did our survey in the summer, the biggest group listening turned out to be [[4|drivers]], people in vans and taxis on their lunch break, and they hardly ever call in."],
+            ["N", "I'd be a bit nervous about the phone calls, to be honest. Some of those callers get quite heated."],
+            ["C", "They certainly do. OK, the third one's on Sunday afternoons, from four to six, and it's a music show. The committee wants it to be a kind of music we don't already cover. We've got rock on Friday nights, classical on Sunday mornings, and jazz most weekday evenings. The one thing that's completely missing is [[5|folk]], and we get emails asking for it every week."],
+            ["N", "Folk? That's exactly my sort of thing. I've been collecting folk records since I was sixteen."],
+            ["C", "Perfect. The Sunday show has quite a loyal audience in the villages round the town, so you'd be in good company. One thing to bear in mind, though, is that it doesn't go out from this building. It comes from our little studio in the old fire station. Do you know it?"],
+            ["N", "On Brackley Street? I walk past it every morning."],
+            ["C", "That's the one. Bradley Street."],
+            ["N", "No, [[6|Brackley]], with a K. B-R-A-C-K-L-E-Y."],
+            ["C", "Brackley. Thank you. I've been here four years, and I still get that wrong. The studio's smaller than this one, but the equipment is exactly the same."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["N", "Well, the Sunday slot sounds ideal, if you'll have me. What would I have to do before I could go on air?"],
+            ["C", "There are a few steps, and everybody goes through them, even people who've worked in radio before. The first is the studio training. It's fourteen hours altogether, spread over two weekends."],
+            ["N", "Forty hours? That's a lot of weekends."],
+            ["C", "No, [[7|fourteen]]. One four. Most of it's spent learning your way round the mixing desk, and there's a session with a lawyer about what you can and can't say about people on air."],
+            ["N", "That sounds sensible. Is there a test at the end?"],
+            ["C", "Not as such. Once you're trained, the programme committee needs to hear what your show would sound like. When I started here, people simply came in and had a chat with the committee, which didn't tell us very much. These days, we ask everybody to make a [[8|pilot show]], about half an hour long, and the committee listens to it at their monthly meeting."],
+            ["N", "And if they like it, I'm on?"],
+            ["C", "Almost. We'd also need a [[9|short biography]] for the website, about a hundred words, saying who you are and why you love folk music."],
+            ["N", "Couldn't I just send a photo? I'm much better at smiling than writing."],
+            ["C", "A photo's up to you. Some presenters have one and some don't. The biography's the thing we ask everyone for, so people know who they're listening to."],
+            ["N", "Fair enough. I'm sure I can manage a hundred words."],
+            ["C", "And the very last thing, a few days before your first live programme, is to spend an hour or so with our [[10|technical manager]], Rob, at the fire station, so that he can make sure you're comfortable with everything in that studio. He's very patient."],
+            ["N", "That all sounds very reasonable. When does the training start?"],
+            ["C", "The next course begins on the twenty-fourth of November. I'll email you the details this afternoon."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "table",
+          "title": "Programme slots available from January",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Day", "Time", "Kind of show", "Audience", "Notes"],
+            ["{1}", "8–9.30 pm", "{2}", "mainly families", "listeners text in answers; a local shop gives a weekly prize"],
+            ["Friday", "{3} – 2 pm", "phone-in about local issues", "mainly {4}", "topics such as parking"],
+            ["Sunday", "4–6 pm", "{5} music", "people in nearby villages", "presented from the old fire station in {6} Street"]
+          ],
+          "answers": { "1": ["Wednesday", "Wednesdays"], "2": ["quiz"], "3": ["12.15", "12.15pm"], "4": ["drivers"], "5": ["folk"], "6": ["Brackley"] }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "sentences",
+          "title": "Before Neil goes on air",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Neil must complete {7} hours of training in the studio.",
+            "He must produce a {8} so that the committee can judge his programme.",
+            "He must provide a {9} to go on the station's website.",
+            "Shortly before his first live programme, he will meet the {10} at the studio he will use."
+          ],
+          "answers": { "7": ["fourteen", "14"], "8": ["pilot show", "pilot"], "9": ["short biography", "biography"], "10": ["technical manager"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A bat walk",
+      "context": "a ranger talking to a group before a guided bat walk",
+      "speakers": { "R": { "name": "Gareth", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 13,
+          "lines": [
+            ["R", "Good evening, everyone, and welcome to Hollin Wood Country Park. My name's Gareth, I'm one of the rangers here, and I'll be leading tonight's bat walk. Before we set off, I'll explain what we're going to do, hand out the bat detectors, and then tell you a little about the bats we're hoping to meet."],
+            ["R", "We'll start by walking down to the lake, then follow the edge of the wood and come back through the old orchard. It's about two kilometres altogether, and we should be back here by half past ten. As for the conditions, we've been quite lucky. There was heavy rain this morning, but the paths have dried out well, so you won't need to worry about slipping. It's a warm, still evening, and [[11|that means there'll be plenty of moths and midges about, so the bats should be busy feeding]]. The one drawback is all this cloud. On a clear night, you can see bats against the sky for quite a while after sunset, whereas tonight the light's going to fade fast, so we'll be relying more on our ears than on our eyes."],
+            ["R", "Which brings me to the detectors. There's one for every two or three people, so you'll need to share. A few of you asked when you booked whether you'd be able to record the bats you hear. I'm afraid these can't do that. There are more expensive models that you plug into your phone, if you get really keen. What these ones do is [[12|pick up the bats' calls, which are far too high for human ears, and turn them into clicks that we can hear]]. You don't need to point them straight at a bat, which is just as well, because most of the time you won't be able to see one. Just hold the detector up in front of you, and it'll pick up any bat that's reasonably near."],
+            ["R", "A couple of other things. You don't need to whisper. People often do on these walks, but the bats are listening out for insects, and a bit of quiet conversation won't stop them feeding. Torches are fine, too. You'll need them to see where you're putting your feet, and a torch pointed at the path won't bother the bats. What I would ask is that [[13|nobody wanders off on their own]]. The wood is a lot bigger than it looks, and it's surprisingly easy to get lost in the dark. If you need to stop for any reason, just tell me and we'll all wait."]
+          ]
+        },
+        {
+          "from": 14,
+          "to": 20,
+          "lines": [
+            ["R", "Right, the bats. Seventeen species breed in Britain, and on a good night here we can pick up five or six of them. The ones you're most likely to hear are pipistrelles, our smallest bats. There are two kinds, the common pipistrelle and the soprano pipistrelle, and it was only in the 1990s that scientists realised they were separate species. To look at, they're almost identical: much the same size, much the same colour, and the same fast, jerky flight. The easiest way to tell them apart is [[14|the pitch of their calls]]. The common pipistrelle calls at about forty-five kilohertz, and the soprano, as you'd guess from the name, a little higher, at about fifty-five. So I'll ask half of you to set your detectors to forty-five and the other half to fifty-five, and we'll see who hears what."],
+            ["R", "Many of the pipistrelles round here spend the day in the roofs of houses in the village. When they come out to feed, they don't like crossing open ground, so [[15|they follow the hedges, in much the same way as we'd follow a road]]. That's one reason why it matters so much when a hedge is pulled up: it can cut the bats off from their feeding areas. And they eat a lot. A single pipistrelle can get through thousands of tiny insects in a night, mostly midges, which is good news if you've ever been bitten in your garden."],
+            ["R", "Down at the lake, we're hoping to see Daubenton's bat. [[16|It hunts just a few centimetres above the surface of the lake]], and if I shine my torch low across it for a moment, you may see one skimming along like a tiny hovercraft. Much of the time, it doesn't catch insects in mid-air, as other bats do. [[17|It grabs them off the surface with its large feet]]."],
+            ["R", "Then there's the noctule, one of our biggest bats, with wings that measure up to forty centimetres from tip to tip. Noctules fly high, well above the trees, and they come out earlier than the others. Most bats wait until it's getting dark, but [[18|you can often see noctules while it's still light]], especially on a summer evening like this one."],
+            ["R", "And finally, if we're very lucky, the brown long-eared bat. It's hard to pick up on a detector, because its calls are so quiet that it's sometimes called the whispering bat. Its ears are enormous, almost as long as its whole body, and [[19|it has broad wings that let it fly slowly and even hover in one place]]. That's useful, because it often doesn't catch insects in flight at all. [[20|It picks them off the leaves of bushes]], and it can find them just by listening for the tiny sounds they make as they move. Right, has everyone got a detector? Then let's go."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 13,
+          "items": [
+            {
+              "q": 11,
+              "stem": "What does the ranger say about this evening's weather?",
+              "options": [
+                "There should be a lot of food for the bats.",
+                "The paths may be slippery after the rain.",
+                "It will be easy to see the bats against the sky."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 12,
+              "stem": "What does the ranger say about the bat detectors?",
+              "options": ["They can record the bats' calls.", "They must be pointed directly at a bat.", "They make the bats' calls audible to people."],
+              "answer": "C"
+            },
+            {
+              "q": 13,
+              "stem": "What does the ranger ask the group to do?",
+              "options": ["talk as quietly as possible", "stay with the rest of the group", "keep their torches switched off"],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 14,
+          "to": 20,
+          "layout": "notes",
+          "title": "Bats on the walk",
+          "options": ["colour", "dark", "ears", "feet", "hedges", "leaves", "light", "pitch", "roofs", "water", "wings"],
+          "rows": [
+            "# Pipistrelles",
+            "- common and soprano pipistrelles are best told apart by the {14} of their calls",
+            "- travel to their feeding areas along {15}",
+            "# Daubenton's bat",
+            "- hunts low over {16}",
+            "- often catches insects with its {17}",
+            "# Noctule",
+            "- flies high; often seen while it is still {18}",
+            "# Brown long-eared bat",
+            "- very quiet calls; broad {19} allow it to stay still in the air",
+            "- takes many insects from {20}"
+          ],
+          "answers": { "14": "H", "15": "E", "16": "J", "17": "D", "18": "G", "19": "K", "20": "F" }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Reading on advertising to children",
+      "context": "two students discussing their reading for a seminar on advertising aimed at children",
+      "speakers": { "M": { "name": "Maya", "g": "f", "accent": "us" }, "E": { "name": "Ewan", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["M", "OK, Ewan, shall we go through our reading before the seminar on Thursday? Dr Ross wants each pair to bring a summary of their sources, and we've got three between us."],
+            ["E", "Sure. Shall I start? The first thing I looked at was Greenwood. It's the [[21|textbook chapter]] at the top of the reading list, and it gives a really good overview of what psychologists have found."],
+            ["M", "I read that one too. Her main point's about age, isn't it?"],
+            ["E", "That's right. By about five, most children can tell an advert from a programme, because the music changes and everything speeds up. They still think of adverts as just another kind of information, though. Understanding that the advert's trying to get them to buy something comes a lot later, at around [[22|eight]]."],
+            ["M", "And what did you think of it?"],
+            ["E", "It's very clear, but it came out in 2006, so there's nothing in it about phones or video sites, which is where a lot of children see adverts these days."],
+            ["M", "True. So it's a good starting point, but it's dated. OK, my turn. I read the one by Hallam, in that marketing journal you found for me."],
+            ["E", "It wasn't in a journal, remember? She gave it at a conference in Leeds in the spring and put it online afterwards. It's a [[23|conference paper]]."],
+            ["M", "Oh, that's right. Anyway, she's looking at the games that food companies put on their websites, the ones with cartoon characters and the brand everywhere. Her point is that these games hold children's attention far longer than TV adverts do, because children play them for twenty minutes at a time, rather than watching for thirty seconds."],
+            ["E", "So what's your verdict?"],
+            ["M", "I liked it. It's recent, the writing's clear, and she looked at games from several different countries. The one weakness is the [[24|small sample]]. She only tested forty-two children, all from the same school."],
+            ["E", "Forty-two? That's not much to base a whole argument on."],
+            ["M", "No, and she admits it. She calls it a first step. So what's the third one?"],
+            ["E", "That's mine, the [[25|radio documentary]] that Dr Ross mentioned in the lecture. It's called Just Unboxing."],
+            ["M", "Was it radio? I'm sure I saw it listed as a podcast."],
+            ["E", "No, it went out on the radio in March. You can listen to it online, I suppose, but it was made as a radio programme, with a presenter and interviews and so on."],
+            ["M", "OK. And what's it about, exactly?"],
+            ["E", "Influencers, people who make videos of themselves opening new toys or trying sweets. The argument is that children find it much harder to spot an advert when it comes from someone they watch every day, rather than from an ordinary commercial."],
+            ["M", "And is it any good?"],
+            ["E", "It's very entertaining. The trouble is that it's built around [[26|personal stories]] rather than research. It's mostly parents talking about their own kids, and one or two influencers defending themselves."],
+            ["M", "So we can use it for examples, but not really as evidence."],
+            ["E", "Exactly."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["M", "Right. Dr Ross also wants us to say something about the rules in different countries. You looked at Sweden, didn't you?"],
+            ["E", "Yes. Sweden has banned TV adverts aimed at children under twelve since 1991. And it's not just food, which is what I'd assumed. It's any advert at all that's aimed at that age group."],
+            ["M", "Wasn't Sweden the first country to do that? That's what everyone says."],
+            ["E", "That's what I thought too, but Quebec got there first. It banned advertising to children under thirteen in 1980. Anyway, the real problem with the Swedish ban is that [[27|it only covers channels broadcasting from inside Sweden]]. For years, Swedish children were watching channels sent by satellite from London, full of toy adverts, and the ban couldn't touch them."],
+            ["M", "And with the internet, it must be even harder."],
+            ["E", "Exactly. What about the UK? You had notes on the 2007 rules."],
+            ["M", "The ones that stopped adverts for food high in fat, salt and sugar during children's programmes. I was going to say they've been hard to enforce, but I couldn't find any evidence for that."],
+            ["E", "No, I don't think that's the issue. Some people said the rules should have covered toys as well, but that's a separate debate. These rules were about children's health. The point we should make is that [[28|lots of children don't watch children's programmes in the evening at all. They watch family shows with their parents, talent contests and so on, and those weren't covered]]."],
+            ["M", "Good point. So the rules missed some of the programmes with the most children watching. Then there's the influencer question, from your documentary. Why do you think those videos work so well on children? Is it just that they're longer than normal adverts?"],
+            ["E", "I don't think length is the main thing. Hallam's games are long too, and they work in a different way."],
+            ["M", "Or is it that parents don't see them? Kids watch them on their own, on a tablet, in their bedroom."],
+            ["E", "Maybe, but parents don't sit and watch most TV with their kids either, so that's nothing new. For me, it's that [[29|the children feel as if they know the presenter personally, like a friend or an older brother or sister, so they trust what they're told]]."],
+            ["M", "Yes, I agree. That's what makes it different from an ordinary advert. So, what do we do before Thursday? Should we ask Dr Ross for some more reading?"],
+            ["E", "I think we've got plenty. And there's no need to split the sources up, since we've both read all of them now."],
+            ["M", "True. What would really help, though, is if we [[30|found a few real examples to show the group: a food company's game, and a couple of influencer videos]]. People will follow the argument much better if they can see it."],
+            ["E", "Good idea. I'll look for the videos tonight, and you can find the game."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "layout": "table",
+          "title": "Sources for the seminar",
+          "limit": "NO MORE THAN TWO WORDS",
+          "table": [
+            ["Source", "Kind of source", "Main point", "Students' opinion"],
+            ["Greenwood", "{21}", "children only realise that adverts are trying to sell to them at about the age of {22}", "clear, but out of date"],
+            [
+              "Hallam",
+              "{23}",
+              "children spend much longer with food companies' online games than with TV adverts",
+              "recent and well written\nweakness: {24}"
+            ],
+            ["Just Unboxing", "{25}", "children find it hard to recognise adverts made by influencers", "entertaining, but relies on {26}"]
+          ],
+          "answers": {
+            "21": ["textbook chapter"],
+            "22": ["eight", "8"],
+            "23": ["conference paper"],
+            "24": ["small sample"],
+            "25": ["radio documentary"],
+            "26": ["personal stories"]
+          }
+        },
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does Ewan say about Sweden's ban on television advertising to children?",
+              "options": ["It covers only adverts for food.", "It does not apply to channels broadcast from abroad.", "It was the first ban of its kind."],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "What do the students agree about the UK rules on food adverts introduced in 2007?",
+              "options": [
+                "They did not cover some programmes that many children watch.",
+                "They have been difficult to enforce.",
+                "They should have included adverts for toys."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "According to Ewan, influencer videos persuade children mainly because",
+              "options": [
+                "they are longer than ordinary adverts.",
+                "parents rarely watch them with their children.",
+                "children trust the presenters as they would a friend."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 30,
+              "stem": "What will the students do before the seminar?",
+              "options": ["ask their tutor for more reading", "find some examples to show the other students", "divide the sources between them"],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "How the potato came to Europe",
+      "context": "a talk to a local history society on how the potato came to Europe",
+      "kind": "talk",
+      "speakers": { "S": { "name": "Ruth", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["S", "Good evening, everyone, and thank you for inviting me back. Most of us eat potatoes several times a week without a second thought, and I know many of you grow them on your allotments. But the potato is a relative newcomer to Europe, and the story of how it got here, and how long it took people to accept it, is a surprising one."],
+            ["S", "The potato was first grown as a crop in the Andes mountains of South America, around Lake Titicaca, on what is now the border between Peru and Bolivia, more than seven thousand years ago. Over the centuries, Andean farmers developed thousands of varieties. And they didn't plant just one kind in a field. A single plot might contain dozens: some that could survive frost, some that coped with drought, some that resisted particular diseases. People sometimes assume this was to keep the soil healthy, or because the farmers enjoyed the different flavours, which they certainly did. But the real purpose was security. [[31|Whatever the weather did, and whatever disease came along, some of the crop would survive]]. Keep that in mind, because it's exactly the lesson that Europe forgot."],
+            ["S", "The first Europeans to come across potatoes were Spanish soldiers, in the 1530s, and a Spanish writer described them in a book about Peru published in 1553. That only tells us about potatoes in South America, of course. For a long time, historians thought the earliest evidence of potatoes in Europe was the accounts of a hospital in Seville, which was buying them in 1573. Then, in the 1990s, researchers working in the archives of the Canary Islands found something older. [[32|Records of goods shipped from the islands in 1567 include barrels containing potatoes, on their way to Antwerp]]. Pictures of the plant only appeared in botanical books later, in the 1590s."],
+            ["S", "Now, some of you will have learnt at school that Sir Walter Raleigh brought the potato to England, or that he planted the first ones on his estate in Ireland. You'll still find that in guidebooks. Historians have doubted it for a long time, though, and [[33|there's simply no evidence for it, in either country]]. In fact, potatoes weren't grown in North America at all in Raleigh's day. The ones that eventually reached Virginia, decades later, came by way of Europe, not the other way round."],
+            ["S", "So why did it take so long for Europeans to start eating potatoes? For well over a hundred years, in much of Europe, they were grown as a curiosity in botanical gardens, or fed to animals. It wasn't the cost. They're cheap and easy to grow. Nor was it that people didn't know how to cook them. You'll often read that people objected because potatoes aren't mentioned in the Bible, but I think that's been exaggerated. [[34|The real difficulty was that botanists recognised the potato as a member of the nightshade family]], which includes deadly nightshade. And its leaves and stems really are poisonous, so people were understandably suspicious of the part underground as well."],
+            ["S", "Attitudes began to change in the eighteenth century, and the reason was hunger. After a series of bad harvests and famines, governments looked for a crop that could feed more people. An acre of potatoes produces far more food than an acre of wheat, and it will grow on poor soil and in cool, wet climates. But in a continent that was almost constantly at war, its greatest advantage was something else. A field of wheat could be burnt or carried off by passing soldiers in an afternoon. [[35|Potatoes stayed in the ground until they were needed, where an army couldn't easily destroy or steal them]]."],
+            ["S", "So rulers began to promote it. In Prussia, the king, [[36|Frederick the Great]], issued an order in 1756 telling his officials to make sure that farmers planted potatoes, and to show them how. He's still remembered for it. His grave is at Sanssouci, his palace near Berlin, and visitors regularly leave [[37|potatoes]] on it, where you might expect to see flowers."],
+            ["S", "In France, the great champion of the potato was Antoine Parmentier. He was working as a pharmacist with the French army during the Seven Years' War when he was captured by the Prussians, and it was as a [[38|prisoner of war]] that he was fed on potatoes, day after day. He was surprised to find that he stayed perfectly healthy. Back in France, he campaigned for years, and in 1772 the medical faculty in Paris declared potatoes safe to eat. He was also a gifted publicist. He held dinners at which every dish was made from potatoes, and his guests are said to have included the chemist Antoine Lavoisier and [[39|Benjamin Franklin]], who was in Paris at the time representing the United States."],
+            ["S", "And then there's Ireland, where the potato was taken up earlier and more completely than almost anywhere else. By the 1840s, around three million people lived almost entirely on potatoes, and most of those potatoes were a single variety, the Lumper. So when blight arrived from the Americas in 1845, there was nothing to stop it. Blight used to be called a fungus, and you'll still see that in older books, but scientists now classify it as a [[40|water mould]], a quite different kind of organism. Whatever we call it, it could turn a whole field black in a matter of days."],
+            ["S", "The famine that followed had political causes as well as natural ones, and that's a talk in itself. Around a million people died, and a million more left the country. And the lesson is the one those Andean farmers had learnt thousands of years earlier: depending on a single variety is a dangerous thing to do. Thank you. I'm happy to take any questions."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 31,
+          "to": 35,
+          "items": [
+            {
+              "q": 31,
+              "stem": "Why did Andean farmers plant many varieties of potato in the same field?",
+              "options": ["to improve the quality of the soil", "to enjoy a range of different flavours", "to make sure that part of the harvest survived"],
+              "answer": "C"
+            },
+            {
+              "q": 32,
+              "stem": "What does the speaker describe as the earliest evidence of potatoes in Europe?",
+              "options": [
+                "a description in a book about Peru",
+                "the accounts of a hospital in Seville",
+                "pictures in books about plants",
+                "records of goods shipped from the Canary Islands"
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 33,
+              "stem": "What does the speaker say about the story of Sir Walter Raleigh and the potato?",
+              "options": ["There is no evidence to support it.", "It is true of Ireland but not of England.", "It has only recently been questioned."],
+              "answer": "A"
+            },
+            {
+              "q": 34,
+              "stem": "According to the speaker, what was the main reason why Europeans were slow to eat potatoes?",
+              "options": [
+                "Potatoes were expensive to grow.",
+                "The plant was related to poisonous species.",
+                "People did not know how to cook them.",
+                "Potatoes are not mentioned in the Bible."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 35,
+              "stem": "According to the speaker, what made the potato particularly valuable in wartime?",
+              "options": ["It grew well in cold, wet conditions.", "It produced more food than wheat.", "It was difficult for soldiers to destroy."],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "table",
+          "title": "The potato in three countries",
+          "limit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+          "table": [
+            ["Country", "Key figure or event", "Details"],
+            ["Prussia", "King {36}", "1756: officials told to make farmers plant potatoes\nvisitors now leave {37} on his grave"],
+            ["France", "Antoine Parmentier", "lived on potatoes as a {38}\nguests at his potato dinners included the American {39}"],
+            ["Ireland", "the famine of the 1840s", "most potatoes grown were one variety, the Lumper\nblight: classified today as a {40}"]
+          ],
+          "answers": {
+            "36": ["Frederick the Great"],
+            "37": ["potatoes"],
+            "38": ["prisoner of war"],
+            "39": ["Benjamin Franklin", "Franklin"],
+            "40": ["water mould", "water mold"]
+          }
+        }
+      ]
+    }
+  ],
+  "say": {
+    "I read that one too": "I red that one too",
+    "I read the one by Hallam": "I red the one by Hallam",
+    "Sanssouci": "San Soo See",
+    "Antoine Parmentier": "Antwahn Parmontyay",
+    "Antoine Lavoisier": "Antwahn Lavwahzyay"
+  }
+}

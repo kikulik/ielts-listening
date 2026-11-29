@@ -1,0 +1,475 @@
+{
+  "id": 32,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Booking a rail holiday",
+      "context": "a couple talking to a travel agent about a rail holiday in Switzerland",
+      "speakers": {
+        "A": { "name": "Dana", "g": "f", "accent": "us" },
+        "G": { "name": "Graham", "g": "m", "accent": "gb" },
+        "R": { "name": "Ruth", "g": "f", "accent": "gb" }
+      },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["A", "Hi, come on in and have a seat. I'm Dana. How can I help?"],
+            ["R", "Thank you. We rang last week about your rail holidays in Switzerland, and we were told it would be easier to go through it all in person."],
+            ["A", "Sure. Was that the Lakes and Mountains tour?"],
+            ["G", "That's the one. Eight nights, with all the trains from London included."],
+            ["A", "That's right. You spend three nights in Lucerne, three in Interlaken, and then two in Zermatt, right at the foot of the Matterhorn. So, when were you hoping to go?"],
+            ["R", "Some time in September. We've heard it's a lot quieter once the schools have gone back."],
+            ["A", "It is, and the weather's usually still lovely. There's a departure every Saturday that month."],
+            ["G", "Then the first one, on the 5th, would suit us best."],
+            ["R", "Graham, we can't go then. That's Lucy's wedding, remember? It'll have to be the following Saturday, the [[1|12th]]."],
+            ["G", "Oh, of course. The 12th, then."],
+            ["A", "Yes, there's plenty of room on that one. The first part of the journey is the Eurostar to Paris, and from there you take a high-speed train into Switzerland."],
+            ["R", "Does that go all the way to Lucerne?"],
+            ["A", "No, there's nothing direct, I'm afraid. The high-speed trains from Paris go to Geneva, Lausanne, Basel and Zurich. Geneva and Lausanne are both much too far west for you, and going on to Zurich would take you out of your way. So [[2|Basel]] is the one for you. It's just over the border, and from there it's only an hour to Lucerne on a local train."],
+            ["G", "Basel. Is that the same place as Basle? That's how it was spelled when I was at school."],
+            ["A", "It's the same city. Basel is the local spelling. Now, all our hotels have both double and twin rooms. Which would you prefer?"],
+            ["R", "A [[3|twin]], please, not a double. Graham tosses and turns all night."],
+            ["G", "I do not."],
+            ["R", "You do. Ask anyone."],
+            ["A", "Twin rooms it is. In Lucerne and Zermatt, everyone on the tour stays at the same hotel, but in Interlaken we use two, depending on the dates. For yours, you'll be at the Hotel Brunner."],
+            ["G", "The Brenner?"],
+            ["A", "[[4|Brunner]], with a U. B-R-U-N-N-E-R. It's a small family-run place, five minutes from the station."],
+            ["R", "That sounds lovely. And what does it all come to?"],
+            ["A", "For the two of you, it's £2,770 altogether, so that's [[5|£1,385]] each. That's with standard-class seats on all the trains. If you'd like to go first class, it would be another £240 per person."],
+            ["G", "We'll be looking out of the window, not at the seats. Standard's fine."],
+            ["G", "There's just one more thing. I had an operation on my knee in the spring, and I'm still not very good on stairs."],
+            ["A", "That's no problem. I'll ask each hotel to give you a [[6|ground]]-floor room, or if they can't, one close to the lift."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["A", "Now, there are a few optional excursions you might like to add. In Lucerne, a lot of people take the train up Mount Pilatus. It's the steepest cog railway in the world."],
+            ["G", "Not for me, thanks. I'm not good with heights, and from what I've heard, that one's almost vertical."],
+            ["R", "And we'd rather spend the time walking round the old town anyway."],
+            ["A", "Sure. Then from Interlaken, the big one is the Jungfraujoch. The station up there is nearly three and a half thousand metres high, the highest in Europe. It's £185 per person."],
+            ["R", "Oh, I've always wanted to do that."],
+            ["G", "£185 each? For one day out?"],
+            ["R", "It's our fortieth anniversary, Graham. And the last part of the line is almost all inside the mountain, in a tunnel, so you won't have to look down at anything."],
+            ["G", "Well, if it's mostly in a tunnel. All right. [[7|Put us down for the Jungfraujoch]]."],
+            ["A", "Great. There's also a boat trip on Lake Brienz, but the travel pass that comes with your tour covers the lake boats, so there's no need to book that. And some people enjoy a visit to the cheese dairy just outside Interlaken."],
+            ["R", "We'll give that a miss. He doesn't even like cheese."],
+            ["A", "OK. So, meals. Breakfast is included every day, of course. In Zermatt, the hotel is half-board, so [[8|your evening meal is included on both nights there as well]]."],
+            ["G", "What about lunch on the trains? Do we need to book that?"],
+            ["A", "Some of the trains have a dining car, but you'd pay for that yourselves on the day. And on your first evening in Lucerne, the hotel gives everyone a welcome drink, but not dinner, I'm afraid."],
+            ["A", "So, if you're happy with everything, I can confirm the booking today. All I need is a deposit of £200 per person."],
+            ["G", "Shall I just pay the whole lot now and get it over with?"],
+            ["A", "You can, but there's really no need. The rest isn't due until eight weeks before you travel."],
+            ["R", "Let's keep it simple and just pay the deposit, Graham."],
+            ["G", "Fine. [[9|So that's £400 for the two of us today]]."],
+            ["A", "That's right. And how would you like your tickets? I can email them, I can post them, or you can come in and pick them up."],
+            ["G", "Email's easiest. Then they're all on my phone."],
+            ["R", "I'm not relying on your phone, Graham. Not after the battery ran out at the airport in Rome. I want proper paper tickets."],
+            ["A", "I can post them, but they'd have to be signed for, so someone would need to be at home."],
+            ["R", "We're out most days. Look, we're in town every Thursday for the market. [[10|We'll call in here and collect them]]."],
+            ["A", "Perfect. I'll give you a ring as soon as they're ready."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "form",
+          "title": "RAIL HOLIDAY BOOKING",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Customers: Graham and Ruth Haddon",
+            "Tour: Lakes and Mountains, eight nights",
+            "Leaving London on: {1} September",
+            "# Travel",
+            "Change to a local train at: {2}",
+            "# Accommodation",
+            "Type of room: {3}",
+            "Hotel in Interlaken: Hotel {4}",
+            "# Cost and requests",
+            "Price per person: £{5}",
+            "Mr Haddon's knee: rooms on the {6} floor if possible"
+          ],
+          "answers": { "1": ["12th", "12", "twelfth"], "2": ["Basel", "Basle"], "3": ["twin"], "4": ["Brunner"], "5": ["1,385", "1385"], "6": ["ground"] }
+        },
+        {
+          "type": "mcq",
+          "from": 7,
+          "to": 10,
+          "items": [
+            {
+              "q": 7,
+              "stem": "Which optional excursion do Graham and Ruth book?",
+              "options": ["a trip up Mount Pilatus", "a boat trip on Lake Brienz", "a visit to a cheese dairy", "the train to the Jungfraujoch"],
+              "answer": "D"
+            },
+            {
+              "q": 8,
+              "stem": "Apart from breakfast, which meals are included in the price?",
+              "options": ["dinner on both evenings in Zermatt", "a welcome dinner in Lucerne", "lunch on the trains"],
+              "answer": "A"
+            },
+            { "q": 9, "stem": "How much will the couple pay today?", "options": ["£200", "£400", "£2,770"], "answer": "B" },
+            { "q": 10, "stem": "How will the couple get their tickets?", "options": ["by email", "by post", "from the travel agency"], "answer": "C" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "An Iron Age roundhouse",
+      "context": "a guide talking to visitors at a reconstructed Iron Age roundhouse in an open-air museum",
+      "speakers": { "T": { "name": "Tom", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["T", "Good morning, everyone, and welcome to Ashcombe Open-Air Museum. I'm Tom, and I'll be showing you round our Iron Age roundhouse. It's a copy of a house whose remains were found about ten miles from here, and which was lived in about two and a half thousand years ago."],
+            ["T", "Before we go inside, have a look at the drawing in your leaflet. It shows the house as if it had been cut in half, from the back wall on the left to the doorway on the right."],
+            ["T", "We'll start at the very top, with the roof. You can see how steep it is. That's so the rain runs straight off instead of soaking in. Iron Age builders thatched their roofs with whatever grew near at hand. On heathland they used heather, and where wheat was grown, they used the straw. This house stands in a river valley, with wet meadows all along the banks, so the roof here is [[11|reed]], cut just down the hill."],
+            ["T", "Under the roof, on the drawing, you can see two tall upright posts. In fact, there's a whole ring of them inside the house, and together they carry most of the weight of the roof. The posts are [[12|oak]]. Visitors sometimes ask whether we cheated and used pine, which is much cheaper. We didn't. Every one is a whole oak trunk from the museum's own woods."],
+            ["T", "Next, the wall, which is only about as high as my shoulder. It's made of wattle: long, thin rods woven in and out between upright stakes, rather like a basket. The rods we used are [[13|hazel]], which grows long and straight and bends without snapping. Willow would have done just as well, but none grows near here. The wattle is then covered on both sides with daub, a mixture of clay, chopped straw and animal dung, which dries hard."],
+            ["T", "Then there's the floor. In the middle of the house, around the hearth, it's [[14|chalk]], dug out of the hillside and stamped down until it's almost as hard as stone. Out towards the wall, where the family slept, the floor was covered with straw or bracken, which was much softer and warmer."],
+            ["T", "Finally, outside. For the first year, we used to have a line of flat stones round the foot of the wall, to stop the rain splashing up onto the daub. They didn't work, and the bottom of the wall began to crumble. So now, just as the original builders did, we have a shallow [[15|ditch]] all the way round the house, except at the doorway, exactly where the drips fall from the edge of the roof. Right, mind your heads as we go in."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["T", "As your eyes get used to the dark, the first thing you'll notice is the smoke. There's no chimney, and no hole in the roof either. Experiments in houses like this one suggest that a hole would make the fire burn more fiercely and could set the thatch alight, so the smoke simply finds its way out through the reed."],
+            ["T", "We light the fire every morning, all year round. It isn't really for our comfort, and it isn't mainly for cooking either, though we do cook on it at weekends. [[16|The smoke helps to preserve the thatch and drives out the insects that would otherwise eat their way into it]]. A roundhouse that's left without a fire needs a new roof years sooner."],
+            ["T", "Beside the door, you may have noticed a round patch of clay. That's the lid of a storage pit. Farmers at this time kept their grain in pits like that, sealed with clay, and they're usually found outside the houses rather than under the floor. You'd expect the grain to rot down there, and the grain right next to the sides does go mouldy, or starts to sprout. But in doing that, it uses up the oxygen in the pit, and once the oxygen has gone, [[17|the rest of the grain stays in good condition for months, good enough to eat or to sow the following spring]]. The one thing you mustn't do is keep opening it, because that lets fresh air back in."],
+            ["T", "People often ask how long it took to build all this. It was done by volunteers over two summers. Everyone assumes the thatching was hardest, and it was slow, but we had an experienced thatcher to guide us. Raising the posts only took a day, with ropes and plenty of people pulling. [[18|What nearly defeated us was the daub]]. We needed tonnes of it, and the only way to mix it was to tread it with bare feet."],
+            ["T", "This afternoon, there are a couple of things you can join in with. The weaving demonstration on our upright loom is usually at two o'clock, but Jill, who runs it, is away on a course today, so I'm afraid it's cancelled. Some of you have asked about helping with the thatch. That's only for trained volunteers, I'm afraid. What you can do, at half past two, is [[19|have a go at grinding wheat into flour]] between two stones called a quern."],
+            ["T", "And lastly, some of you have asked about the collection box by the entrance. This house is in good condition, so the money isn't for repairs. We did think about building a copy of a Roman farmhouse, but there's no sign of one anywhere near here. [[20|What we're saving up for is a second, smaller building next to this one]], because the excavation showed that the original family had one, probably a workshop or a shelter for animals. Right, come and sit round the hearth."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 15,
+          "layout": "diagram",
+          "title": "Cross-section of the roundhouse",
+          "limit": "ONE WORD ONLY",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 300, "w": 600, "h": 100, "fill": "sand" },
+              { "k": "zone", "x": 0, "y": 292, "w": 100, "h": 8, "fill": "grass" },
+              { "k": "zone", "x": 500, "y": 292, "w": 100, "h": 8, "fill": "grass" },
+              { "k": "zone", "x": 114, "y": 292, "w": 372, "h": 8, "fill": "paving" },
+              { "k": "round", "x": 68, "y": 305, "rx": 22, "ry": 12, "fill": "water" },
+              {
+                "k": "path",
+                "pts": [[210, 292], [210, 112]],
+                "w": 10,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[390, 292], [390, 112]],
+                "w": 10,
+                "fill": "road"
+              },
+              { "k": "zone", "x": 100, "y": 210, "w": 14, "h": 82, "fill": "building" },
+              { "k": "zone", "x": 486, "y": 210, "w": 14, "h": 22, "fill": "building" },
+              {
+                "k": "path",
+                "pts": [[66, 240], [300, 24], [534, 240]],
+                "w": 22,
+                "fill": "path"
+              },
+              { "k": "round", "x": 300, "y": 292, "rx": 30, "ry": 7, "fill": "building" },
+              { "k": "label", "x": 300, "y": 272, "text": "hearth" },
+              { "k": "label", "x": 493, "y": 262, "text": "doorway" },
+              { "k": "label", "x": 42, "y": 372, "text": "back" },
+              { "k": "label", "x": 558, "y": 372, "text": "front" },
+              { "k": "spot", "x": 252, "y": 68, "letter": "11" },
+              { "k": "spot", "x": 210, "y": 215, "letter": "12" },
+              { "k": "spot", "x": 107, "y": 252, "letter": "13" },
+              { "k": "spot", "x": 250, "y": 296, "letter": "14" },
+              { "k": "spot", "x": 68, "y": 305, "letter": "15" }
+            ]
+          },
+          "rows": [
+            "roof covering of {11}, from beside the river",
+            "posts of {12} holding up the roof",
+            "wall: wattle of {13}, covered with daub",
+            "{14} floor in the central area",
+            "{15} to catch rainwater from the roof"
+          ],
+          "answers": { "11": ["reed"], "12": ["oak"], "13": ["hazel"], "14": ["chalk"], "15": ["ditch"] }
+        },
+        {
+          "type": "mcq",
+          "from": 16,
+          "to": 20,
+          "items": [
+            {
+              "q": 16,
+              "stem": "Why is a fire lit in the roundhouse every day?",
+              "options": ["to keep the house warm for the staff", "to protect the roof", "to show visitors how food was cooked"],
+              "answer": "B"
+            },
+            {
+              "q": 17,
+              "stem": "What does the guide say about the grain pit?",
+              "options": [
+                "Pits like this were usually dug under the floor.",
+                "It had to be opened often to let in air.",
+                "Most of the grain in it stayed fit to use."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 18,
+              "stem": "According to the guide, which part of the building work was the most difficult?",
+              "options": ["preparing the daub", "raising the posts", "thatching the roof"],
+              "answer": "A"
+            },
+            {
+              "q": 19,
+              "stem": "What can visitors do this afternoon?",
+              "options": ["watch a weaving demonstration", "help to repair the thatch", "make flour by hand"],
+              "answer": "C"
+            },
+            {
+              "q": 20,
+              "stem": "What is the money in the collection box for?",
+              "options": ["repairs to this roundhouse", "an extra building beside the roundhouse", "a copy of a Roman farmhouse"],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A dissertation on museums and social media",
+      "context": "a student and his tutor discussing his dissertation on how museums use social media",
+      "speakers": { "M": { "name": "Dr Marsh", "g": "f", "accent": "gb" }, "R": { "name": "Ryan", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["M", "Come in, Ryan, and have a seat. So, how's the dissertation going? Your email said you'd started on the data."],
+            ["R", "Yeah, I have. I've done most of the reading, and I've begun going through the museums' accounts."],
+            ["M", "Good. Remind me, though, how you came to choose this topic. I don't think we ever really talked about it."],
+            ["R", "Well, everyone assumes it was the post about the enormous sheep. You know, the rural life museum that put up an old photo of a huge ram with a funny caption, and it was shared all over the world."],
+            ["M", "Oh, I remember that one."],
+            ["R", "Right. And it made me laugh, but that's not really what got me started. Last summer I was helping out at a little railway museum back home in Ohio, and they asked me to look after their Instagram for a couple of months. [[21|I couldn't believe how much difference a few good posts made to the number of people coming through the door]], and I wanted to find out whether that's true more generally."],
+            ["M", "And the book on the reading list? I thought perhaps that had given you the idea."],
+            ["R", "That came later. By then I already knew what I wanted to do."],
+            ["M", "Your first proposal covered museums of every size, which we agreed was far too much. What made you settle on small ones?"],
+            ["R", "Well, they're all within an hour of here, which helps, but that's not really why. When I went through the literature, [[22|almost every study I found was about the big national museums]], the ones with a whole marketing team. Hardly anyone's looked at places run by three or four people."],
+            ["M", "I did wonder whether the big museums had refused to talk to you."],
+            ["R", "No, the two I contacted were really helpful. It's just that they've been studied so much already."],
+            ["M", "And which platforms are you looking at? All of them?"],
+            ["R", "I started out that way, but it was just too much data, so I'm sticking to one. All twelve museums have a Facebook page, but they mostly use it like a noticeboard, for opening times and events. Only three of them are on TikTok, and hardly any post on YouTube. [[23|Instagram is the one they all use regularly, and it's where they try out new ideas]], so that's my focus."],
+            ["M", "That makes sense, although you could mention the others briefly in your introduction. You were also planning to interview the staff. How's that going?"],
+            ["R", "Pretty well. I was worried that people wouldn't want to be recorded, but nobody's minded at all, and the managers have been really open about their figures. The tricky thing is that [[24|in half the museums the posts are written by volunteers who only come in once a week, so it's hard to find a time to talk to them]]."],
+            ["M", "Could you interview them by phone, or online?"],
+            ["R", "That's what I'm going to try next."],
+            ["M", "One thing that worried me in your proposal was how you'll decide whether an account is successful. You talk a lot about followers."],
+            ["R", "I know that's a bit crude. I was thinking of counting likes as well."],
+            ["M", "Likes aren't much better, to be honest. I wouldn't throw the numbers out altogether, because they're useful background. But [[25|before you judge anything, ask each museum what it's actually trying to achieve]]. One might want more visitors, another might want donations or volunteers. An account can be very successful without having many followers at all."],
+            ["R", "OK. I can add a question about that to the interviews."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["M", "Now, you mentioned a pilot study in your email. What did you do exactly?"],
+            ["R", "I took six months of posts from all twelve museums and counted the comments on each one. I went for comments rather than likes, because a like takes half a second, whereas a comment means somebody actually wanted to say something."],
+            ["M", "Sensible. So what kind of post got people talking?"],
+            ["R", "The ones with people in them. And I mean the people who work at the museum: the guides, the volunteers, the woman who runs the café."],
+            ["M", "So it's really the objects that people want to see, but with somebody standing next to them?"],
+            ["R", "No, it's almost the opposite. When an object was posted on its own, even something really rare, it got a few likes and that was about it. [[26|It was the people who work there that got the comments going]], even when there was no object in the picture at all."],
+            ["M", "Interesting. And was there one kind of post that did better than all the rest?"],
+            ["R", "Yeah, by a long way. The ones that showed a conservator at work."],
+            ["M", "A curator, you mean?"],
+            ["R", "No, a conservator. [[27|Someone mending a torn map, or cleaning a painting, getting it ready to go on show]]. People just can't stop watching that."],
+            ["M", "And what about the posts on what's on, the talks and the family days? I'd have thought those would do well."],
+            ["R", "They get shared a lot, which the museums are pleased about. Hardly anyone comments on them, though."],
+            ["M", "Really? Not even people asking about times and prices?"],
+            ["R", "Not really. [[28|People pass them on to their friends, and that's it]]."],
+            ["M", "What about the photographs themselves? Some of these places must have very basic equipment."],
+            ["R", "That surprised me. [[29|Whether a picture was taken by a professional photographer or just on somebody's phone didn't seem to make much difference]]. A blurry photo of a funny old label did better than a perfect shot of a painting."],
+            ["M", "And did any of the accounts grow much over the six months?"],
+            ["R", "One did. The canal museum doubled its followers."],
+            ["M", "Because it started posting more often, I suppose?"],
+            ["R", "No, they post less often, if anything. The difference is that [[30|somebody answers every question that's left in the comments]], usually on the same day."],
+            ["M", "That's a really useful finding. For next time, could you draft the methodology chapter, with the interview questions in an appendix?"],
+            ["R", "Sure. Would two weeks be OK?"],
+            ["M", "Two weeks is fine."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 25,
+          "items": [
+            {
+              "q": 21,
+              "stem": "What first made Ryan interested in this topic?",
+              "options": ["his own work on a museum's account", "a museum post that became famous", "a book on his reading list"],
+              "answer": "A"
+            },
+            {
+              "q": 22,
+              "stem": "What is Ryan's main reason for studying small museums?",
+              "options": ["Larger museums refused to help him.", "Most research has been on larger museums.", "Small museums are easier for him to visit."],
+              "answer": "B"
+            },
+            { "q": 23, "stem": "Which platform will Ryan concentrate on?", "options": ["Facebook", "TikTok", "YouTube", "Instagram"], "answer": "D" },
+            {
+              "q": 24,
+              "stem": "What problem has Ryan had with his interviews?",
+              "options": [
+                "Staff do not want to be recorded.",
+                "Managers will not share their figures.",
+                "It is hard to arrange times with the people who write the posts."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 25,
+              "stem": "What does the tutor advise Ryan to do?",
+              "options": ["ignore the number of followers", "find out what each museum wants to achieve", "count likes instead of followers"],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "layout": "summary",
+          "title": "Ryan's pilot study",
+          "options": ["events", "objects", "quality", "staff", "questions", "research", "repairs", "prices"],
+          "rows": [
+            "Ryan studied six months of posts by twelve small museums and counted the comments on each. The posts that attracted most comments generally featured the museum's {26}, and the most popular of all showed {27} being carried out.",
+            "Posts advertising {28} were often passed on to other people but rarely discussed. The {29} of the photographs made less difference than expected, and one museum's account grew rapidly once it began responding to people's {30}."
+          ],
+          "answers": { "26": "D", "27": "G", "28": "A", "29": "C", "30": "E" }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The Little Ice Age",
+      "context": "part of a lecture on the Little Ice Age in Europe",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. Today's topic is the period known as the Little Ice Age. The name is rather misleading. This wasn't an ice age in the geological sense, with ice sheets spreading across the continent. It was a long period, from roughly the early fourteenth century to the middle of the nineteenth, when European temperatures were generally lower than before or since. The average fall was probably less than one degree Celsius. That doesn't sound like much, but as we'll see, it was enough to change people's lives."],
+            ["L", "So how do we know about it? Reliable thermometers only appeared in the seventeenth century, and the longest temperature record in the world, for central England, only goes back to 1659. For anything earlier, we have to rely on other kinds of evidence."],
+            ["L", "Some of the best records were kept for reasons unconnected with the weather. In Burgundy, nobody was allowed to pick grapes until the local authorities had announced that the [[31|grape harvest]] could begin, and the date of that announcement was written down almost every year from the late fourteenth century onwards. Grapes ripen faster when the spring and summer are warm, so a late date tells us the growing season was a cool one."],
+            ["L", "London provides more dramatic evidence. In the hardest winters, the Thames froze so thickly that Londoners held fairs on the ice, with stalls selling food and drink and all kinds of games. There were even [[32|printing presses]], producing souvenir cards with the buyer's name on them. You might wonder whether anyone really dragged heavy machinery out onto a frozen river. They did: several of those cards survive, saying that they were printed on the ice."],
+            ["L", "This evidence needs handling with care, though. Historians used to treat every frost fair as simple proof of a severe winter. Now they point out that the old London Bridge, with its many narrow arches, held back the river almost like a [[33|dam]], so the water above it moved slowly enough to freeze. When the old bridge was pulled down in the 1830s, the river began to flow much more freely, and there has never been another frost fair since."],
+            ["L", "Paintings are another source. You'll probably know the Dutch winter landscapes of the period, full of skaters on frozen canals. Most of these, though, were painted in the studio, often from old sketches, so they tell us little about any particular winter. For climate historians, the really valuable pictures are drawings and paintings of [[34|Alpine glaciers]], because the position of the end of the glacier can be compared with where it is today."],
+            ["L", "Next, tree rings. Each year a tree adds a ring of new wood, wide in a good year and narrow in a poor one. What makes a year poor, though, depends on where the tree grows. In the lowlands, growth is limited mainly by rainfall, so the rings there tell us about droughts. High in the mountains, near the [[35|tree line]], it's the summer temperature that matters most, and so these trees, along with old timbers from mountain buildings, give us a year-by-year record of how warm the summers were."],
+            ["L", "Finally, the glaciers have left their own record on the ground. As a glacier advances, it pushes up ridges of rock and soil, called moraines, and when it retreats, these are left behind. To work out when a moraine was formed, scientists measure the [[36|lichens]] growing on its boulders. Lichens spread at a slow and fairly steady rate, so the largest patches show how long the rock has been exposed. Radiocarbon dating, which you might expect them to use, isn't precise enough for anything as recent as the last few centuries."],
+            ["L", "So what caused the Little Ice Age? For a long time, the favourite explanation was the Sun. Between 1645 and 1715, astronomers recorded hardly any sunspots, which we now know means the Sun was giving out slightly less energy than usual. And they were watching carefully, so it wasn't simply missed. This period, the Maunder Minimum, includes some of Europe's coldest decades. However, [[37|most climate scientists now believe the change in the Sun's output was too small to have caused much of the cooling]]. At most, it made a cold period a little colder."],
+            ["L", "Volcanoes are a stronger candidate. A large eruption sends sulphur gases high into the atmosphere, where they form a haze that reflects sunlight back into space. The problem is that this haze clears within two or three years, so a single eruption can't explain a cold period lasting centuries. Nor were there major eruptions every few years throughout the period. They came in clusters. Recent research suggests that in the second half of the thirteenth century, several huge eruptions happened within a few decades, and [[38|the cooling they caused allowed sea ice to spread across the North Atlantic, and the ice then kept temperatures low]] long after the haze itself had gone."],
+            ["L", "What did all this mean for the people who lived through it? In the Alps, advancing glaciers buried farmland and, in a few places, whole hamlets. Building walls against the ice would have been useless, and most families couldn't simply move to the towns, because the land was all they had. [[39|Instead, they turned to the church. Priests were brought up to the edge of the ice to bless it, and villagers walked in processions, praying that it would stop]]."],
+            ["L", "Finally, what does the Little Ice Age mean for us today? Some people argue that because the climate changed naturally then, today's warming must be natural too. It needn't be: the natural causes we've looked at can't explain how fast temperatures are rising now. Others say a quiet Sun could bring the cold back, but studies suggest that even another Maunder Minimum would only slow the warming slightly. [[40|For me, the real lesson is how much hardship a fall of less than one degree caused, through failed harvests and hunger]], in societies far less able to cope than ours."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 36,
+          "layout": "table",
+          "title": "Evidence for the Little Ice Age",
+          "limit": "NO MORE THAN TWO WORDS",
+          "table": [
+            ["Source", "Example", "Notes"],
+            [
+              "Harvest records",
+              "date of the official start of the {31} in Burgundy, kept almost every year",
+              "a late date means a cool growing season"
+            ],
+            [
+              "Accounts of London",
+              "fairs on the frozen Thames, with food, games and {32} making souvenirs",
+              "the old bridge acted as a kind of {33}, so ice formed more easily"
+            ],
+            ["Paintings", "most useful: pictures of {34}", "compared with the same views today"],
+            ["Tree rings", "trees at the {35} show changes in summer warmth", "old timber from mountain buildings is also used"],
+            ["Moraines", "age found from the size of the {36} on the stones", "show how far the ice reached"]
+          ],
+          "answers": {
+            "31": ["grape harvest", "harvest"],
+            "32": ["printing presses", "printing press"],
+            "33": ["dam"],
+            "34": ["Alpine glaciers", "glaciers"],
+            "35": ["tree line", "treeline", "tree-line"],
+            "36": ["lichens", "lichen"]
+          }
+        },
+        {
+          "type": "mcq",
+          "from": 37,
+          "to": 40,
+          "items": [
+            {
+              "q": 37,
+              "stem": "What does the lecturer say about the period when few sunspots were seen?",
+              "options": [
+                "Astronomers at the time failed to notice it.",
+                "It was the main cause of the cooling.",
+                "Its effect on temperatures was probably small."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 38,
+              "stem": "According to recent research, how could volcanic eruptions cause a long period of cold?",
+              "options": [
+                "The cooling was prolonged by the spread of sea ice.",
+                "Volcanic haze stayed in the air for decades.",
+                "There was a major eruption every few years for centuries."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 39,
+              "stem": "How did people in the Alps respond to the advancing glaciers?",
+              "options": ["They built walls to hold back the ice.", "They held religious ceremonies.", "They moved to the towns."],
+              "answer": "B"
+            },
+            {
+              "q": 40,
+              "stem": "What does the lecturer see as the main lesson of the Little Ice Age for today?",
+              "options": [
+                "A small fall in temperature can seriously disrupt societies.",
+                "Today's warming may have natural causes too.",
+                "A quieter Sun could reverse today's warming."
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "say": { "Jungfraujoch": "Yoongfrow-yock", "Lucerne": "Loo-sern", "Pilatus": "Pil-ah-tus", "Ashcombe": "Ashcum" }
+}

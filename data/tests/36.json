@@ -1,0 +1,439 @@
+{
+  "id": 36,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Getting a laptop repaired",
+      "context": "a woman taking her laptop to a repair shop",
+      "speakers": { "T": { "name": "Technician", "g": "m", "accent": "us" }, "H": { "name": "Helen", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["T", "Hi there, welcome to Quayside Computer Repairs. What can I do for you?"],
+            ["H", "Hello. I've got a laptop that's been giving me trouble for a few weeks, and a colleague said you were good. I haven't booked an appointment, though. Is that all right?"],
+            ["T", "Sure, we see people without appointments all the time. Let me just start a job sheet for you. Can I get your name?"],
+            ["H", "Yes, it's Helen [[1|Brackley]]."],
+            ["T", "And how do you spell your last name?"],
+            ["H", "B-R-A-C-K-L-E-Y."],
+            ["T", "Thanks. And what would be the best way for us to contact you when it's ready, or if we have any questions?"],
+            ["H", "Hmm. Well, I teach at the primary school on Mill Lane, so I can't really answer my phone during the day. And texts aren't much good, I'm afraid. My phone's so old that messages sometimes turn up hours late. If you [[2|email]] me, though, I always check at lunchtime and again after school."],
+            ["T", "OK, email it is. Could you write the address down here for me? Nice and clear, please."],
+            ["H", "There you go."],
+            ["T", "Great. So, it's a Lumen 14. What seems to be the problem with it?"],
+            ["H", "There are two things, really. The main one's the battery. It runs out incredibly quickly, and then the whole thing just switches itself off with no warning."],
+            ["T", "How long does it last on a full charge?"],
+            ["H", "It depends what I'm doing. If I'm watching something, a film, say, it's dead in about twenty minutes. If I'm only typing, or answering emails, nothing very demanding, I can get about [[3|45]] minutes out of it."],
+            ["T", "That's not great. And the second thing?"],
+            ["H", "Every so often, the screen flickers."],
+            ["T", "Goes blank for a moment, you mean? I'll put that down."],
+            ["H", "Not blank, no. The picture never disappears completely. It just [[4|flickers]], very fast, for a few seconds, and then it settles down again."],
+            ["T", "Got it. Does it happen when you move the screen?"],
+            ["H", "I'm not sure. I've never really paid attention."],
+            ["T", "OK, we'll check that. Now, before we do any work, is there anything on the laptop you'd be worried about losing? We're very careful, but with some repairs there's always a small risk."],
+            ["H", "Yes, there is. The thing I'd really hate to lose is my [[5|dissertation]]. I'm doing a master's degree part-time, and it's due in May. My photos don't matter. They're all on my phone anyway."],
+            ["T", "Then we'll copy it onto a memory stick for you before we start. There's no charge for that."],
+            ["H", "Oh, thank you."],
+            ["T", "The last thing is the assessment fee. That's £15, for us to examine it properly and tell you what needs doing."],
+            ["H", "Fifty pounds? Just for looking at it?"],
+            ["T", "No, no. [[6|15]]. One, five. And if you go ahead with the repair, we take it off the final bill, so you only really pay it if you decide not to."],
+            ["H", "That's fine, then."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["T", "Now, if you've got ten minutes, I can open it up while you're here and give you an idea of what's needed."],
+            ["H", "Yes, please. I'm in no hurry."],
+            ["T", "Right, let's get the back off. OK, first the battery. Can you see how it's bulging a little in the middle? That means it's swollen. It happens to some batteries as they get older."],
+            ["H", "Is that bad? It still works, more or less."],
+            ["T", "It does, but honestly, [[7|I wouldn't carry on with it, not even plugged in. A swollen battery can overheat and catch fire]]. It needs to come out today. The good news is we've got that model in stock."],
+            ["H", "Goodness. And I've had it on my lap every evening."],
+            ["T", "Well, there's no harm done. Now, the screen. Watch this. If I tilt it back like this, see? There's your flicker."],
+            ["H", "Oh, yes. So does it need a new screen? I was sure you'd tell me they don't make them for this model any more."],
+            ["T", "They do, as it happens, but you won't need one. [[8|There's nothing wrong with the screen itself. It's the cable that runs through the hinge]]. It's worked a little loose, so every time the lid moves, the connection drops for a second. I can fix that in five minutes."],
+            ["H", "That's a relief. While you've got it open, a couple of the keys have started sticking. Is the keyboard on its way out?"],
+            ["T", "Let's have a look. No, it's not on its way out. Replacing a keyboard on this model would be quite expensive, because it's built into the case, but you won't need to. [[9|There's a lot of dust and crumbs under the keys, that's all]]. Ten minutes with some compressed air and they'll be as good as new."],
+            ["H", "Crumbs. I do eat my lunch at it, I'm afraid."],
+            ["T", "Everyone does. Last thing. Is this the charger you normally use?"],
+            ["H", "Yes. The original one stopped working, so I bought this one online last year. It fits perfectly."],
+            ["T", "It fits, and it's not dangerous, but [[10|it's really meant for a smaller model]]. It doesn't give this laptop quite enough power, so it's been charging slowly and making the battery work harder than it should. I'd get the proper one. We sell them here, or you can order one from the manufacturer."],
+            ["H", "I'll take one from you, then."],
+            ["T", "Great. So that's a new battery and a new charger, and I'll fix the cable and clean the keyboard. Let me write you a quote."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "form",
+          "title": "REPAIR JOB SHEET",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Customer: Helen {1}",
+            "Preferred contact: {2}",
+            "Laptop: Lumen 14",
+            "# Faults reported",
+            "Battery: lasts about {3} minutes for simple tasks, then switches off",
+            "Screen: {4} from time to time",
+            "# Before work starts",
+            "Back up the customer's {5}",
+            "Assessment fee: £{6} (taken off the final bill)"
+          ],
+          "answers": { "1": ["Brackley"], "2": ["email", "e-mail"], "3": ["45", "forty-five"], "4": ["flickers"], "5": ["dissertation"], "6": ["15", "fifteen"] }
+        },
+        {
+          "type": "match",
+          "from": 7,
+          "to": 10,
+          "lead": "What does the technician say about each of the following?",
+          "boxTitle": "Comments",
+          "options": [
+            "It needs cleaning.",
+            "It is the wrong type for this laptop.",
+            "It is unsafe to keep using.",
+            "It is no longer made.",
+            "It is working normally."
+          ],
+          "items": [
+            { "q": 7, "text": "the battery", "answer": "C" },
+            { "q": 8, "text": "the screen", "answer": "E" },
+            { "q": 9, "text": "the keyboard", "answer": "A" },
+            { "q": 10, "text": "the charger", "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A new arts centre",
+      "context": "the director of a new arts centre talking to local residents about the building",
+      "speakers": { "D": { "name": "Fiona", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["D", "Good evening, everyone, and thank you for inviting me. I'm Fiona Garside, the director of the new Hatton Arts Centre. Many of you have been watching the building go up on Brook Street for the past two years, with a mixture of curiosity and, I suspect, some impatience. We open in March, so this evening I'd like to take you round the ground floor on paper, explain why the building work took longer than planned, and tell you a little about the theatre."],
+            ["D", "If you look at the plan you've been given, you'll see the main entrance at the bottom, on Brook Street. You come straight into the foyer. On your left is the café, which also has its own door onto the street, so you're welcome to drop in even if you aren't coming to a show. A lot of people have assumed that tickets will be sold from a desk in the middle of the foyer, but we've kept that space clear, because it gets very crowded in the interval. [[11|The box office has a room of its own instead, directly across the foyer from the café]], so it's on your right as you come in."],
+            ["D", "Ahead of you, at the far side of the foyer, are the doors into the theatre, and running past them is a corridor. This corridor goes all the way round the theatre, so whichever way you set off, you'll end up back in the foyer. Let's go left first. At the end, the corridor turns right and heads north, along the side of the theatre. Once you've passed the café, [[12|the next room on your left is the gallery]]. Our first exhibition will be paintings by children from the three local primary schools."],
+            ["D", "Carry on to the end of that corridor. [[13|The room on your left there, in the north-west corner of the building, is the pottery studio]]. We chose the corner because it has its own door to the outside, so heavy deliveries of clay don't have to come through the building."],
+            ["D", "Now turn right, so that you're walking along behind the stage. The first door on your left leads to the dressing rooms, which are for performers only, I'm afraid. [[14|The dance studio is the next room along, on the same side]]. It has a sprung floor, which is much kinder to dancers' knees."],
+            ["D", "When you reach the end of that corridor, turn right again, so you're heading south. Originally, the recording studio was going to be next to the foyer, but it would have been far too noisy there, so we moved it as far from the entrance as we could. [[15|You'll find it on your left as soon as you turn that corner, in the north-east corner of the building]]."],
+            ["D", "Keep going south, and about halfway along, [[16|the room on your left, facing the side of the theatre, is where we'll be running children's workshops]] on Saturday mornings. The small room after that, just before you get back to the foyer, is the staff office."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["D", "Now, I know the question many of you have been asking is why we're opening six months later than we promised. You may remember reading about a shortage of steel on building sites a couple of years ago. Fortunately, ours had been ordered well in advance, so that didn't affect us. And although last winter was very wet, the roof was already on by then, so the builders could carry on working inside."],
+            ["D", "What really held us up happened right at the start. When the builders began digging, [[17|they uncovered the remains of an eighteenth-century tannery]], where animal skins were made into leather, and the archaeologists needed nearly two months to record it all before work could continue. Then, as the builders went deeper, [[18|they found far more water in the ground than anyone had expected]]. It turns out that a stream which was covered over in Victorian times still runs beneath the site, so the foundations had to be completely redesigned."],
+            ["D", "I've also heard a rumour that we changed architects halfway through. That simply isn't true. The same team has been with us from the first drawing to the last brick."],
+            ["D", "Now, a word about the theatre itself, which is the heart of the building. It has three hundred and fifty seats. That makes it a good deal smaller than the Grand in Ellingford, which seats nearly a thousand, but it's the right size for the kind of shows we want to put on. [[19|One feature I'm especially pleased with is that the seats in the stalls fold away under the balcony]], leaving a completely flat floor, so we can hold dances, craft markets and standing concerts."],
+            ["D", "I'd love to tell you that every seat has a perfect view of the stage. Most do, but I'll be honest: from the very ends of the balcony, you'll miss one corner of it. The stage is a good size for a theatre like ours, though it isn't big enough for the touring opera companies, sadly. And [[20|we've installed a full-size screen and a projector, so on Sunday and Monday evenings, when there's no live performance, we'll be showing films]]."],
+            ["D", "Right, that's all from me. There'll be free tours of the building every Saturday morning in March, and you're all very welcome to come along. Now, are there any questions?"]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "map",
+          "from": 11,
+          "to": 16,
+          "kind": "plan",
+          "title": "Hatton Arts Centre: ground floor",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "paving" },
+              {
+                "k": "path",
+                "pts": [[0, 388], [160, 388], [600, 388]],
+                "w": 20,
+                "fill": "road",
+                "label": "Brook Street"
+              },
+              { "k": "zone", "x": 10, "y": 15, "w": 520, "h": 345, "fill": "building" },
+              { "k": "zone", "x": 15, "y": 20, "w": 125, "h": 90, "fill": "room" },
+              { "k": "zone", "x": 15, "y": 115, "w": 125, "h": 90, "fill": "room" },
+              { "k": "zone", "x": 15, "y": 210, "w": 125, "h": 145, "fill": "room", "label": "Café" },
+              { "k": "zone", "x": 150, "y": 20, "w": 110, "h": 56, "fill": "room" },
+              { "k": "zone", "x": 280, "y": 20, "w": 110, "h": 56, "fill": "room" },
+              { "k": "zone", "x": 400, "y": 20, "w": 125, "h": 90, "fill": "room" },
+              { "k": "zone", "x": 400, "y": 115, "w": 125, "h": 90, "fill": "room" },
+              { "k": "zone", "x": 400, "y": 210, "w": 125, "h": 55, "fill": "room" },
+              { "k": "zone", "x": 400, "y": 270, "w": 125, "h": 85, "fill": "room" },
+              { "k": "zone", "x": 182, "y": 108, "w": 176, "h": 128, "fill": "room", "label": "Theatre" },
+              { "k": "zone", "x": 145, "y": 268, "w": 250, "h": 87, "fill": "paving", "label": "Foyer" },
+              {
+                "k": "path",
+                "pts": [[270, 252], [165, 252], [165, 92], [375, 92], [375, 252], [270, 252]],
+                "w": 24,
+                "fill": "corridor"
+              },
+              { "k": "gate", "x": 270, "y": 356, "text": "Main entrance" },
+              { "k": "spot", "x": 205, "y": 48, "letter": "A" },
+              { "k": "spot", "x": 462, "y": 238, "letter": "B" },
+              { "k": "spot", "x": 77, "y": 160, "letter": "C" },
+              { "k": "spot", "x": 462, "y": 65, "letter": "D" },
+              { "k": "spot", "x": 462, "y": 312, "letter": "E" },
+              { "k": "spot", "x": 77, "y": 65, "letter": "F" },
+              { "k": "spot", "x": 462, "y": 160, "letter": "G" },
+              { "k": "spot", "x": 335, "y": 48, "letter": "H" }
+            ]
+          },
+          "items": [
+            { "q": 11, "text": "Box office", "answer": "E" },
+            { "q": 12, "text": "Gallery", "answer": "C" },
+            { "q": 13, "text": "Pottery studio", "answer": "F" },
+            { "q": 14, "text": "Dance studio", "answer": "H" },
+            { "q": 15, "text": "Recording studio", "answer": "D" },
+            { "q": 16, "text": "Children's workshop room", "answer": "G" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 17,
+          "to": 18,
+          "stem": "Which TWO problems delayed the building work?",
+          "options": ["the discovery of historical remains", "a shortage of steel", "bad weather", "a change of architect", "water under the site"],
+          "answer": ["A", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 19,
+          "to": 20,
+          "stem": "Which TWO things does the director say about the theatre?",
+          "options": [
+            "It has more seats than other theatres in the area.",
+            "Its seats can be moved to create a flat floor.",
+            "There is a clear view of the whole stage from every seat.",
+            "It has one of the largest stages in the region.",
+            "It will also be used as a cinema."
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Research on rural bus services",
+      "context": "a student and his tutor discussing his research on the decline of rural bus services",
+      "speakers": { "B": { "name": "Ben", "g": "m", "accent": "gb" }, "L": { "name": "Dr Lowry", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["L", "Come in, Ben. I've read the draft chapters you sent me. How do you feel it's going?"],
+            ["B", "Better than I expected. I've collected nearly all my data, and I've started writing up."],
+            ["L", "Good. Before we get into the detail, remind me why you chose rural buses in the first place. It's not a topic many geography students go for."],
+            ["B", "Well, people assume it's because I grew up in a village, and I did, but our bus is still running, three times a day, so it wasn't that. I'd also hoped there'd be lots of published statistics to work with, and there are at national level, but there's hardly anything for individual villages, so that wasn't the attraction either. [[21|What really decided it was a report I read by a transport campaign group, showing how many rural routes had disappeared over the last ten years]]. I had no idea it was happening on that scale."],
+            ["L", "Now, your background chapter. You've explained deregulation very clearly, I thought: how, since 1986, bus companies outside London have been free to decide which routes they run."],
+            ["B", "I was worried it had turned out too long."],
+            ["L", "No, the length is fine. What's missing is the other half of the story. Companies only run routes that make a profit, so where they won't, the county council can pay them to keep a service going. [[22|You hardly mention that funding at all, and yet those are exactly the routes that have been lost in your valley]]. That needs a section of its own."],
+            ["B", "I'll add that. Then there's the questionnaire. I had real trouble getting people to fill it in at first. I left piles of copies in the village shops, and after a month I'd had eleven back."],
+            ["L", "That's quite typical, I'm afraid."],
+            ["B", "Then the parish magazine printed a link to an online version, and that brought in a few more, mostly from retired people. [[23|What really made the difference was going along to things in the village halls, quiz nights, the film club, and asking people at the door]]. Most were happy to do it there and then, and that's where two hundred of my three hundred replies came from."],
+            ["L", "And you'll have reached a good mix of people that way. If you'd stood at bus stops, you'd only have met the people who still have a bus."],
+            ["B", "Exactly, and that's important for my main finding. I'd expected older people to be the worst hit. But most of the over-seventies I spoke to have family nearby who drive them, or they use the volunteer car scheme. A few shift workers mentioned problems, but most of them had arranged lifts with colleagues. And parents with young children found it a nuisance more than anything, because nearly every family has a car. [[24|The ones who've really lost out are the sixteen- and seventeen-year-olds at the college in town]]. They can't drive yet, and with the last bus home at four, they can't stay for clubs or evening activities."],
+            ["L", "That's not what the national studies tend to say, so make the most of it. Did you get your interview with the bus company?"],
+            ["B", "Yes, with the operations manager. I went in thinking they'd cut the route because they couldn't find enough drivers, since there's been so much about that in the news. He said that isn't a problem for them any more. [[25|The thing I hadn't understood was that the county council had always paid for the route, and when the council stopped paying, the service stopped too]]."],
+            ["L", "Did he seem sorry about it?"],
+            ["B", "Not really. He said that, as a business, they'd never have run it on their own."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["L", "Let's turn to your interviews in the villages. Did anything surprise you?"],
+            ["B", "Quite a lot, actually. I'd assumed people would complain about how much they spend on taxis, and a few did, but most just don't use them. And I'd heard stories about families moving away because of the buses, but I only came across one. [[26|What really struck me was that the volunteer car scheme has been running for years, and nearly half the people I talked to had never heard of it]]."],
+            ["L", "That's a finding in itself. Now, the dial-a-ride trial. How did that work?"],
+            ["B", "It ran for two years after the regular bus went. You booked a seat the day before, by phone or on an app, and a minibus picked you up from your door."],
+            ["L", "And it was stopped. Was nobody using it?"],
+            ["B", "No, plenty of people used it, especially for hospital appointments. And they liked the booking system. Even the older passengers found the phone line easy. [[27|The trouble was that the minibus spent so long driving between villages that each trip cost the council about twenty-two pounds per passenger]], compared with around four pounds on an ordinary bus."],
+            ["L", "So, what will you recommend? Your draft had quite a long list."],
+            ["B", "Too long, I know. I've cut it down to three. The first follows from what I found about the car scheme. [[28|It needs to be advertised properly, in the doctors' surgeries, the schools and the parish magazine]]."],
+            ["L", "Agreed. What about bringing back the dial-a-ride?"],
+            ["B", "I'd love to, but at that cost I can't see any council paying for it, so I've left it out. The idea I'm most excited about is the school buses. Three of them come up the valley every day, and they're half empty. [[29|Some councils already sell their spare seats, and I'm going to suggest opening them to anyone who needs to travel]]."],
+            ["L", "Have you thought about a community minibus? Some villages run their own, with volunteer drivers."],
+            ["B", "I looked at that, but the car scheme already struggles to find drivers, so I doubt there'd be enough volunteers for a minibus as well. And cheaper fares for young people wouldn't help, because the price isn't the problem. There simply isn't a bus."],
+            ["L", "And the car-sharing website you mentioned?"],
+            ["B", "There was one locally a few years ago, and hardly anyone signed up, so no. [[30|The third is about the railway. The trains from Ravensford station are fairly frequent, but the one remaining bus gets there just after the train has left. Moving it ten minutes earlier would cost nothing]]."],
+            ["L", "That's very practical. Send me the revised chapters by Friday."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 27,
+          "items": [
+            {
+              "q": 21,
+              "stem": "Why did Ben decide to research rural bus services?",
+              "options": [
+                "He grew up in a village that had lost its bus.",
+                "He was shocked by figures in a published report.",
+                "He wanted a topic with plenty of available data."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 22,
+              "stem": "What does the tutor say about Ben's background chapter?",
+              "options": ["It is too long.", "It does not explain deregulation clearly.", "It should say more about the role of local councils."],
+              "answer": "C"
+            },
+            {
+              "q": 23,
+              "stem": "How did Ben get most of his questionnaire responses?",
+              "options": ["by leaving copies in local shops", "by approaching people at village events", "by putting a link in a parish magazine"],
+              "answer": "B"
+            },
+            {
+              "q": 24,
+              "stem": "According to Ben's survey, which group has suffered most from the loss of bus services?",
+              "options": ["older people", "shift workers", "parents of young children", "teenagers in further education"],
+              "answer": "D"
+            },
+            {
+              "q": 25,
+              "stem": "What did Ben learn from the bus company manager?",
+              "options": [
+                "The council had stopped paying for the route.",
+                "There were not enough drivers for the route.",
+                "The company had wanted to keep the route."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 26,
+              "stem": "What surprised Ben in his interviews with villagers?",
+              "options": ["how many families had moved away", "how much people were spending on taxis", "how few people knew about a local transport service"],
+              "answer": "C"
+            },
+            {
+              "q": 27,
+              "stem": "Why did the dial-a-ride service end?",
+              "options": ["Each journey was too expensive to provide.", "Too few people used it.", "Passengers found it difficult to book."],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 28,
+          "to": 30,
+          "stem": "Which THREE ideas will Ben include in his recommendations?",
+          "options": [
+            "allowing other passengers on school buses",
+            "a minibus service run by volunteers",
+            "cheaper fares for young people",
+            "changing a bus time to connect with trains",
+            "a website for sharing car journeys",
+            "better publicity for the volunteer car scheme",
+            "restarting the dial-a-ride service"
+          ],
+          "answer": ["A", "D", "F"]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Storing ice before refrigeration",
+      "context": "part of a lecture on how ice was stored before refrigeration",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. These days, if we want ice, we simply open the freezer. But for most of human history, ice in summer was a rare luxury, and anyone who wanted it faced two problems: getting it, and keeping it from melting for months on end. Today I'd like to look at two very different solutions, one from ancient Persia, and one from the trade in natural ice that grew up in the nineteenth century."],
+            ["L", "In the deserts of what is now Iran, summer temperatures regularly rise above forty degrees. And yet, more than two thousand years ago, people there were keeping ice right through the summer in buildings called yakhchals. The word means ice pit. The drawing on your handout shows a cross-section of a typical yakhchal, and I'll take you round it from left to right."],
+            ["L", "On the far left is a tall, narrow structure, running from east to west. In the drawing, the sun is on the left, in the south, so this structure throws a long shadow to its right, and that's why it's called a [[31|shade]] wall."],
+            ["L", "In winter, water was let into a series of shallow [[32|pools]] in the shadow of the wall, which you can see on the right of it. On clear desert nights, the temperature drops below freezing, and because the water wasn't deep, it froze quickly. Just as important, the wall kept the sun off the ice the following day, so it didn't melt before workers could break it up and carry it to the dome. Some ice was also brought down from the mountains, but the pools meant that a town didn't have to depend on that."],
+            ["L", "And where did the water come from, in such a dry place? It came from the foot of the hills, sometimes many kilometres away, through a qanat. A qanat is a [[33|tunnel]], dug underground and sloping very gently, so that the water flows along it by gravity. You can see the end of one at the bottom left of the drawing, rising up to fill the pools. It's not an open canal, and that's the whole point: in a desert, much of the water in an open channel would evaporate before it arrived."],
+            ["L", "Now let's move to the right-hand side of the drawing, and the dome itself. Look first at the walls. They get thinner towards the top, which keeps the weight down, while at the base they're enormously [[34|thick]], two metres or more, and built with a special mortar that resisted heat extremely well. The dome is tall for a reason, too. Warm air rises, so any heat that does get in collects high up under the roof, well away from the ice, while the coldest air sinks to the bottom."],
+            ["L", "Which brings us to the bottom of the drawing, below ground level. This is the [[35|pit]], dug deep into the earth, where the ice was stacked. People sometimes imagine that the dome itself was packed with ice. In fact, it acts mainly as a roof, and the ice was kept down in the pit, where the surrounding earth stays cool all year round. Stored like this, it could last through the hottest months."],
+            ["L", "Let's move forward now, and across the world, to New England in the early eighteen hundreds. In 1806, a Boston businessman called Frederic Tudor had ice cut from frozen ponds near the city and shipped it to the Caribbean island of Martinique. That first venture lost him money, because there was nowhere to store the ice when it arrived, but Tudor didn't give up, and the trade slowly became a success."],
+            ["L", "One problem was insulation. Ice merchants tried all sorts of materials, including hay, straw and wood shavings, and the one that came to be used most widely was [[36|sawdust]], which the timber mills of New England produced in enormous quantities and were glad to get rid of."],
+            ["L", "Then, in the 1820s, the horse-drawn ice cutter appeared. Until then, ice had been hacked out of the ponds by hand, in uneven lumps. The cutter was pulled backwards and forwards across the frozen surface, cutting a grid of deep grooves, so the ice could be split into blocks that were all the [[37|same size]]. That mattered, because blocks like that could be stacked with hardly any gaps between them, and less air meant less melting."],
+            ["L", "By the 1830s, the ships were going much further. In 1833, a cargo of ice was carried from Boston all the way to [[38|India]], a voyage of about four months, and a good part of it arrived still frozen."],
+            ["L", "Britain, too, became a big importer. In the 1840s, a good deal of the ice sold in London came across the Atlantic from America, but within a few decades most of it was coming from [[39|Norway]], which had plenty of lakes and a far shorter sea crossing."],
+            ["L", "One of the biggest importers was a Swiss-born businessman in London called Carlo Gatti, who also made and sold ice cream. His ice arrived by ship and was kept in two enormous wells, dug deep into the ground beside a [[40|canal]] at King's Cross. You might think a store like that would have made more sense down by the river, where the ships came in. Not at all. From the docks, the ice could travel along the canal by barge, right to the door. The building is now the London Canal Museum, where you can look down into one of the wells."],
+            ["L", "By the early twentieth century, though, the natural ice trade was in decline. Machines could make ice anywhere, at any time of year, and as lakes and rivers near towns became more polluted, people grew uneasy about putting natural ice in their food and drink. The ice houses, the ice wells and the yakhchals fell out of use, and today many of them are visited as historic buildings."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "diagram",
+          "title": "Cross-section of a Persian yakhchal",
+          "limit": "ONE WORD ONLY",
+          "map": {
+            "shapes": [
+              { "k": "round", "x": 420, "y": 250, "rx": 115, "ry": 150, "fill": "building" },
+              { "k": "zone", "x": 0, "y": 300, "w": 600, "h": 100, "fill": "sand" },
+              { "k": "zone", "x": 40, "y": 150, "w": 22, "h": 150, "fill": "building" },
+              { "k": "zone", "x": 70, "y": 292, "w": 60, "h": 10, "fill": "water" },
+              { "k": "zone", "x": 140, "y": 292, "w": 60, "h": 10, "fill": "water" },
+              {
+                "k": "path",
+                "pts": [[0, 365], [120, 365], [120, 304]],
+                "w": 10,
+                "fill": "water"
+              },
+              { "k": "round", "x": 420, "y": 255, "rx": 55, "ry": 137, "fill": "plain" },
+              { "k": "round", "x": 420, "y": 365, "rx": 30, "ry": 15, "fill": "water", "label": "ice" },
+              { "k": "label", "x": 420, "y": 165, "text": "warm air" },
+              { "k": "label", "x": 225, "y": 316, "text": "ground level" },
+              { "k": "spot", "x": 51, "y": 215, "letter": "31" },
+              { "k": "spot", "x": 100, "y": 297, "letter": "32" },
+              { "k": "spot", "x": 55, "y": 365, "letter": "33" },
+              { "k": "spot", "x": 336, "y": 270, "letter": "34" },
+              { "k": "spot", "x": 420, "y": 322, "letter": "35" }
+            ]
+          },
+          "rows": [
+            "{31} wall",
+            "shallow {32} where ice formed overnight",
+            "{33} (a qanat) bringing water from the hills",
+            "walls very {34} at ground level",
+            "deep {35} for storing the ice"
+          ],
+          "answers": { "31": ["shade"], "32": ["pools"], "33": ["tunnel"], "34": ["thick"], "35": ["pit"] }
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "notes",
+          "title": "The trade in natural ice",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "# North America",
+            "- 1806: first shipment from Boston lost money",
+            "- usual packing material to slow melting: {36}",
+            "- 1820s: horse-drawn cutter produced blocks of the {37}, so they could be stacked closely",
+            "- 1833: ice shipped as far as {38}",
+            "# Britain",
+            "- main source of imported ice by the late 1800s: {39}",
+            "- Carlo Gatti stored ice in huge wells next to a {40} in London"
+          ],
+          "answers": { "36": ["sawdust"], "37": ["same size"], "38": ["India"], "39": ["Norway"], "40": ["canal"] }
+        }
+      ]
+    }
+  ],
+  "say": { "yakhchal": "yakchaal", "Frederic Tudor": "Fredrick Tudor" }
+}

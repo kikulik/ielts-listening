@@ -62,7 +62,9 @@
     flow,
     sentences: g => paras('sentences', g),
     short: g => paras('sentences', g),
-    summary: g => paras('summary', g)
+    summary: g => paras('summary', g),
+    /* Numbered pointers on a drawing; the answer boxes, with any words around them, below it. */
+    diagram: g => `${IL.map.svg(g.map, g.title, false)}<div class="notes">${noteRows(g)}</div>`
   };
 
   function render(g) {

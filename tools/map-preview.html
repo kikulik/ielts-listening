@@ -21,13 +21,17 @@
 (async () => {
   const pad = n => String(n).padStart(2, '0');
   const only = Number(new URLSearchParams(location.search).get('t')) || 0;
-  const list = await (await fetch('../data/catalog.json')).json();
+  /* ?t=31 shows that test even before tools/catalog.cjs has added it to the list. */
+  const list = only ? [{ id: only }] : await (await fetch('../data/catalog.json')).json();
   const cards = [];
-  for (const t of list.filter(x => !only || x.id === only)) {
+  for (const t of list) {
     const test = await (await fetch(`../data/tests/${pad(t.id)}.json`)).json();
-    for (const part of test.parts) for (const g of part.groups.filter(x => x.type === 'map')) {
-      const key = g.items.map(it => `<li>${it.q}. ${it.text} = <b>${it.answer}</b></li>`).join('');
-      cards.push(`<div class="card">${IL.map.svg(g.map, g.title)}<div><h2>Test ${t.id}, Part ${part.n}: ${g.title || ''}</h2><ol>${key}</ol></div></div>`);
+    for (const part of test.parts) for (const g of part.groups.filter(x => x.type === 'map' || x.layout === 'diagram')) {
+      const key = g.items
+        ? g.items.map(it => `<li>${it.q}. ${it.text} = <b>${it.answer}</b></li>`).join('')
+        : Object.entries(g.answers).map(([q, a]) => `<li>${q}. <b>${a[0]}</b></li>`).join('');
+      const compass = g.kind !== 'diagram' && g.layout !== 'diagram';
+      cards.push(`<div class="card">${IL.map.svg(g.map, g.title, compass)}<div><h2>Test ${t.id}, Part ${part.n}: ${g.title || ''}</h2><ol>${key}</ol></div></div>`);
     }
   }
   document.getElementById('out').innerHTML = cards.join('') || 'No maps.';

@@ -17,8 +17,8 @@
   const KINDS = {
     form: 'Form completion', notes: 'Note completion', table: 'Table completion', flow: 'Flow-chart completion',
     sentences: 'Sentence completion', summary: 'Summary completion',
-    short: 'Short-answer questions',
-    mcq: 'Multiple choice', multi: 'Choose two (or three)', match: 'Matching', map: 'Map and plan labelling',
+    short: 'Short-answer questions', diagram: 'Diagram labelling',
+    mcq: 'Multiple choice', multi: 'Choose two (or three)', match: 'Matching', map: 'Map, plan and diagram labelling',
     tfng: 'True / False / Not Given', ynng: 'Yes / No / Not Given', headings: 'Matching headings',
     paragraphs: 'Matching information', features: 'Matching features', endings: 'Matching sentence endings'
   };

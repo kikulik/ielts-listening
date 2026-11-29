@@ -6,7 +6,7 @@
   const letterList = k => (k === 3 ? 'A, B or C' : k === 4 ? 'A, B, C or D' : `A–${L(k - 1)}`);
   const fromBox = (n, k, range) => `Choose <b>${IL.count(n)}</b> answers from the box, <b>A–${L(k - 1)}</b>, for questions ${range}.`;
 
-  const TASK = { sentences: 'Complete the sentences below.', short: 'Answer the questions below.' };
+  const TASK = { sentences: 'Complete the sentences below.', short: 'Answer the questions below.', diagram: 'Label the diagram below.' };
   const gapTask = g => TASK[g.layout] || `Complete the ${NOUN[g.layout]} below.`;
 
   /* The instruction lines above a group, worded as in the exam. */
@@ -25,7 +25,7 @@
       return [IL.esc(g.lead), how];
     }
     const last = IL.map.letters(g.map).slice(-1)[0];
-    return [`Label the ${g.kind === 'plan' ? 'plan' : 'map'} below.`, `Choose the correct letter, <b>A–${last}</b>, for questions ${range}.`];
+    return [`Label the ${['plan', 'diagram'].includes(g.kind) ? g.kind : 'map'} below.`, `Choose the correct letter, <b>A–${last}</b>, for questions ${range}.`];
   }
 
   function group(g) {
