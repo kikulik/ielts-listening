@@ -1,0 +1,375 @@
+{
+  "id": 50,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Choosing an evening class",
+      "context": "a woman at the reception desk of a college asking about evening classes",
+      "speakers": { "R": { "name": "Receptionist", "g": "m", "accent": "gb" }, "D": { "name": "Tessa", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 4,
+          "lines": [
+            ["R", "Good afternoon. Can I help you?"],
+            ["D", "Hi, yes. I picked up your prospectus at the library, and I'd like to sign up for one of the evening classes, but I can't make up my mind between three or four of them. Could you tell me a little more about them?"],
+            ["R", "Of course. Which ones had you got your eye on?"],
+            ["D", "Well, garden design, to begin with. I've just moved into a house with a long, narrow yard, and I don't have the first idea what to do with it. Would I need to know much about plants already?"],
+            ["R", "Nothing whatever. Most of the people who take it are complete beginners. It very nearly didn't go ahead last year for want of numbers, but there are fourteen names down already this time, so there's no danger of that. The one thing you ought to be aware of is that [[1|you wouldn't be coming here for it. It's held out at the Riverside annexe]], where the greenhouses are, and that's a good twenty minutes by bus from the town centre."],
+            ["D", "Oh. That's kind of a long way to go after work. OK, what about life drawing? A neighbour of mine did it last year and she never stops talking about it. She said something about a new teacher."],
+            ["R", "I think she must be confusing it with something else. Marian Cole has taken that class for the best part of twelve years, and she's very much still with us. That's rather the problem, in fact. People come back to her year after year, and [[2|the last of the sixteen spaces went this morning]]. I could add you to the reserve list, though I wouldn't hold out much hope."],
+            ["D", "That's a shame. Well, the sensible choice would be bookkeeping for small businesses. My husband's just set up on his own as an electrician, and neither of us has ever kept accounts in our lives. I guess you'd have to be pretty good with numbers."],
+            ["R", "You need to be comfortable with figures, but nothing beyond that, and nobody's expected to have any background in accounts. What sets it apart is that it's the only evening class we assess. [[3|Anyone who gets through the exam in June comes away with a Level 2 certificate, which accountancy firms accept]]."],
+            ["D", "And I suppose that's why it costs more than the others."],
+            ["R", "It doesn't, as it happens. The exam fee is covered by a grant, so you'd pay exactly what you'd pay for anything else."],
+            ["D", "Good to know. And the last one on my list is furniture restoration. I've inherited my grandmother's writing desk, and it's in a sorry state. Is that out at the annexe as well?"],
+            ["R", "No, the workshop's at the back of this building. I should mention that the man who'd run that class ever since it began retired in the summer, so [[4|we've taken on a woman who spent fifteen years repairing antiques for an auction house]]. We're expecting great things of her."]
+          ]
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "lines": [
+            ["D", "Then I think the desk wins. Furniture restoration, please."],
+            ["R", "A good choice, if I may say so. I'll need a few details for the enrolment form. Could I have your name?"],
+            ["D", "Tessa Keller."],
+            ["R", "Thank you. And your address?"],
+            ["D", "It's 38 Brindle Lane, on the far side of the canal."],
+            ["R", "Bramble Lane. I didn't know there were any houses down there."],
+            ["D", "No, [[5|Brindle]]. B-R-I-N-D-L-E. It's the turning before Bramble Lane, in fact, so people are always mixing them up."],
+            ["R", "I do beg your pardon. Now, we also ask for an occupation, purely for our funding returns."],
+            ["D", "Sure. I'm a [[6|dental nurse]] at the practice on Castle Street. I trained as a laboratory technician back in Ohio, but it turns out my certificate isn't recognised over here."],
+            ["R", "That must be frustrating. Right, the class meets on Tuesday evenings from seven until nine, and the first session is on the [[7|29th]] of September."],
+            ["D", "The 29th? According to the prospectus, the evening programme begins on the 22nd."],
+            ["R", "For most classes it does. The workshop is having a new dust extraction system fitted that week, though, so restoration starts a week behind everything else. You still get the full ten sessions."],
+            ["D", "Fine. And how much is it going to cost me?"],
+            ["R", "The standard fee for a ten-week course is £186, although anyone who enrols before this Friday qualifies for the early rate, which brings it down to [[8|£158]]. There's also a workshop charge of £24 for glue, wax, sandpaper and so on, but that's collected by the tutor on the first evening, not by us."],
+            ["D", "So I'd better pay today, then. I'll put it on my card. Do I need to buy any tools?"],
+            ["R", "No, the workshop is fully equipped, and goggles and dust masks are handed out as and when you need them. What you will have to supply yourself is an [[9|apron]], a heavy cotton one for preference. Some people turn up in gloves as well, but the tutor discourages them anywhere near the machinery."],
+            ["D", "Got it. And what about the desk itself? I can hardly bring it in on the bus."],
+            ["R", "Most people start on something small, a stool or a box, and work up to the larger pieces. When you are ready to bring it in, it certainly won't come through these doors, and the side gate on Mill Street is locked after five. If you drive round to the [[10|loading bay]], directly behind the workshop, the caretaker will give you a hand to carry it inside."],
+            ["D", "That's great. My husband has a van, so that part's easy. Thank you so much for your help."],
+            ["R", "Not at all. I'll print your receipt now."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 1,
+          "to": 4,
+          "lead": "What does the receptionist say about each of the following evening classes?",
+          "boxTitle": "Information",
+          "options": [
+            "Previous experience is essential.",
+            "It leads to a recognised qualification.",
+            "It is taught at a different site.",
+            "It is fully booked.",
+            "It has a new tutor.",
+            "It may be cancelled this term.",
+            "It is more expensive than other classes."
+          ],
+          "items": [
+            { "q": 1, "text": "Garden design", "answer": "C" },
+            { "q": 2, "text": "Life drawing", "answer": "D" },
+            { "q": 3, "text": "Bookkeeping for small businesses", "answer": "B" },
+            { "q": 4, "text": "Furniture restoration", "answer": "E" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 10,
+          "layout": "form",
+          "title": "EVENING CLASS ENROLMENT FORM",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "Class: Furniture restoration",
+            "Name: Tessa Keller",
+            "Address: 38 {5} Lane",
+            "Occupation: {6}",
+            "# Course details",
+            "First session: Tuesday {7} September",
+            "Amount paid on enrolment: £{8}",
+            "Student must provide: {9}",
+            "Large items of furniture: to be delivered to the {10}"
+          ],
+          "answers": {
+            "5": ["Brindle"],
+            "6": ["dental nurse"],
+            "7": ["29th", "29"],
+            "8": ["158"],
+            "9": ["apron", "an apron", "cotton apron"],
+            "10": ["loading bay"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "An open evening at an observatory",
+      "context": "an astronomer welcoming visitors to an open evening at an observatory",
+      "speakers": { "A": { "name": "Ruth", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["A", "Good evening, everyone, and welcome to Calder Hill Observatory. My name's Ruth Avery, and I'm one of the astronomers who work here. Before we go out into the cold, I'd like to tell you a little about the place and about how the evening will run."],
+            ["A", "The observatory was founded in 1931 by a local schoolmaster, Edwin Pryce, who had been observing from his back garden for years and wanted somewhere better. Visitors often take the round tower beneath the dome for a disused water tower, or even for a lighthouse, which would be rather odd this far from the sea. It is, in fact, all that remained of a [[11|windmill]] that had lost its sails in a storm some decades earlier, and Pryce simply had the dome built on top of it."],
+            ["A", "Now, a word about light. Once your eyes have been in darkness for twenty minutes or so, they become enormously more sensitive, and a single glance at a bright screen is enough to undo all of that. For that reason the lamps along the paths have been switched off, and I'd ask you to keep your phones in your pockets. So that nobody trips over anything, each of you will be lent a [[12|red torch]] at the door, since light of that colour does far less harm to night vision than white."],
+            ["A", "Outside, on the lawn, members of our society have set up half a dozen smaller telescopes of their own. Should you need help at any point, find one of our volunteers. You'll know them by their [[13|white caps]]. The reflective jackets we tried at the last open evening turned out to dazzle everybody as soon as a torch was pointed at them."],
+            ["A", "Inside the dome, you'll take it in turns to look through the main telescope. People generally expect us to begin with the Moon, but it doesn't rise until nearly midnight tonight, and Jupiter, which is much the brightest thing in the sky at present, is still hidden behind the trees. We shall therefore be starting with [[14|Saturn]], whose rings never fail to draw a gasp, and moving on to Jupiter once it has climbed a little higher."],
+            ["A", "At half past eight, for those who'd like to warm up, my colleague Sam Okoro will be talking about meteorites. The lecture room being out of action on account of a leaking roof, he'll be speaking in the [[15|library]], which is the room directly above the shop."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["A", "People sometimes ask why Edwin Pryce built up here, and not nearer the town where he lived. The usual assumption is that he was getting away from street lighting, but in 1931 there was precious little of that to escape. Nor did the land come cheap: the farmer who owned it drove a hard bargain. What Pryce had noticed on his walks was that on still, clear nights the valley fills with mist [[16|while the top of the hill stays clear of it]], and that weighed more heavily with him than anything else."],
+            ["A", "The telescope itself is considerably older than the building. It was made in 1894 for a private owner, and Pryce bought it second-hand. It's by no means the largest instrument in this part of the country, since the university has one twice its size, and a good deal about it has changed over the years. The wooden tube gave way to a steel one, and the weights and handles with which astronomers once turned it by hand were replaced by an electric motor in the 1960s. [[17|The glass at the front, however, which is the part that really matters, is the very piece that was ground and polished in 1894]]. We could attach a camera to it, as most observatories have done with theirs, but we've always preferred to keep it as something you look through with your own eye."],
+            ["A", "When your turn comes, here's a trick that experienced observers rely on. If the object is faint, don't stare straight at it; direct your gaze a little to one side. This has nothing to do with the telescope, whose image is, if anything, sharpest in the middle, and it isn't a matter of resting your eyes, either. It's simply that [[18|the cells which work best in near darkness lie away from the centre of the eye]], so that a faint object will often brighten when you look just past it."],
+            ["A", "Later on, if the sky stays clear, we'll turn to the Orion Nebula, a vast cloud of gas in which new stars are forming. It'll be well placed for the rest of the night, so there's no need to hurry, and it fills more of the view than most people anticipate. I ought to prepare you, though, for one disappointment. The pinks and purples you've seen in photographs are gathered by cameras over long exposures. [[19|To the human eye, which can't register colour in such dim light, the nebula is a soft grey glow]]."],
+            ["A", "Finally, several of you asked on the way in how you could support us. You're very welcome to join the society, though I should admit that the subscription does little more than pay for the newsletter. Our appeal for the repair of the dome, I'm glad to say, reached its target in the spring. And the council, after a great many letters from our members, has agreed to fit shields to the new street lamps in the village, so that battle is won. [[20|What we're chronically short of is people prepared to give up a few evenings a year to help out on nights like this one]]. If you're interested, have a word with anyone in a white cap."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 15,
+          "layout": "short",
+          "limit": "NO MORE THAN THREE WORDS",
+          "rows": [
+            "What had the tower under the dome been part of before the observatory was founded? {11}",
+            "What will each visitor borrow in order to move around safely? {12}",
+            "What are the volunteers wearing so that visitors can identify them? {13}",
+            "Which object will the main telescope be pointed at first? {14}",
+            "Where will the talk on meteorites be given? {15}"
+          ],
+          "answers": {
+            "11": ["windmill", "a windmill"],
+            "12": ["red torch", "a red torch"],
+            "13": ["white caps", "caps"],
+            "14": ["Saturn"],
+            "15": ["library", "the library", "in the library"]
+          }
+        },
+        {
+          "type": "mcq",
+          "from": 16,
+          "to": 20,
+          "items": [
+            {
+              "q": 16,
+              "stem": "According to the speaker, the founder chose Calder Hill mainly because",
+              "options": ["it was a long way from artificial light.", "the land could be bought cheaply.", "it stands above the mist in the valley."],
+              "answer": "C"
+            },
+            {
+              "q": 17,
+              "stem": "What does the speaker say about the main telescope?",
+              "options": [
+                "It is the largest in the region.",
+                "It still has its original lens.",
+                "It has to be moved by hand.",
+                "It is now used mainly for photography."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 18,
+              "stem": "Visitors are advised to look slightly to one side of a faint object because",
+              "options": [
+                "the outer part of the eye responds better to weak light.",
+                "the edge of the telescope's image is sharper than the centre.",
+                "looking straight at an object quickly tires the eyes."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 19,
+              "stem": "What does the speaker warn visitors about the Orion Nebula?",
+              "options": ["It can be seen for only a short time.", "It will look smaller than they expect.", "It will appear to have no colour."],
+              "answer": "C"
+            },
+            {
+              "q": 20,
+              "stem": "What does the observatory need most from the public at present?",
+              "options": [
+                "more people to join the society",
+                "donations towards repairs to the dome",
+                "letters to the council about street lighting",
+                "assistance in running its public events"
+              ],
+              "answer": "D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Planning a geology field trip",
+      "context": "two geology students planning a field trip that they will lead for first-year students",
+      "speakers": { "N": { "name": "Nadia", "g": "f", "accent": "gb" }, "T": { "name": "Ethan", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["N", "Right, Ethan, we've got until Friday to give Dr Reeve an outline of the first-year field day, so shall we work out what has to happen, and in what order?"],
+            ["T", "Sure. So it's the two sites we talked about: Harrow Quarry in the morning, for the limestone, and then the coastal section at Kettle Bay after lunch."],
+            ["N", "Yes. And the quarry's the first thing to sort out, because although it hasn't been worked since the 1990s, it remains private property. The company that owns it is said to be quite accommodating towards universities, but [[21|we can't simply turn up with forty students. They'll want to give us the go-ahead in writing]]."],
+            ["T", "Then I'll email them tonight. Once that's under way, we should fix the timings. I was going to suggest we look at the long-range forecast, but there's really no point this far ahead, is there?"],
+            ["N", "None at all. What we do need to pin down is Kettle Bay. [[22|The foot of the cliff can only be reached for about two hours either side of low water]], and that shifts by something like fifty minutes from one day to the next, so the whole afternoon has to be built around it."],
+            ["T", "So that determines when we leave the quarry. I'll look up the tables for that week."],
+            ["N", "Good. Then, before we commit ourselves to anything, I think the two of us ought to go out there on our own."],
+            ["T", "To decide which rock faces to use?"],
+            ["N", "Partly, but mainly for the sake of the safety form. [[23|We're obliged to list anything that could injure somebody: loose blocks on the upper faces, the flooded pit at the north end, slippery rock on the shore]]. That can't be done from a map."],
+            ["T", "Fair enough. And while we're there, I can take pictures for the handout."],
+            ["N", "Hmm. I'm not convinced that photos belong in the handout, to be honest. If you give first-years a photograph, they glance at it and feel they've seen the rock. [[24|I'd rather hand them simplified outline drawings of each face, with the layers marked but nothing labelled]], so that they have to add the detail themselves."],
+            ["T", "I see the logic. It forces them to actually look. So, the day itself. What do we have them do at the quarry? When I was a first-year, we mostly wandered around collecting bits of rock."],
+            ["N", "Well, that's out of the question here. The quarry's a protected site, so hammering isn't permitted, and nothing may be taken away, not even a loose fossil."],
+            ["T", "Understood. Then how about this? The limestone beds are tilted, and what a geologist wants to know is the angle and the direction of that tilt, the dip and the strike. [[25|Each pair gets a compass and takes the dip and strike at, say, eight points along the main face]], and plots them on the outline. And how do we assess it all? A short report the week after?"],
+            ["N", "I looked that up in the module handbook. First-years aren't to be set a written report on fieldwork. [[26|The mark rests entirely on what they've written and sketched at each stop, in the little books they carry]], which we collect before anyone gets off the coach, so nothing can be tidied up afterwards."],
+            ["T", "That seems harsh, but I suppose it's realistic."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["T", "Dr Reeve gave me the feedback forms from last year's trip, by the way, and they make sobering reading. A good many people grumbled that the coach was forty minutes late setting off."],
+            ["N", "That was the coach firm's doing, though, and nothing we put in a plan would prevent it happening again. What else?"],
+            ["T", "The complaint that came up most often was that they felt rushed. [[27|Last year's organisers squeezed in four stops, so nobody had more than half an hour anywhere]], and half of that went on getting on and off the coach."],
+            ["N", "Which is precisely why we've restricted ourselves to two."],
+            ["T", "Some of them also said there weren't enough demonstrators to go round."],
+            ["N", "Really? There were five for forty students, which is the ratio the department always works to. I suspect the underlying difficulty was a different one: [[28|they arrived at the rock face without the faintest idea of what they were supposed to be looking at]], so everybody needed help at once."],
+            ["T", "That fits. Several forms point out that the lecture on limestones didn't come until the week after the trip."],
+            ["N", "Then we must insist on a briefing session beforehand, even if it's only an hour. That, and keeping to two sites, are the things I wouldn't compromise on."],
+            ["T", "Agreed. One person mentions people turning up in trainers and getting soaked."],
+            ["N", "The kit list the office sends out covers that already. If people choose to ignore it, that's hardly something we can design out."],
+            ["T", "True. So, Kettle Bay. There's far more there than they can take in during a couple of hours, so we'll have to be selective."],
+            ["N", "Well, [[29|the unconformity is the whole reason for going]]. You've got steeply tilted grey mudstones at the bottom, cut off by an ancient erosion surface, with red sandstone lying almost flat on top. Millions of years are missing between the two, and you can put your hand on the gap."],
+            ["T", "No argument there. What about the fold at the far end, beyond the headland? It's spectacular."],
+            ["N", "It is, but getting round the headland takes twenty minutes each way, and it's the first place to be cut off when the sea comes back in. I wouldn't risk it with forty people."],
+            ["T", "That's a pity, but you're right. Then there are the fossil shells in the mudstone. First-years love fossils."],
+            ["N", "They love them rather too much. They'd spend the entire afternoon hunting for them and ignore everything else."],
+            ["T", "Hmm, fair. What I would like to include is [[30|that small fault halfway along the cliff]]. There's a pale band of sandstone that's obviously been displaced by about a metre, so they can see the movement and measure it for themselves."],
+            ["N", "Yes, I like that. It's unambiguous, and it's at eye level. And the ripple marks on the shore?"],
+            ["T", "They're pretty, but they're covered in seaweed for much of the year, and I doubt we'd find them quickly. Let's hold those in reserve."],
+            ["N", "Fine. So that's the afternoon settled."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "layout": "flow",
+          "title": "Organising the first-year field day",
+          "options": ["diagrams", "hazards", "measurements", "notebooks", "permission", "photographs", "reports", "samples", "tides", "weather"],
+          "rows": [
+            "Write to the owner of the quarry to obtain {21}",
+            "Find out about the {22} before fixing the timetable for the day",
+            "Visit both sites in advance in order to identify {23}",
+            "Prepare a handout which includes {24}",
+            "On the day: pairs of students collect {25} at the quarry",
+            "At the end of the day: students hand in their {26} for assessment"
+          ],
+          "answers": { "21": "E", "22": "I", "23": "B", "24": "A", "25": "C", "26": "D" }
+        },
+        {
+          "type": "multi",
+          "from": 27,
+          "to": 28,
+          "stem": "Which TWO shortcomings of last year's field day are the students determined to avoid?",
+          "options": [
+            "a delayed departure",
+            "insufficient time at each location",
+            "a shortage of staff to assist students",
+            "students' lack of preparation for what they would see",
+            "unsuitable clothing"
+          ],
+          "answer": ["B", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 29,
+          "to": 30,
+          "stem": "Which TWO features of Kettle Bay do the students decide to make the focus of the afternoon?",
+          "options": ["a fault in the cliff", "a fold beyond the headland", "fossil shells", "ripple marks", "a break in the sequence of rocks"],
+          "answer": ["A", "E"]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Memory and eyewitness testimony",
+      "context": "part of a psychology lecture on memory and the reliability of eyewitnesses",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good afternoon. In today's lecture I want to consider what psychology has to tell us about memory, and in particular about how far the memory of someone who has witnessed a crime can be relied upon. It's a question with serious practical consequences."],
+            ["L", "Most of us think of memory as a kind of recording, something that is stored whole and can be played back later. The first systematic challenge to that view came from the British psychologist Frederic Bartlett, in a book published in 1932. Bartlett asked his participants, who were English, to read a Native American folk tale, and then to retell it, at intervals of days, months or even years. One might suppose that going over the same story again and again would fix it in the mind, but the repetition did nothing of the kind. With each retelling, the tale grew shorter and more orderly, and whatever was strange in it was quietly turned [[31|into something the participants were used to from their own lives]]: canoes became boats, and a hunt for seals became a fishing trip."],
+            ["L", "Bartlett's conclusion was that we do not retrieve a memory so much as [[32|build it afresh on each occasion]], out of fragments of the original together with our general assumptions about how the world works."],
+            ["L", "Four decades later, the American psychologists Elizabeth Loftus and John Palmer brought this idea much closer to the courtroom. In a study published in 1974, they showed students short films of road accidents and afterwards put one critical question to them: not how far apart the vehicles had been, nor how badly anyone had been hurt, but [[33|how fast the cars had been going]] at the moment of the collision. What varied was the verb. For some students the cars had hit each other; for others they had contacted each other, or smashed into each other. Those who heard the word smashed gave estimates roughly nine miles an hour higher than those who heard contacted."],
+            ["L", "In a second experiment, participants were brought back after a week and asked [[34|whether they had seen any broken glass. There had been none in the film]], yet those originally questioned with the word smashed were more than twice as likely to say yes as those who had heard hit. The wording of a question, in other words, does not merely influence what a witness says; it can alter what the witness subsequently remembers. This has come to be known as the misinformation effect."],
+            ["L", "Nor is it only details that can be planted. In the 1990s, Loftus and a colleague gave adult volunteers written accounts of four incidents in which they had supposedly been involved. Three had been supplied by relatives and were genuine. The fourth, in which the volunteer had got lost in a shopping centre at the age of five, was invented. About a quarter of the volunteers came to accept this episode as part of their own [[35|childhood]]."],
+            ["L", "What, then, makes an eyewitness more or less reliable? Some factors operate at the moment of the crime itself. A good deal of evidence suggests that when a criminal is carrying a gun or a knife, the witness's [[36|attention]] narrows onto the weapon, with the result that they can describe it minutely and yet retain only a vague impression of the face behind it. Faces present a further difficulty, in that people are, on the whole, markedly better at recognising faces from their own ethnic group than from others."],
+            ["L", "Other factors come into play afterwards. Perhaps the most troubling findings concern confidence. In one well-known experiment, witnesses who had picked somebody out of a line-up, wrongly, as it happened, since the guilty person was not in it, were casually told that they had chosen the right man. Compared with witnesses who were told nothing, they later recalled having been far more certain. A single remark was enough, and [[37|feedback]] of this kind need not even be spoken, for a nod or a smile will do."],
+            ["L", "This matters because, as research with mock juries has consistently shown, jurors take a witness's confidence as a guide to [[38|accuracy]]. It is not that they would otherwise doubt the witness's honesty; mistaken witnesses are, after all, perfectly sincere. Yet by the time a case comes to trial, how sure a witness feels tells us remarkably little about whether they are right. The consequences are far from hypothetical. Of the several hundred convictions in the United States that have since been overturned by DNA testing, mistaken identification by an eyewitness played a part in roughly seven out of ten."],
+            ["L", "So what can be done? The reforms proposed by psychologists are simple and inexpensive. The first is that a line-up should be conducted by an officer who has no idea which of the people in it is the [[39|suspect]], and who therefore cannot steer the witness, even unintentionally. Secondly, the witness should be warned that the person who committed the crime may not be there at all. And thirdly, the witness's degree of certainty should be written down there and then, before anything can inflate it."],
+            ["L", "Interviewing has changed, too. The cognitive interview, devised in the 1980s by two American psychologists, starts from the principle that a memory is easier to reach when the conditions of the original experience are restored. Instead of firing off questions, the interviewer first asks the witness to rebuild the [[40|context]] in their mind, what the weather was like, what they could hear, even what mood they were in, and only then to report everything they can recall, however trivial, without interruption. Studies suggest that this technique produces substantially more correct information than a standard police interview, with only a slight increase in errors."],
+            ["L", "None of this means that eyewitnesses should be disregarded. It means that a memory ought to be treated like any other trace left at the scene of a crime: as evidence that is easily contaminated, and that has to be collected with care."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 34,
+          "layout": "summary",
+          "title": "Early research: is memory a recording?",
+          "options": ["damage", "distance", "emotions", "experience", "injuries", "reconstruction", "repetition", "speed"],
+          "rows": [
+            "In the 1930s, Frederic Bartlett asked English participants to retell an unfamiliar folk tale at intervals. Unusual details were gradually altered so that they fitted the participants' own {31}, and Bartlett concluded that remembering is an act of {32}.",
+            "In 1974, Loftus and Palmer showed students films of road accidents. The students' estimates of {33} were affected by a single verb in the question they were asked, and some of them later claimed to have seen {34} which the films had not shown."
+          ],
+          "answers": { "31": "D", "32": "F", "33": "H", "34": "A" }
+        },
+        {
+          "type": "gap",
+          "from": 35,
+          "to": 40,
+          "layout": "notes",
+          "title": "Eyewitness testimony",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# False memories",
+            "- a whole event can be planted: a quarter of volunteers 'remembered' an invented episode from their {35}",
+            "# During the crime",
+            "- if a weapon is visible, it takes up the witness's {36}, so the face is poorly remembered",
+            "- faces from other ethnic groups are recognised less well",
+            "# After the crime",
+            "- a witness feels more certain after receiving positive {37} on a choice",
+            "- juries tend to treat a witness's certainty as evidence of {38}",
+            "# Reforms",
+            "- the officer in charge of a line-up should not know who the {39} is",
+            "- the witness's level of certainty should be noted immediately",
+            "- cognitive interview: the witness first imagines the {40} of the event (weather, sounds, mood)"
+          ],
+          "answers": { "35": ["childhood"], "36": ["attention"], "37": ["feedback"], "38": ["accuracy"], "39": ["suspect"], "40": ["context"] }
+        }
+      ]
+    }
+  ]
+}

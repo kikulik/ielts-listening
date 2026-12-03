@@ -1,0 +1,392 @@
+{
+  "id": 49,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Organising a staff away day",
+      "context": "two colleagues organising an away day for the staff of their company",
+      "speakers": { "D": { "name": "Brooke", "g": "f", "accent": "us" }, "M": { "name": "Martin", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 4,
+          "lines": [
+            ["D", "Martin, have you got a few minutes? I'd like to settle on a venue for the staff away day prior to the directors' meeting on Thursday, and I've narrowed the field down to three."],
+            ["M", "Of course, pull up a chair. I take it we're still looking at a Friday in June, for all thirty-four of us?"],
+            ["D", "We are: Friday the fourteenth, subject to availability. So, the first possibility is Coldwell Manor, the country hotel out beyond the reservoir. It's the furthest of the three, about fifty-five minutes by coach, and hiring the coach would of course add to the bill."],
+            ["M", "A beautiful place, though I don't imagine it comes cheap."],
+            ["D", "It doesn't. Their day rate, which covers the meeting room, lunch and refreshments, is £67.50 a head from Monday to Thursday, rising to [[1|£72.50]] on Fridays and at weekends, when they could otherwise fill the place with wedding parties."],
+            ["M", "Hmm. And is there anything for people to do there, apart from sitting round a table all day?"],
+            ["D", "There's a choice. Archery is the one that everybody asks about, apparently, and they'll also lay on a display of birds of prey, although both of those are charged as extras, and by no means cheaply. What comes with the day rate is a [[2|treasure hunt]] round the grounds, which lasts about an hour and a half."],
+            ["M", "That could be fun in decent weather, I suppose. What's the second one?"],
+            ["D", "The Tannery, the converted factory beside the canal. It could hardly be more convenient: it's a ten-minute walk from this office, so there'd be no transport to pay for, and at £38.50 a head it's little more than half the price of the Manor."],
+            ["M", "Didn't the finance team go there for their own away day? I seem to remember them complaining about having to eat their lunch in a draughty courtyard."],
+            ["D", "They did. Lunch is served on the [[3|roof terrace]] these days, though, because the courtyard is being repaved and won't reopen until September. As for the activity, what they include is a cookery class, in which teams compete to produce a three-course meal."],
+            ["M", "Which half the office would adore and the other half would dread. And the third?"],
+            ["D", "Farley Water, the outdoor centre on the lake. It's twenty-five minutes on the train, followed by a short walk along the shore, and they've quoted £41 a head."],
+            ["M", "An outdoor centre. So presumably we'd all be dangling from a climbing wall."],
+            ["D", "That was my assumption too. The climbing wall, it turns out, can only take a dozen people at a time, so for a group of our size what they propose is [[4|raft building]], with the teams racing each other across the lake at the end of the afternoon."],
+            ["M", "I rather like the sound of that, since nobody needs any particular skill."],
+            ["D", "That's what appealed to me. My one reservation is that their meeting room holds forty at the very most, so it would be something of a squeeze."],
+            ["M", "We can live with that for a single morning. On balance, I'd go for Farley Water."],
+            ["D", "So would I. Good, that's settled."]
+          ]
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "lines": [
+            ["D", "I'll ring the centre this afternoon, then. The person I've been dealing with is their events co-ordinator, a woman called Irene Pryce."],
+            ["M", "Is that Price, as in the price of a ticket?"],
+            ["D", "No, it's [[5|Pryce]] with a Y. P-R-Y-C-E."],
+            ["M", "And how firm is the booking at this stage?"],
+            ["D", "Not firm at all, I'm afraid. She's willing to hold the fourteenth for us, provided that a fifth of the total reaches her by the third of May. That would be the [[6|deposit]], I should explain; the balance doesn't fall due until a fortnight after the event."],
+            ["M", "Then you'll need the finance director's signature fairly promptly. What about the programme itself? The morning session on time management at the previous away day was, to put it kindly, not a success."],
+            ["D", "People were scathing about it, weren't they? The managing director has asked for something on negotiation this time, which I'd have been happy to arrange, except that the trainer I'd like to use doesn't offer it. What she's best known for is a half-day workshop on handling [[7|conflict]] between colleagues, and after all the arguments over the office move, I'd say that's precisely what we need."],
+            ["M", "I wouldn't disagree with that. And what have you arranged for lunch?"],
+            ["D", "I've provisionally asked for a [[8|picnic]], which their staff carry down to the shore for us."],
+            ["M", "Wouldn't a barbecue be more of an occasion? I gather they're rather well known for theirs."],
+            ["D", "They are, and it works out at £6 a head more than the budget allows. So my request stands, and should it pour with rain, we'll eat in the boathouse."],
+            ["M", "Fine. Then it's the rafts. Do people have to bring anything with them? I can see half of them turning up in suits."],
+            ["D", "I'll set it all out in the invitation. Wetsuits and life jackets are supplied by the centre, so nobody has to go out and buy anything. All that people are asked to bring is a [[9|towel]] and a pair of old shoes that they don't mind getting soaked."],
+            ["M", "And afterwards? We ought to find out what people made of the day. The meeting we held for that purpose a year ago was pointless, since hardly anyone was prepared to speak up in front of the directors."],
+            ["D", "Quite, and paper forms never come back. I was hoping you might put together a short online [[10|survey]], five or six questions at most, and send it round on the Monday, while it's all still fresh in people's minds."],
+            ["M", "Happy to. I'll draft something this week."],
+            ["D", "Thanks, Martin. I'll confirm with Irene today."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "layout": "table",
+          "title": "Away day: possible venues",
+          "limit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+          "table": [
+            ["Venue", "Travel from the office", "Cost per person", "Activity included", "Other points"],
+            ["Coldwell Manor", "55 minutes by coach", "£{1} on the chosen date", "{2}", "other activities cost extra"],
+            ["The Tannery", "10 minutes on foot", "£38.50", "cookery class", "lunch is eaten on the {3}"],
+            ["Farley Water", "25 minutes by train, then on foot", "£41", "{4}", "meeting room is rather small"]
+          ],
+          "answers": { "1": ["72.50", "£72.50"], "2": ["treasure hunt", "a treasure hunt"], "3": ["roof terrace"], "4": ["raft building", "raft-building"] }
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 10,
+          "layout": "notes",
+          "title": "Away day at Farley Water: arrangements",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Booking",
+            "- contact at the venue: Irene {5}",
+            "- {6} of 20% to be paid by 3rd May",
+            "# Programme",
+            "- morning: workshop on dealing with {7} at work",
+            "- lunch: a {8} beside the lake (under cover in wet weather)",
+            "- afternoon: staff must come with old shoes and a {9}",
+            "# Afterwards",
+            "- Martin to write an online {10} to collect opinions of the day"
+          ],
+          "answers": { "5": ["Pryce"], "6": ["deposit"], "7": ["conflict"], "8": ["picnic"], "9": ["towel"], "10": ["survey"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A nature park in a former quarry",
+      "context": "a ranger introducing a new nature park that has been created in a former quarry",
+      "speakers": { "R": { "name": "Bethan", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 14,
+          "lines": [
+            ["R", "Good morning, everybody, and welcome to Greystone Nature Park. My name's Bethan, and I'm the senior ranger here. As this is the park's first season, I'd like to explain how it came into being and what you may and may not do here, and then we'll look at the map on the back of your leaflet."],
+            ["R", "For the best part of a century, this was a working limestone quarry, supplying stone to the cement works further down the valley, and it closed in 1994. People often assume that the company which owned it must have funded its transformation, as a way of making amends. In reality, although the firm did sell the land to the council for a nominal sum, the restoration was financed by a lottery grant. Nor did the idea come from the council. It was residents of the village who campaigned for a park for over a decade, while the councillors took a good deal of persuading."],
+            ["R", "What strikes most visitors is how green the place is, and we're frequently congratulated on our planting. I have to confess that we planted next to nothing. Almost everything you can see, the birch, the willow, even the orchids, [[11|found its own way here, as seed carried on the wind or dropped by birds]], which shows how rapidly bare rock is reclaimed once it's left alone. The lake wasn't designed, either. While the quarry was operating, pumps ran day and night to keep its floor dry, and [[12|once they'd been switched off, the groundwater simply rose, over about six years, until it reached its present level]]. As for the cliffs, the engineers who surveyed the site recommended cutting them down to a lower height in the interests of safety. We resisted that, since the ledges are where our peregrine falcons and ravens nest, and settled for a fence along the top."],
+            ["R", "Now, the rules. The question I'm asked most often on a hot day is whether people can swim. The lake is eighteen metres deep in places, and even in August the water a metre below the surface is cold enough to get a strong swimmer into difficulty, so the answer is no, and it will remain no. Anglers have been lobbying us, too, and we've told them that, until fish have had time to establish themselves, which may take several more years, there'd be nothing for them to catch. Cyclists are better off. [[13|You're welcome to ride on the outer track]], the wide gravel one that follows the boundary, provided that you keep off the narrow paths beside the water, which are for people on foot."],
+            ["R", "The rock faces attract climbers. We're negotiating an agreement with the regional climbing club, and if all goes well, certain routes will open next spring, outside the nesting season. Until then, the cliffs are out of bounds. And finally, fossils. This limestone is full of shells and corals over three hundred million years old. [[14|Anything you find lying loose among the fallen stone at the foot of the slopes is yours to take home]]. What we can't allow is anyone hammering at the rock itself."]
+          ]
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "lines": [
+            ["R", "Right, if you'd turn to the map. We're standing at the entrance, on Quarry Lane, at the bottom of the map, with the car park directly in front of us. There are two buildings beside the car park, and people regularly try the wrong door. The one to the west of the car park is our workshop, which isn't open to the public. [[15|The visitor centre is the timber building on the opposite side, to the east of the car park]], which is also where you'll find the toilets and the café."],
+            ["R", "From the car park, the main path runs north to the shore of the lake, where it joins a path that goes all the way round the water. If you turn left there and follow the shore, you'll notice the old crusher house, where the stone used to be broken up, standing on its own away to the west. [[16|The picnic area is on the grass between the lake path and the crusher house]], which gets the sun until well into the evening."],
+            ["R", "Keep going round, and you come to the north side of the lake, beneath the cliff. [[17|Here, in the narrow strip between the path and the foot of the cliff, we've put up a bird hide]]. It faces the rock, not the water as you might expect, so that you can watch the ledges, where the peregrines raised three chicks this spring."],
+            ["R", "For a view over the whole park, you need the viewing platform, which is on top of the cliff. The original intention was to put it at the end nearer the birch wood, until a survey showed the rock there to be unstable. [[18|It stands at the western end of the cliff]], and a flight of steps leads up to it from the lake path."],
+            ["R", "The thin soil of a quarry happens to suit wild flowers, and our meadow, which is at its best in June, has four species of orchid. [[19|It occupies the open ground between the eastern shore of the lake and the edge of the birch wood]], so please keep to the mown path."],
+            ["R", "Lastly, for families, there's the pond-dipping area, a group of shallow ponds where children can use nets to see what they can find. We'd considered the south-west corner of the park for this, which turned out to be too far from the toilets. [[20|The ponds are in the south-east corner, to the south of the birch wood]], and it's a short walk to them across the grass from the visitor centre."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 11,
+          "to": 12,
+          "stem": "Which TWO things does the ranger say about how the quarry became a park?",
+          "options": [
+            "The vegetation mostly arrived by natural means.",
+            "The quarry company met the cost of restoring the site.",
+            "People living nearby were reluctant to accept the idea.",
+            "The lake appeared without being planned.",
+            "The height of the cliffs had to be reduced."
+          ],
+          "answer": ["A", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 13,
+          "to": 14,
+          "stem": "Which TWO activities are visitors currently permitted to do in the park?",
+          "options": ["swimming", "cycling", "rock climbing", "collecting fossils", "fishing"],
+          "answer": ["B", "D"]
+        },
+        {
+          "type": "map",
+          "from": 15,
+          "to": 20,
+          "kind": "map",
+          "title": "Greystone Nature Park",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "grass" },
+              {
+                "k": "path",
+                "pts": [[0, 372], [600, 372]],
+                "w": 24,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[0, 372], [220, 372]],
+                "w": 24,
+                "fill": "road",
+                "label": "Quarry Lane"
+              },
+              { "k": "zone", "x": 90, "y": 30, "w": 380, "h": 24, "fill": "sand", "label": "Cliff" },
+              { "k": "zone", "x": 500, "y": 100, "w": 92, "h": 170, "fill": "wood", "label": "Birch wood" },
+              { "k": "round", "x": 300, "y": 170, "rx": 110, "ry": 58, "fill": "water", "label": "Lake" },
+              {
+                "k": "path",
+                "pts": [[300, 300], [300, 242]],
+                "w": 10,
+                "fill": "path"
+              },
+              {
+                "k": "path",
+                "pts": [[300, 242], [180, 238], [152, 170], [180, 102], [300, 96], [420, 102], [440, 170], [420, 238], [300, 242]],
+                "w": 10,
+                "fill": "path"
+              },
+              {
+                "k": "path",
+                "pts": [[180, 102], [84, 62]],
+                "w": 8,
+                "fill": "path"
+              },
+              { "k": "zone", "x": 20, "y": 148, "w": 66, "h": 50, "fill": "building", "label": "Crusher house" },
+              { "k": "zone", "x": 250, "y": 300, "w": 100, "h": 46, "fill": "parking", "label": "Car park" },
+              { "k": "gate", "x": 300, "y": 356, "text": "Entrance" },
+              { "k": "spot", "x": 60, "y": 45, "letter": "A" },
+              { "k": "spot", "x": 80, "y": 300, "letter": "B" },
+              { "k": "spot", "x": 118, "y": 172, "letter": "C" },
+              { "k": "spot", "x": 205, "y": 322, "letter": "D" },
+              { "k": "spot", "x": 300, "y": 74, "letter": "E" },
+              { "k": "spot", "x": 395, "y": 322, "letter": "F" },
+              { "k": "spot", "x": 470, "y": 170, "letter": "G" },
+              { "k": "spot", "x": 500, "y": 45, "letter": "H" },
+              { "k": "spot", "x": 520, "y": 310, "letter": "I" }
+            ]
+          },
+          "items": [
+            { "q": 15, "text": "Visitor centre", "answer": "F" },
+            { "q": 16, "text": "Picnic area", "answer": "C" },
+            { "q": 17, "text": "Bird hide", "answer": "E" },
+            { "q": 18, "text": "Viewing platform", "answer": "A" },
+            { "q": 19, "text": "Wildflower meadow", "answer": "G" },
+            { "q": 20, "text": "Pond-dipping area", "answer": "I" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A fact-checking project",
+      "context": "two journalism students and their tutor discussing a project on checking facts",
+      "kind": "discussion",
+      "speakers": {
+        "T": { "name": "Dr Keller", "g": "f", "accent": "us" },
+        "L": { "name": "Jenny", "g": "f", "accent": "gb" },
+        "C": { "name": "Finn", "g": "m", "accent": "gb" }
+      },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["T", "Come in, both of you, and sit down. So, the fact-checking project. Your proposal said that you'd be examining claims made during the campaign for the council election. Where have you got to?"],
+            ["L", "We've made reasonable progress, I think. The first decision was where to take the claims from, and after some argument we settled on the [[21|leaflets]] that the parties put through people's doors."],
+            ["C", "Which are printed and dated, and can't be quietly edited afterwards. My own preference had been the candidates' social media accounts, simply because there's such an abundance of material there, only posts have a habit of vanishing once somebody queries them. As for the speeches at the public debate, there's no transcript, so we'd have been relying on our own notes."],
+            ["T", "That seems defensible. And how did you determine which claims were worth checking? A good deal of campaign literature is nothing more than slogans."],
+            ["L", "Exactly, and a slogan can't be right or wrong. We eliminated anything that was a matter of opinion, and anything that was a promise, on the grounds that nobody can verify the future. What remained were statements about the present or the past, and of those we retained only the ones that contained a [[22|statistic]], since that gives us something precise to test."],
+            ["T", "Good. That's a narrower definition than professional fact-checkers would adopt, although for a project on this scale it's a sensible constraint. What difficulties have you run into?"],
+            ["C", "I'd assumed that the hard part would be access, that the council would be reluctant to release its data. In fact, virtually everything is published. The obstacle is the [[23|format]]: budget reports going back years exist only as scanned pages, so no figure can be searched for or copied, and we've been typing them into a spreadsheet by hand."],
+            ["T", "Tedious, I'm sure, though that's a finding in itself, and I'd mention it in your report. Have you approached the candidates themselves?"],
+            ["L", "Yes. We debated whether to invite each of them to comment, and concluded that it would merely generate more slogans. So our email put a single question: what [[24|evidence]] the claim was derived from. Two of the five have responded so far, and one of them sent a link to the very document we'd been hunting for."],
+            ["T", "And how do you propose to present your verdicts? Readers tend to want a simple label."],
+            ["C", "We'd planned on three ratings: accurate, inaccurate and unproven."],
+            ["T", "Hmm. I'd urge you to consider a fourth. In my experience, the claims that do the most damage are by no means the ones that are wrong. They're the ones in which every number is correct and the reader is misled all the same, because the [[25|context]] has been omitted. To label those accurate would be to flatter them."],
+            ["L", "That's a fair point. We could call it accurate, yet misleading."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["T", "Let's go through the five claims you've examined so far, then. Start with the one about buses."],
+            ["C", "That's from the Green candidate's leaflet: a third of the town's bus routes have been withdrawn since 2019. I'll admit that I expected it to be an exaggeration, because it sounded suspiciously neat."],
+            ["L", "And I wondered whether it might be an old figure, recycled from the previous campaign. But we went through the timetable archive, and [[26|there were twenty-seven routes then and there are eighteen today, so it stands up]]."],
+            ["T", "Good. It's worth stating that prominently, incidentally. Fact-checking isn't solely about catching people out. What about burglary?"],
+            ["L", "The claim is that burglaries fell by 40% under the present council. The police figures are public, so there's no difficulty in testing it, and the numbers quoted are genuine."],
+            ["C", "The trouble lies in what's being set against what. [[27|The leaflet takes the winter quarter of one year and puts it beside the summer quarter of the next]], and burglary invariably declines when the evenings are light. Measured against the same months a year earlier, the fall is nearer 6%."],
+            ["T", "So like isn't being measured against like. And the recycling claim?"],
+            ["C", "The highest recycling rate in the region, at 58%. Jenny's first thought was that the figure might relate to the whole county, and not just to our district."],
+            ["L", "It was, but it is the district's own figure. The catch is that [[28|it dates from 2019. The rate has slipped in every subsequent year, to 51% in the latest report]], and two neighbouring districts have overtaken us."],
+            ["T", "So it was true once. Then there's the candidate who says that she secured £2 million for road repairs, isn't there?"],
+            ["C", "There is. My first reaction was that we'd never be able to test that, since we can't know what went on in private meetings."],
+            ["L", "Except that the grant documents are online, and they show that the sum is right. [[29|It was distributed by central government according to a formula, based on the length of road in each council's area, and every council in the country received its share]]."],
+            ["C", "So the money would have arrived whoever had been in office."],
+            ["T", "Precisely. Readers ought to know that. And the last one?"],
+            ["L", "Wages. The leaflet states that the typical worker in the town earns £34,000 a year."],
+            ["T", "And is that what the official survey shows?"],
+            ["L", "It gives £34,000 as the mean. [[30|A typical worker is better represented by the median, the person in the middle of the range, which comes to £29,500]], because a small number of very high salaries pull the mean upwards."],
+            ["C", "I wasn't convinced to begin with that this was a real error. I took it for loose wording. But the leaflet treats the two as though they were interchangeable, and they aren't."],
+            ["T", "Agreed. That's a thorough piece of work, both of you. Let me have a draft by the end of the month."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 25,
+          "layout": "notes",
+          "title": "Fact-checking project: progress so far",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Choosing the claims",
+            "- source: the {21} produced by candidates in the council election",
+            "- opinions and promises left out; every claim chosen includes a {22}",
+            "# Checking",
+            "- council data: freely available, but its {23} makes it slow to work with",
+            "- candidates were asked to say what {24} lay behind their claim (two replies so far)",
+            "# Presenting the results",
+            "- tutor's advice: add a rating for claims that are correct but lack {25}"
+          ],
+          "answers": { "21": ["leaflets"], "22": ["statistic"], "23": ["format"], "24": ["evidence"], "25": ["context"] }
+        },
+        {
+          "type": "match",
+          "from": 26,
+          "to": 30,
+          "lead": "What do the speakers conclude about each of the following claims?",
+          "boxTitle": "Conclusions",
+          "options": [
+            "It confuses two different measures.",
+            "It is confirmed by the records.",
+            "It gives the candidate too much of the credit.",
+            "It cannot be tested with the data available.",
+            "It rests on a misleading comparison.",
+            "It refers to a wider area than the one named.",
+            "It quotes a figure that is no longer current."
+          ],
+          "items": [
+            { "q": 26, "text": "the claim about bus routes", "answer": "B" },
+            { "q": 27, "text": "the claim about burglary", "answer": "E" },
+            { "q": 28, "text": "the claim about recycling", "answer": "G" },
+            { "q": 29, "text": "the claim about road repairs", "answer": "C" },
+            { "q": 30, "text": "the claim about wages", "answer": "A" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Tree rings and dating",
+      "context": "part of a lecture on tree rings and how they are used to date wood",
+      "kind": "talk",
+      "speakers": { "S": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["S", "Good afternoon. In the last session, we considered how archaeologists establish the order in which events occurred. Today, I want to turn to a method that goes considerably further, and assigns to a piece of wood a date that is exact to the calendar year. It's known as dendrochronology, from the Greek words for tree and time, and since that's rather a mouthful, I'll mostly refer to it as tree-ring dating."],
+            ["S", "The principle rests on the way in which trees grow in temperate parts of the world. Each year, a tree lays down a new layer of wood immediately beneath the bark. At the start of the growing season, when it needs to move large quantities of water up to its new leaves, it produces large cells whose [[31|walls]] are thin, and this wood appears pale. As the summer goes on, growth slows, the cells become smaller and denser, and the wood darkens, until growth ceases altogether in the autumn. A pale band followed by a dark one therefore represents a single year, and counting the pairs gives us the age of the tree."],
+            ["S", "Counting, however, is the least interesting thing that can be done with rings. What matters is that they are not all of the same width. In a year when conditions favour growth, the ring is broad; in a hard year, it is narrow. Precisely which condition is decisive varies from place to place. Near the northern limit of forests, in Scandinavia or Siberia, it is the temperature of the summer months that governs how much a tree can grow, whereas in arid country, such as the south-west of the United States, growth is constrained almost entirely by [[32|rainfall]]. Either way, all the trees of one species in one region experience the same sequence of good and bad years, and consequently they share a pattern of broad and narrow rings, a pattern which, over a sufficiently long period, is never repeated."],
+            ["S", "The person who turned this observation into a means of dating was an American, Andrew Douglass, and it's worth noting that he was neither a botanist nor an archaeologist. Douglass was an [[33|astronomer]], working in Arizona in the early years of the twentieth century, and what interested him was the eleven-year cycle of sunspots. He suspected that the cycle influenced the weather, and, in the absence of weather records going back far enough, he hoped that old trees might serve as a substitute."],
+            ["S", "His work soon attracted the attention of archaeologists, who were anxious to discover the age of the abandoned [[34|villages]] built by the Pueblo peoples of the region, in which roof beams had survived thanks to the dry climate. By matching the outer rings of an older beam with the inner rings of a younger one, a technique called cross-dating, Douglass assembled a sequence several centuries long. For years, though, it floated free of the calendar, since nothing connected it to his sequence from living trees. The gap was bridged in 1929, when a charred beam excavated in Arizona was found to overlap with both, and dozens of these places could at once be dated to the year."],
+            ["S", "Essentially the same procedure is followed today. From a living tree, a sample is obtained with a hollow drill, typically some forty centimetres long, which extracts a core only about [[35|five millimetres]] across, and the tree suffers no lasting harm. Cores from living trees are overlapped with timbers from old buildings, and those in turn with wood from archaeological sites, each extending the sequence further into the past, until a master chronology for the region has been compiled."],
+            ["S", "How far back can such chronologies reach? The most celebrated trees are the bristlecone pines of the White Mountains in California, some of which are known to be more than [[36|4,800]] years old and are still alive. With the addition of dead wood, which decays extremely slowly in that cold, dry air, the bristlecone sequence exceeds 8,000 years. In Ireland, a chronology of over 7,000 years was put together at Belfast from oaks that had lain preserved in [[37|peat bogs]], and the longest unbroken sequence of all, derived from oak and pine dug out of river gravels in central Europe, extends to more than 12,000 years."],
+            ["S", "These long sequences have had consequences well beyond the dating of individual timbers. In the 1960s, wood from rings of known age was tested in order to check another technique, [[38|radiocarbon dating]], on which prehistoric archaeology had come to depend. The comparison demonstrated that, for the remoter periods, it had been yielding results that were too recent, in some cases by several centuries, and tree rings have been used to correct it ever since."],
+            ["S", "The precision that can be achieved is remarkable. A wooden trackway laid across marshland in Somerset, in the south-west of England, and known as the Sweet Track, has been shown to consist of trees felled in the winter of 3807 BC, close to six thousand years ago. Historians of art have benefited as well. Before canvas became widespread, many painters in northern Europe worked on [[39|oak panels]], and since a picture cannot be older than the tree from which its support was cut, a number of supposed originals have been exposed as later copies."],
+            ["S", "The method does have its limitations, and you should be aware of them. It performs poorly in the tropics, where growth continues throughout the year and distinct annual rings may not form at all. A sample must also contain enough rings for its pattern to be unmistakable: laboratories generally regard [[40|fifty]] as the minimum, and would much prefer a hundred or more. And the date obtained is merely that of the last ring present. Unless the bark, or the wood just beneath it, survives, we know only that the tree was felled at some point after that year, not exactly when. Next week, we'll consider what the rings can reveal about the climates of the past."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 34,
+          "layout": "sentences",
+          "title": "The principles of tree-ring dating",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Wood formed in spring is light in colour because it consists of big cells with thin {31}.",
+            "In dry regions, the factor that chiefly limits the width of a ring is {32}.",
+            "Andrew Douglass, who developed the method, was an {33} by profession.",
+            "Archaeologists hoped that Douglass could tell them when certain deserted {34} had been constructed."
+          ],
+          "answers": { "31": ["walls"], "32": ["rainfall"], "33": ["astronomer"], "34": ["villages"] }
+        },
+        {
+          "type": "gap",
+          "from": 35,
+          "to": 40,
+          "layout": "notes",
+          "title": "Tree-ring dating in practice",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "# Building a chronology",
+            "- cores from living trees measure roughly {35} in width",
+            "- bristlecone pines (California): some living trees are over {36} years old",
+            "- Irish chronology: based on oak trunks recovered from {37}",
+            "# What the method has achieved",
+            "- 1960s: proved that {38} had been underestimating the age of early material",
+            "- the Sweet Track, Somerset: timber dated to 3807 BC",
+            "- art history: has dated pictures that were painted on {39}",
+            "# Limitations",
+            "- unsuitable for most tropical trees",
+            "- a sample should have at least {40} rings",
+            "- an exact felling date requires the bark or the outermost wood"
+          ],
+          "answers": {
+            "35": ["five millimetres", "5 millimetres", "5 mm", "5mm", "five mm", "five millimeters", "5 millimeters"],
+            "36": ["4,800", "4800"],
+            "37": ["peat bogs", "bogs"],
+            "38": ["radiocarbon dating", "radiocarbon", "radio-carbon dating"],
+            "39": ["oak panels", "panels"],
+            "40": ["fifty", "50"]
+          }
+        }
+      ]
+    }
+  ]
+}

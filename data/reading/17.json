@@ -1,0 +1,226 @@
+{
+  "id": 17,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The Crystal Palace and the Great Exhibition of 1851",
+      "paras": [
+        "In the summer of 1851 a building unlike any that had been seen before stood in Hyde Park, in the centre of London. It housed the Great Exhibition of the Works of Industry of All Nations, the first international display of manufactured goods ever held. The scheme had been promoted by Prince Albert, the husband of Queen Victoria, and by Henry Cole, an energetic civil servant, and in 1850 a Royal Commission was appointed to carry it out. Its most pressing problem was the hall. The Commission's building committee held an open competition, received 245 designs and [[1|rejected every one of them]]. It then put forward a plan of its own: a vast hall of brick crowned by an iron dome. The proposal was greeted with dismay. It called for many millions of bricks, it could hardly be finished in time, and it looked nothing like the temporary structure that had been promised to those who feared for the park.",
+        "Rescue came from an unexpected quarter. Joseph Paxton was neither an architect nor an engineer; he was [[2|head gardener to the Duke of Devonshire]] at Chatsworth, in Derbyshire, where he had put up a series of ever larger glasshouses. One of them had been built for a giant water [[7|lily]] from South America, and Paxton said afterwards that the ribs on the underside of its enormous leaf, which he had found strong enough to bear the weight of his young daughter, had shown him how a light roof might be supported. In June 1850, [[3|while sitting through a meeting of a railway company]] of which he was a director, he sketched his idea for the exhibition hall on a sheet of blotting paper. Detailed drawings followed in little more than a week. When the committee hesitated, Paxton had the design printed in a popular illustrated newspaper, and public enthusiasm settled the matter.",
+        "What Paxton proposed was in effect an enormous greenhouse: a frame of cast iron and timber filled in with sheets of glass. [[4|The satirical magazine Punch called it the 'Crystal Palace']], and the name stuck. Its great merit was that it was made from a small number of standard parts, which could be turned out in quantity in factories, carried to London by rail and bolted together on the site. Little was wasted: the iron columns were hollow, and served also as pipes to carry [[8|rainwater]] down from the roof, while channels cut in the wooden frames collected the condensation that formed on the inside of the glass. The glass itself, some 300,000 panes, came from a single firm near Birmingham, and the glaziers fixed it in place from wheeled [[9|trolleys]] that ran along the gutters of the roof. Because many doubted whether so light a structure would bear the weight of a crowd, a section of the upper galleries was tested, first by workmen, who walked and jumped on it, and finally by [[10|soldiers]], who marched across it in step. The whole building, more than 560 metres long, went up in well under a year.",
+        "Not everyone was won over. Colonel Charles Sibthorp, a Member of Parliament with a hatred of foreigners and of novelties alike, warned that [[5|the exhibition would fill London with thieves and undesirable foreigners]], and he protested loudly at the plan to cut down a group of old elm trees on the site. Paxton's answer to the second complaint was to [[6|add a high arched roof across the middle of the building]], beneath which the largest elms went on growing.",
+        "Queen Victoria opened the exhibition on 1 May 1851. Inside were about 100,000 objects sent by nearly 14,000 exhibitors, roughly half of them from Britain and its empire. There were steam engines, printing presses and looms at work, but also porcelain, furniture and sculpture. A mechanical [[11|reaper]] for harvesting grain, sent from the United States, drew the attention of farmers. The Koh-i-Noor diamond from India, on the other hand, disappointed many of those who queued to see it, for as it was then cut it hardly sparkled. Visitors were also introduced to a convenience that most of them had never met before: public toilets, for the use of which a penny was charged.",
+        "By the time the exhibition closed in October, more than six million visits had been made to it. For the first three weeks the price of admission kept out all but the well-off, but from late May entry cost only a shilling from Monday to Thursday, which brought it within the reach of working people. Many of them travelled from distant towns on cheap excursion trains. One organiser of such trips, [[12|Thomas Cook]], who had begun by arranging railway outings a decade earlier, brought well over 100,000 people to London.",
+        "The exhibition made a large profit, which the Commission used to buy [[13|land]] in South Kensington, in west London; the Victoria and Albert Museum, the Science Museum and the Natural History Museum stand on it today. Paxton was knighted. His building had always been meant to be temporary, and in 1852 it was taken down, but it was not lost. Re-erected in an enlarged form at Sydenham, on the southern edge of London, it reopened in 1854 and served for some eighty years as a place of concerts, exhibitions and entertainments, until a fire destroyed it in a single night in November 1936. Its methods have lasted better. Standard parts made in factories, rapid assembly on site, and a light frame hung with glass are the means by which most large buildings are now put up."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "One of the designs entered in the competition was chosen by the building committee.", "answer": "FALSE" },
+            { "q": 2, "text": "It was the Duke of Devonshire who suggested that Paxton should design the hall.", "answer": "NOT GIVEN" },
+            { "q": 3, "text": "Paxton made his first drawing of the hall during a meeting held for a different purpose.", "answer": "TRUE" },
+            { "q": 4, "text": "The name 'Crystal Palace' was thought up by the building's designer.", "answer": "FALSE" },
+            { "q": 5, "text": "Sibthorp believed that the exhibition would attract criminals to the capital.", "answer": "TRUE" },
+            { "q": 6, "text": "The change that Paxton made for the sake of the trees delayed the completion of the building.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "table",
+          "title": "How the Crystal Palace was designed and built",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Part of the building", "Details"],
+            ["Roof", "the way to hold it up was suggested by the leaf of a {7}"],
+            ["Columns", "made of iron; also used to take away {8}"],
+            ["Glass", "about 300,000 pieces; fitted by men who moved across the roof in {9}"],
+            ["Galleries", "strength proved in a last trial carried out by {10}"]
+          ],
+          "answers": { "7": ["lily"], "8": ["rainwater"], "9": ["trolleys"], "10": ["soldiers"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Which American machine aroused the interest of people who worked on the land? {11}",
+            "Who arranged for a very large number of visitors to reach the exhibition by rail? {12}",
+            "What did the Commission purchase with the money that the exhibition earned? {13}"
+          ],
+          "answers": { "11": ["reaper", "mechanical reaper"], "12": ["Thomas Cook", "Cook"], "13": ["land"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The human microbiome",
+      "letters": true,
+      "paras": [
+        "In 1683 the Dutch cloth merchant Antonie van Leeuwenhoek, who made his own microscopes, examined some of the white matter that he had scraped from his [[19|teeth]] and was astonished to find it full of tiny living creatures. He had become the first person to see the bacteria that live on the human body. For the next three centuries, however, medicine took an interest in microbes almost solely as the causes of disease. Only in recent decades has it become clear that the great majority of the microbes we carry do us no harm, and that many are useful or even necessary. The whole community of bacteria, fungi, viruses and other microscopic organisms living in and on a person is now referred to as the microbiome.",
+        "How large is this community? For decades textbooks and newspapers stated that bacterial cells in the body outnumber human cells by ten to one. [[15|The figure rested on a rough calculation made in the 1970s, and when researchers at the Weizmann Institute in Israel worked it out afresh in 2016, they concluded that it was far too high]]. By their estimate a typical adult consists of about 30 trillion human cells and carries some 38 trillion bacteria, so that the two are roughly equal in number; because bacteria are so much smaller than human cells, all of them together weigh only about 200 grams. They are not evenly spread. Distinct populations inhabit the skin, the mouth and the nose, but by far the greatest number are found in the [[20|colon]], the last section of the intestines.",
+        "One reason why this knowledge came so late is technical. Microbiologists traditionally studied a bacterium by growing it in a dish, but [[18|most of the species in the gut die on contact with oxygen and could not be kept alive in the laboratory]]. The situation changed when it became possible to read genetic material directly from a sample, and so to identify species by their DNA without growing them at all. The Human Microbiome Project, launched by the National Institutes of Health in the United States in 2007, used this approach to catalogue the microbes of healthy volunteers. Its most surprising finding was that there is no single healthy microbiome: two people in good health may have few species in common, although the tasks which their microbes perform are much the same.",
+        "Those tasks are considerable. Gut bacteria break down [[21|fibre]], which human digestive juices cannot deal with, into fatty acids that supply energy to the cells lining the gut wall. They manufacture certain vitamins, among them vitamin K, which the blood needs in order to clot. By occupying space and consuming nutrients, they make it difficult for harmful invaders to gain a foothold. They also appear to instruct the immune system. Mice raised in sterile conditions, so that they carry no microbes of any kind, grow up with poorly developed defences against infection, and [[17|they have to eat more than ordinary mice to maintain the same weight]], since no bacteria are extracting energy from their food for them.",
+        "A person's microbes are acquired from outside, and the process begins at birth. A baby born in the usual way picks up bacteria from its mother's birth canal and gut, whereas one delivered by caesarean section is at first colonised mainly by species that normally live on the [[22|skin]]. Feeding matters too. Human milk contains complex sugars which the infant is unable to digest; their function, it turns out, is to nourish particular bacteria in the baby's gut. By the age of about three a child's microbiome resembles that of an adult, and from then on it is shaped chiefly by diet. The Hadza people of Tanzania, who live by hunting and gathering, carry a far wider variety of gut bacteria than the inhabitants of industrialised cities, and [[23|the mixture alters from season to season]] as their food changes.",
+        "The microbiome can also be damaged. Antibiotics kill many harmless residents of the gut along with the bacteria they are aimed at, and this can leave room for Clostridium difficile, a species which some people carry without ill effects, to multiply unchecked. The result is severe diarrhoea which [[24|further antibiotics often fail to cure]] and which can be fatal in the elderly. An unlikely remedy has proved remarkably effective: [[25|transferring gut bacteria, in the form of stool from a healthy donor]], into the patient's intestines. [[14|A Dutch trial published in 2013 was halted early]] because so many more patients were recovering after a transplant than on the standard drug that it was thought wrong to go on denying the treatment to the rest. This remains the clearest case of a disease being cured by restoring the microbiome.",
+        "Elsewhere, caution is needed. Jeffrey Gordon and his colleagues at Washington University in St Louis took gut bacteria from pairs of human twins, one of whom was obese and the other lean, and gave them to mice that had been raised without microbes. On identical diets, the mice which received the bacteria of the obese twins put on more fat. The experiment is striking, but mice are not people, and in humans [[16|it is usually impossible to say whether an unusual microbiome has produced a condition or been produced by it]]; [[26|a change of diet can alter a person's gut bacteria within days]]. The same difficulty hangs over the links that have been reported between the microbiome and disorders as various as depression and asthma, most of which rest on association alone. It has not prevented a thriving trade in 'probiotic' foods and capsules containing live bacteria, although there is little evidence that these do anything for people who are already healthy. The microbiome is a real and important discovery; the claims made in its name have, for the moment, run well ahead of the science."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "an account of a medical study that was brought to an end sooner than planned", "answer": "F" },
+            { "q": 15, "text": "a reference to a widely repeated statistic that proved to be an overestimate", "answer": "B" },
+            { "q": 16, "text": "a warning that a link between two things does not reveal which of them is the cause", "answer": "G" },
+            { "q": 17, "text": "mention of animals that need extra food because they have no microbes", "answer": "D" },
+            { "q": 18, "text": "a practical obstacle that once prevented scientists from examining most gut bacteria", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 22,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Leeuwenhoek discovered microscopic life in a substance that he had removed from his own {19}.",
+            "Most of the body's bacteria live in the final part of the intestines, which is called the {20}.",
+            "Bacteria turn the {21} in food, which the body cannot digest unaided, into a source of energy for the gut wall.",
+            "A baby delivered by an operation is at first home mainly to bacteria of the kind usually found on the {22}."
+          ],
+          "answers": { "19": ["teeth"], "20": ["colon"], "21": ["fibre", "fiber"], "22": ["skin"] }
+        },
+        {
+          "type": "tfng",
+          "from": 23,
+          "to": 26,
+          "mode": "TRUE",
+          "items": [
+            { "q": 23, "text": "The gut bacteria of the Hadza remain the same throughout the year.", "answer": "FALSE" },
+            { "q": 24, "text": "Infections with Clostridium difficile do not always respond to drugs.", "answer": "TRUE" },
+            { "q": 25, "text": "The donors in the Dutch trial were members of the patients' own families.", "answer": "NOT GIVEN" },
+            { "q": 26, "text": "What a person eats can affect the bacteria in the gut in a short time.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Rewilding: should we let nature take over?",
+      "intro": "Putting back lost animals and then standing aside is the most fashionable idea in conservation. How well does it work?",
+      "paras": [
+        "For most of the twentieth century, conservation meant holding the line. A piece of land that was rich in wildlife was fenced off as a reserve, its rare species were listed, and [[27|wardens then mowed, cut and grazed it so that it stayed exactly as it had been found]]. Rewilding turns this approach on its head. Its supporters propose to put back what is missing from a landscape, above all its large animals, and then to stand aside and allow natural processes to decide what happens next. The idea was given scientific form in 1998 by the American biologists [[37|Michael Soulé and Reed Noss, who summed up their programme as 'cores, corridors and carnivores']]: large protected areas, strips of habitat connecting them, and predators.",
+        "Its best-known success story comes from Yellowstone National Park in the United States. Wolves had been exterminated there by the 1920s, and the elk on which they had preyed multiplied. In 1995 and 1996 wolves from Canada were released. As the story is usually told, the elk became fewer and more wary, willows and aspens grew up again along the rivers, and beavers and songbirds returned. The tale is hard to resist, and [[28|a short film that tells it has been watched many millions of times]]. The trouble is that the researchers who work in the park do not agree that it is true. Willows have recovered in some valleys and not in others; elk numbers have also been affected by drought, by bears and by hunters. Nobody doubts that the wolves have had effects. [[33|What is in doubt is the neat chain of consequences]] that has made Yellowstone famous.",
+        "The Oostvaardersplassen, in the Netherlands, is a stretch of land reclaimed from the sea in 1968, which turned into a marsh crowded with birds. [[38|The biologist Frans Vera, who held that the ancient landscape of Europe had been kept half open by herds of large grazing animals]] and had never been unbroken forest, arranged for cattle, ponies and red deer to be released there and left to breed. There were no predators, and a fence prevented the animals from moving away. Their numbers rose to the limit of what the land could feed in summer, and in the hard winter of 2017–18 several thousand of them starved or were shot by wardens. [[29|The lesson is not that the idea was worthless]], for the birds are still there. It is that [[34|'letting nature take its course' inside a fence and without predators is a human decision like any other]], and one whose consequences the public may refuse to accept.",
+        "A more encouraging example is the Knepp estate in Sussex, in southern England. Its owners, Charlie Burrell and Isabella Tree, had struggled for years to make a profit from farming its heavy clay soil. From 2001 they stopped ploughing and turned out old breeds of cattle, ponies and pigs to roam as they pleased. No targets were set for particular species. Within fifteen years the fields had become a patchwork of thorny scrub and grassland, home to nightingales and turtle doves, birds that are vanishing from the rest of England. [[39|Visitors, and the sale of meat, now bring in more than the crops ever did]]. [[35|The meat exists because the herds have to be culled, there being no predators to do the job; management has not ended, only changed its form]]. And [[30|Knepp succeeded on land that was poor for farming]]. It tells us little about what would happen on good wheat land.",
+        "The strongest objections to rewilding come from those who live and work on the land. Sheep farmers point out that predators kill livestock. There is an economic argument as well: if land at home produces less food, more will be imported, and the damage to nature is simply moved abroad. [[31|These are not the complaints of the selfish or the ignorant]], and enthusiasts who wave them aside have seen their projects fail. Schemes last where local people gain something from them.",
+        "The beaver shows how this can work. Hunted to extinction in Britain some four centuries ago, it was released on trial in a Scottish forest in 2009. Beaver dams hold water back in the hills, lowering the peak of floods downstream. Dams also drown fields, and the animals fell trees, but where landowners have been compensated, or allowed to remove beavers that cause trouble, acceptance has generally followed. [[36|Here is an animal that does for nothing what engineers would charge for, and that people enjoy having as a neighbour]]. The return of the beaver is rewilding at its best.",
+        "A deeper difficulty concerns the goal. To what state, exactly, is the land to be returned: that of the years before industrial farming, or before farming of any kind? [[40|In 2005 a group of American biologists suggested releasing elephants and lions on the plains of North America]], to take the place of the mammoths and great cats that died out there at the end of the last ice age. Nothing came of the proposal, but it exposed a problem. Any starting point that is chosen is arbitrary. The more thoughtful advocates now speak of restoring not a past landscape but processes such as grazing, flooding and predation, and of accepting whatever these produce. That is more honest. [[32|It also means that success can no longer be measured against a target]], which is awkward for anyone asked to pay for it.",
+        "Should we, then, let nature take over? The question is badly put. Nowhere in a crowded continent does nature take over free of human choices about which animals are released, where the fence runs and when the herd is thinned. Rewilding is better understood as management with a lighter hand: one tool among several, best suited to land of little agricultural value, and a complement to traditional reserves, not a substitute for them. Its promoters would serve it better by claiming less."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "Conservation in the last century generally tried to prevent protected land from changing.", "answer": "YES" },
+            { "q": 28, "text": "The film about the wolves of Yellowstone was produced by scientists employed in the park.", "answer": "NOT GIVEN" },
+            { "q": 29, "text": "The deaths at the Oostvaardersplassen prove that the experiment there had no value.", "answer": "NO" },
+            { "q": 30, "text": "Other landowners in Sussex have begun to copy what was done at Knepp.", "answer": "NOT GIVEN" },
+            { "q": 31, "text": "The concerns of people in farming areas about rewilding should be treated with respect.", "answer": "YES" },
+            {
+              "q": 32,
+              "text": "Giving up the aim of recreating a past landscape has made it easier to judge whether rewilding is working.",
+              "answer": "NO"
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 33,
+          "to": 36,
+          "items": [
+            {
+              "q": 33,
+              "stem": "What is the writer's opinion of the usual account of Yellowstone's wolves?",
+              "options": [
+                "It was spread by people who wanted wolves to be released elsewhere.",
+                "It describes a more orderly sequence of events than the evidence justifies.",
+                "It gives the wolves credit for changes that did not take place anywhere in the park.",
+                "It underestimates how much the park suffered while wolves were absent."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 34,
+              "stem": "What does the writer conclude from the events at the Oostvaardersplassen?",
+              "options": [
+                "Land recovered from the sea is unsuitable for projects of this kind.",
+                "The wardens ought to have stepped in at an earlier stage.",
+                "Cattle and ponies do more harm to a reserve than deer.",
+                "A policy of not interfering is itself something that people choose."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 35,
+              "stem": "The writer mentions the culling of animals at Knepp in order to show that",
+              "options": [
+                "people still play an active part in running the estate.",
+                "the project depends on a source of income that may not last.",
+                "the breeds selected were unsuited to the soil.",
+                "rewilding is crueller than conventional farming."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 36,
+              "stem": "The writer regards the beaver as a good example of rewilding because",
+              "options": [
+                "it has caused no difficulties for those who own land.",
+                "it was absent from Britain for a shorter time than other animals.",
+                "it provides a useful service free of charge and is well liked.",
+                "it shows that payments to landowners are unnecessary."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "set out to bring back certain rare birds.",
+            "believed that plant-eating animals once stopped woodland from covering a whole continent.",
+            "earned more from wildlife than from the previous use of the land.",
+            "defined an approach in terms of reserves, the links between them and meat-eating animals.",
+            "showed that predators alone can repair a damaged river.",
+            "proposed that living species should stand in for ones that have disappeared.",
+            "warned that farmers would lose their animals to predators."
+          ],
+          "items": [
+            { "q": 37, "text": "Soulé and Noss", "answer": "D" },
+            { "q": 38, "text": "Frans Vera", "answer": "B" },
+            { "q": 39, "text": "The owners of Knepp", "answer": "C" },
+            { "q": 40, "text": "A group of American biologists", "answer": "F" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 19,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Silk and its long-kept secret",
+      "paras": [
+        "Silk is the only natural fibre that comes in a continuous thread, and for most of its history it was the most valuable textile in the world. According to Chinese tradition, the discovery was made in about 2700 BC by Leizu, the wife of the legendary Yellow Emperor, when a cocoon dropped from a mulberry tree into her cup of tea and began to unwind in the hot liquid. The story cannot be confirmed, and archaeology suggests that silk is older still: [[1|half of a silkworm cocoon, neatly cut with a blade, has been unearthed in a Stone Age settlement in northern China that is older than the date given for Leizu]].",
+        "For many centuries silk was a privilege. At first only the emperor and his court were permitted to wear it, but in time its purposes multiplied: [[2|it was made into fishing lines, bowstrings and the strings of musical instruments]], and before the invention of paper it served as a surface for writing and painting. Under the Han dynasty, farmers paid part of their taxes in lengths of silk, and [[3|the state paid some of its officials in it]]. Silk had become, in effect, a form of money. The government guarded the source of this wealth with great severity. To carry silkworms, their eggs or the seeds of the mulberry tree out of the empire was a crime punishable by death, and for more than two thousand years the method remained unknown outside China.",
+        "[[4|Finished cloth, on the other hand, the Chinese were glad to sell.]] From the second century BC caravans carried it westward across Central Asia along the network of routes that a German geographer, Ferdinand von Richthofen, would name the 'Silk Road' in 1877. No merchant made the whole journey; the cloth passed from hand to hand, and [[5|its price rose with each exchange]]. By the first century BC it had reached Rome, where it caused both delight and alarm. [[6|The Senate attempted to forbid men to wear it]], to little effect. The Romans had no idea how silk was produced: the writer Pliny the Elder believed that a distant people called the Seres combed it from the leaves of trees.",
+        "What China was protecting was not a single secret but a long and delicate process. The domesticated silk moth, which after thousands of years of breeding can no longer fly, lays several hundred eggs. The caterpillars that hatch from them eat almost without pause for about a month, and they thrive on only one food: the leaves of the white mulberry. When fully grown, each caterpillar spends two or three days spinning a cocoon around itself from a single unbroken filament, which may be a kilometre long and is held together by a natural [[7|gum]]. Here the grower must act. If the insect were allowed to complete its change into a moth, it would force its way out through the wall of the cocoon, breaking the filament into useless short lengths. Almost all the cocoons are therefore heated, by steam or in an [[8|oven]], to kill the insect inside. The cocoons are then soaked in hot water, which softens the gum so that the loose end of each filament can be caught with a [[9|brush]]. One filament is too fine to use by itself, so those of several cocoons are drawn off together and wound onto a [[10|reel]], the gum binding them into a single strong thread.",
+        "A secret on which so many people depended could not be kept for ever. Chinese settlers took silkworms to Korea in about 200 BC. A story told in the oasis kingdom of Khotan, on the Silk Road, relates that a Chinese princess sent to marry its king hid the eggs in her [[11|headdress]], which no frontier guard would dare to search. The West obtained the secret in a similar way. According to Byzantine accounts, in about AD 552 two monks who had lived in the East offered to fetch silkworms for the emperor Justinian, and returned to Constantinople with eggs concealed, it is said, inside hollow canes. Silk-making became a monopoly of the Byzantine emperors, and from their territories it passed in time to the Arab world, to Sicily and Spain, and to the cities of Italy.",
+        "By the later Middle Ages Italian cities such as Lucca and Venice had grown rich on silk, and in the sixteenth century Lyon became the centre of a French industry. It was in France that the weakness of the silkworm was exposed. In the 1850s a disease that covered the caterpillars in small dark spots spread through the silk farms of the south, and within a few years production had collapsed. In 1865 the government turned to the chemist Louis Pasteur. After several years of work he showed that the disease was passed from the moth to her eggs, and that growers could defeat it by examining each female under a [[12|microscope]] after she had laid, and destroying the eggs of any that proved to be infected. His method saved the industry.",
+        "The lasting threat to silk came not from disease but from chemistry. In the 1930s the American company DuPont developed nylon, the first fibre made entirely from chemicals. Nylon stockings went on sale in the United States in 1940 and quickly displaced silk ones. During the Second World War, when supplies of raw silk from Japan, by then the leading exporter, were cut off, nylon took its place in [[13|parachutes]] as well. Silk today makes up only a tiny fraction of the world's textile fibres. China is once again by far the largest producer, followed by India, and the process by which the thread is obtained is in its essentials the one that the Han emperors forbade their subjects to reveal."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            {
+              "q": 1,
+              "text": "Physical evidence indicates that silkworm cocoons were being used earlier than the traditional story claims.",
+              "answer": "TRUE"
+            },
+            { "q": 2, "text": "In ancient China, silk served no purpose other than the making of clothes.", "answer": "FALSE" },
+            { "q": 3, "text": "Han officials preferred to receive their pay in silk rather than in coins.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "The Chinese were unwilling to let foreigners buy woven silk.", "answer": "FALSE" },
+            { "q": 5, "text": "Silk became more expensive each time it was traded on its way west.", "answer": "TRUE" },
+            { "q": 6, "text": "The Roman Senate also tried to stop women from wearing silk.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "flow",
+          "title": "How raw silk is produced",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The caterpillars hatch and feed on mulberry leaves for about a month.",
+            "Each one makes a cocoon from one very long filament, which is stuck together with a kind of {7}.",
+            "Most cocoons are treated with steam or put in an {8}, so that the insect cannot break out.",
+            "The cocoons are placed in hot water, and a {9} is used to pick up the end of each filament.",
+            "The filaments of several cocoons are combined on a {10} to form one thread."
+          ],
+          "answers": { "7": ["gum"], "8": ["oven"], "9": ["brush"], "10": ["reel"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "In what item of dress are silkworm eggs said to have been smuggled into Khotan? {11}",
+            "What instrument did Pasteur's method require silk growers to use? {12}",
+            "What military equipment was made of nylon once silk could not be obtained? {13}"
+          ],
+          "answers": { "11": ["headdress"], "12": ["microscope"], "13": ["parachutes"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The decline of the pollinators",
+      "letters": true,
+      "paras": [
+        "In the winter of 2006–07, beekeepers across the United States opened their hives to find them almost empty. The queen was still there, with her young and ample stores of honey, but the adult workers had gone, and [[19|no bodies lay in or around the hive to show what had become of them]]. Some keepers lost a third of their colonies, others nine in ten. The phenomenon was given the name 'colony collapse disorder', and newspapers warned of a world without bees and of empty supermarket shelves. That picture has turned out to be mistaken in most of its details, and yet the anxiety behind it has proved well founded.",
+        "What is at stake is easily stated. Most plants set seed or fruit only when pollen is carried from one flower to another, and although the wind does this for grasses and many trees, close to nine out of ten species of wild flowering plant rely on animals. Of the world's leading food crops, about three-quarters benefit to some degree from the visits of pollinators. These figures need to be read with care. [[17|Wheat, rice and maize, which supply most of humanity's calories, are pollinated by the wind]], and would be unaffected if every bee disappeared. The crops that would suffer are fruits, nuts, many vegetables, coffee and cocoa: foods that provide a large share of the vitamins in the human diet.",
+        "The first thing to be said about the decline is that the honeybee is not dying out. It is a domesticated animal, carried by European settlers to the Americas and Australia, and its numbers depend, like those of cattle, on how many its owners choose to keep. A beekeeper who loses hives in winter can [[15|divide the surviving colonies in spring and give each half a queen]], at a cost in money and labour but with no lasting fall in numbers. Indeed, [[25|the count of managed hives worldwide has grown considerably since the 1960s]]. The real cause for concern lies elsewhere. There are more than 20,000 species of bee, most of which live alone, make no honey and are noticed by nobody. For these wild pollinators the evidence is patchy but consistent. A comparison of records made before and after 1980 showed that the variety of wild bees had fallen across much of Britain and the Netherlands, and that the wild flowers which depend on them had declined in step. In Germany, the total weight of flying insects caught in traps in a group of nature reserves fell by more than three-quarters in twenty-seven years.",
+        "No single cause has been identified, but the loss of places to feed and nest comes first on most lists. Britain has lost some 97 per cent of its flower-rich [[20|meadows]] since the 1930s, as grassland has been ploughed up or treated with fertiliser, and many hedgerows have been removed. What has replaced them is often a single crop stretching to the horizon. [[16|A field of oilseed rape offers bees a feast for three or four weeks in spring; once the petals fall, it offers nothing at all]], and an insect that is active from March to September cannot live on one month's plenty.",
+        "Chemicals are a second suspect. Neonicotinoids, a class of insecticide introduced in the 1990s, are usually applied as a coating on the seed and are taken up by the growing plant into all its tissues, including its pollen and [[21|nectar]]. [[18|The quantities a visiting bee receives are far too small to kill it]], and manufacturers long argued that they were therefore harmless. Experiments published in 2012 suggested otherwise. In France, honeybees given a small dose and fitted with tiny electronic tags were markedly less likely than untreated bees to return to the [[22|hive]]. In Scotland, bumblebee colonies exposed to the levels found in treated crops grew more slowly and produced far fewer [[23|queens]], on which the next year's colonies depend. The European Union banned the outdoor use of three of these chemicals in 2018.",
+        "Disease is a third. The mite Varroa destructor, once confined to an Asian species of honeybee that is able to tolerate it, has spread during the past half-century to the European honeybee in almost every country where it is kept. The mite feeds on the bees and, more damagingly, carries [[24|viruses]] from one to another. Modern beekeeping helps such infections to travel. Every February well over a million hives, a large part of all the commercial colonies in the United States, are taken by lorry to the almond orchards of California, where bees from across the continent mingle before being carried home. Most researchers now believe that these factors act together, so that an insect underfed and weakened by one is less able to withstand the others.",
+        "What a countryside without pollinators might be like can already be seen. In parts of south-western China, where heavy use of pesticides has all but eliminated wild bees, [[14|fruit growers climb into their apple and pear trees each spring and dab pollen onto the blossom with brushes]]. Nor can the gap be filled simply by bringing in more hives. An analysis of forty-one crop systems around the world, published in 2013, found that visits by wild insects improved the harvest in every one of them, while visits by honeybees did so in only a minority; [[26|honeybees, the authors concluded, add to the work of wild pollinators but are no substitute for it]]. The encouraging side of this finding is that the remedies are known and are not costly. Strips of wild flowers sown along the edges of fields, hedges left uncut, and a more sparing use of insecticides have all been shown to bring wild pollinators back."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "items": [
+            { "q": 14, "text": "a reference to people doing by hand the work that insects normally do", "answer": "G" },
+            { "q": 15, "text": "an explanation of how losses among one kind of bee can be made good", "answer": "C" },
+            { "q": 16, "text": "a description of a food supply that is plentiful but does not last", "answer": "D" },
+            { "q": 17, "text": "the reason why a lack of pollinators would not cause mass hunger", "answer": "B" },
+            { "q": 18, "text": "a claim that a substance is safe because it is not fatal", "answer": "E" },
+            { "q": 19, "text": "a mention of a disappearance that left no trace", "answer": "A" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 20,
+          "to": 24,
+          "layout": "summary",
+          "title": "Three threats to bees",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Changes in farming have removed much of the food on which wild pollinators depend: in Britain, nearly all the {20} that were full of wild flowers in the 1930s have gone. A second danger comes from a group of insecticides which spread through the whole plant and so reach both its pollen and its {21}. In one study, honeybees that had received these chemicals often failed to get back to the {22}; in another, colonies of bumblebees raised a much smaller number of {23}. Finally, honeybees almost everywhere are attacked by a mite, which does most harm by passing {24} between them."
+          ],
+          "answers": { "20": ["meadows"], "21": ["nectar"], "22": ["hive"], "23": ["queens"], "24": ["viruses"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements does the writer make about honeybees?",
+          "options": [
+            "They were unknown outside Asia until about fifty years ago.",
+            "More hives of them are kept in the world now than in the 1960s.",
+            "Small doses of neonicotinoids have no effect on them.",
+            "Most of those in the United States spend the whole year in California.",
+            "They cannot take the place of wild insects as pollinators of crops."
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Is space exploration worth the cost?",
+      "intro": "The question has been asked since the first Moon landing. The answer depends on which kind of exploration is meant.",
+      "paras": [
+        "On the eve of the launch of Apollo 11, in July 1969, the civil rights leader Ralph Abernathy arrived at the gates of the Kennedy Space Center in Florida with a crowd of demonstrators and a wagon drawn by mules. His point was made by the contrast: a nation that could afford to send three men to the Moon, he said, could afford to feed and house its poor. He did not speak for a small minority. Opinion polls taken throughout the decade show that, [[27|except briefly around the first landing itself, most Americans did not think the Moon programme worth what it cost]]. [[28|Abernathy's question has been asked of every space programme since]], and it deserves a better answer than it usually receives.",
+        "The objection is weaker than it sounds, for two reasons. The first concerns scale. Apollo was indeed enormous: at its height in the mid-1960s the American space agency, NASA, received more than four per cent of all federal spending. [[29|Today its share is below half of one per cent]], a small sum beside what is devoted to health, pensions or defence. The second reason is that budgets are not buckets, from which money poured out of one flows naturally into another. [[30|Nothing in the record suggests that funds withdrawn from rockets find their way to the hungry]]. Still, to show that a sum is small is not to show that it is well spent.",
+        "The defence most often heard is the 'spin-off': the claim that space research showers the economy with useful inventions. Much of this is myth. Neither the non-stick frying pan nor Velcro, both regularly credited to the space programme, owes its existence to it; each was invented before NASA was founded. There are real cases. In the early 1960s the Apollo programme bought a large share of all the integrated circuits made in the United States, and so helped to turn an expensive novelty into the cheap component on which every computer now depends. But the argument proves too little. [[31|Had better electronics been the aim, paying for them directly would have achieved it sooner and for less.]]",
+        "A far stronger case can be made for what is, to the public, the least glamorous part of the business. Satellites circling the Earth guide ships, aircraft and motorists, and make possible weather forecasts that can be relied on for days ahead. Much of what is known about the changing climate, from the shrinking of the ice sheets to the rise of the oceans, has been measured from orbit. [[32|A good deal of this activity is now carried on by private companies for profit]], and no serious critic wishes it undone. But this is not what the argument is about. When people ask whether space is worth the money, they are thinking of probes to the planets and, above all, of astronauts.",
+        "Here a distinction is essential. Robotic spacecraft are, by the standards of public spending, cheap. Each of the car-sized rovers that NASA has landed on Mars since 2012 cost between two and three billion dollars. The International Space Station, by contrast, has cost its partners well over a hundred billion, and it is hard to name a discovery of the first rank that has come from it. [[33|It is this difference in price that leads many scientists to oppose human spaceflight.]] The physicist Steven Weinberg, a Nobel prizewinner, called the station an 'orbital turkey' and maintained that [[34|no important science had come out of it]].",
+        "The reply is that people are incomparably more capable than machines. Steve Squyres, who led the science team for two earlier Mars rovers, has remarked that [[35|what a rover accomplishes in a whole day, a human geologist could do in less than a minute]]. The Apollo crews brought back 382 kilograms of lunar rock and soil; [[36|the three Soviet robotic craft that returned samples from the Moon in the 1970s brought about a third of a kilogram between them]]. These are fair points, but they are less decisive than they seem. A geologist on Mars might well do the work of a hundred rovers; the expedition needed to put her there would cost at least as much as a hundred rovers. Moreover, machines grow more capable every year, and astronauts do not.",
+        "A grander justification looks further ahead. The physicist Stephen Hawking argued that humanity must spread to other worlds if it is to survive, since sooner or later some catastrophe will overtake the Earth. As a reason for spending money now, this will not do. [[37|An Earth ravaged by war, plague or a changed climate would still have breathable air, liquid water and protection from radiation, none of which Mars offers]]. The one cosmic danger about which something can be done has been dealt with differently. In 2022 [[38|an unmanned NASA craft, built for a few hundred million dollars, was deliberately crashed into a small asteroid]] and measurably altered its path: the first demonstration that an object on course for the Earth might be turned aside.",
+        "What, then, can honestly be said for sending human beings into space? Not that it pays, nor that science requires it. The truthful answer is the one its advocates are often embarrassed to give: that it is a great adventure, and that some of its rewards cannot be counted. The photograph of the Earth rising over the lunar horizon, taken by the crew of Apollo 8 in December 1968, [[39|showed people their planet as a small and fragile thing]], and is widely credited with helping to inspire the environmental movement that followed. Human spaceflight belongs with cathedrals and concert halls: things a prosperous society may choose to pay for [[40|because it judges them worth doing in themselves]]. Presented in those terms, and at a price to match, it can be defended. Dressed up as an investment, it cannot."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "For most of the 1960s, the Apollo programme had the approval of the majority of Americans.", "answer": "NO" },
+            { "q": 28, "text": "Abernathy's protest reduced political support for the later Moon missions.", "answer": "NOT GIVEN" },
+            {
+              "q": 29,
+              "text": "The United States now gives a smaller proportion of its national budget to its space agency than it did in the Apollo years.",
+              "answer": "YES"
+            },
+            { "q": 30, "text": "Money saved by cutting space programmes would probably be used to help people in need.", "answer": "NO" },
+            {
+              "q": 31,
+              "text": "Investing in electronics for their own sake would have been a more efficient way of improving them than the Moon programme was.",
+              "answer": "YES"
+            },
+            { "q": 32, "text": "Private companies launch satellites more cheaply than government agencies do.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 36,
+          "layout": "summary",
+          "title": "Machines or astronauts?",
+          "options": ["safety", "quantity", "publicity", "expense", "speed", "distance", "significance", "comfort"],
+          "rows": [
+            "Scientists who object to human spaceflight do so chiefly because of the {33} of sending people instead of machines, and one leading physicist denied that the space station had produced any research of {34}. Those who defend it answer that a person can carry out a task with far greater {35} than a rover can. They also contrast the {36} of material that astronauts collected on the Moon with what unmanned craft brought back. The writer accepts these points but observes that robots, unlike people, are steadily improving."
+          ],
+          "answers": { "33": "D", "34": "G", "35": "E", "36": "B" }
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "overlooks how unwelcoming the alternatives to the Earth are.",
+            "was achieved without sending anyone into space.",
+            "has lost most of its public support.",
+            "does not rest on any practical benefit.",
+            "influenced the way in which people regarded the Earth.",
+            "was paid for mainly by private companies.",
+            "has been tested successfully on the Moon."
+          ],
+          "items": [
+            { "q": 37, "text": "The proposal that human beings should settle other planets in order to survive", "answer": "A" },
+            { "q": 38, "text": "The mission that changed the course of an asteroid", "answer": "B" },
+            { "q": 39, "text": "A picture taken during the flight of Apollo 8", "answer": "E" },
+            { "q": 40, "text": "The most honest argument for human spaceflight", "answer": "D" }
+          ]
+        }
+      ]
+    }
+  ]
+}

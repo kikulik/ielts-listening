@@ -22,9 +22,11 @@ is the guide to writing one.
 
 ## Listening
 
-Forty full IELTS Listening practice tests in the real exam format: four parts, 40 questions,
-about 30–33 minutes each. Tests 31–40 are each built to a different plan (who is speaking, where,
-which tasks, which word limits), so they cannot be answered from habits learned on tests 1–30. The recording plays once, with the narrator’s instructions, 30 seconds
+Fifty full IELTS Listening practice tests in the real exam format: four parts, 40 questions,
+about 30–33 minutes each. Tests 31–50 are each built to a different plan (who is speaking, where,
+which tasks, which word limits), so they cannot be answered from habits learned on tests 1–30.
+Tests 41–50 are about 10% harder than 31–40: longer sentences and more academic language, at the
+same speed. The recording plays once, with the narrator’s instructions, 30 seconds
 to read before each section (45 before Part 4), 30 seconds to check after each part, and 2 or 10
 minutes to check everything at the end. Afterwards you get the band score, marks by part and by
 question type, every answer against the key, and the transcript with each answer highlighted.

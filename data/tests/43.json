@@ -1,0 +1,390 @@
+{
+  "id": 43,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Reporting repairs to a housing association",
+      "context": "a tenant reporting some repairs at the office of a housing association",
+      "speakers": { "A": { "name": "Yvonne", "g": "f", "accent": "gb" }, "B": { "name": "Daniel", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["A", "Good afternoon, and welcome to Riverbank Housing. What can I do for you?"],
+            ["B", "Hi. I'm one of your tenants, and I have a couple of repairs to report. I tried the online form twice and it froze each time, so I figured it would be quicker to walk over."],
+            ["A", "I do apologise. You're by no means the first to tell us that this week. I can fill in a repair request for you here. Could I take your name?"],
+            ["B", "Sure. It's Daniel Kessler."],
+            ["A", "Thank you, Mr Kessler. And which property are you in?"],
+            ["B", "I'm on Canal Street, in flat [[1|13]]."],
+            ["A", "Flat 30. That'll be up on the third floor, then."],
+            ["B", "No, 13. One, three. I'm on the first floor, right above the bike store."],
+            ["A", "Thirteen, of course. And Canal Street means you're in one of two blocks, doesn't it? Is that Wharf House, or the newer building next door to it?"],
+            ["B", "The newer one, [[2|Hadlow]] Court. That's H-A-D-L-O-W. I mention the spelling because half my mail arrives addressed to Hadley Court."],
+            ["A", "Hadlow Court. Yes, I've got your tenancy on the screen. Right, what's the first problem?"],
+            ["B", "It's in the kitchen. There's water leaking from the pipework underneath the sink. It's hardly a flood, just a steady drip, though it's been enough to ruin the bottom of the cupboard."],
+            ["A", "And when did you first become aware of it? The surveyor will want to know how long the wood's been wet."],
+            ["B", "Let me think. I got back from visiting my folks on the 19th of November, and I'm certain everything was dry then, because I put some cleaning stuff away in that cupboard. It was two days later, on the [[3|21st]], that I opened the door and found a puddle."],
+            ["A", "So it's been going on for the best part of a week. Have you been able to contain it at all?"],
+            ["B", "More or less. I started off with a mixing bowl, which turned out to be hopeless, since it was overflowing by the time I got home each evening. At the moment I'm catching the water in a [[4|bucket]], which I empty before I go to bed."],
+            ["A", "That's sensible. And you mentioned a second repair?"],
+            ["B", "Yes, in the bedroom. The window won't shut properly, so there's a draught all night, and with the temperatures we've been having, that's no joke."],
+            ["A", "Is it one of the hinges? They do tend to work loose on the windows in that block, and it's a five-minute job to tighten them."],
+            ["B", "I wish it were. The hinges seem fine to me, and so does the lock. It's the [[5|handle]] that's the trouble. It snapped clean off while I was airing the room, and without it there's no way to pull the frame tight."],
+            ["A", "I see. I'll note that a replacement part has to be ordered. Next, I have to give your request a priority, which determines how quickly somebody comes out. An emergency, where there's a danger to the tenant or the building, is dealt with inside 24 hours, and I'm afraid a leak that's being contained doesn't qualify. Left to the system, both jobs would be classed as routine, meaning anything up to 28 days. Given that there's water involved, though, I'm going to mark them as [[6|urgent]], which commits us to five working days."],
+            ["B", "Five days I can manage. Twenty-eight, not so much."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["A", "Right, let's get somebody booked in. Our plumbing's done by a contractor called Aquafix, and they'd deal with the leak and fit the window part on the same visit. The earliest they could come is Tuesday morning."],
+            ["B", "Tuesday's impossible, I'm afraid. I'm at the depot from six in the morning, and there's no chance of getting away. As it happens, I'm not working at all on Thursday."],
+            ["A", "Thursday morning's already taken. I could offer you [[7|Thursday afternoon]], between one and five, or else first thing on Friday, from eight."],
+            ["B", "Let's go with the first of those. I'd rather not ask my supervisor for a morning off if I can avoid it."],
+            ["A", "Done. I ought to warn you that the contractors charge us for wasted journeys, and we pass that on to the tenant. If you cancel with less than a day's notice, it's £25, and if they turn up and find nobody in, it's [[8|£40]], which is added to your next rent statement."],
+            ["B", "Understood. Although, suppose I get called in to work at short notice. Could my neighbour let them in? She's retired, and she has a spare key."],
+            ["A", "I'm afraid we can't accept a neighbour, however trustworthy, because our insurance doesn't cover it. What we can do, provided you sign a consent form, is ask [[9|the caretaker]] to open the flat and stay there while the work's being carried out."],
+            ["B", "Sure, I'd be happy with that, provided he stays the whole time."],
+            ["A", "Here you are. Just your signature at the bottom."],
+            ["B", "Thanks. Which brings me to my last question. The leak wrecked several things I had stored under the sink, including a fairly expensive set of tools. Is there any chance of compensation?"],
+            ["A", "The association's policy covers the building itself, not what tenants keep in it, so that would be a matter for your own contents insurance, assuming you've taken some out."],
+            ["B", "I have. Would they need receipts? I very much doubt I kept them."],
+            ["A", "Receipts help if you can lay your hands on them, though in my experience insurers seldom insist. What they'll certainly ask for is [[10|photographs]], preferably taken before anything's been moved or thrown away, so I'd see to that this evening."],
+            ["B", "Good thinking. I'll do that."],
+            ["A", "And that's everything. You'll have written confirmation of the appointment by tomorrow."],
+            ["B", "Great. Thanks for your help."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "form",
+          "title": "REPAIR REQUEST",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Tenant: Daniel Kessler",
+            "Address: Flat {1}, {2} Court, Canal Street",
+            "# Job 1: kitchen",
+            "Fault: leak beneath the sink",
+            "Leak first seen on: {3} November",
+            "Water now collected in a: {4}",
+            "# Job 2: bedroom",
+            "Fault: window cannot be closed; new {5} required",
+            "# For office use",
+            "Priority for both jobs: {6}"
+          ],
+          "answers": { "1": ["13", "thirteen"], "2": ["Hadlow"], "3": ["21st", "21"], "4": ["bucket"], "5": ["handle"], "6": ["urgent"] }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "When will the contractor come to the flat? {7}",
+            "How much does a tenant have to pay if the contractor is unable to get into the flat? £{8}",
+            "Who is allowed to let the contractor in if the tenant is out? {9}",
+            "What will the tenant's insurance company definitely want to see? {10}"
+          ],
+          "answers": {
+            "7": ["Thursday afternoon", "Thursday", "on Thursday"],
+            "8": ["£40", "40"],
+            "9": ["the caretaker", "caretaker"],
+            "10": ["photographs", "photos"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Volunteering at a film festival",
+      "context": "the volunteer coordinator of a film festival briefing a group of new volunteers",
+      "speakers": { "M": { "name": "Marcus", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["M", "Good evening, everybody, and thank you for giving up a Monday night to be here. I'm Marcus, the volunteer coordinator for the Lowbridge Film Festival, which opens on Friday week and runs for ten days. Without volunteers, the festival simply couldn't take place, so I'd like to spend a few minutes on the five teams you've been assigned to, and then on our three venues, each of which has quirks of its own. I should say first that every team has its full number of people this year, the runners included, which is a relief after last summer, when we were so short that I ended up carrying boxes myself."],
+            ["M", "Let me begin with the ushers, who make up the largest team. I gather the job has a reputation as the dull option: checking tickets and showing people to their seats. What tends to be overlooked is that once the lights go down, an usher has to remain in the auditorium until the credits roll, in case anyone is taken ill, which means that [[11|over the ten days you can get through a dozen films without paying a penny]]. No experience is called for, and even the evening shifts are over by eleven."],
+            ["M", "The box office team sells and collects tickets at all three venues. Several of you have told me you're nervous about this because you've never worked in a shop. Please don't be: nobody is expected to arrive knowing how it's done. That said, the ticketing software is new this year and far from intuitive, so [[12|box office volunteers, unlike everybody else, will need to come in again on Wednesday evening, when the supplier will take you through it step by step]]."],
+            ["M", "Guest liaison means looking after our visiting directors and actors: meeting them at the station, getting them to the right cinema, and making sure there's a glass of water on the stage. I'm sorry to disappoint anyone who pictured themselves watching premieres beside the stars, because you'll generally be waiting in the foyer. Bear in mind, too, that question-and-answer sessions follow the late screenings, and receptions follow those, so [[13|this team is regularly still on duty past midnight, long after the rest of you have gone home]]. We will, of course, pay for a taxi."],
+            ["M", "Runners move things between the venues: film posters, boxes of programmes, the occasional forgotten microphone. In previous years, the job called for a driving licence. With the town centre closed to traffic for the whole of the festival, that no longer applies, and everything goes by trolley or by hand. [[14|You can expect to cover several miles in a shift, a good part of it up Castle Hill with a load]], so it will suit those of you who would otherwise be paying for a gym."],
+            ["M", "Finally, there's the information desk in the market square. Much of the time, it's a pleasant job, handing out maps and recommending films to people who can't decide. I won't pretend that's the whole story, however. [[15|When a screening sells out, or starts forty minutes late, the desk is where people go to tell us what they think of us, and they don't always put it politely]]. You're not expected to solve their problems, only to listen calmly and pass the details on to me."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["M", "Right, the venues. The largest is the Regent Cinema on the High Street, with 420 seats, where all the films in the main competition are screened. Whichever team you belong to, you'll be given your festival T-shirt before you leave this evening, so there's no need to queue for one at the Regent. What you must pick up there, from the desk in the foyer, at the start of every single shift, is your [[16|badge]], which is reprogrammed daily and opens the staff doors at all three venues. Without it, the security staff have been told to turn you away, however convincing your T-shirt."],
+            ["M", "The second venue, the Old Library on Church Street, is where the [[17|documentaries]] are being shown this year. The short films, which some of you may remember seeing there, have moved to the smaller of the two screens at the Regent. The Old Library is a far more intimate space. The printed programme gives its capacity as 184, which has caused us no end of trouble, since the true figure is [[18|84]], and the fire officer will not allow a single person more. If people are still queuing when you reach that number, I'm afraid they have to be turned away, ticket or no ticket."],
+            ["M", "That leaves the open-air screen in Castle Park, where we show family films from 8.30 each evening to an audience of around 600. People tend to assume that rain is our enemy there. In fact, we carry on quite happily through a shower, and the audience simply put their hoods up. What does force us to call a screening off is [[19|wind]], because the screen is inflatable and behaves very much like a sail."],
+            ["M", "Audiences in the park bring their own chairs and cushions, so you needn't concern yourselves with seating. It does turn chilly once the sun's gone down, though, and the festival lends out [[20|blankets]], several hundred of them. Park volunteers hand them over at the gate and, rather less enjoyably, count them back in at the end of the night. Your rotas are on the table by the door, so please collect one on your way out, and I'll see you all on Friday week."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 11,
+          "to": 15,
+          "lead": "What does the coordinator say about each of the following volunteer teams?",
+          "boxTitle": "Comments",
+          "options": [
+            "It works later than the other teams.",
+            "It is still short of volunteers.",
+            "It has to deal with dissatisfied members of the public.",
+            "It has to attend an additional training session.",
+            "It offers a good opportunity to watch films.",
+            "It is physically demanding.",
+            "It is open only to people with relevant experience."
+          ],
+          "items": [
+            { "q": 11, "text": "Ushers", "answer": "E" },
+            { "q": 12, "text": "Box office", "answer": "D" },
+            { "q": 13, "text": "Guest liaison", "answer": "A" },
+            { "q": 14, "text": "Runners", "answer": "F" },
+            { "q": 15, "text": "Information desk", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 16,
+          "to": 20,
+          "layout": "table",
+          "title": "Festival venues",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Venue", "What is shown", "Capacity", "Volunteers should know"],
+            ["Regent Cinema", "films in the main competition; short films", "420", "a {16} must be collected in the foyer before each shift"],
+            ["Old Library", "{17}", "{18}", "nobody is admitted once it is full"],
+            [
+              "Castle Park",
+              "family films, from 8.30 pm",
+              "about 600",
+              "screenings are cancelled because of {19}\nvolunteers give out {20} at the gate"
+            ]
+          ],
+          "answers": { "16": ["badge"], "17": ["documentaries"], "18": ["84", "eighty-four"], "19": ["wind"], "20": ["blankets"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A study of remote working",
+      "context": "two sociology students discussing their study of remote working",
+      "speakers": { "H": { "name": "Grace", "g": "f", "accent": "gb" }, "O": { "name": "Liam", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["H", "Liam, have you got time to go through the draft before we send it to Doctor Farrell?"],
+            ["O", "Sure. Let's start with the methodology, where she was most critical."],
+            ["H", "Yes. So, recruitment. We should be honest that our first strategy failed. We posted the invitation on social media and put up posters around the business school, and between the two we attracted precisely four volunteers."],
+            ["O", "And two of those were students. It wasn't until your contact at the insurance company agreed to put a notice in the [[21|staff newsletter]] that people started coming forward, and that accounts for something like thirty of our thirty-six interviewees."],
+            ["H", "Which is a strength in terms of numbers and a weakness in terms of representativeness, given that they nearly all work for a single employer."],
+            ["O", "Agreed. And then there's the other objection Doctor Farrell raised about the sample. Wasn't it that we had too many men?"],
+            ["H", "No, the gender balance was fine. Her concern was seniority. Most of the people who volunteered were managers or senior analysts, whose experience of working from home is hardly typical, and she felt that [[22|junior staff]] were seriously under-represented. OK, findings. I assumed, and I think you did too, that the benefit everyone would mention first would be escaping the commute."],
+            ["O", "I did. And it came up, obviously, as did being around for the children after school. The advantage cited most consistently, though, in twenty-nine of the transcripts, was having fewer [[23|interruptions]]. People could finally finish a piece of analysis in peace."],
+            ["H", "That's interesting in itself, because it contradicts the assumption, prevalent in the early literature, that remote workers are less productive."],
+            ["O", "It does. The drawbacks were more varied. Several people said they'd missed out on training, although the company had in fact moved nearly all of its courses online, so I'm not convinced that one stands up."],
+            ["H", "Nor am I. The complaint I'd put more weight on concerns career progression. Eleven interviewees were convinced that, because senior managers seldom saw them, they'd been passed over for [[24|promotion]] in favour of colleagues who came into the office. There's a term for that in the literature, proximity bias, and I think we should adopt it."],
+            ["O", "Fine. Then there's the financial side, which surprised me. The firm had been reasonably generous with equipment: everybody had a laptop and a second screen, and most had claimed for a chair. Yet not one of them had received a penny towards their [[25|energy bills]], which, for people at home five days a week through the winter, had risen quite sharply."],
+            ["H", "And it's the lowest paid who are least able to absorb that."],
+            ["O", "True. And finally, the follow-up. We said we'd go back to the same people in the spring. Are we sending them the questionnaire again?"],
+            ["H", "I'd rather not. Questionnaires tell us what people believe they do. What I'd like each of them to keep, for one working week, is a [[26|time diary]], in which they note what they're doing every half hour. That would let us compare the hours they really work with the hours in their contracts."],
+            ["O", "That's more of a burden on them, admittedly, though the data would be far richer. Let's propose it."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["H", "Right, the discussion chapter, where we look at the effects on society. Doctor Farrell said we should only include claims for which the evidence is robust."],
+            ["O", "OK. The obvious one is traffic. Fewer commuters, less congestion."],
+            ["H", "Is that borne out, though? The transport figures I looked at suggest that the morning peak has flattened, yet total traffic volumes have more or less recovered, because people who are at home make more short car journeys during the day. I wouldn't call that a clear effect."],
+            ["O", "Hmm. I'll concede that. What about local economies? [[27|There's quite solid card-payment data showing that spending has shifted away from city centres towards cafés and shops in the suburbs]]."],
+            ["H", "Yes, and it's consistent across several studies. That one goes in."],
+            ["O", "And emissions. Presumably, if people aren't travelling, carbon emissions fall."],
+            ["H", "You'd think so. The difficulty is that heating thousands of individual homes all day can offset most of what's saved on transport, and the net result depends heavily on the season. The findings are too ambiguous to rely on."],
+            ["O", "Fair enough. Then there's commercial property. [[28|Vacancy rates for offices in central business districts have risen, and firms are renewing their leases on considerably less floor space]]. That's well documented."],
+            ["H", "Agreed, that's hard to dispute. The claim I'm less comfortable with is the one about people moving out to the countryside and pushing up house prices there. Prices in some villages certainly rose. Whether remote working was the cause is another matter, since interest rates were unusually low over the same period. I'd call it plausible and unproven."],
+            ["O", "So we mention it only as a question for further research. Then the recommendations for employers. My first thought was anchor days, where the whole team has to be in the office on, say, Tuesdays and Thursdays."],
+            ["H", "I can see the logic. The trouble is that compulsory attendance was precisely what our interviewees resented most. I don't think our data supports recommending it."],
+            ["O", "No, you're right, it doesn't. What the data does support is something about how performance is judged. [[29|If managers were trained to assess people on what they deliver, and not on how many hours they're seen at a desk]], the problem of proximity bias would largely disappear."],
+            ["H", "Definitely. That follows directly from our findings. Should we also say that employers ought to fund a proper desk and chair?"],
+            ["O", "Most already do, in our sample at least, so it would hardly count as a recommendation."],
+            ["H", "True. I did come across firms that have installed monitoring software, which logs keystrokes, on the grounds that it reassures managers."],
+            ["O", "We're surely not endorsing that. Everything we heard suggests that surveillance erodes exactly the trust that remote working depends on."],
+            ["H", "I only raise it so that we can argue against it. What I would endorse is some constraint on contact in the evenings. Nearly half our interviewees said the working day no longer had an end."],
+            ["O", "[[30|A policy that emails and messages aren't sent after, say, six o'clock, except in a real emergency]]. Yes, I'd support that."],
+            ["H", "Then those are our two."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "layout": "sentences",
+          "title": "The students' study",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Most participants came forward in response to an item in a {21}.",
+            "The tutor pointed out that the sample included relatively few {22}.",
+            "The benefit of home working that interviewees referred to most often was a reduction in {23}.",
+            "Some interviewees believed that being less visible to those in charge had cost them {24}.",
+            "The employer made no contribution to interviewees' {25}.",
+            "In the next stage, each participant will be asked to complete a {26}."
+          ],
+          "answers": {
+            "21": ["staff newsletter", "newsletter"],
+            "22": ["junior staff"],
+            "23": ["interruptions"],
+            "24": ["promotion"],
+            "25": ["energy bills"],
+            "26": ["time diary", "diary"]
+          }
+        },
+        {
+          "type": "multi",
+          "from": 27,
+          "to": 28,
+          "stem": "Which TWO wider effects of remote working do the students decide are supported by reliable evidence?",
+          "options": [
+            "less congestion on the roads",
+            "more trade for businesses in residential areas",
+            "lower carbon emissions overall",
+            "reduced demand for office space in city centres",
+            "higher property prices in rural areas"
+          ],
+          "answer": ["B", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 29,
+          "to": 30,
+          "stem": "Which TWO recommendations will the students make to employers?",
+          "options": [
+            "requiring all staff to be in the office on the same days",
+            "judging employees by the work they produce",
+            "paying for furniture for employees' homes",
+            "using software to keep track of what employees do",
+            "restricting messages outside working hours"
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The placebo effect",
+      "context": "a student giving a presentation on the placebo effect",
+      "speakers": { "S": { "name": "Megan", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["S", "Good afternoon, everyone. For my presentation, I've chosen the placebo effect, which is the improvement people experience after a treatment that contains no active ingredient, such as a sugar pill. The word placebo is Latin for I shall please, and for a long time, that's all doctors thought a placebo did: it pleased an anxious patient without doing any real good. I'm going to look at how that view was challenged, at what the evidence shows, and then at how placebos might work."],
+            ["S", "The modern debate began in 1955, when an American anaesthetist, Henry Beecher, published a paper called The Powerful Placebo. Having reviewed fifteen trials, he concluded that roughly a third of patients were satisfactorily relieved by a placebo alone, and that figure was quoted in textbooks for decades. It's sometimes said that his sample was inadequate. That's hardly fair, given that the trials involved over a thousand patients between them, with complaints ranging from pain after surgery to seasickness and the common cold. The paper is vulnerable on other grounds. [[31|Beecher made no attempt to distinguish the patients who improved because of the placebo from those who would have got better regardless, as people with colds and headaches generally do]]."],
+            ["S", "That weakness was addressed in 2001 by two Danish researchers, who gathered more than a hundred trials in which some patients had been given a placebo and others had been left untreated, across a far broader range of conditions than Beecher had considered. Newspapers summarised their conclusion as the placebo effect is a myth. Having read the review, I'd say the press got carried away. [[32|What the authors reported was more modest: little sign of benefit where the outcome was measured objectively, by a blood test, say, and a small yet real benefit where patients rated their own symptoms, pain above all]]. And far from being overturned since, that finding has held up each time the review has been updated."],
+            ["S", "If placebos mainly influence how we feel, then it's unsurprising that the way they're presented matters. Experiments have suggested that blue capsules tend to be more calming than pink ones, that two tablets do more than one, and that an injection of salt water outperforms a tablet, presumably because it seems a more serious intervention. I can more or less accept all of those. [[33|The result that genuinely astonished me came from an American study in 2008, in which volunteers given an identical dummy painkiller reported less relief when they'd been told it had been heavily discounted than when they believed it was sold at full price]]."],
+            ["S", "The effect isn't confined to pills. In a well-known trial published in 2002, patients with arthritis of the knee either had a standard keyhole operation or simply had small cuts made in the skin while they were sedated. Some commentators considered it unethical to put people through a fake operation, though I'd argue it was justified, since the procedure was being carried out on vast numbers of patients every year. Over the following two years, the two groups reported the same levels of pain and mobility, and [[34|whatever improvement patients had been enjoying, it evidently wasn't the surgeon's work inside the joint that produced it]]. The operation, once regarded as the obvious treatment, is no longer generally recommended for that condition."],
+            ["S", "So how can an inactive treatment do anything? The best-supported explanation is expectation. In 1978, researchers in California gave a placebo to patients recovering from the removal of wisdom teeth, and many reported that their pain eased. When those patients were subsequently given a drug that blocks the action of endorphins, the relief disappeared. The implication was that the expectation of relief had prompted the brain to release endorphins, and endorphins are, in effect, [[35|natural painkillers]] made by the body itself, so the relief was chemically real."],
+            ["S", "The second explanation is conditioning, which you'll remember from Pavlov's dogs. If relief has repeatedly followed a particular treatment, the body learns the association and begins to respond to whatever accompanies that treatment: the smell of a hospital corridor, the taste of a tablet, even, it's been suggested, the doctor's [[36|white coat]]."],
+            ["S", "Evidence for both explanations comes from experiments in which a real painkiller is delivered through a drip, either by a nurse at the bedside or by a concealed machine, so that the patient has no idea when it starts. Even though the drug is identical, patients who are unaware of receiving it obtain less relief, and require a larger [[37|dose]] to reach the same level of comfort."],
+            ["S", "Expectation can also work against us, and this is known as the nocebo effect, from the Latin for I shall harm. In drug trials, a proportion of the people taking the dummy pill regularly withdraw because of headaches, nausea or tiredness. They've been warned, as they must be, about the possible [[38|side effects]] of the real drug, and that warning appears to be enough to bring them on."],
+            ["S", "You might suppose that all of this depends on deceiving the patient. A study at Harvard in 2010 suggests otherwise. Eighty people with irritable bowel syndrome were divided into two groups. One was given pills in a bottle plainly marked placebo, with an explanation that they contained no medicine; the other was given [[39|no treatment]] at all, although they saw the same doctors for the same length of time. After three weeks, those who had knowingly taken the placebo reported considerably greater improvement."],
+            ["S", "Let me finish with a caution, because the placebo effect is frequently exaggerated. Placebos alter the way the brain processes symptoms such as pain, nausea and fatigue. On the evidence so far, they don't touch the underlying disease: they won't lower your cholesterol, they won't clear an infection, and they certainly won't shrink a [[40|tumour]]. What they do demonstrate, I think, is that the circumstances in which a treatment is given, the attention, the explanation, the confidence of the person giving it, are themselves part of the treatment. Thank you."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 31,
+          "to": 34,
+          "items": [
+            {
+              "q": 31,
+              "stem": "What does the speaker identify as the main flaw in Beecher's paper?",
+              "options": ["The number of patients was too small.", "Only one kind of complaint was studied.", "Natural recovery was not taken into account."],
+              "answer": "C"
+            },
+            {
+              "q": 32,
+              "stem": "What point does the speaker make about the review published in 2001?",
+              "options": [
+                "It demonstrated that the placebo effect is imaginary.",
+                "Its conclusions were less dramatic than media reports implied.",
+                "Later studies have shown it to be mistaken.",
+                "It covered fewer illnesses than Beecher's paper."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 33,
+              "stem": "Which finding about the way placebos are presented does the speaker find hardest to believe?",
+              "options": [
+                "that the colour of a pill makes a difference",
+                "that the number of pills taken makes a difference",
+                "that the way a placebo is given makes a difference",
+                "that the supposed cost of a placebo makes a difference"
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 34,
+              "stem": "What does the speaker suggest about the knee operation?",
+              "options": [
+                "Its apparent success owed little to the procedure itself.",
+                "It was wrong to compare it with a fake operation.",
+                "It remains the most effective treatment available."
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 35,
+          "to": 40,
+          "layout": "notes",
+          "title": "How placebos work, and their limits",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "# Explanations",
+            "- expectation: the brain produces endorphins, which work as {35}",
+            "- conditioning: a learned reaction to things linked with treatment, possibly even a doctor's {36}",
+            "- hidden treatment: patients who do not know they are being given a real drug need a bigger {37}",
+            "# The nocebo effect",
+            "- in trials, some people on dummy pills develop the {38} they were told about",
+            "# Open placebos (2010 study)",
+            "- patients who knew their pills were inactive improved more than a group receiving {39}",
+            "# Limits",
+            "- placebos change symptoms, not the disease itself, e.g. they cannot reduce the size of a {40}"
+          ],
+          "answers": {
+            "35": ["natural painkillers", "painkillers"],
+            "36": ["white coat"],
+            "37": ["dose"],
+            "38": ["side effects"],
+            "39": ["no treatment"],
+            "40": ["tumour", "tumor"]
+          }
+        }
+      ]
+    }
+  ],
+  "say": { "Having read the review": "Having red the review", "nocebo": "noceebo", "natural painkillers": "natural pain killers" }
+}

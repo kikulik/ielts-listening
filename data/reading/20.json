@@ -1,0 +1,234 @@
+{
+  "id": 20,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Tulip mania in the Dutch Republic",
+      "paras": [
+        "The tulip, now so closely associated with the Netherlands, is not a European plant at all. Its wild ancestors grow in the mountains of Central Asia, and it was in the gardens of the Ottoman Turks that it was first developed into a flower of many colours. Its European name [[1|is thought to derive from a Turkish word for a turban]], which the flower was felt to resemble. Tulips reached western Europe in the middle of the sixteenth century, and in 1593 the botanist Carolus Clusius, newly appointed to the University of Leiden, planted a collection of them in its garden. From there they spread to gardeners across the Dutch Republic.",
+        "The flower appealed at once to the wealthy. Its colours were more intense than those of any plant then grown in northern Europe, and it had one extraordinary property. A bulb that had produced plain red or purple flowers for years might suddenly 'break', bearing petals streaked with flames or feathers of colour on a white or yellow ground. No two broken tulips were quite alike, and [[2|nobody could predict or explain the change]]. Only in the 1920s was the cause shown to be a virus, carried from plant to plant by aphids. The same virus weakens the bulb, so that [[3|a broken tulip produces fewer offspring than a healthy one]]; the most admired flowers were therefore the scarcest. The most celebrated of all, [[4|the red-and-white Semper Augustus, was known from only about a dozen bulbs]].",
+        "Scarcity was made worse by the plant's slow rate of increase. [[5|A tulip raised from seed takes seven years or more to flower.]] A grower who wants an exact copy of a plant must wait for the mother bulb to form small daughter bulbs, or offsets, of which it yields only two or three a year. However much buyers were prepared to pay, therefore, the supply of a fashionable variety could not be quickly enlarged. And buyers were prepared to pay a great deal. In the early seventeenth century the Dutch Republic was the richest country in Europe, and a garden of rare tulips became a mark of taste and success.",
+        "For decades this was a market of connoisseurs. Tulips flower in spring, and [[6|bulbs changed hands only in the summer months]], when they had been lifted from the soil and could be inspected. From about 1634, however, a new kind of trade developed. Dealers began to buy and sell throughout the winter, when the bulbs were in the ground and nothing could be delivered. What they exchanged were written promises to pay for a bulb when it was lifted the following summer. They met in the back rooms of [[7|taverns]], not at the Amsterdam exchange, and a promise might be sold on several times at a rising price before any flower appeared. The Dutch called it the 'wind trade'.",
+        "Prices reached their height in the winter of 1636–37. On 5 February 1637, in the town of Alkmaar, a collection of bulbs was auctioned for the benefit of the [[8|orphans]] of the man who had assembled it, and raised some 90,000 guilders, at a time when a skilled worker might earn 300 guilders in a year. But the end had already begun. A few days earlier, at a routine sale in Haarlem, the centre of the trade, bulbs had been offered and no one had bid. The news travelled quickly, and within days there were no buyers anywhere, at any price.",
+        "What followed was less a financial disaster than a legal tangle. Sellers demanded their money; buyers refused. The courts gave the sellers little help, since judges were inclined to treat the contracts as a form of [[9|gambling]], and debts of that kind could not be enforced at law. Eventually the matter was left to the towns. In Haarlem it was settled in 1638 that a buyer could be released from his contract on paying 3.5 per cent of the agreed price. Because very little money had actually been handed over during the winter, most people ended where they had begun: sellers still had their bulbs, and buyers their guilders.",
+        "This is not how the episode is remembered. In 1841 the Scottish journalist Charles Mackay included it in his book 'Extraordinary Popular Delusions and the Madness of Crowds', and his version became the standard one. According to Mackay, a mania seized the entire nation: nobles, farmers, maidservants and chimney sweeps sold their possessions to buy bulbs, great numbers were ruined when prices fell, and Dutch commerce took years to recover. Mackay had not consulted any Dutch records. His material came, at second hand, from [[10|pamphlets]] issued in 1637 by moralists who wished to warn their fellow citizens against greed, and who were not much concerned with accuracy.",
+        "The historian Anne Goldgar, whose study of the subject appeared in 2007, went instead to the [[11|archives]] of Dutch towns, where contracts and the records of lawsuits survive. She found that the trade had involved a fairly small number of people, most of them merchants and prosperous [[12|craftsmen]], and many of them known to one another. She could trace hardly anyone who had been made bankrupt by tulips, and the Dutch economy continued to flourish. What the crash did damage, she argues, was [[13|trust]]: in a society that depended on a merchant's word, a great many people had broken theirs. The tulip itself never lost its place in Dutch gardens, and today the Netherlands grows more tulip bulbs than any other country."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The word 'tulip' is believed to come from the name of something worn on the head.", "answer": "TRUE" },
+            { "q": 2, "text": "Seventeenth-century growers understood what made a tulip 'break'.", "answer": "FALSE" },
+            { "q": 3, "text": "The infection that causes 'broken' flowers also reduces the rate at which a tulip multiplies.", "answer": "TRUE" },
+            { "q": 4, "text": "The Semper Augustus was first grown in the city of Haarlem.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "A tulip grown from seed will produce flowers within a year or two.", "answer": "FALSE" },
+            { "q": 6, "text": "Until the mid-1630s, tulip bulbs were bought and sold at one season of the year.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 9,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The winter trade in promises to buy bulbs was carried on mainly in {7}.",
+            "The money raised by the sale at Alkmaar was intended for a group of {8}.",
+            "Sellers could not make buyers pay because the courts regarded tulip contracts as a kind of {9}."
+          ],
+          "answers": { "7": ["taverns"], "8": ["orphans"], "9": ["gambling"] }
+        },
+        {
+          "type": "gap",
+          "from": 10,
+          "to": 13,
+          "layout": "table",
+          "title": "Two accounts of the tulip trade",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["", "Charles Mackay (1841)", "Anne Goldgar (2007)"],
+            ["Evidence used", "{10} written to teach a moral lesson", "legal documents kept in the {11} of towns"],
+            ["Who took part", "people of every rank, down to servants", "a limited circle of merchants and well-off {12}"],
+            ["Result of the crash", "widespread ruin; lasting harm to commerce", "few bankruptcies; the real loss was of {13} between citizens"]
+          ],
+          "answers": { "10": ["pamphlets"], "11": ["archives"], "12": ["craftsmen"], "13": ["trust"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Darwin's earthworms and the making of soil",
+      "letters": true,
+      "paras": [
+        "In October 1881, six months before his death, Charles Darwin published his last book. Its subject surprised those who knew him as the author of 'On the Origin of Species': it was a study of the earthworm, entitled 'The Formation of Vegetable Mould, through the Action of Worms'. ('Vegetable mould' was the term then used for the dark, fertile upper layer of the soil.) The public was not deterred. [[14|Thousands of copies were sold within weeks, and for a time the book sold faster than the 'Origin' had done.]] To Darwin it was no late whim, but the conclusion of an inquiry that he had pursued, on and off, for more than forty years.",
+        "It had begun in 1837, soon after his return from the voyage of the Beagle. [[15|His uncle, Josiah Wedgwood, showed him a field in Staffordshire]] on which lime and cinders had been spread some years earlier. They were no longer on the surface: they lay in a distinct layer several inches down, beneath fine dark soil. Wedgwood's guess was that worms were responsible, swallowing earth below ground and depositing it above as the small coiled heaps known as castings. Darwin presented the idea to the Geological Society of London that same year, and later set out to test it at his own home in Kent. In 1842 he had broken [[21|chalk]] scattered over a field there, and waited. Twenty-nine years later a trench was dug across it, and the white fragments were found in a line seven inches below the turf.",
+        "Darwin wanted numbers. He had the castings thrown up on measured squares of ground collected and weighed over a whole year, and combined the results with a German zoologist's count of the worms living in a garden. [[16|He concluded that in many parts of England more than ten tons of dry earth passed through the bodies of worms and was brought to the surface on every acre each year.]] His son Horace designed an instrument, fixed to a large flat stone on the lawn, with which the slow sinking of the stone, as worms undermined it, could be precisely recorded.",
+        "The same process, he realised, explained a fact familiar to every antiquarian: old things are found underground. In 1877 he watched the excavation of a Roman villa at Abinger in Surrey, whose [[22|floor]] lay hidden well below the surface of a field, and he travelled to Stonehenge to examine how far its fallen stones had sunk into the ground. Worms, he concluded, had done archaeology a service: [[17|by burying objects dropped or abandoned on the surface, they had protected them from the weather and from human interference]] until someone came to dig them up.",
+        "Darwin was as curious about the animals as about their effects. He kept worms in pots of earth indoors and [[18|subjected them to a series of trials]]. They appeared to be entirely deaf: they ignored a metal whistle, a bassoon played by his son Francis, and loud shouting. Yet when the pots were stood on the piano and a note was struck, they retreated at once into their burrows, responding not to sound but to [[23|vibrations]] passing through the solid instrument. Most striking was the way in which worms plug the mouths of their burrows with leaves. Darwin noticed that a leaf was usually seized by its pointed tip, the end by which it can most easily be dragged into a narrow hole. To rule out mere habit he gave them long, narrow paper [[24|triangles]] instead, and found that these too were mostly drawn in by the sharpest corner. He concluded that worms, lowly as they are, possess some degree of intelligence.",
+        "Not everyone was convinced that so feeble a creature could reshape the land. One critic, writing in a gardening journal, had objected that worms were far too small and weak for the work Darwin attributed to them. Darwin's answer went to the heart of his science. The objection, he wrote, was an instance of the inability to add up the effects of a cause that acts continually, a failing which had held back geology and, more recently, the acceptance of evolution. [[19|The valleys carved by rivers, the species formed by natural selection and the soil laid down by worms were, to his mind, results of the same kind]]: tiny changes, each one negligible, accumulated over immense periods of time.",
+        "[[20|Later research has largely borne him out.]] The burrows of earthworms let air and rainwater into the ground; the animals mix dead plant matter into the soil; and their castings are richer in the nutrients that plants can use than the earth around them. An analysis published in 2014, drawing together dozens of field studies, found that the presence of earthworms raised crop yields by about a quarter on average. Farmers who wish to encourage them have learned that frequent [[25|ploughing]] sharply reduces their numbers. There is, however, a qualification that Darwin could not have foreseen. In the forests of the northern United States and Canada, where the ice ages left no native earthworms, European species brought by settlers are now consuming the thick layer of fallen leaves in which woodland flowers and tree [[26|seedlings]] take root. The earthworm is a maker of soil, but whether that is a benefit depends on what was growing there before it arrived."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "Putting a figure on the worms' labour",
+            "The harm done by worms to ancient buildings",
+            "A relative's suggestion and a patient test",
+            "The same reasoning as in his greater theories",
+            "A disagreement with the Geological Society",
+            "A final work on an unlikely subject",
+            "Modern support, with one reservation",
+            "Unintended guardians of the past",
+            "Why worms cannot survive in cold regions",
+            "Finding out what a simple animal can sense and do"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "vi" },
+            { "q": 15, "text": "Paragraph B", "answer": "iii" },
+            { "q": 16, "text": "Paragraph C", "answer": "i" },
+            { "q": 17, "text": "Paragraph D", "answer": "viii" },
+            { "q": 18, "text": "Paragraph E", "answer": "x" },
+            { "q": 19, "text": "Paragraph F", "answer": "iv" },
+            { "q": 20, "text": "Paragraph G", "answer": "vii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "layout": "notes",
+          "title": "Darwin's work on worms, and what has been learned since",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Outdoor studies",
+            "- 1842: had pieces of {21} spread on land near his house; after 29 years they were seven inches down",
+            "- 1877: saw the {22} of a Roman house that soil had long covered",
+            "# Experiments in the house",
+            "- worms took no notice of musical instruments or voices, but reacted to {23} when put on a piano",
+            "- used {24} cut out of paper to study how worms close their burrows",
+            "# Modern findings",
+            "- worms increase harvests, but become much scarcer where {25} is carried out often",
+            "- in North American forests, foreign worms destroy the leaf layer needed by flowers and by the {26} of trees"
+          ],
+          "answers": { "21": ["chalk"], "22": ["floor"], "23": ["vibrations"], "24": ["triangles"], "25": ["ploughing"], "26": ["seedlings"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Should cities be closed to cars?",
+      "intro": "A growing number of cities are restricting the private car. How far should they go?",
+      "paras": [
+        "'Car-free' has become one of the most popular phrases in urban planning. The phrase is misleading, and both its friends and its enemies have an interest in keeping it so. Apart from a few places that were never suited to wheeled traffic at all, of which Venice is the best known, [[27|no city of any size has excluded motor vehicles altogether, and none seriously intends to]]. Buses, ambulances, delivery vans and the cars of disabled residents go on running in even the most restricted districts. What is actually in dispute is something narrower: how much of the space in the densest parts of a city the private car should be permitted to occupy, and on what terms.",
+        "The case for giving it less is strong. [[37|A typical car is parked for about 95 per cent of its life, and when it does move it usually carries one person; yet roads and parking places take up a large share of the most valuable land in every city.]] Traffic kills well over a million people a year worldwide, many of them pedestrians, and vehicle exhaust is a leading source of the dirty air that shortens urban lives. It is sometimes said that the electric car will make the argument unnecessary. It will not. [[28|An electric car has no exhaust, but it takes up exactly as much room as any other, and is just as dangerous to a child crossing the road.]]",
+        "Whether restriction works is no longer a matter of speculation. The Spanish city of Pontevedra began to close its centre to through traffic in 1999, removing on-street parking and widening pavements. [[36|While other towns in its region have shrunk, Pontevedra has attracted thousands of new residents]], and for more than a decade nobody was killed by a vehicle in its streets. Oslo set out in 2015 to ban cars from its centre altogether; when shopkeepers protested, [[34|the council changed course and instead removed about 700 parking spaces]], putting benches, cycle lanes and small parks in their place. In 2019 not one pedestrian or cyclist died on the roads anywhere in the city.",
+        "Other cities have preferred to charge. Since February 2003 drivers have paid a daily fee to enter central London. Traffic in the zone fell sharply and delays by almost a third, [[33|but within a few years the delays were as bad as before]], partly because road space had been handed over to buses, cyclists and pedestrians. Stockholm's experience is instructive for a different reason. Before a seven-month trial of [[38|a congestion charge]] in 2006, most residents were against the idea. The trial cut traffic across the boundary by about a fifth, and [[32|in the referendum that followed, a majority in the city voted to keep it]].",
+        "Two fears accompany every such scheme. The first is that traffic shut out of one street will simply flood the next. Sometimes it does, for a while. But a review of some sixty cases in several countries, published in 1998 by British transport researchers, found that [[29|on average a substantial part of the displaced traffic could not be found on neighbouring roads at all]]: drivers had changed their route, their timing or their means of travel, or had decided that the journey was not worth making. The second fear is for trade. When Copenhagen closed its main shopping street, Strøget, to cars in 1962, [[35|shopkeepers predicted ruin; the street flourished]], and the pedestrian zone has been extended many times since. Surveys in several European cities suggest an explanation: [[39|shopkeepers consistently overestimate how many of their customers come by car]].",
+        "Other objections are harder to dismiss. Disabled and elderly people, tradesmen with tools and shops awaiting deliveries cannot be told to cycle. Well-designed schemes meet these cases with exemptions: in the 'superblocks' of Barcelona, groups of nine city blocks from which through traffic has been excluded, residents and delivery drivers may still enter at very low speed. The gravest objection concerns fairness. Those who gain most from a quiet, clean centre are the people who live there, and in most cities they are among the better off. [[30|Those who lose are more often residents of distant suburbs, where housing is cheaper and buses are few, and who must reach the centre to work.]] A scheme that closes streets to them without first giving them another way to travel has simply moved a cost from the comfortable to the less comfortable.",
+        "Nor should the successes be over-interpreted. Pontevedra, Oslo and Copenhagen have compact centres laid out long before the car, in which most journeys are short enough to make on foot. Many cities, particularly in North America and Australia, were built in the twentieth century on the assumption that every adult would drive, with homes, workplaces and shops spread far apart. There, removing the car before distances have been shortened and public transport provided would strand people, not free them. [[40|Such cities need different remedies, and decades in which to apply them.]]",
+        "Should cities, then, be closed to cars? Put like that, the question invites the wrong answer, whichever answer is given. [[31|In the dense heart of a city, where space is scarcest and alternatives are most plentiful, the private car should be the exception, admitted for those who need it and paid for by those who merely prefer it. Beyond the centre, restriction should advance only as fast as the buses, trams and cycle routes that make it bearable.]] The experience of the past quarter-century is that cities which proceed in this way do not regret it. It also shows that the benefit comes from what a city provides, and not merely from what it forbids."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about the term 'car-free' in the first paragraph?",
+              "options": [
+                "It was invented by people who oppose restrictions on driving.",
+                "It suggests more than cities are in fact doing or planning to do.",
+                "It was originally a description of Venice.",
+                "It has gone out of favour with those who plan cities."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "The writer refers to electric cars in order to show that",
+              "options": [
+                "a cleaner engine leaves much of the harm done by cars untouched.",
+                "the pollution caused by traffic has been exaggerated.",
+                "new technology will soon make restrictions unnecessary.",
+                "electric vehicles deserve to be exempt from restrictions."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "What did the review published in 1998 find about roads closed to traffic?",
+              "options": [
+                "The streets around them became permanently more crowded.",
+                "Public transport was unable to carry the extra passengers.",
+                "Drivers soon found ways of avoiding the restrictions.",
+                "Some of the traffic that had used them did not reappear on nearby streets."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "Which objection to restricting cars does the writer regard as the most serious?",
+              "options": [
+                "Some people are physically unable to manage without a car.",
+                "Businesses in the centre cannot receive their goods.",
+                "The cost falls on people in outlying areas who have no other means of travel.",
+                "Housing in a quieter city centre becomes too expensive."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's conclusion?",
+              "options": [
+                "Private cars should be banned from all cities as quickly as possible.",
+                "Cars should be limited in city centres, and elsewhere only when other transport is in place.",
+                "Charging drivers is a better policy than closing streets to them.",
+                "Too little is known about the effects of restrictions for any judgement to be made."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 32,
+          "to": 36,
+          "lead": "Look at the following statements (Questions 32–36) and the list of cities below. Match each statement with the correct city, A–F.",
+          "boxTitle": "List of Cities",
+          "options": ["Pontevedra", "Oslo", "London", "Stockholm", "Copenhagen", "Barcelona"],
+          "items": [
+            { "q": 32, "text": "A vote showed that residents had come to accept a measure once they had tried it.", "answer": "D" },
+            { "q": 33, "text": "An early improvement in the movement of traffic was later lost.", "answer": "C" },
+            { "q": 34, "text": "The authorities gave up a plan to exclude cars and took away places to leave them instead.", "answer": "B" },
+            { "q": 35, "text": "Local traders' fears about a change proved to be mistaken.", "answer": "E" },
+            { "q": 36, "text": "The population increased after traffic was restricted, unlike that of places nearby.", "answer": "A" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 37,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 37, "text": "The amount of urban land given to cars is out of proportion to the use that is made of them.", "answer": "YES" },
+            { "q": 38, "text": "Congestion charges bring in more money than they cost to operate.", "answer": "NOT GIVEN" },
+            { "q": 39, "text": "Shopkeepers generally have an accurate idea of how their customers travel.", "answer": "NO" },
+            { "q": 40, "text": "Cities that were designed around the car will take a long time to change.", "answer": "YES" }
+          ]
+        }
+      ]
+    }
+  ]
+}

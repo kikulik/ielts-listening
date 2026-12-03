@@ -1,0 +1,245 @@
+{
+  "id": 18,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The typewriter and the QWERTY keyboard",
+      "paras": [
+        "The idea of a machine that writes is much older than any machine that did so successfully. In 1714 an English engineer, Henry Mill, was granted a patent for a device that would impress letters on paper one after another, though it may never have been made. In 1808 an Italian, Pellegrino Turri, [[6|built a machine so that a blind friend could write her own letters]]; the machine has vanished, but some of the letters typed on it are preserved. In Denmark in the 1860s Rasmus Malling-Hansen, the head of a school for the deaf, devised a 'writing ball' with its keys set over a metal dome, and a number were sold. None of these inventions changed the way offices worked.",
+        "The machine that did was the work of Christopher Latham Sholes, a printer and newspaper editor in Milwaukee, Wisconsin. In the 1860s Sholes, who spent his spare time in a small machine shop with other amateur inventors, built a device for printing [[1|numbers]] on the pages of books. One of his companions, Carlos Glidden, asked why it should not be made to print letters too. A patent was granted to Sholes, Glidden and a third partner, Samuel Soule, in 1868. Their first model had keys like those of a [[2|piano]], with the letters set out in alphabetical order.",
+        "It worked badly. Each letter was carried at the end of a metal bar, and the bars hung in a [[3|circle]] beneath the roller that held the paper, swinging up to strike it from below. When two keys were pressed in quick succession, the bars of neighbouring letters were apt to collide and stick together; and since the printing took place out of sight, on the underside of the roller, the operator might not notice at once. James Densmore, a businessman who had bought a share in the invention, drove Sholes to build dozens of improved versions over the next five years. The cure for the jamming was to move the letters about, so that those which often follow one another in English words were, as far as possible, given bars lying well apart. The arrangement that resulted is known, from the first six letters of its top row, as QWERTY. It is often said that the layout was designed to slow typists down. [[7|The truth is the reverse: by preventing jams, it allowed them to type faster]].",
+        "In 1873 Densmore persuaded E. Remington and Sons, of Ilion in New York State, to manufacture the machine. Remington was a maker of guns which had turned to sewing machines when the end of the Civil War reduced the demand for weapons, and the 'Type-Writer' that went on sale in 1874 betrayed its origins. It was mounted on a sewing-machine stand, with a foot [[4|pedal]] that returned the paper to the start of a new line. It printed capital letters only, and at 125 dollars it found few buyers. One of them was the novelist Mark Twain, [[8|who later claimed to have been the first author to send a typewritten book to a publisher]]. Sales took off only after 1878, when the Remington No. 2 introduced a [[5|shift]] key, which let each bar carry both a capital and a small letter.",
+        "Sholes himself gained little from all this. Doubtful about the machine's future, he had sold his rights for 12,000 dollars, [[9|while Densmore, who chose to take a payment on every machine sold, became a far richer man]].",
+        "For some years it was not certain that his keyboard would prevail. A rival machine, the Caligraph, had no shift key but offered instead a separate key for every capital and every small letter. Most operators typed with two or four fingers and kept their eyes on the keys. Frank McGurrin, a court reporter in Salt Lake City, taught himself to use all ten fingers on a Remington and learned the keyboard so thoroughly that he never needed to look at it. In 1888, in Cincinnati, he met Louis Traub, a leading Caligraph operator, in a public contest and beat him easily. [[10|The result was reported across the country]], and it persuaded typing schools to teach McGurrin's method on the Remington layout. Once thousands of typists had been trained on QWERTY, employers bought machines to suit them, and other manufacturers fell into line. A last defect was cured in the 1890s, when the Underwood company brought out a machine whose bars struck the [[11|front]] of the roller, so that typists could at last read their words as they appeared.",
+        "The typewriter's social effects were as great as its commercial ones. The clerks who had copied documents by hand were almost all men. Typing, however, was a new occupation with no tradition behind it, and employers soon found that women would do it for lower [[12|wages]]. In 1881 the Young Women's Christian Association in New York began a typing class for women, ignoring warnings that their health would not stand the strain, and within a few decades most of the typists in the United States were female.",
+        "QWERTY has had its challengers. In 1936 August Dvorak, a professor of education at the University of Washington, patented a keyboard that put the vowels and the commonest consonants in the [[13|middle]] row, where the fingers rest, and claimed that it reduced both errors and fatigue. A study carried out for the American government in 1956, however, concluded that retraining typists was not worth the expense, and Dvorak's layout has remained a curiosity. The bars that Sholes was struggling to keep apart are long gone: the electric typewriters of the 1960s printed from a single revolving ball, and a computer has no moving type at all. Yet the letters on almost every keyboard and telephone screen are still where he put them in the 1870s."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 5,
+          "layout": "flow",
+          "title": "From workshop to office: the first successful typewriter",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "1860s: Sholes makes a machine that stamps {1} on pages; a colleague proposes adapting it.",
+            "1868: a patent is granted. The keys of the earliest model look like those of a {2}.",
+            "Fault: the letter bars, which are arranged in a {3} under the paper, jam when keys are struck rapidly.",
+            "Sholes repositions the letters many times, arriving at the QWERTY layout.",
+            "1874: Remington's first model goes on sale. The typist begins each new line by means of a {4}.",
+            "1878: an improved model can print small letters as well as capitals because it has a {5} key."
+          ],
+          "answers": { "1": ["numbers"], "2": ["piano"], "3": ["circle"], "4": ["pedal"], "5": ["shift"] }
+        },
+        {
+          "type": "tfng",
+          "from": 6,
+          "to": 10,
+          "mode": "TRUE",
+          "items": [
+            { "q": 6, "text": "Turri's machine was made for the use of someone who could not see.", "answer": "TRUE" },
+            { "q": 7, "text": "The purpose of the QWERTY layout was to reduce the speed at which people typed.", "answer": "FALSE" },
+            { "q": 8, "text": "Mark Twain was satisfied with the typewriter that he bought.", "answer": "NOT GIVEN" },
+            { "q": 9, "text": "Sholes earned less from the typewriter than Densmore did.", "answer": "TRUE" },
+            { "q": 10, "text": "The contest between McGurrin and Traub attracted little public notice.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "notes",
+          "title": "Later developments",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# An improved machine",
+            "- Underwood model (1890s): the bars hit the {11} of the roller, so the text could be seen",
+            "# Effect on employment",
+            "- employers saved on {12} by taking on women as typists",
+            "# A rival layout",
+            "- Dvorak (1936): the letters used most often are placed in the {13} row",
+            "- 1956: an official study found that teaching typists the new layout cost too much"
+          ],
+          "answers": { "11": ["front"], "12": ["wages"], "13": ["middle"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The body clock",
+      "letters": true,
+      "paras": [
+        "In 1729 the French astronomer Jean-Jacques de Mairan became curious about a mimosa plant whose leaves opened every morning and folded every evening. He shut the plant in a dark cupboard and found that, [[14|although no sunlight reached it, the leaves went on opening and closing at the usual hours]]. The movement, in other words, was not simply a response to the sun. De Mairan did not pursue the matter, and for two centuries his observation was treated as a curiosity. It is now recognised as the first evidence that living things carry a clock of their own.",
+        "Whether human beings possess such a clock was put to the test in 1938, when the American sleep researcher Nathaniel Kleitman and a student spent thirty-two days deep in Mammoth Cave in Kentucky, where temperature and darkness never vary, attempting to live a twenty-eight-hour day. The student managed it; Kleitman, the older man, could not, and his body temperature continued to rise and fall on a cycle of about twenty-four hours. In the 1960s the German physiologist Jürgen Aschoff went further, [[15|housing volunteers for weeks in an underground bunker without clocks or daylight]]. They continued to sleep and wake regularly, but on a cycle that was slightly longer than a day, so that they gradually drifted out of step with the world above. Later measurements have put the natural period of the human clock at only a few minutes more than twenty-four hours. Such rhythms are called circadian, from the Latin for 'about a day'.",
+        "The mechanism was eventually traced with the help of the fruit fly. In 1971 Ronald Konopka and Seymour Benzer, at the California Institute of Technology, found flies whose daily rhythm was too short, too long or missing altogether, and showed that in every case the fault lay in the same gene, which they named period. In 1984 the gene was isolated by Jeffrey Hall and Michael Rosbash at Brandeis University and, separately, by Michael Young in New York. The three went on to show how it keeps time. The gene directs the making of a [[21|protein]], which accumulates in the cell during the night; [[16|when enough has built up, it switches off the gene that produced it; it is then broken down during the day, and the gene comes back into action]]. One turn of this loop takes roughly twenty-four hours. Much the same machinery has since been found in plants, mice and people, and in 2017 Hall, Rosbash and Young shared a Nobel Prize.",
+        "In mammals the timekeeping is organised from a single point. Deep in the brain, just above the place where the nerves from the two [[22|eyes]] cross, lies a cluster of about 20,000 nerve cells known as the suprachiasmatic nucleus. If it is destroyed in a rat, the animal still sleeps as much as before, but in short bouts scattered at random through the day and night. Yet this master clock is not the only one. Almost every organ, including the heart, the kidneys and the [[23|liver]], has been found to keep time for itself, and the last of these can be reset by a change in the hours at which food is eaten. [[17|The task of the cells in the brain is to keep all these local clocks in step with one another]], much as a conductor holds an orchestra together.",
+        "[[18|A clock that runs a little slow must be corrected every day, and the correction is made by light]]. The signal does not come from the rods and cones with which we see. It comes from a separate set of cells in the retina, identified only around the year 2000, which contain a light-sensitive pigment of their own and report to the brain not shapes or colours but simply how bright the surroundings are. This explains why some people who are completely blind nevertheless keep a normal daily rhythm. These cells respond most strongly to [[24|blue]] light, which is plentiful in daylight and also in the glow of telephone and computer screens. Light in the evening therefore delays the clock, and it holds back the release of melatonin, the hormone by which the brain announces that night has come.",
+        "[[19|Not all clocks are set alike]]. Some people are 'larks', who wake early and are at their best in the morning, and others 'owls', and the difference is partly inherited. It also varies with age. Children tend to wake early; during adolescence the clock moves steadily later, reaching its latest point at about the age of twenty, before drifting back. A teenager who cannot fall asleep before midnight and cannot wake for school is therefore not necessarily lazy. [[25|Where schools have moved the start of lessons to a later hour, pupils have been found to sleep longer]] and not simply to stay up later still.",
+        "[[20|The consequences of living against the clock are clearest in those who work at night]]. Most never adjust completely, because daylight on the journey home and a return to normal hours on days off pull the clock back again. Over the years they suffer more than day workers from disorders of the stomach and the heart, and in 2007 [[26|the cancer agency of the World Health Organization classified night shift work as a probable cause of cancer]]. Travellers meet a milder form of the same problem. After a long flight the clock shifts by only about an hour a day, and it does so less readily after a journey to the east, which requires the day to be shortened, than after one to the west. The clock was built into living cells long before artificial light existed, and it does not take instructions."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "A chief clock and its many followers",
+            "The price of defying the clock",
+            "A hormone that takes the place of sleep",
+            "An early sign that living things keep their own time",
+            "How a daily correction is made",
+            "Why plants need a period of darkness",
+            "People deprived of all clues to the time",
+            "Differences between one person's clock and another's",
+            "A mechanism that turns itself off and on",
+            "An experiment that harmed those who took part"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iv" },
+            { "q": 15, "text": "Paragraph B", "answer": "vii" },
+            { "q": 16, "text": "Paragraph C", "answer": "ix" },
+            { "q": 17, "text": "Paragraph D", "answer": "i" },
+            { "q": 18, "text": "Paragraph E", "answer": "v" },
+            { "q": 19, "text": "Paragraph F", "answer": "viii" },
+            { "q": 20, "text": "Paragraph G", "answer": "ii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "layout": "summary",
+          "title": "How the body clock works",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Work on fruit flies showed that the daily rhythm depends on a single gene. This gene causes the cell to make a {21}, which increases overnight until it shuts the gene down, and is destroyed in the course of the following day. In mammals a group of cells in the brain, lying over the point where the nerves from the {22} meet, governs the rhythm of the whole body. Individual organs keep time as well, and the clock of the {23} is affected by the hours at which meals are taken. The system is put right each day by cells in the retina, which react most to light that is {24} in colour."
+          ],
+          "answers": { "21": ["protein"], "22": ["eyes"], "23": ["liver"], "24": ["blue"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about people whose timetable conflicts with their body clock are made in the passage?",
+          "options": [
+            "The body clocks of night workers generally adapt in full after a few weeks.",
+            "Pupils get more sleep when the school day begins later.",
+            "Flying west is harder on the body than flying east.",
+            "Working at night has been officially classed as a likely cause of cancer.",
+            "Evening types do their jobs less well than morning types."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The myth of the lone genius",
+      "intro": "We like to think that great discoveries are the work of solitary individuals. The history of science suggests otherwise.",
+      "paras": [
+        "Ask people how great discoveries are made and they are likely to describe a scene: Isaac Newton alone in an orchard as an apple falls, Albert Einstein scribbling at his desk in a patent office, Thomas Edison holding up the first electric lamp. The scenes have a common shape. A solitary individual has a sudden insight, and the world is changed. These stories are not exactly false. [[27|They leave out so much, however, that they give a thoroughly misleading picture]] of how new knowledge comes about, and the picture has consequences.",
+        "The idea of the genius is itself more recent than is usually supposed. In ancient Rome a genius was a guardian spirit, and every person was thought to have one. Only in the eighteenth century did the word come to mean a rare kind of human being. The German philosopher Immanuel Kant, writing in 1790, defined genius as an inborn gift that could be neither taught nor learned, and [[28|he had artists in mind, not scientists]]; the Romantic poets and their admirers added the image of the misunderstood figure who creates in isolation. It was popular biography in the nineteenth century that carried the portrait over to inventors and men of science. The lone genius, then, is not a timeless observation about how minds work. It is a literary invention, and a fairly modern one.",
+        "Newton himself knew better. [[32|If he had seen further than others, he wrote, it was by standing on the shoulders of giants, and even that phrase was not his own]]. He and the German philosopher Gottfried Leibniz arrived at the calculus independently, and such coincidences turn out to be common. Charles Darwin and Alfred Russel Wallace reached the theory of natural selection separately; in 1876 Alexander Graham Bell and Elisha Gray presented their designs for a telephone to the patent office on the same day. In 1922 two American sociologists, William Ogburn and Dorothy Thomas, listed 148 cases of this kind. The sociologist Robert Merton later went further, arguing that 'multiples' are the normal pattern of discovery, and that [[29|a discovery apparently made only once is frequently one in which the winner's rivals were narrowly beaten]]. If he was right, discoveries arrive when the necessary knowledge and tools are in place. Had one person not made them, another soon would have.",
+        "Edison is a still more instructive case. The laboratory he opened at Menlo Park, New Jersey, in 1876 employed machinists, chemists and mathematicians, and it was this team that tested thousands of materials in the search for a lamp filament that would last. In England, meanwhile, Joseph Swan had demonstrated a working lamp of his own, and the two men ended by forming a joint company instead of fighting each other in court. [[30|Edison's most original creation was arguably the organised research laboratory itself]].",
+        "Einstein comes closest to the legend. The papers of 1905 that overturned physics were written by a clerk at the patent office in Bern who held no university post. Even so, he was not alone. He tried out his ideas on walks with his colleague Michele Besso, the only person thanked in the paper on relativity. Later, when his general theory demanded a kind of geometry that he had never studied, [[31|it was a former classmate, the mathematician Marcel Grossmann, who showed him where to find it]]. None of this takes anything away from Einstein, for no one else produced the theory of relativity. It does show that even the most original minds work in company.",
+        "The myth matters because it decides who is rewarded. [[33|Merton pointed out that when credit for joint work is shared out, the lion's share goes to whoever is already famous]], while junior colleagues are forgotten. [[34|The X-ray photographs taken by Rosalind Franklin were vital evidence for the structure of DNA, and they were shown to a competitor without her knowledge]]; she died in 1958, four years before the Nobel Prize went to three men. The rules of that prize still allow no more than three people to share an award, [[35|an arrangement that fits modern science very poorly]]: the paper announcing the detection of gravitational waves in 2016 carried more than a thousand names.",
+        "For science is now overwhelmingly a collective activity. In 2007 Stefan Wuchty, Benjamin Jones and Brian Uzzi [[36|examined nearly twenty million research papers published over five decades]]. [[38|The share written by a single author had fallen in almost every field]], and [[39|papers by teams were cited more often by other researchers]] than those by individuals. The reason is not hard to find. As knowledge accumulates, it takes longer to reach the frontier of any subject, and those who get there can master only a narrow strip of it; problems of any size then require several specialists.",
+        "It would be a mistake, however, to conclude that the individual no longer counts, or that the bigger the group the better. A later analysis of papers and patents found that [[40|it is small teams which tend to open up new directions]], whereas large ones mostly develop ideas that already exist. And experiments going back to the 1950s have repeatedly shown that people asked to think up ideas separately produce more of them, and better ones, than the same number of people 'brainstorming' together. [[37|Thinking is still done in individual heads, and often in solitude]]; what comes from other people is the material to think with, the questions worth asking and the criticism that exposes mistakes. The lone genius should be replaced not by the faceless committee but by a truer picture: gifted individuals whose work is made possible by the many others around them. Credit should follow that picture."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about popular stories of discovery in the first paragraph?",
+              "options": [
+                "They were made up by the scientists who appear in them.",
+                "They are believed by few people today.",
+                "They mislead because of what they omit.",
+                "They have little in common with one another."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "What point does the writer make about the concept of genius?",
+              "options": [
+                "The Romans used it only of their most admired writers.",
+                "Kant thought that it could be acquired through study.",
+                "Scientists were the first people to whom it was applied.",
+                "It arose in connection with the arts and was extended to science afterwards."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "According to Robert Merton, a discovery that appears to have been made by one person alone",
+              "options": [
+                "is often one that other people were on the point of making.",
+                "is usually more important than one made by several people.",
+                "is typical of the way in which science advances.",
+                "tends to be the work of someone outside the universities."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What does the writer suggest was Edison's greatest achievement?",
+              "options": [
+                "finding a material that made the electric lamp practical",
+                "setting up a place where a group of people could invent systematically",
+                "reaching an agreement with his British competitor",
+                "showing a working lamp before anyone in England had done so"
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 31,
+          "to": 34,
+          "lead": "Look at the following statements (Questions 31–34) and the list of people below. Match each statement with the correct person, A–G.",
+          "boxTitle": "List of People",
+          "options": ["Isaac Newton", "Gottfried Leibniz", "Robert Merton", "Joseph Swan", "Michele Besso", "Marcel Grossmann", "Rosalind Franklin"],
+          "items": [
+            { "q": 31, "text": "This person supplied a scientist with mathematical methods that he did not know.", "answer": "F" },
+            { "q": 32, "text": "This person acknowledged a debt to earlier thinkers in words borrowed from someone else.", "answer": "A" },
+            { "q": 33, "text": "This person observed that recognition tends to go to those who are already well known.", "answer": "C" },
+            { "q": 34, "text": "This person produced results that reached a rival without the person's consent.", "answer": "G" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 35,
+          "to": 37,
+          "mode": "YES",
+          "items": [
+            { "q": 35, "text": "The regulations of the Nobel Prize are well suited to the way research is carried out today.", "answer": "NO" },
+            { "q": 36, "text": "Wuchty and his colleagues were surprised by the results of their study.", "answer": "NOT GIVEN" },
+            { "q": 37, "text": "Solitary thought remains an essential part of making discoveries.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 38,
+          "to": 40,
+          "layout": "summary",
+          "title": "Teams in modern research",
+          "options": ["competition", "decline", "accuracy", "originality", "growth", "influence", "investment", "experience"],
+          "rows": [
+            "A study of almost twenty million papers revealed a general {38} in the proportion produced by one person working alone, and found that work by groups had greater {39} on other researchers. More recent research, however, indicates that small groups are more likely than large ones to show {40}."
+          ],
+          "answers": { "38": "B", "39": "F", "40": "D" }
+        }
+      ]
+    }
+  ]
+}

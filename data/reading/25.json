@@ -1,0 +1,209 @@
+{
+  "id": 25,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The invention of canned food",
+      "paras": [
+        "At the end of the eighteenth century the means of keeping food from one season to the next were much the same as they had been in the ancient world. It could be dried, smoked, salted or pickled, but all of these methods altered its taste and none was wholly reliable. For navies in particular the matter was serious. Sailors on long voyages lived largely on salt meat and hard biscuit, and [[1|far more of them were lost to diseases brought on by this diet than were ever killed in battle]].",
+        "The man who found a better way was a Frenchman, Nicolas Appert, who had worked as a cook and a brewer before setting up as a confectioner in Paris. [[2|Appert had no scientific training]], but he was a patient experimenter. From about 1795 he tried packing food of various kinds into glass bottles, closing them with corks which were then wired down and sealed, and standing the bottles in boiling water for a period that he varied according to the contents. Meat, vegetables, fruit and even milk treated in this way remained good for months. In the early 1800s he opened a factory at Massy, to the south of Paris, and a few years later [[3|the French navy took his bottled food to sea and reported that it had kept well]].",
+        "In 1810 the government awarded Appert 12,000 francs, on condition that he made his method public, which he did in a book offering to teach the art of preserving all kinds of animal and vegetable substances for several years. What the book could not do was explain why the method worked. [[4|Appert supposed that it was contact with the air that made food decay]], and that heating somehow made harmless the little air left in the bottle. Only in the 1860s did his countryman Louis Pasteur show that decay is the work of [[10|microorganisms]], which heat destroys and a tight seal keeps out.",
+        "Glass, however, was heavy and easily broken. Within months of the book's appearance a London merchant, Peter Durand, was granted a patent for preserving food in vessels of glass, pottery, tin or other metals. [[5|Durand stated openly that the idea had been passed to him by a foreigner]], and he made no attempt to go into the business himself. Instead he sold his rights for £1,000 to an engineer, Bryan Donkin, and his partner John Hall, who opened a factory at Bermondsey in south London. By 1813 [[6|they were supplying the British army and navy]] with meat and soup in canisters of tinplate: thin sheet iron coated with tin to keep it from rusting.",
+        "These early cans were far from convenient. Each was made by hand: a tinsmith cut the pieces from the sheet, bent the body into shape and soldered the seams, and even a skilled man could finish only about [[8|sixty]] in a day. The food was put in through a hole in the top, over which a small disc was then soldered. The result was strong, heavy and expensive, and for decades the chief customers were governments and explorers, not ordinary households. Nor was there any simple way of getting at the contents. [[7|The instructions on some cans advised the user to cut round the top with a chisel and hammer]], and it was not until 1855, more than forty years after the first cans were sold, that a tool designed for the purpose was patented.",
+        "Where they were properly made, the cans did what was promised. The explorer William Edward Parry carried them on his Arctic voyages of the 1820s, and a tin of veal from one of his expeditions, opened in 1938, was found to be still in good condition. But there were failures too. In the early 1850s naval inspectors condemned as rotten large quantities of canned meat supplied by a contractor named Stephen Goldner. To save money the navy had ordered much bigger cans than before, and the heat applied to them had not reached the [[9|centre]].",
+        "The second half of the century brought the improvements that turned a military supply into an everyday article. In the United States, where canning had begun around 1820, the Civil War of 1861–65 created an enormous demand, and men who had eaten canned food as soldiers went on buying it afterwards. In the 1870s canners adopted the retort, a closed vessel in which the cans are heated by steam under [[11|pressure]], so that temperatures well above the boiling point of water can be reached and the time needed is greatly reduced. In the 1890s two Americans, Samuel Prescott and William Underwood, established by experiment how long, and at what [[12|temperature]], each kind of food had to be heated if everything harmful in it was to be destroyed. And in the early 1900s factories began to turn out a new kind of can, whose ends were fixed on by folding the edges of the metal tightly together. It needed no [[13|solder]], and machines could produce it far faster than any tinsmith.",
+        "Appert did not live to see most of this. His factory was wrecked during the invasion of France in 1814, and although he rebuilt his business and went on experimenting, he died a poor man in 1841. His principle has nevertheless survived every change of material and machinery: the food is sealed in its container first and heated afterwards. Many billions of cans are now filled every year."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            {
+              "q": 1,
+              "text": "In the eighteenth century, illness caused by poor food was a greater threat to sailors than fighting was.",
+              "answer": "TRUE"
+            },
+            { "q": 2, "text": "Appert had studied science before he began his experiments with food.", "answer": "FALSE" },
+            { "q": 3, "text": "The French navy paid Appert for the food that it tested at sea.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Appert correctly identified why his method stopped food from going bad.", "answer": "FALSE" },
+            { "q": 5, "text": "Durand did not claim that the idea in his patent was his own.", "answer": "TRUE" },
+            { "q": 6, "text": "Canned food proved more popular with British soldiers than with sailors.", "answer": "NOT GIVEN" },
+            { "q": 7, "text": "People were at first expected to open cans with tools made for other purposes.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 9,
+          "layout": "short",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Approximately how many cans could an experienced worker produce in one day? {8}",
+            "Which part of the larger cans ordered by the navy was not properly heated? {9}"
+          ],
+          "answers": { "8": ["sixty", "60"], "9": ["centre", "center"] }
+        },
+        {
+          "type": "gap",
+          "from": 10,
+          "to": 13,
+          "layout": "table",
+          "title": "Later advances in canning",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Date", "Development", "What it achieved"],
+            ["1860s", "Pasteur's research", "proved that food is spoiled by {10}"],
+            ["1870s", "the retort", "used steam under {11} to heat cans to more than the boiling point of water"],
+            ["1890s", "experiments by Prescott and Underwood", "showed the heating time and {12} required to make each food safe"],
+            ["early 1900s", "a can with folded joints", "could be made rapidly by machine, without {13}"]
+          ],
+          "answers": { "10": ["microorganisms"], "11": ["pressure"], "12": ["temperature"], "13": ["solder"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The salmon's journey home",
+      "letters": true,
+      "paras": [
+        "Redfish Lake lies high in the mountains of Idaho, in the north-western United States, [[16|some 1,400 kilometres from the Pacific Ocean and about 2,000 metres above it]]. The sockeye salmon that reach it in summer have swum the whole distance against the current. They were born in the lake, and after years in the open ocean they have returned to it to breed and to die. How a fish finds one particular stream among thousands, after years away, is among the oldest questions in the study of animal behaviour.",
+        "The life of a Pacific salmon begins in gravel. In autumn the female, by beating her [[19|tail]], digs a hollow in the bed of a stream and lays several thousand eggs in it.  When the eggs hatch, the young fish remain hidden among the stones, each living on the [[20|yolk]] contained in a sac beneath its body. Only when this is used up do they wriggle up into open water and start to hunt for insects. As they grow they develop a row of dark [[21|bars]] along each side, which make them hard to see against the stream bed.",
+        "Before a young salmon can enter the sea, its body has to be rebuilt. In the weeks before it migrates, the workings of its gills and [[22|kidneys]] are transformed so that it can live in salt water, and its skin turns silver. It then spends between one and five years in the ocean, growing fast, and it is from the [[23|crustaceans]] it eats there that its flesh takes its familiar pink colour. On entering its river again it stops feeding altogether, and for the rest of its life it relies on the [[24|fat]] stored in its body. Soon after spawning, every Pacific salmon is dead.",
+        "The first convincing account of how they find their way was given by Arthur Hasler of the University of Wisconsin. Hasler recalled that the idea came to him not in a laboratory but [[15|on a walk in the mountains of Utah, where he had grown up: a scent carried on the wind suddenly brought back scenes from his boyhood]]. Might not a salmon remember the smell of its native stream in the same way? In the 1950s Hasler and his student Warren Wisby tested the idea on coho salmon returning to two streams that join near Seattle. They caught fish in each branch, blocked the nostrils of half of them, and released them all below the fork. Nearly all of those with a working sense of smell swam back into the branch they had come from; the others chose more or less at random.",
+        "This showed that smell was needed, but not that the smell had been learned. In the 1970s Hasler's group reared young coho in a hatchery and, at the stage when they would normally be preparing to migrate, exposed some of them to tiny quantities of morpholine, a chemical not found in natural waters, and others to a different chemical. The fish were released into Lake Michigan. Eighteen months later the researchers trickled morpholine into one stream entering the lake and the second chemical into another. Most of the marked fish that were recovered had entered the stream scented with 'their' chemical. [[25|The memory, in other words, is fixed during a brief period of youth]]. In every generation a few salmon enter the wrong river, but [[18|such errors serve the species well: it is strays that colonise new rivers]].",
+        "Smell can help only once a fish is near the coast; it cannot explain how a salmon in the middle of the North Pacific knows which way to swim. The leading suggestion is that the fish also remember the Earth's magnetic field, whose strength and angle vary from place to place, as it was at the mouth of their own river. In 2013 a team led by Nathan Putman found a way of testing this. Sockeye returning to the Fraser River in Canada must pass round Vancouver Island by either a northern or a southern channel. The Earth's field drifts slightly from year to year, and [[17|by going through more than fifty years of fishery records]] the team showed that the proportion of fish using each channel changed with it: more salmon chose the entrance where the field most closely resembled the one they had met at the river mouth when they left for the sea two years before.",
+        "The return of the salmon matters to far more than the fish. A salmon gains almost all of its weight at sea, so each one that swims upriver is a parcel of ocean nutrients delivered to the land. Bears carry their catch into the forest and often eat only part of it, and the rest decays into the soil. Nitrogen that originated in the sea can be told apart chemically from other nitrogen, and [[14|it has been found in the wood of trees beside salmon streams, which in some studies grow faster]] than those along streams the fish cannot reach.",
+        "It is a journey that people have made much harder. The Columbia River system, which once received millions of returning salmon each year, has been blocked by dams. Many have 'ladders', chains of pools up which adult fish can leap, but the largest, Grand Coulee, has none, and since the 1940s it has shut salmon out of the whole of the upper river. [[26|Dams also turn a fast river into a series of slow lakes, so that young fish heading for the sea take longer on the way and are more exposed to predators]]. Hatcheries, which release young fish by the million, have not restored the wild runs. There is, however, some encouragement. After two dams on the Elwha River in Washington State were demolished between 2011 and 2014, salmon were soon seen spawning above the places where they had stood."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "an example of salmon contributing to the growth of plants on land", "answer": "G" },
+            { "q": 15, "text": "an account of how a personal experience led to a scientific idea", "answer": "D" },
+            { "q": 16, "text": "figures showing the distance and the height that some salmon must cover", "answer": "A" },
+            { "q": 17, "text": "a description of how old records were used to test a theory", "answer": "F" },
+            { "q": 18, "text": "mention of a kind of mistake that benefits salmon as a whole", "answer": "E" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 24,
+          "layout": "flow",
+          "title": "The life of a Pacific salmon",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The female uses her {19} to make a nest in the stream bed, and lays her eggs in it.",
+            "After hatching, the young stay beneath the gravel, fed by their own supply of {20}.",
+            "In open water they catch insects; {21} on their sides help to conceal them.",
+            "Before migration the gills and {22} change to cope with salt water, and the skin becomes silver.",
+            "At sea the fish grow quickly; the {23} in their diet give their flesh its colour.",
+            "Back in the river they eat nothing and depend on their reserves of {24} until they spawn and die."
+          ],
+          "answers": { "19": ["tail"], "20": ["yolk"], "21": ["bars"], "22": ["kidneys"], "23": ["crustaceans"], "24": ["fat"] }
+        },
+        {
+          "type": "mcq",
+          "from": 25,
+          "to": 26,
+          "items": [
+            {
+              "q": 25,
+              "stem": "What did the experiment with morpholine show that the earlier experiment had not?",
+              "options": [
+                "that salmon cannot locate their stream without a sense of smell",
+                "that every stream has a chemical character of its own",
+                "that salmon acquire the scent they follow at an early stage of life",
+                "that fish raised in hatcheries find their way less well than wild fish"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 26,
+              "stem": "According to the final paragraph, how do dams harm young salmon on their way downstream?",
+              "options": [
+                "They prevent them from getting past the largest barriers.",
+                "They slow their journey and so increase the dangers they meet.",
+                "They bring them into competition with fish released from hatcheries.",
+                "They oblige them to use ladders designed for adult fish."
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "What is a species?",
+      "intro": "The most basic unit in biology turns out to be the hardest to define. Does it matter?",
+      "paras": [
+        "Biologists are often asked how many species there are on Earth, and they give answers ranging from a few million to many times that figure. Less often noticed is that they do not agree on what it is they are counting. The species is the basic unit of biology: it is what field guides describe, what museums catalogue and what conservation laws protect. Yet more than twenty definitions of the word have been proposed, and none commands general assent. [[27|To an outsider this may look like a scandal. It is nothing of the kind.]] The difficulty arises not because biologists have failed to understand nature, but because they have understood it rather well.",
+        "For the Swedish naturalist Carl Linnaeus, who in the eighteenth century devised the system of two-part Latin names still in use, the matter was simple. Species were the fixed kinds of plant and animal that had existed since the creation, and the naturalist's task was to tell them apart by their appearance. Charles Darwin destroyed that certainty. If species are descended from other species by slow modification, there can be no sharp line between a species and a mere variety, and [[28|Darwin said as much: the term, he wrote in 1859, was one 'arbitrarily given for the sake of convenience']].",
+        "The definition that most people learn at school was put forward in 1942 by the German-born zoologist Ernst Mayr. A species, according to Mayr, is a group of populations whose members breed, or could breed, with one another in nature, and which do not breed with members of other such groups. [[29|The great merit of this idea was that it replaced an opinion about resemblance with a question to which observation could, in principle, supply the answer.]] It also explained something: it is precisely because they do not exchange genes that two species living side by side are able to remain distinct.",
+        "The trouble is that much of the living world lies beyond its reach. Bacteria and many other organisms reproduce without mating at all, [[30|so the test is meaningless for them]]. Nor can it be applied to animals known only as fossils, whose breeding habits nobody will ever observe. And even among living animals the barrier turns out to leak. Polar bears and grizzly bears, which differ in colour, shape and way of life, [[31|have produced fertile offspring in the wild]]. Most people whose ancestors lived outside Africa carry a small quantity of DNA inherited from Neanderthals, with whom our own forebears evidently bred. Nor are these freak cases: the study of DNA has shown that [[32|genes pass between related species far more often than Mayr's generation imagined]].",
+        "Sometimes the same animals are one species or two depending on where one looks. The greenish warbler, a small bird of Asian forests, occupies a ring of territory around the Tibetan Plateau, which it cannot cross. All the way round the ring each population breeds with its neighbours, but the song changes gradually with distance, and [[33|where the two ends of the chain meet, in central Siberia, the birds do not respond to each other's songs and do not interbreed]]. By Mayr's test the warblers at the two ends are separate species, yet they are joined by an unbroken series of intermediates.",
+        "Difficulties of this kind have encouraged a rival approach, which ignores breeding and defines a species as the smallest group of organisms that share a common ancestor and can be told apart from other such groups. With modern genetic methods a great many groups can be told apart, and [[34|wherever this definition is adopted the number of species rises]]. One study proposed that there are about 18,000 species of bird, not the 10,000 or so usually listed; another concluded from their DNA that [[35|giraffes, long treated as a single species, are really four]]. Critics complain of inflation, and they have a point, since a difference that can be detected is not necessarily a difference that matters.",
+        "None of this would trouble anyone outside the universities if species were not also the units in which nature is protected. [[37|Conservation laws]], such as the Endangered Species Act passed in the United States in 1973, work from lists of names. A population granted a name of its own may receive protection and [[38|funding]]; one judged to be only a local form of something commoner, or [[39|a cross between two other animals]], may be denied them. [[36|The red wolf of the south-eastern United States has been protected for decades, yet its right to that protection has repeatedly been challenged by those who regard it as a hybrid]] of the grey wolf and the coyote.",
+        "The sensible course is to give up expecting a sharp line. If Darwin was right, new species arise gradually as populations drift apart, and at any moment some must be caught part of the way through the process. [[40|Blurred boundaries are therefore exactly what the theory of evolution predicts, and should be counted in its favour.]] Most species, most of the time, are perfectly distinct: nobody mistakes a lion for a zebra. As the American biologist Kevin de Queiroz has argued, a species is best thought of as a line of descent evolving separately from others, and whether its members interbreed, look alike or share particular genes is simply evidence, of varying strength, that this is so. Where the evidence is unclear, biologists should say so plainly, and those who write the laws should protect populations and the places they live in, not merely the names on a list."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "The lack of an agreed definition of 'species' shows that biology is in a poor state.", "answer": "NO" },
+            { "q": 28, "text": "Most naturalists of Darwin's time shared his doubts about the term 'species'.", "answer": "NOT GIVEN" },
+            { "q": 29, "text": "Mayr's definition had the advantage that it could be tested against the facts.", "answer": "YES" },
+            { "q": 30, "text": "Mayr's definition is of no use in classifying organisms that reproduce without a partner.", "answer": "YES" },
+            { "q": 31, "text": "The young born to polar bears and grizzly bears are unable to reproduce.", "answer": "NO" },
+            { "q": 32, "text": "Interbreeding between closely related species is more widespread than scientists used to think.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 33,
+          "to": 36,
+          "options": [
+            "have been divided into several species on genetic grounds.",
+            "are unable to produce fertile young with any other animal.",
+            "form a continuous series in which only the populations at the two extremes fail to mate.",
+            "have a legal status that is disputed because of doubts about their origins.",
+            "were first described accurately by Linnaeus.",
+            "produce longer lists of species than other definitions do.",
+            "have lost their protection because their numbers have recovered."
+          ],
+          "items": [
+            { "q": 33, "text": "The greenish warblers that live around the Tibetan Plateau", "answer": "C" },
+            { "q": 34, "text": "Definitions of a species that are based on ancestry", "answer": "F" },
+            { "q": 35, "text": "Giraffes", "answer": "A" },
+            { "q": 36, "text": "Red wolves", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "Why the definition matters",
+          "options": ["legislation", "territory", "mixture", "confirmation", "weakness", "resources", "rival", "criticism"],
+          "rows": [
+            "The writer points out that the argument has practical consequences, because conservation {37} is based on lists of named species. A group of animals accepted as a species may be given protection and {38}, but these may be refused if it is thought to be a {39} of two other kinds. In the writer's opinion, unclear boundaries between species should be regarded as {40} of Darwin's theory, and the law should concern itself with populations and habitats."
+          ],
+          "answers": { "37": "A", "38": "F", "39": "C", "40": "D" }
+        }
+      ]
+    }
+  ]
+}

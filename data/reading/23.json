@@ -1,0 +1,187 @@
+{
+  "id": 23,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The Antikythera mechanism",
+      "paras": [
+        "In the spring of 1900 a party of sponge divers from the Greek island of Symi was driven off course by a storm and [[1|took shelter beside Antikythera]], a small island lying between Crete and the Greek mainland. When the weather cleared, one of the men went down to look for sponges and came upon something else. On a ledge some 45 metres below the surface lay the remains of an ancient ship, with statues scattered around it.",
+        "The divers reported their find to the Greek government, and from the end of that year they worked on the wreck with the support of the navy. The work was dangerous. The men descended in canvas suits and copper helmets to a depth at which they could stay for only a few minutes, and before the work was abandoned [[2|one of them had died and two had been left paralysed]]. What they raised, however, was extraordinary. There were [[3|statues in bronze and in marble]], fine glassware, pottery and coins, and all of it went to the National Archaeological Museum in Athens.",
+        "Among the finds was a shapeless lump of corroded bronze and wood. It attracted no attention until May 1902, when the archaeologist Valerios Stais noticed a toothed wheel embedded in it. Stais believed that the object was some kind of astronomical clock. [[4|Most of his colleagues disagreed]]: the workmanship seemed far too advanced for anything made in the ancient world. Yet the pottery and coins show that the ship, [[5|a large merchant vessel loaded with Greek works of art]], went down in about 60 BC. Since nobody could explain the object, it was largely ignored for half a century.",
+        "Serious study began with Derek de Solla Price, a British-born historian of science working at Yale University. Price examined the fragments in the 1950s, and in 1971, together with the Greek physicist Charalampos Karakalos, he had them photographed with X-rays and gamma rays, which revealed wheels hidden inside the corroded metal. In a study published in 1974 he argued that the device was a kind of calendar computer driven by trains of interlocking gears. [[6|His general conclusion was right, though many of his details were later shown to be mistaken]], for his images were flat, and wheels lying one behind another could not be clearly told apart.",
+        "That difficulty was overcome by newer technology. In 2005 a team led by the mathematician Tony Freeth and the astronomer Mike Edmunds of Cardiff University brought to Athens a scanner weighing several tonnes, which produced three-dimensional X-ray images of the fragments. With these the teeth on each wheel could at last be counted. The scans also revealed thousands of tiny Greek characters beneath the surface, the remains of inscriptions that had served as a kind of instruction manual.",
+        "What survives is 82 fragments, containing thirty gear wheels cut by hand from sheet bronze. Originally the mechanism was housed in a wooden case about the size of a shoebox, with dials on the front and back, and it was worked by hand, probably by turning a knob on its side. Each turn moved the pointers forward through time. On the front, a large dial showed the positions of the sun and the moon against the twelve signs of the zodiac, and an outer ring marked the 365 days of the Egyptian calendar. The phase of the moon was displayed by a small [[7|ball]], half light and half dark, which rotated to show the moon growing and shrinking in the course of a month.",
+        "The back carried two large dials in the form of spirals. The upper one counted the 235 lunar months that make up a cycle of nineteen years, after which the phases of the moon return to the same dates of the solar year; with its help a calendar based on the moon could be kept in step with the seasons. The months marked on it bear the names that were used in [[8|Corinth]] and in the cities it had founded, not those of Athens. Inside this spiral a smaller dial followed the four-year cycle of the great sporting [[9|festivals]] of the Greek world, among them the one held at Olympia. The lower spiral covered 223 months, the period after which [[10|eclipses]] of the sun and moon recur in almost the same order, and signs in its divisions told the user when to expect one.",
+        "The most ingenious feature concerns the moon. Greek astronomers knew that the [[11|moon]] does not cross the sky at a constant rate but travels faster at some times of the month than at others. The mechanism imitated this by means of two wheels mounted one on top of the other on slightly different centres and linked by a pin sliding in a slot, so that the upper wheel was alternately speeded up and slowed down. The inscriptions name the five planets known in antiquity, and it is likely that their movements were displayed as well, although the wheels that would have driven them are lost.",
+        "Who made the device is not known. The Roman writer [[12|Cicero]] describes a bronze model of the heavens built by Archimedes, who died in 212 BC at Syracuse, a city founded from Corinth, and he mentions another made in his own day by the philosopher Posidonius on Rhodes, where the great astronomer Hipparchus had worked. Either tradition might lie behind the machine in the wreck, and the date of its construction is still disputed. What is certain is that the knowledge behind it was lost. No geared machine of similar complexity is known from the next thousand years and more, and nothing truly comparable appeared until the [[13|astronomical clocks]] built in Europe in the fourteenth century."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The divers who found the wreck had travelled to Antikythera in order to search for it.", "answer": "FALSE" },
+            { "q": 2, "text": "Some of the men who worked on the wreck suffered serious harm as a result.", "answer": "TRUE" },
+            { "q": 3, "text": "More bronze statues than marble ones were recovered from the ship.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Stais's opinion of the object was shared by the majority of scholars at the time.", "answer": "FALSE" },
+            { "q": 5, "text": "The ship was on its way to Italy when it sank.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "Price's account of the device was correct in outline but not in every particular.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "table",
+          "title": "The dials of the mechanism",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Dial", "What it showed", "Further details"],
+            ["Front", "where the sun and moon were in the zodiac", "a turning {7} indicated the phase of the moon"],
+            ["Back, upper", "a period of nineteen years", "the names of its months came from the city of {8}"],
+            ["Back, small", "a period of four years", "gave the timing of important {9} of sport"],
+            ["Back, lower", "a period of 223 months", "used to predict {10}"]
+          ],
+          "answers": { "7": ["ball"], "8": ["Corinth"], "9": ["festivals"], "10": ["eclipses"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Which body's uneven speed across the sky was copied by a pair of wheels joined by a pin? {11}",
+            "Which author wrote about a model of the heavens made by Archimedes? {12}",
+            "What were the first later machines that could be compared with the mechanism? {13}"
+          ],
+          "answers": { "11": ["moon", "the moon"], "12": ["Cicero"], "13": ["astronomical clocks", "clocks"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "When antibiotics stop working",
+      "intro": "Resistance to antibiotics is as old as bacteria themselves, but human habits have turned it into a crisis",
+      "letters": true,
+      "paras": [
+        "Until the middle of the twentieth century a sore throat or a scratch from a thorn could kill. Infections caused by bacteria were among the commonest causes of death. The change began in 1928, when the bacteriologist Alexander Fleming, working at St Mary's Hospital in London, noticed that a [[19|mould]] had settled on one of his culture dishes and that the bacteria around it had been destroyed. He named the active substance penicillin, but he was unable to purify it, and it was a team at Oxford led by Howard Florey and Ernst Chain that turned it into a medicine a decade later. Their first patient, a policeman dying of an infection in 1941, began to recover within a day. [[17|The supply was so small that it ran out before he was cured, and he died]]; but the point had been made, and by the end of the Second World War penicillin was being manufactured on an enormous scale.",
+        "Fleming himself saw the danger. [[14|Accepting the Nobel Prize in 1945, he warned]] that penicillin might one day be bought by anyone in the shops, and that an ignorant person who took too little of it would expose the microbes to amounts that did not kill them and so teach them to resist. The warning was well founded. An [[20|enzyme]] with which certain bacteria break down penicillin had been described by Chain and a colleague as early as 1940, before the drug had come into general use. By the 1950s, strains of bacteria that penicillin could not touch were circulating in hospitals. Methicillin was introduced at the end of that decade to deal with them, and strains resistant to it were reported in Britain in 1961. Much the same sequence has followed the introduction of almost every antibiotic since.",
+        "Why resistance appears so readily became clearer once the origin of the drugs themselves was understood. Most antibiotics were not invented by chemists. They are produced by microbes, above all by bacteria and fungi living in the [[21|soil]], which appear to use them in competition with their neighbours. An organism that makes a poison must be able to survive it, and so must those that have lived beside it for millions of years. Resistance is therefore far older than medicine. [[16|When researchers examined DNA from bacteria preserved in Arctic permafrost for some 30,000 years]], they found genes giving resistance to several antibiotics in use today. Doctors did not create resistance; what they did was to hand an enormous advantage to the bacteria that already possessed it.",
+        "Bacteria defend themselves in several ways. Some produce substances that cut the drug molecule apart. Some have [[22|pumps]] in their outer membrane which push the drug out of the cell as fast as it enters, and others alter the part of the cell that the drug is designed to attack. Such defences arise by chance, through small errors in the copying of DNA, and since some bacteria can divide every twenty minutes, a rare lucky error soon has billions of descendants once an antibiotic has removed the competition. But bacteria do not depend on inheritance alone. Japanese researchers studying outbreaks of dysentery in the 1950s found strains that resisted several unrelated drugs at once, and showed that [[18|the genes responsible lay on small loops of DNA, now called plasmids, which one bacterium can pass directly to another, even to one of a different species]].",
+        "Human behaviour has done the rest. Every dose of an antibiotic kills the susceptible bacteria and leaves the resistant ones to multiply, so that the more the drugs are used, the faster they lose their power; and they have been used with great freedom. [[25|A considerable share of them is handed out for colds, influenza and other illnesses caused by viruses, against which antibiotics are useless]]. In many parts of the world they can be bought over the counter, without a [[23|prescription]]. In some countries agriculture consumes even more than medicine does. In the late 1940s it was found that small quantities of antibiotics added to the feed of pigs and poultry made them gain weight more quickly, and for decades the drugs were [[26|given routinely to healthy animals]] for this purpose. The European Union prohibited the practice in 2006, but it continues elsewhere.",
+        "Meanwhile the supply of new drugs has slowed to a trickle. Most of the main families of antibiotics were discovered between the 1940s and the 1960s, largely by testing samples collected all over the world, and that source eventually yielded little that was new. [[15|The economics are discouraging too.]] A medicine for high blood pressure may be taken daily for decades, whereas an antibiotic is taken for a week or two; and a truly new antibiotic is likely to be held in reserve by doctors and used as rarely as possible, precisely so that resistance to it does not develop. A company may therefore spend many years and a vast sum on a product whose value to society depends on its not being sold.",
+        "The consequences can already be measured: a study published in the medical journal The Lancet estimated that infections with resistant bacteria were directly responsible for about 1.27 million deaths worldwide in 2019. Responses are of three kinds. The first is to use existing drugs more sparingly. The second is to change the way in which new antibiotics are paid for, so that a government pays a company a fixed annual sum for the right to use a drug, however little of it is needed. The third is to look beyond conventional antibiotics: to vaccines, which prevent infections in the first place, and to phages, [[24|viruses]] that infect and kill particular bacteria, which were used as medicines in Georgia and elsewhere in eastern Europe throughout the twentieth century and are now being studied afresh in the West. Antibiotics are better regarded as a resource that is consumed by use, and one to be spent with care."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "a warning given by a scientist on the occasion of receiving an honour", "answer": "B" },
+            { "q": 15, "text": "an explanation of why firms have little financial reason to look for new drugs", "answer": "F" },
+            { "q": 16, "text": "a reference to genetic material that has survived from long before the age of medicine", "answer": "C" },
+            { "q": 17, "text": "an account of a treatment that started well but could not be completed", "answer": "A" },
+            { "q": 18, "text": "a description of how one kind of bacterium can obtain its defences from another", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 24,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Fleming's discovery began when he saw that bacteria had been killed in the area surrounding a {19} on a dish.",
+            "An {20} capable of destroying penicillin was reported before the drug was widely available.",
+            "The majority of antibiotics are made naturally by organisms found in {21}.",
+            "Certain bacteria protect themselves by means of {22} that expel an antibiotic from the cell.",
+            "In many countries people are able to obtain antibiotics although they have no {23}.",
+            "Phages, the basis of a treatment long used in Georgia, are {24} that attack bacteria."
+          ],
+          "answers": { "19": ["mould", "mold"], "20": ["enzyme"], "21": ["soil"], "22": ["pumps"], "23": ["prescription"], "24": ["viruses"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about the use of antibiotics are made in Paragraph E?",
+          "options": [
+            "Patients are often given larger doses than they need.",
+            "The drugs are supplied to people with illnesses on which they have no effect.",
+            "Antibiotics make no difference to the rate at which farm animals grow.",
+            "The drugs have been fed to livestock that were not ill.",
+            "Their use to fatten animals is still permitted throughout Europe."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Are prizes good for science?",
+      "intro": "Rewards for discovery are older than the profession of scientist, and they are multiplying. Do they do what their founders intend?",
+      "paras": [
+        "Every October the announcement of the Nobel Prizes turns a handful of researchers, briefly, into public figures. The prizes, first awarded in 1901 under the will of the Swedish industrialist Alfred Nobel, are the best known of a family of honours that has grown rapidly in recent years: there are now prizes for almost every branch of science, some of them worth several times as much as a Nobel. It is generally assumed that this is a healthy development. [[27|The assumption deserves more examination than it usually receives]], and the first step is to notice that the word 'prize' covers two quite different things.",
+        "The older kind is a reward offered in advance to whoever first solves a stated problem. In 1714 the British Parliament offered up to £20,000 for a means of finding a ship's longitude at sea. Many astronomers expected the answer to come from the stars; it came instead from John Harrison, a self-taught clockmaker, whose timekeeper remained accurate throughout a voyage to Jamaica in the 1760s. Some decades later a reward offered by the French government for a way of preserving food for its armies was won by Nicolas Appert, a confectioner, who had learned to seal food in glass jars and heat it. And in 1927 Charles Lindbergh won the Orteig Prize, $25,000 offered by a New York hotel owner for the first non-stop flight between New York and Paris.",
+        "Contests of this kind have real strengths. The sponsor pays only for success. [[28|The offer draws in people whom no committee would have thought of supporting]]: neither Harrison nor Appert had any standing among the learned. And the competitors, taken together, commonly spend far more than the sum on offer. When the Ansari X Prize of $10 million was offered for the first privately built craft to carry a person to the edge of space twice within two weeks, [[29|the winners, who succeeded in 2004, are reported to have spent more than twice that amount]]. But the conditions for success are narrow. The goal must be one that can be stated exactly and judged without argument, and somebody must bear the cost of trying: [[40|six men lost their lives attempting the flight that Lindbergh completed]], and [[38|Harrison, having met the terms, waited for years while the board in charge found reasons to withhold his money]]. Above all, such a reward can be offered only for something already known to be wanted, whereas the discoveries that matter most in science are precisely those that nobody knew enough to ask for.",
+        "The second kind of prize, to which the Nobels belong, looks backwards: it honours work already done. Here the case is harder to make. It is sometimes said that such honours spur scientists to greater efforts, but [[30|this is hard to believe]]. The honour comes, if it comes at all, decades after the work, and it is given to so few that no sensible person could plan a career around it. Such evidence as there is points the other way. Two economists, George Borjas and Kirk Doran, compared winners of the Fields Medal, the highest honour in mathematics, [[31|which is given only to those under forty]], with mathematicians of similar early promise who did not win. [[39|In the years after the award the medallists published less than the others]], partly, it seems, because fame gave them the freedom to wander into unfamiliar fields.",
+        "A more serious objection concerns fairness. Under its rules, [[33|a Nobel Prize in science may be divided among no more than three people]], and it is not awarded to the dead. Neither rule fits the way in which discoveries are now made. [[34|The detection of the Higgs particle in 2012 was the work of several thousand physicists and engineers]]; the prize awarded the following year went to two theorists who had predicted it. And where a choice must be made among collaborators, [[35|it tends to favour the senior]]. Jocelyn Bell Burnell was a research student when, in 1967, she noticed the signal that proved to come from the first known pulsar; the Nobel Prize that recognised the discovery in 1974 went to her supervisor. The sociologist Robert Merton had given the pattern a name in 1968, the 'Matthew effect': where credit is to be shared, it flows to those who are already well known.",
+        "The harm is not only to those passed over. [[36|A prize for one, two or three people teaches the public that science advances through the insight of solitary geniuses]], which was seldom true and is now almost never true. Some newer awards have tried to do better. The Breakthrough Prizes, founded in 2012 by a group of technology entrepreneurs and worth $3 million each, [[37|have on occasion been divided among more than a thousand members of a single collaboration]], a gesture which brought each of them only a small sum but put their names on record.",
+        "None of this means that prizes should be abolished. Whatever their faults, [[32|the Nobel announcements provide the one week of the year in which newspapers explain what scientists have found out and why it matters, and that is worth a good deal]]. Contests for a defined goal remain a cheap and effective way of getting certain practical problems solved. But as a means of deciding who deserves credit, and still more as a means of deciding how scientists should be supported, honours are a poor instrument. A foundation whose peace prize may go to an organisation could surely allow its physics prize to go to a laboratory. And those who wish to help science with their wealth would do more good by providing young researchers with the secure posts in which future discoveries will be made than by adding one more gold medal to the shelves of the already celebrated."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "The spread of prizes in science has been welcomed with too little thought.", "answer": "YES" },
+            { "q": 28, "text": "Rewards offered in advance for solving a problem tend to interest only recognised experts.", "answer": "NO" },
+            {
+              "q": 29,
+              "text": "The benefits that followed from the Ansari X Prize have justified the money the competitors spent.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 30, "text": "The hope of winning a great honour is an important motive for most researchers.", "answer": "NO" },
+            { "q": 31, "text": "The age limit for the Fields Medal ought to be removed.", "answer": "NOT GIVEN" },
+            { "q": 32, "text": "The attention that the press gives to the Nobel Prizes does something useful for science.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 36,
+          "layout": "summary",
+          "title": "The question of fairness",
+          "options": ["budgets", "teams", "limit", "individuals", "rank", "ability", "payment", "deadline"],
+          "rows": [
+            "The rules of the Nobel Prizes place a {33} on the number of people who can win, although important results today are typically produced by large {34}. When only some of those involved can be honoured, people of higher {35} are likely to be preferred, a tendency that Merton had described. The writer adds that awards of this sort give the public a false picture of science as the achievement of a few gifted {36}."
+          ],
+          "answers": { "33": "C", "34": "B", "35": "E", "36": "D" }
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 37,
+          "to": 40,
+          "lead": "Look at the following statements (Questions 37–40) and the list of prizes below. Match each statement with the correct prize, A–F.",
+          "boxTitle": "List of Prizes",
+          "options": ["the longitude reward", "the Orteig Prize", "the Ansari X Prize", "the Nobel Prizes", "the Fields Medal", "the Breakthrough Prizes"],
+          "items": [
+            { "q": 37, "text": "It has been shared out among very large numbers of scientists.", "answer": "F" },
+            { "q": 38, "text": "Those responsible for it were slow to pay a person who had fulfilled its requirements.", "answer": "A" },
+            { "q": 39, "text": "Winning it appears to have been followed by a fall in the amount of work the winners produced.", "answer": "E" },
+            { "q": 40, "text": "Several people were killed while trying to win it.", "answer": "B" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": 11,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The history of the pencil",
+      "paras": [
+        "Few objects are as familiar as the pencil, and few are as misleadingly named. The 'lead' of a pencil has never contained any lead. It is graphite, a soft, grey-black form of carbon, and the story of how it came to be enclosed in a slender stick of wood stretches over more than four centuries and several countries. Billions of pencils are still manufactured every year, [[1|to a design that has scarcely altered since the nineteenth century]].",
+        "The story begins in the hills of Borrowdale, near Keswick in the north-west of England, where an unusually pure deposit of graphite came to light in the sixteenth century. According to local tradition, [[2|it was exposed when a storm tore up trees by their roots]], and the first people to make use of it were shepherds, who found it ideal for marking their sheep. Nobody at the time knew what the substance was. Because it resembled the ore of lead, it was called 'black lead' or 'plumbago', and the mistake has survived in everyday speech ever since. Not until 1779 did [[3|the Swedish chemist Carl Wilhelm Scheele show it to be a form of carbon]].",
+        "Borrowdale graphite was remarkable because it was solid enough to be sawn into sticks; [[4|no other deposit of the same quality has ever been discovered]]. The sticks were dirty to handle and snapped easily, so users wound [[11|string]] round them or wrapped them in sheepskin. The idea of a wooden case followed soon afterwards. In 1565 the Swiss naturalist Conrad Gessner published a description, with a drawing, of a writing instrument in which a piece of graphite was held in a wooden tube, the earliest account of anything resembling a pencil.",
+        "The new material had a more warlike use as well. Moulds lined with graphite produced smoother and rounder [[12|cannonballs]], and the mine became so valuable that its owners guarded it closely. In 1752 Parliament made the theft of graphite a serious criminal offence. [[5|Even so, a good deal continued to be smuggled out.]] England's possession of the only solid graphite gave it command of the trade. Pencil makers elsewhere in Europe, notably in the German city of Nuremberg, where the craft was established by the 1660s, had to make do with graphite dust bound together with sulphur, and [[6|their pencils were greatly inferior]].",
+        "The English advantage was ended by war. In the 1790s France, which was fighting Britain, could obtain neither English graphite nor German pencils, and the minister of war, Lazare Carnot, turned to Nicolas-Jacques Conté, an army officer who was also a painter and a pioneer of military balloons. He ground low-grade graphite to powder, mixed it with [[7|clay]] and water, pressed the paste into thin rods and baked them in a kiln. The process, which he patented in 1795, had an advantage beyond cheapness. By altering the proportion of clay, the maker could decide how hard the finished rod would be: more of it gave a hard pencil with a pale line, less a softer and blacker one. The modern grades, in which H stands for hardness and B for blackness, are a consequence of Conté's method.",
+        "In the United States, pencils were imported from Europe until the war of 1812 with Britain interrupted the supply. In that year William Munroe, a cabinet-maker in Concord, Massachusetts, produced the first American wooden pencils, and the town became a centre of the trade. One of its makers was John Thoreau, whose son, Henry David Thoreau, is remembered today as the author of Walden. The family's pencils were greasy and gritty. In the 1840s the younger Thoreau found a way of binding the graphite with clay and designed a [[8|machine]] that ground it more finely than before. Thoreau pencils came to be regarded as the best made in America.",
+        "For most of its history the pencil had no eraser. Mistakes were removed with [[13|breadcrumbs]] until 1770, when it was noticed that a piece of rubber did the job better, which is how rubber acquired its English name. In 1858 Hymen Lipman of Philadelphia patented a pencil with a piece of rubber fixed in one end. He sold the patent to a [[9|businessman]], Joseph Reckendorfer, for $100,000, a fortune at the time; but in 1875 the Supreme Court of the United States declared it invalid, on the grounds that Lipman had merely joined two existing things together without creating anything new.",
+        "The colour most often associated with pencils, at least in North America, also has a commercial origin. At the end of the 1880s the Austrian firm of Hardtmuth launched a luxury pencil which it named Koh-I-Noor, after a famous [[10|diamond]]. The finest graphite then came from Siberia, close to the Chinese border, and it is usually said that the makers painted the pencil yellow because that colour was linked in China with royalty, so hinting at the origin and the quality of what was inside. Competitors copied them, and yellow became the standard. The wood mattered too. Red cedar from the southern United States, which can be sharpened without splintering, was preferred for decades; when supplies ran short early in the twentieth century, makers turned to the incense cedar of California, which remains the wood most widely used. The pencil has since survived the fountain pen, the ballpoint and the keyboard."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The basic form of the pencil has remained much the same for over a hundred years.", "answer": "TRUE" },
+            { "q": 2, "text": "Tradition says that the Borrowdale graphite was found by miners who were searching for lead.", "answer": "FALSE" },
+            { "q": 3, "text": "Scheele was the first person to suspect that graphite was not a kind of lead.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Graphite as solid as that of Borrowdale was later found in other countries.", "answer": "FALSE" },
+            { "q": 5, "text": "Graphite went on being taken from the mine illegally after the law of 1752 was passed.", "answer": "TRUE" },
+            { "q": 6, "text": "Pencils made in Nuremberg were cheaper than those made in England.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "table",
+          "title": "Improvements to the pencil",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Date", "Person or company", "Contribution"],
+            ["1795", "Nicolas-Jacques Conté", "used {7} to hold powdered graphite together and to control how hard a pencil was"],
+            ["1840s", "Henry David Thoreau", "invented a {8} which turned graphite into a finer powder"],
+            ["1858", "Hymen Lipman", "patented a pencil with rubber attached; the rights were bought by a {9}"],
+            ["late 1880s", "the Hardtmuth company", "sold an expensive yellow pencil called after a {10}"]
+          ],
+          "answers": { "7": ["clay"], "8": ["machine"], "9": ["businessman"], "10": ["diamond"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Apart from sheepskin, what was used to cover early sticks of graphite? {11}",
+            "What were made in moulds that had a coating of graphite? {12}",
+            "What did people use to get rid of pencil marks before 1770? {13}"
+          ],
+          "answers": { "11": ["string"], "12": ["cannonballs"], "13": ["breadcrumbs"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The hidden networks of fungi beneath the forest",
+      "letters": true,
+      "paras": [
+        "The mushrooms that appear in a forest in autumn are only the fruit of organisms whose bodies lie hidden in the soil: webs of microscopic threads, known as hyphae, which run through every handful of woodland earth. That these threads are closely bound up with the lives of trees was first proposed in 1885 by a German botanist, Albert Bernhard Frank. [[14|Frank had been asked by the Prussian government to find a way of cultivating truffles]], a valuable delicacy that grows underground. He never did; but in the course of the work he observed that the root tips of forest trees were wrapped in a sheath of fungal threads. Such growths were regarded at the time as a disease. Frank argued instead that the fungus was feeding the tree, and he coined the word 'mycorrhiza', from the Greek for 'fungus-root', to describe the partnership. Few of his contemporaries were persuaded.",
+        "More than a century of research has shown him to be right. Hyphae are far thinner than the finest root, and they can enter [[21|pores]] in the soil that no root could reach. They take up water and minerals, above all [[22|phosphorus]], which is scarce in most soils and hardly moves through them, and pass them to the plant. In return the plant hands over [[23|sugars]] made in its leaves, which the fungus, having no green tissue, cannot produce for itself. The great majority of land plants form partnerships of this kind, and [[15|the arrangement is extremely old]]. Fossils from Rhynie in Scotland, about 400 million years old, show fungi living inside some of the earliest land plants, which had no true [[24|roots]] at all, and many biologists believe that plants could not have colonised dry land without such help.",
+        "A single fungus can attach itself to several plants, and a single tree may be host to dozens of fungi, so that in principle a whole wood might be joined together below ground. In the 1980s David Read and his colleagues at the University of Sheffield showed in the laboratory that carbon could travel from one plant to another through shared fungal threads. [[16|Whether this happened in nature was another matter. The answer came in 1997]] from Suzanne Simard, a Canadian forest scientist working in British Columbia. She exposed young birch and Douglas fir trees to carbon dioxide containing different isotopes of carbon, which she could afterwards trace. Carbon passed in both directions, but the fir gained more than it gave, especially when it was growing in shade. A neighbouring cedar, whose fungi are of a different type and could not link it to the other two, received very little. The journal Nature put the study on its cover under the phrase 'the wood-wide web'.",
+        "Some plants have turned such connections entirely to their own advantage. The ghost pipe, a plant of North American and Asian woods, is waxy white from stem to flower. It has no chlorophyll and so cannot make food from sunlight; [[17|everything it needs is drawn from fungi]] that are attached at the same time to nearby trees. In 1960 a Swedish botanist, Erik Björkman, injected radioactive sugar into trees and soon afterwards detected the radioactivity in a related plant growing beneath them. A plant like the ghost pipe is not a partner but a thief, for it appears to give nothing back.",
+        "Food may not be the only thing that travels. In 2013 researchers at the University of Aberdeen grew bean plants in groups, some joined by fungal threads and others cut off from their neighbours by a mesh too fine for the threads to cross. When aphids were let loose on one plant, [[18|the plants connected to it began, although no insect had touched them, to give off chemicals]] that drive aphids away and attract the wasps that attack them. The unconnected plants did nothing. What the signal consists of is not yet known.",
+        "It is tempting to describe all this as co-operation, even kindness. The work of Toby Kiers, an evolutionary biologist in Amsterdam, suggests a cooler description. In 2011 she and her colleagues showed that the relationship behaves like a market. Roots direct more sugar to those fungi that deliver more phosphorus, and fungi send more phosphorus to the roots that pay them best; [[19|neither side goes on supporting a partner that offers little]].",
+        "Others have been less restrained. Simard went on to describe the largest trees in a forest as 'mother trees' that nourish their own seedlings through the network. Books such as Peter Wohlleben's best-selling The Hidden Life of Trees carried the picture of a forest of caring, talking trees to a wide public. In 2023, however, three ecologists led by Justine Karst of the University of Alberta examined the published evidence and [[20|concluded that the most popular claims went well beyond it]]. Networks had been mapped in only a handful of forests, and in field experiments [[25|the carbon found in a neighbouring tree might have reached it through the soil]] and not through fungi. They found, too, that [[26|scientific papers were more and more often citing unproven claims as though they were established]]. Nobody disputes that mycorrhizal fungi are vital to forests, or that the networks exist. What remains uncertain is how much passes through them, and whether it makes any difference to the trees."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "Taking without giving",
+            "The commercial importance of woodland fungi",
+            "Popular ideas that go further than the proof",
+            "A new idea that arose from a different task",
+            "Why certain trees cannot be linked to others",
+            "The terms of an ancient bargain",
+            "Warnings carried from plant to plant",
+            "How old trees feed their young",
+            "A partnership explained by self-interest",
+            "A laboratory result confirmed outdoors"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iv" },
+            { "q": 15, "text": "Paragraph B", "answer": "vi" },
+            { "q": 16, "text": "Paragraph C", "answer": "x" },
+            { "q": 17, "text": "Paragraph D", "answer": "i" },
+            { "q": 18, "text": "Paragraph E", "answer": "vii" },
+            { "q": 19, "text": "Paragraph F", "answer": "ix" },
+            { "q": 20, "text": "Paragraph G", "answer": "iii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "layout": "summary",
+          "title": "Plants and their fungi",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The threads of a fungus are so fine that they can get into tiny {21} in the ground which are closed to a plant. The fungus collects water and minerals for the plant; the most important mineral is {22}, of which soils generally contain little. The plant pays for this service with {23} that come from its leaves. The relationship goes back to the first plants that lived on land, which are known from fossils in Scotland and which lacked proper {24}."
+          ],
+          "answers": { "21": ["pores"], "22": ["phosphorus"], "23": ["sugars", "sugar"], "24": ["roots"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about the review led by Justine Karst are made in the passage?",
+          "options": [
+            "It showed that fungal networks are not present in most forests.",
+            "It pointed out that carbon may move between trees by another route.",
+            "It was based on new experiments carried out in Canadian forests.",
+            "It found that researchers had increasingly treated uncertain ideas as facts.",
+            "It concluded that fungi are of little importance to the health of trees."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The case for a shorter working week",
+      "intro": "Trials of a four-day week have produced enthusiastic headlines. How strong is the argument behind them?",
+      "paras": [
+        "In 1930 the economist John Maynard Keynes published an essay entitled 'Economic Possibilities for our Grandchildren'. Looking a century ahead, he predicted that technical progress would make the countries of Europe and North America several times richer, and that their inhabitants would choose to take much of this new wealth in the form of leisure, working perhaps fifteen hours a week. [[27|About the wealth he was right. About the leisure he was mistaken]]: the standard full-time week settled at around forty hours, and in many rich countries it has scarcely moved in decades. People have preferred, or have been obliged, to take the gains of rising productivity as income.",
+        "It is worth recalling that the forty-hour week is itself an invention, and was once considered a dangerous one. Factory hands in the early nineteenth century commonly worked sixty hours or more. Every reduction since then was resisted by employers who foresaw ruin, and [[35|every time the ruin failed to arrive]]. The most celebrated convert among employers was Henry Ford, who in 1926 gave the workers in his car factories a five-day week of forty hours without reducing their pay. Ford was no philanthropist. He calculated that rested men produced more in each hour, and that [[34|people with a free Saturday would have more use for a car]]. Research on British munitions factories during the First World War, re-examined by the Stanford economist John Pencavel, [[28|indicates that he may well have been right]]: above about fifty hours a week each additional hour added less and less, and a worker who put in seventy hours turned out scarcely more than one who put in fifty-six.",
+        "Today's campaigners go further, and ask for five days' pay for four days' work. Their best-known evidence comes from two sources. Between 2015 and 2019 the city council of Reykjavik and the government of Iceland moved some 2,500 public employees, in offices, nurseries and hospitals, from forty hours a week to thirty-five or thirty-six, with no loss of pay. Researchers reported that the services provided were maintained or improved and that the employees' well-being rose, and [[36|Icelandic trade unions have since negotiated shorter hours for most of the country's workforce]]. Then, in 2022, sixty-one British firms with about 2,900 employees tried a four-day week for six months. Revenue held up, fewer staff resigned, people reported less exhaustion, and fifty-six of the firms chose to carry on when the trial ended.",
+        "How can the same work be done in less time? Advocates point to a principle formulated in 1955 by the British historian C. Northcote Parkinson: work expands to fill the time available for its completion. [[29|Much of an office week, they argue, is taken up by meetings that need not be held and messages that need not be sent]]; give people a strong enough reason, such as a free Friday, and they will find the waste and remove it. [[37|The firms in the British trial did exactly this, shortening meetings and setting aside periods of uninterrupted work.]]",
+        "The evidence is weaker than the headlines suggest, however. The Icelandic experiment was widely described as a four-day week; [[31|it was nothing of the kind]], since it took four or five hours out of a week that still had five days. [[30|The British firms were not chosen at random. They put themselves forward]], most were small, and many were in marketing, consultancy or the charity sector, exactly the kinds of work in which slack is easiest to find. There was no comparison group of similar firms that kept to five days. Employees who know that they are part of an experiment, and who badly want it to succeed, may work with unusual energy for a while, and [[38|six months is not long enough to tell whether the effort can be kept up]].",
+        "Nor can every job be compressed. A nurse cannot care for patients at twice the speed. In the Swedish city of Gothenburg, nurses at a care home for the elderly worked six-hour days on full pay for two years. They took less sick leave and the residents were better looked after; but [[32|the home had to hire additional staff to cover the hours, and the city, pointing to the expense, did not continue the scheme]]. Where work consists of being present, shorter hours for the same pay simply cost more. That may be a price worth paying, but it should be argued for as a price. A different false hope is illustrated by France, whose thirty-five-hour week was introduced in 2000 [[33|partly in the belief that work would be shared out and unemployment would fall]]. Economists still dispute whether it created many jobs at all.",
+        "None of this means that Keynes's grandchildren should give up. History suggests that long hours yield less than they seem to, and that reductions once thought impossible become normal. The sensible conclusion is that the four-day week is not a formula to be applied everywhere at once but a goal to be approached sector by sector, through negotiation, as it has been in Iceland, and with honest accounting. In offices the change may be paid for by time that was being wasted. In hospitals and schools it must be paid for by the public, [[39|who are entitled to decide whether rested nurses and teachers are worth the money]]. [[40|The strongest argument for shorter hours was never that they cost nothing]]. It is that in a wealthy society time is among the things most worth buying."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about the forecast that Keynes made in 1930?",
+              "options": [
+                "It underestimated how quickly technology would develop.",
+                "It was concerned with only a small number of countries.",
+                "It was accurate in one respect but not in another.",
+                "It was not taken seriously when it first appeared."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "The writer refers to Pencavel's study of munitions factories in order to",
+              "options": [
+                "show that conditions in wartime factories were unusually harsh.",
+                "suggest that Ford's reasoning about working hours was sound.",
+                "prove that forty hours is the ideal length for a working week.",
+                "explain why nineteenth-century employers opposed shorter hours."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 29,
+              "stem": "According to supporters of the four-day week, the same amount of work can be done in fewer days because",
+              "options": [
+                "a great deal of the time now spent at work is used unproductively.",
+                "modern technology has taken over many routine tasks.",
+                "people who are paid more are willing to work faster.",
+                "firms can take on extra staff to share the load."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What is the writer's main reservation about the British trial of 2022?",
+              "options": [
+                "Its results were misreported by the newspapers.",
+                "Most of the firms gave up the four-day week afterwards.",
+                "The firms' income fell while it was taking place.",
+                "The firms that took part were not typical of employers in general."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 31,
+          "to": 34,
+          "lead": "Look at the following statements (Questions 31–34) and the list of schemes below. Match each statement with the correct scheme, A–E.",
+          "boxTitle": "List of Schemes",
+          "options": [
+            "Henry Ford's five-day week",
+            "the Icelandic trials",
+            "the British trial of 2022",
+            "the Gothenburg care home",
+            "the French thirty-five-hour week"
+          ],
+          "items": [
+            { "q": 31, "text": "What was tested was not what many reports said had been tested.", "answer": "B" },
+            { "q": 32, "text": "It was brought to an end on financial grounds, in spite of benefits to staff.", "answer": "D" },
+            { "q": 33, "text": "One of its aims was to reduce the number of people without a job.", "answer": "E" },
+            { "q": 34, "text": "It was expected to increase demand for what the employer produced.", "answer": "A" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 35,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 35, "text": "Earlier cuts in working hours did not have the damaging effects that employers had predicted.", "answer": "YES" },
+            { "q": 36, "text": "Trade unions in Iceland were at first opposed to the trials held there.", "answer": "NOT GIVEN" },
+            { "q": 37, "text": "The British firms left their ways of organising work unchanged during the trial.", "answer": "NO" },
+            { "q": 38, "text": "A trial lasting half a year gives reliable information about long-term effects.", "answer": "NO" },
+            { "q": 39, "text": "The public would be willing to pay more in order to shorten the hours of hospital staff.", "answer": "NOT GIVEN" },
+            { "q": 40, "text": "The case for a shorter week does not depend on its being free of cost.", "answer": "YES" }
+          ]
+        }
+      ]
+    }
+  ]
+}

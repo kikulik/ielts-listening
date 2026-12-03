@@ -1,0 +1,200 @@
+{
+  "id": 28,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The building of the Eiffel Tower",
+      "paras": [
+        "In 1889 France was to mark the centenary of its Revolution with a great international exhibition in Paris, and the organisers wanted a centrepiece that would astonish the world. In 1886 they announced a competition for an iron tower 300 metres high, to stand on the Champ de Mars beside the Seine. More than a hundred proposals were submitted. The winner came from the firm of Gustave Eiffel, an engineer celebrated for his railway bridges and viaducts, who had also [[1|designed the iron skeleton inside the Statue of Liberty in New York]].",
+        "The idea was not Eiffel's own. In 1884 two of his senior engineers, Maurice Koechlin and Émile Nouguier, had sketched a tall pylon resting on four lattice legs that curved together as they rose. [[2|Eiffel showed little interest in the drawing]] until the firm's architect, Stephen Sauvestre, improved its appearance, among other things by adding the great arches that link the legs at the base. [[3|These arches are purely ornamental and carry none of the load.]] Eiffel then acquired the rights to the design from his employees, and thereafter promoted it with all his energy.",
+        "Not everyone was pleased. In February 1887, just as work was starting, the newspaper Le Temps printed a protest signed by some of the best-known writers and artists in France, who called the tower useless and monstrous and compared it to a gigantic black factory chimney. Among them were the novelist Guy de Maupassant, the composer Charles Gounod and [[4|Charles Garnier, architect of the Paris Opera]]. Eiffel answered that engineering had a beauty of its own. Maupassant, it is said, later took to eating lunch in the tower's restaurant, on the grounds that it was the only place in Paris from which he could not see the tower.",
+        "Work on the foundations began at the end of January 1887 and took five months. Each of the four legs stands on blocks of masonry sunk into the ground. On the side nearer the [[8|river]], where the soil was waterlogged, the men dug inside metal chambers into which compressed air was pumped to keep the water out, a method Eiffel had used for the piers of his bridges.",
+        "Meanwhile the ironwork was being prepared. The tower consists of some 18,000 separate pieces of wrought iron, the material Eiffel knew best, and every one of them was drawn individually by his staff. The pieces were made at his works in Levallois-Perret, on the edge of Paris, where the holes for the rivets were drilled in advance to an accuracy of a tenth of a millimetre, and were then taken to the site on [[9|carts]] pulled by horses. If a piece did not fit, it was not altered on the spot but sent back to the works. Of the two and a half million rivets in the tower, those fixed on site were put in by gangs of four men: one to heat the rivet in a small forge, one to hold it in position, one to shape its head and one to drive it home with a [[10|sledgehammer]].",
+        "The legs lean inwards, and until they reached the first level each was propped up by wooden [[11|scaffolding]]. The most delicate operation came in March 1888, when the four legs had to be joined by the horizontal beams of the first platform. So that they would meet exactly, each leg stood on hydraulic jacks, which could raise it slightly, and part of its weight was taken by boxes filled with [[12|sand]]; letting a little of this run out lowered the leg by a tiny amount. The beams slid into place with their rivet holes aligned. Above the first platform the tower needed nothing to hold it up. The pieces were hoisted by small steam [[13|cranes]], which climbed the tower as it grew, running on the rails that had been installed in the legs for the lifts.",
+        "The tower was finished on 31 March 1889, a little over two years after the first earth was moved. There were never more than about three hundred men on the site, and thanks to the guard rails and screens on which Eiffel insisted, [[5|only one of them lost his life]]. Since the lifts were not yet working, [[6|Eiffel led a party of officials up the 1,710 steps]] to raise the French flag at the summit. At 300 metres the tower was nearly twice as tall as the Washington Monument, until then the tallest structure on Earth, and it kept its record until the Chrysler Building was completed in New York in 1930. Almost two million people went up it during the exhibition. Their tickets repaid most of the cost of construction, of which the state had contributed only about a fifth; Eiffel had found the rest himself in return for the income from the tower for twenty years.",
+        "The tower was not meant to last. Under the terms of Eiffel's agreement it was to pass to the city of Paris after twenty years, and the city was expected to pull it down. Eiffel therefore set out to make it useful. He installed a weather station at the top and used the tower for experiments on air resistance. Above all, he encouraged its use for the new technology of radio: from 1903 an army officer, Gustave Ferrié, used it as a mast for experiments in wireless telegraphy, and [[7|its value to the armed forces persuaded the city to renew the agreement in 1910]]. The tower has since been made taller by television aerials and receives around six million visitors a year. Few of them know that it owes its survival not to its beauty but to its usefulness as an aerial."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Before the tower, Eiffel had already contributed to a well-known monument in another country.", "answer": "TRUE" },
+            { "q": 2, "text": "Eiffel was enthusiastic about the design for the tower from the moment he saw it.", "answer": "FALSE" },
+            { "q": 3, "text": "The arches at the foot of the tower help to support its weight.", "answer": "FALSE" },
+            { "q": 4, "text": "Charles Garnier had entered a design of his own in the competition.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "The worker who was killed during construction fell from one of the platforms.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "The official party reached the top of the tower on foot on the day it was completed.", "answer": "TRUE" },
+            { "q": 7, "text": "The tower was allowed to remain after 1909 mainly because Parisians had grown fond of it.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "flow",
+          "title": "How the tower was put together",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Foundations laid; on the side closest to the {8}, digging was done in chambers filled with compressed air",
+            "Iron parts produced at the works, with rivet holes made beforehand, and delivered on {9}",
+            "Rivets heated and fixed by teams of four; the last man struck each one with a {10}",
+            "Legs held up by timber {11} as far as the first level",
+            "Legs moved into their exact position by jacks and by releasing {12} from boxes, then joined",
+            "Higher parts lifted by steam-powered {13} that travelled on the rails made for the lifts"
+          ],
+          "answers": { "8": ["river", "Seine"], "9": ["carts"], "10": ["sledgehammer"], "11": ["scaffolding"], "12": ["sand"], "13": ["cranes"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "How elephants communicate",
+      "letters": true,
+      "paras": [
+        "People who spent their lives among wild elephants long reported things they could not account for. Family groups feeding several kilometres apart would turn and move off in the same direction at the same moment. A whole herd would suddenly freeze, ears spread, as though listening, when the human observer could hear nothing at all. A male would arrive from far away during the few days, occurring only once in several years, in which a particular female was ready to mate. [[14|How the animals coordinated their movements over such distances was a mystery]], and some observers spoke, only half in jest, of telepathy.",
+        "The solution came in 1984, from an unexpected direction. Katy Payne, an American researcher who had previously studied the songs of whales, was spending a week watching the elephants at a zoo in Portland, Oregon. Standing near them, [[15|she repeatedly noticed not a sound but a faint throbbing in the air]], which reminded her of the sensation she had had as a girl when the deepest pipes of a church [[25|organ]] were played. She wondered whether the elephants were calling at a pitch too low for human ears. Returning with recording equipment, she and her colleagues found that they were. Played back at several times the normal speed, the tapes were full of calls, and each coincided with a fluttering of the skin on the calling animal's [[26|forehead]].",
+        "Sound of this kind, known as infrasound, is well suited to long-distance communication. [[16|High-pitched sounds are quickly absorbed by the air and scattered by trees and grass; very low ones pass through the same obstacles almost undiminished.]] Experiments in Namibia, in which recorded calls were broadcast from loudspeakers, showed that elephants respond to them from distances of at least two kilometres. The range is greatest in the hours after sunset, when a layer of cool air forms near the ground beneath warmer air above and the sound is trapped between the two; under such conditions a call may carry several times as far.",
+        "Elephant calls may not travel through the air alone. Caitlin O'Connell-Rodwell, working at a waterhole in Namibia, noticed that elephants sometimes lean forward onto their front legs, or lift one foot off the ground, and stand motionless. [[17|She suspected that they were attending to vibrations in the earth]], since a loud rumble sets the ground trembling as well as the air. To test the idea, she recorded the calls that elephants give when lions are near and [[23|transmitted them into the soil alone, with nothing to be heard above ground]]. The animals at the waterhole drew together into a tight group and soon left. The vibrations are thought to be picked up by pressure-sensitive cells in the feet and the tip of the trunk, and perhaps to be carried through the bones of the leg to the ear.",
+        "What the calls mean has been studied longest in Amboseli, in Kenya, where the same families have been followed since the 1970s. Joyce Poole has described dozens of distinct calls there, among them a rumble with which an elephant proposes that the group should move on, and the chorus of rumbles, screams and trumpeting with which relatives greet each other after a separation. [[18|Calls also identify the caller.]] By playing recordings to families in Amboseli, Karen McComb found that a female can tell the voices of about a hundred other elephants apart, recognising which belong to animals she regularly meets and which to strangers. The oldest females proved the best judges, which may be one reason why a family led by an old female tends to raise more calves.",
+        "More recent work suggests [[19|abilities that few other animals share]]. Most mammals are born with their calls and cannot acquire new ones, but Poole and her colleagues reported in 2005 that [[22|an orphaned elephant in Kenya, kept within earshot of a main road, had learned to reproduce the drone of distant lorries]]. In 2024 a team led by Michael Pardo, using computer analysis of hundreds of recorded rumbles, concluded that elephants address one another with calls specific to the receiver, something like names. [[24|When a call originally directed at a particular elephant was played to it, the animal answered or approached more readily]] than when it heard a call meant for another. Unlike dolphins and parrots, which get the attention of a companion by copying its own signature sound, the elephants did not seem to be imitating the animal they were calling.",
+        "Elephants listen to other species as well, and people have learned to make use of the fact. McComb's team played recordings of human voices to Amboseli families. [[21|The elephants bunched together and retreated on hearing men of the Maasai, a people who sometimes spear elephants]], but stayed calm at the voices of men from another people who pose little threat, and at those of Maasai women and boys. Lucy King, meanwhile, found that elephants run from the sound of disturbed bees, shaking their heads as they go, and give a particular rumble that sends other elephants running too. [[20|From this came the beehive fence: hives hung at intervals on a wire around a field]], so that an elephant pushing through sets them swinging. Such fences now protect crops in several African and Asian countries, and provide the farmers with honey as well."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "Reactions to other species, and a benefit for farmers",
+            "A sensation that led to a discovery",
+            "The risks of studying elephants at close range",
+            "What is said and who is saying it",
+            "Behaviour that observers were unable to explain",
+            "How zoo elephants differ from wild ones",
+            "Why deep calls are suited to covering distance",
+            "Two talents uncommon in the animal world",
+            "The role of the oldest female in the family",
+            "Signals that arrive through the earth"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "v" },
+            { "q": 15, "text": "Paragraph B", "answer": "ii" },
+            { "q": 16, "text": "Paragraph C", "answer": "vii" },
+            { "q": 17, "text": "Paragraph D", "answer": "x" },
+            { "q": 18, "text": "Paragraph E", "answer": "iv" },
+            { "q": 19, "text": "Paragraph F", "answer": "viii" },
+            { "q": 20, "text": "Paragraph G", "answer": "i" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 21,
+          "to": 24,
+          "lead": "Look at the following findings (Questions 21–24) and the list of researchers below. Match each finding with the correct researcher, A–F.",
+          "boxTitle": "List of Researchers",
+          "options": ["Katy Payne", "Caitlin O'Connell-Rodwell", "Joyce Poole", "Karen McComb", "Michael Pardo", "Lucy King"],
+          "items": [
+            { "q": 21, "text": "Elephants can judge from human speech which people are likely to harm them.", "answer": "D" },
+            { "q": 22, "text": "An elephant is able to copy a noise produced by something other than an elephant.", "answer": "C" },
+            { "q": 23, "text": "Elephants react to a warning even when it does not reach them through the air.", "answer": "B" },
+            { "q": 24, "text": "A call may be intended for one individual, which responds to it more strongly than to other calls.", "answer": "E" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 26,
+          "layout": "notes",
+          "title": "Katy Payne's discovery",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# At the zoo (1984)",
+            "- what she felt near the elephants was like the lowest notes of an {25}",
+            "- guessed that the animals were calling below the range of human hearing",
+            "# The recordings",
+            "- calls could be heard when the tape was speeded up",
+            "- every call matched a movement of the skin on an elephant's {26}"
+          ],
+          "answers": { "25": ["organ"], "26": ["forehead"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Do animals have culture?",
+      "intro": "A word once reserved for human beings is now applied to monkeys, apes and birds. Is that justified?",
+      "paras": [
+        "In 1953, on the small Japanese island of Koshima, a young female macaque that researchers had named Imo did something no monkey there had been seen to do. The scientists had been leaving sweet potatoes on the beach to tempt the monkeys out of the forest, where they were hard to watch. Imo carried hers to a stream and washed off the sand before eating it. Her playmates and her mother were soon doing the same, and within a few years so were most of the younger monkeys; [[27|the adult males, for the most part, never took up the habit]]. The Japanese primatologists who recorded all this were prepared to call it culture. The word provoked an argument that has not ended yet.",
+        "Biologists who use the word mean something modest by it: a way of behaving that is shared by the members of a group, that they acquire from one another and not through their genes, and that persists over time. On that definition, examples are not hard to find. The most ambitious survey was published in 1999, when the psychologist Andrew Whiten and eight colleagues pooled the records of seven long-running studies of wild chimpanzees. [[28|They listed thirty-nine behaviours, from ways of using tools to styles of grooming, that were habitual in some communities and unknown in others.]] Chimpanzees in parts of West Africa, for instance, crack nuts with stone hammers; those in East Africa do not, though nuts and stones are both to be had.",
+        "Sceptics, most of them psychologists who study learning in the laboratory, raised two objections. The first was that such observations prove less than they seem to. A habit found in one forest and not in another might reflect some difference in the surroundings that the observers had failed to notice, or even an inherited difference between populations. And a habit may spread without anyone copying anyone. The psychologist Bennett Galef pointed out that potato-washing took years to pass through Imo's troop, which is not what one would expect if the monkeys had simply been imitating her; each might have hit on it independently. These were fair points. [[29|However long a field worker watches, the possibility that each animal has learned for itself cannot be excluded by watching alone.]]",
+        "What observation could not settle, experiment could. In 2005 Whiten and his colleagues took one chimpanzee from each of two captive groups and [[33|privately taught it to extract food from a specially built device, one animal by poking a stick into it, the other by using the stick to lift a catch]]. Back among its companions, each demonstrated what it had learned, and each group adopted its own member's technique. Some animals discovered the alternative for themselves, but [[34|most of these went back to doing what the rest of their group did]]. An experiment reported in 2015 went further, for it was carried out not in captivity but in a wood near Oxford. Lucy Aplin and her colleagues caught wild great tits and trained them to open a box of food by sliding its door [[35|either to the left or to the right]], then released them. The trained birds' method spread to about three-quarters of the local population, and it was still in use when the researchers returned a year later, [[36|although many of the original birds had not survived]]. [[30|Since nobody could say of these birds that life in a cage had made them behave unnaturally, their evidence is the stronger of the two.]]",
+        "The second objection is harder to answer. Human culture, as the psychologist Michael Tomasello has stressed, works like a ratchet: each generation starts from what the last one achieved and adds to it. [[37|Nobody could invent a bicycle unaided, let alone a computer]]; such things embody the improvements of many generations. Chimpanzee traditions show no such accumulation. Cracking a nut with a stone is something a clever ape might work out alone, and [[31|stone hammers dug up in Ivory Coast, where chimpanzees used them more than four thousand years ago, look much like those in use today]]. There are hints of the ratchet elsewhere: [[32|in one experiment, pairs of homing pigeons flew steadily straighter routes home]] when, every few flights, the more experienced bird was replaced by a newcomer, which evidently built on what its partner knew. But such cases are few.",
+        "Much of the dispute, it seems to me, is about a word. [[38|If culture means knowledge that accumulates and improves, then it is, with trivial exceptions, a human monopoly.]] If it means only traditions handed on by learning, it is found in apes, whales, birds and probably fish. Those who insist on the stricter meaning are open to the suspicion that they are defining culture as whatever only humans do. [[39|Those who are content with the looser one risk hiding a difference that is real and large.]] It is more useful to set the word aside and ask what each species can learn from its fellows, and how.",
+        "The question matters outside the seminar room. When wild bighorn sheep in North America were released in country from which the species had disappeared, they did not migrate between winter and summer pastures as long-established herds do. [[40|Only after many generations, a study published in 2018 showed, did their descendants come to follow the spring growth of grass up the mountains]]. Knowledge of that kind is not carried in the genes; it is carried by experienced animals, and it can be destroyed by removing them. Conservationists have begun to accept that when they protect a species they may also need to protect what its members know, and that conclusion holds whichever side one takes in the argument over the word."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "Adult male monkeys on Koshima were among the first to copy Imo.", "answer": "NO" },
+            {
+              "q": 28,
+              "text": "Whiten and his colleagues found more variation between chimpanzee communities than they had expected.",
+              "answer": "NOT GIVEN"
+            },
+            {
+              "q": 29,
+              "text": "Observation in the wild is not enough by itself to prove that animals learn habits from one another.",
+              "answer": "YES"
+            },
+            { "q": 30, "text": "Experiments on animals living wild are less convincing than those on captive animals.", "answer": "NO" },
+            { "q": 31, "text": "The stone tools of chimpanzees have altered little over thousands of years.", "answer": "YES" },
+            { "q": 32, "text": "The experiment with pigeons has since been repeated with other kinds of bird.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 36,
+          "layout": "summary",
+          "title": "Two experiments on the spread of habits",
+          "options": ["colour", "deaths", "direction", "escapes", "offspring", "peers", "procedure", "reward", "speed"],
+          "rows": [
+            "In a study of captive chimpanzees, one member of each group was shown a particular {33} for obtaining food from a machine, and passed it on to the others. Individuals who found a second solution usually returned to the one favoured by their {34}. Later, wild birds were taught to push a door in one {35} in order to reach food. The behaviour was taken up by most birds in the area, and it had lasted when the scientists came back, although there had been many {36} among the birds first trained."
+          ],
+          "answers": { "33": "G", "34": "F", "35": "C", "36": "B" }
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "would leave almost no species but our own in possession of one.",
+            "proved impossible to test by experiment.",
+            "could not have been produced by one person working alone.",
+            "may conceal a genuine gap between people and other animals.",
+            "spread more rapidly than anyone had predicted.",
+            "took many generations to acquire a habit that others already had.",
+            "can be explained by differences in the surroundings."
+          ],
+          "items": [
+            { "q": 37, "text": "Complex human inventions", "answer": "C" },
+            { "q": 38, "text": "A definition of culture that demands steady improvement", "answer": "A" },
+            { "q": 39, "text": "A definition of culture that asks for nothing more than learned traditions", "answer": "D" },
+            { "q": 40, "text": "Wild sheep moved to country that was new to them", "answer": "F" }
+          ]
+        }
+      ]
+    }
+  ]
+}

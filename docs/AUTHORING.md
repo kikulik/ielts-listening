@@ -83,6 +83,36 @@ build the same way. Keep the share of typed answers right after a correction wor
 now, actually, changed, used to, originally, last year, was going to, sorry, in the end) **at 30%
 or less**; tests 1–30 average 49%.
 
+## From test 41: about 10% harder, more academic language
+
+The learner found tests 31–40 good and asked for the next ones a step harder: harder sentences and
+more academic language. Tests 41 on keep everything in “Variety” and add this. The pace of the
+recordings does **not** change (never faster); the difficulty is in the language and the questions.
+
+- **Target.** Band 6.5 scores about 24–27 of 40 (31–40: 26–29). In each part about 2
+  straightforward questions, 5 that need careful listening, 3 hard ones.
+- **Sentences.** Longer, with subordinate and relative clauses, concessions (“while the first
+  survey was encouraging, it was the follow-up that …”), passives, conditionals and hedging
+  (“it would appear that”, “to some extent”, “by no means”). The information that answers a
+  question often sits inside such a sentence, not in a short one of its own.
+- **Vocabulary.** Parts 3 and 4 use the register of a seminar and a lecture: words of the Academic
+  Word List and beyond (hypothesis, constraint, proportion, derive, subsequent, prevalent,
+  ambiguous, offset, incentive, erode), nominal style (“the gradual abandonment of …”), the terms of
+  the subject explained once and then used. Parts 1 and 2 stay everyday in subject, but the speakers
+  are articulate adults: idiom and less common words (“a nominal fee”, “waive”, “by and large”,
+  “prior to”, “subject to availability”), fewer repetitions and fewer summing-up sentences.
+- **Paraphrase further from the recording.** Questions and options use more abstract words than the
+  speaker (“we couldn’t get anyone to fill them in” → “a low response rate”). Several multiple-choice
+  and matching questions per test ask for an attitude, a reason or an implication that is never
+  stated in one phrase.
+- **Closer distractors.** Around most typed answers a second word of the same kind (another
+  material, another date, another figure) is said and fits the gap grammatically but not in meaning.
+  Numbers are less round (1,850; 17.5%; three-quarters; the 1670s).
+- **Typed answers** are still ordinary words a band 6.5 candidate can spell, and each must be heard
+  clearly (the Whisper check must find it): harder to *catch*, not harder to *spell*. More answers of
+  two words.
+- **Length.** The upper half of each part’s range (Part 3: 950–1,050 words; Part 4: 900–1,000).
+
 ## Blueprint per part
 
 | Part | Who | Length (words) | Usual tasks |

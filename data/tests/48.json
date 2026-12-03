@@ -1,0 +1,444 @@
+{
+  "id": 48,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Reporting a delayed suitcase",
+      "context": "a passenger reporting a delayed suitcase at an airport baggage desk",
+      "speakers": { "A": { "name": "Agent", "g": "m", "accent": "gb" }, "D": { "name": "Kelly", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 4,
+          "lines": [
+            ["A", "Good afternoon, baggage services. What can I do for you?"],
+            ["D", "Hi. I've just come off a flight, and I've been standing at carousel six for the best part of an hour. Everybody else has collected their bags and gone, the belt has stopped moving, and there's still no sign of my suitcase."],
+            ["A", "I'm sorry to hear that. Let's see whether we can establish where it's got to. Could I have your boarding pass, and the baggage receipt you were given when you checked in?"],
+            ["D", "Here's the boarding pass. The receipt ought to be stuck on the back of it. Yes, there it is."],
+            ["A", "Thank you, Ms Whitlock. Now, I see you didn't fly here direct."],
+            ["D", "No. I set off from Boston yesterday evening, and I was supposed to have a comfortable connection in [[1|Amsterdam]]. A friend of mine travelled via Dublin last month and said it was far less stressful, so I rather wish I'd followed her example."],
+            ["A", "And was the connection as comfortable as you'd been promised?"],
+            ["D", "Anything but. We sat on the ground in Boston while the engineers replaced some part or other, so by the time we landed I had [[2|40 minutes]] to get from one end of the terminal to the other, where the ticket had allowed for an hour and fifty. I reached the gate just as they were about to close the doors."],
+            ["A", "Then I suspect that you caught the flight and your suitcase didn't. That's rarely long enough for a bag to be transferred between aircraft, I'm afraid. Let me check. Yes, the system shows it being scanned in the transfer hall at 9.20 this morning, by which time you were already in the air."],
+            ["D", "So it's still sitting there."],
+            ["A", "In all likelihood it is, and it'll be put on a later flight. To make sure the handlers pick out the right one, though, I need a description. What kind of case is it?"],
+            ["D", "It's a medium-sized one with a hard shell, dark green, although I imagine you see a great many of those."],
+            ["A", "We do. Is there anything that would distinguish it from the rest? A name tag, perhaps, or a strap round the middle?"],
+            ["D", "There was a leather name tag once, which came off somewhere over the years, and I've never bothered with a strap. What it does have is a [[3|yellow ribbon]] tied to the handle. My daughter put it there so that I'd be able to spot the case on the belt."],
+            ["A", "That's exactly the sort of detail we need. And could you give me a rough idea of the contents? We ask in case the bag has to be opened in order to identify it."],
+            ["D", "Clothes, mainly, and toiletries, a couple of paperbacks, and a present for the people I'll be visiting later in the trip. To be honest, most of that I could manage without for a while or pick up in town. What I can't easily replace is my [[4|walking boots]]. I'm joining a guided trek at the weekend, and setting out in a brand-new pair would be asking for blisters."],
+            ["A", "Understood. I'll mark the file as a priority, then."]
+          ]
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "lines": [
+            ["A", "Now, once the bag has landed, a courier will bring it to wherever you're staying. Where will that be?"],
+            ["D", "At a guesthouse called Harbour View. It's number 12, [[5|Pellow]] Street."],
+            ["A", "Could you spell the name of the street for me?"],
+            ["D", "Sure. It's P-E-L-L-O-W."],
+            ["A", "Thank you. I can look up the postcode myself. And for how long will you be at that address?"],
+            ["D", "I'm only at the guesthouse until the [[6|16th]]. I fly home on the 23rd, and for the week in between I'll be on the trek, sleeping somewhere different every night."],
+            ["A", "Then we'll want to get it to you well before you leave. Deliveries generally go out in the evening, between 6 and 10. If you happen to be out, the driver would normally hand the bag in at reception."],
+            ["D", "There isn't a reception as such. It's a family business, and the owners are out for a good part of the day. They did mention that parcels for their guests get left at the [[7|bakery]] next door, which belongs to the same family and has somebody on the premises until late."],
+            ["A", "I'll put that in the delivery instructions. In the meantime, you're entitled to buy whatever essentials you need, and the airline will reimburse you up to £45 for the first day."],
+            ["D", "That's good to know. Do I simply tell you what I've spent?"],
+            ["A", "I'm afraid it all has to be documented. Claims are settled only against [[8|receipts]], so please hold on to every one of them. A card statement won't be accepted as proof, and neither will a photograph of a price label."],
+            ["D", "I'll bear that in mind. And what if the suitcase simply never turns up?"],
+            ["A", "That's highly unlikely. The great majority are back with their owners within 48 hours. Should yours still be missing after 5 days, the search passes to our central tracing office, and a bag isn't officially declared lost until [[9|21]] days have gone by, at which point you could claim its full value."],
+            ["D", "Let's hope it doesn't come to that. How will I find out what's happening?"],
+            ["A", "You can follow its progress online, using your file reference. Our printer is being temperamental today, so could you make a note of it yourself? It's [[10|HT6294]]."],
+            ["D", "Let me write that down. HT6294. Got it."],
+            ["A", "That's right. You'll also receive a text message as soon as the bag has been handed to the courier."],
+            ["D", "Thank you. You've made this a good deal less painful than I was expecting."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "In which city did the passenger change planes? {1}",
+            "How much time did she have to make her connection? {2}",
+            "What is attached to the suitcase to make it easy to recognise? {3}",
+            "Which of her belongings is the passenger most anxious to get back? {4}"
+          ],
+          "answers": {
+            "1": ["Amsterdam"],
+            "2": ["40 minutes", "forty minutes", "40 mins", "40"],
+            "3": ["yellow ribbon", "ribbon"],
+            "4": ["walking boots", "boots", "her boots"]
+          }
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 10,
+          "layout": "form",
+          "title": "DELAYED BAGGAGE REPORT",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Passenger: Kelly Whitlock",
+            "# Delivery",
+            "Address: Harbour View Guesthouse, 12 {5} Street",
+            "At this address until: {6} June",
+            "If nobody is in, leave the bag at: the {7}",
+            "# Advice given to passenger",
+            "Essential purchases: up to £45 for the first day; keep all {8}",
+            "Bag officially treated as lost after: {9} days",
+            "Reference for tracking the bag online: {10}"
+          ],
+          "answers": { "5": ["Pellow"], "6": ["16th", "16", "sixteenth"], "7": ["bakery"], "8": ["receipts"], "9": ["21", "twenty-one"], "10": ["HT6294"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "How a canal lock works",
+      "context": "a guide on a canal towpath explaining to visitors how a lock works",
+      "speakers": { "G": { "name": "Guide", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["G", "Good morning, everyone, and welcome to Stanwick Lock. Before we watch a boat go through, I'd like to explain how the parts of a lock fit together. A canal can't run up and down hills as a river does, so wherever the land rises, the water is held at two heights, and a lock is simply a chamber, with gates at either end, in which a boat can be raised or lowered from one to the other."],
+            ["G", "On the sheet I've given you, there's a drawing of this lock as a bird would see it. We're standing on the towpath, which runs along the bottom of the drawing. The higher water is on the left, the lower water is on the right, and the chamber lies between the two pairs of gates. You'll notice that each pair closes in a V shape pointing towards the higher water, so that the weight of the water itself presses the gates together and keeps them shut."],
+            ["G", "Now, nobody could swing a gate weighing more than a tonne without some assistance, and that comes from the balance beam, the long arm of timber that projects from the top of a gate, out over the paved lockside. You move the gate by leaning your back against it and walking. Every gate has one, of course, but the one that's been given a letter [[11|belongs to the right-hand pair, the lower gates, and it's on the side nearer the towpath]]."],
+            ["G", "To let water into the chamber, or out of it, we use paddles, which are small shutters covering openings below the surface. At the lower end, they're built into the gates themselves. At the upper end, however, the water travels through a passage beneath the lockside, and the paddle is raised by winding gear mounted on a post on the bank. This lock once had such a post on each bank. The one on the far side was taken out of use years ago, so [[12|the paddle gear you want is on our side, the towpath side, a little to the left of the upper gates]]."],
+            ["G", "Next, something that can't be seen at all when the lock is full. The upper gates don't reach right down to the floor of the chamber. They close against a ledge of stone or concrete called the cill, spelled with a C, [[13|which juts out into the chamber right beside the upper gates, at the left-hand end of the chamber on your drawing]]. There's nothing of the kind at the other end, by the lower gates. If a boat going downhill sits too far back, its stern can settle on the cill as the water drops, and the boat tips forward."],
+            ["G", "If somebody needs to climb from a boat to the lockside, there's a safety ladder. You might expect to find it close to the gates. In fact, [[14|it's set into the wall of the chamber on the towpath side, about halfway along]], well away from the rush of water at either end."],
+            ["G", "And finally, what happens when more water comes down the canal than the lock requires? The surplus is carried round the lock in a narrow channel of its own, known as the bywash. On the drawing, [[15|it leaves the higher water, runs along the far side of the lock, well back from the paving, and rejoins the canal beyond the footbridge]]."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["G", "Right. Let me talk you through what a crew has to do when a boat is travelling uphill. The boat enters the empty chamber from the lower water, and the gates are closed behind it. Then a paddle at the upper end is wound up, a few turns at a time, because the water comes in with considerable force. A common mistake is to try to hold the boat in position with the engine. It's far better for a member of the crew to pass a [[16|rope]] round one of the bollards on the lockside and keep it tight as the boat rises."],
+            ["G", "The upper gates can't simply be pushed open at this stage. With a difference in depth of even a few centimetres, the pressure on a gate amounts to several tonnes. It's only when the water on either side of the gate is [[17|level]] that the gate swings open, quite easily, and the boat can continue on its way."],
+            ["G", "Every time a boat passes through, a lockful of water moves downhill for good, and at a lock of this size that means well over 100,000 litres. All of it has to be replaced at the highest stretch of the canal. Visitors tend to assume that the canal is topped up from the river you can see across the fields, except that the river lies lower than the canal for most of its length. What keeps the canal supplied is a [[18|reservoir]], built in the hills for the purpose."],
+            ["G", "That's why we ask crews to be sparing with water. This lock is wide enough to take two narrowboats side by side, so if a second boat is in sight, heading the same way as you, the considerate thing is to wait a few minutes and [[19|share]] the lock with it."],
+            ["G", "One last thing. The gates you're looking at were fitted only three winters ago, and they're made, as lock gates in this country have been for more than two centuries, of [[20|oak]]. Elm was once preferred for the parts that stay permanently under water, and steel has been tried on some canals. A pair like these should last about 25 years. Now, I can see a boat coming up, so let's go and lend a hand."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "map",
+          "from": 11,
+          "to": 15,
+          "kind": "diagram",
+          "title": "Stanwick Lock seen from above",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "grass" },
+              {
+                "k": "path",
+                "pts": [[0, 335], [600, 335]],
+                "w": 22,
+                "fill": "path",
+                "label": "Towpath"
+              },
+              { "k": "zone", "x": 120, "y": 130, "w": 330, "h": 140, "fill": "paving" },
+              {
+                "k": "path",
+                "pts": [[70, 165], [70, 85], [540, 85], [540, 165]],
+                "w": 10,
+                "fill": "water"
+              },
+              { "k": "zone", "x": 0, "y": 160, "w": 172, "h": 80, "fill": "water", "label": "Higher water" },
+              { "k": "zone", "x": 428, "y": 160, "w": 172, "h": 80, "fill": "water" },
+              { "k": "zone", "x": 170, "y": 175, "w": 260, "h": 50, "fill": "water", "label": "Chamber" },
+              {
+                "k": "path",
+                "pts": [[186, 175], [204, 138]],
+                "w": 8,
+                "fill": "path"
+              },
+              {
+                "k": "path",
+                "pts": [[186, 225], [204, 262]],
+                "w": 8,
+                "fill": "path"
+              },
+              {
+                "k": "path",
+                "pts": [[426, 175], [444, 138]],
+                "w": 8,
+                "fill": "path"
+              },
+              {
+                "k": "path",
+                "pts": [[426, 225], [444, 262]],
+                "w": 8,
+                "fill": "path"
+              },
+              {
+                "k": "path",
+                "pts": [[186, 175], [172, 200], [186, 225]],
+                "w": 8,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[426, 175], [412, 200], [426, 225]],
+                "w": 8,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[478, 150], [478, 250]],
+                "w": 12,
+                "fill": "corridor"
+              },
+              { "k": "label", "x": 492, "y": 134, "text": "Footbridge" },
+              { "k": "label", "x": 545, "y": 200, "text": "Lower water" },
+              { "k": "label", "x": 172, "y": 290, "text": "Upper gates" },
+              { "k": "label", "x": 412, "y": 290, "text": "Lower gates" },
+              { "k": "spot", "x": 300, "y": 150, "letter": "A" },
+              { "k": "spot", "x": 216, "y": 200, "letter": "B" },
+              { "k": "spot", "x": 300, "y": 85, "letter": "C" },
+              { "k": "spot", "x": 138, "y": 252, "letter": "D" },
+              { "k": "spot", "x": 382, "y": 200, "letter": "E" },
+              { "k": "spot", "x": 440, "y": 254, "letter": "F" },
+              { "k": "spot", "x": 138, "y": 148, "letter": "G" },
+              { "k": "spot", "x": 300, "y": 238, "letter": "H" }
+            ]
+          },
+          "items": [
+            { "q": 11, "text": "Balance beam", "answer": "F" },
+            { "q": 12, "text": "Paddle gear", "answer": "D" },
+            { "q": 13, "text": "Cill", "answer": "B" },
+            { "q": 14, "text": "Safety ladder", "answer": "H" },
+            { "q": 15, "text": "Bywash", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 16,
+          "to": 20,
+          "layout": "notes",
+          "title": "Using Stanwick Lock",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Taking a boat uphill",
+            "- while the chamber fills, the boat is kept steady by means of a {16}",
+            "- a gate cannot be moved unless the water on both sides of it is {17}",
+            "# Water",
+            "- each boat sends over 100,000 litres downhill",
+            "- the canal's supply is drawn from a {18}",
+            "- two boats going in the same direction are asked to {19} the lock",
+            "# The gates",
+            "- made of {20}; expected to last about 25 years"
+          ],
+          "answers": { "16": ["rope"], "17": ["level"], "18": ["reservoir"], "19": ["share"], "20": ["oak"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Feedback on a case study of a bookshop",
+      "context": "a business student and her tutor going over the feedback on her case study of an independent bookshop",
+      "speakers": { "P": { "name": "Chloe", "g": "f", "accent": "gb" }, "H": { "name": "Dr Hale", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["H", "Come in, Chloe. I've been through your case study on Fennel Books twice now, and there's a great deal in it that I admired. Let's begin with your diagnosis of why the shop is in difficulty. Most students given a brief like this go straight for the obvious culprit, the online retailers, and you do deal with that, competently enough, though nothing in that section would surprise anyone. Your financial tables are thorough too, if not especially easy to find one's way around. [[21|What set your work apart was that you'd established, from the owner's own ledgers, that the number of people coming through the door had barely altered, while the amount each of them spent had fallen by nearly a third]]. Which brings me to my first reservation, the SWOT analysis, your grid of strengths, weaknesses, opportunities and threats."],
+            ["P", "One of the other lecturers told us that tool belonged in the 1980s."],
+            ["H", "I don't share that view, and you've applied it accurately enough: every item is in the box where it belongs. [[22|My difficulty is that it leaves the reader with four lists and no means of telling which entries matter. A leaking roof appears alongside the possible loss of the lease, as though the two carried equal weight]]."],
+            ["P", "I see what you mean. Could I ask about the interviews? I felt they were the weakest part."],
+            ["H", "You spoke to fourteen customers, which is a modest number, admittedly."],
+            ["P", "It is, and I acknowledge that under limitations, but I'm not convinced the number was the real flaw. I'd also been afraid that my questions might steer people towards particular answers, so I tried them out on my flatmates beforehand and reworded several. And I recorded every conversation, so nothing was misreported. [[23|What undermines them is where I found my interviewees: all of them inside the shop, on weekday mornings. They were the faithful ones, by definition. Anyone who had drifted away was exactly the kind of person I never met]]."],
+            ["H", "That's a perceptive point. Now, the rent. You attribute the shop's losses largely to the increase of 2022."],
+            ["P", "Yes, 12%. I checked the figure against the landlord's letter."],
+            ["H", "I don't doubt the figure. Look at your own table, though: the business had already been running at a loss for three years by then. [[24|The increase may well have deepened the problem, yet it can hardly be what set it in motion, and your report gives it far more weight than it will bear]]."],
+            ["P", "The lease comes up for review again next year. Shouldn't I warn that the rent is bound to go up?"],
+            ["H", "It might, or the landlord might prefer a tenant to an empty unit. Nobody can say, and I'd leave conjecture out."],
+            ["P", "Fair enough. What would you say the shop still has in its favour? I'd put its position first, right on the market square."],
+            ["H", "Which is precisely why the rent is what it is, so that cuts both ways."],
+            ["P", "The owner's expertise, then?"],
+            ["H", "He's 67, and expertise that walks out of the door on the day he retires is not something a business can be built on. What about the rare books upstairs?"],
+            ["P", "Some of them have sat on the shelves for a decade. If anything, they tie up money. [[25|What struck me more was the mailing list: nearly 1,900 people who have asked to hear from the shop, and who turn out in numbers whenever there's an author evening]]."],
+            ["H", "I couldn't agree more. That kind of attachment is the one thing an online retailer can't purchase. Before we turn to your recommendations, there's one addition I'd like to see. I'm not asking you to interview people who've stopped using the shop; there simply isn't time. And the section on the national book trade is, if anything, longer than it needs to be. [[26|What the report lacks is any sense of what has worked elsewhere. Find two or three independent bookshops of a similar size that have reversed a decline, and set out what they did]]."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["H", "Right, your four recommendations, beginning with the café. It's the suggestion everybody makes, and the margin on a cup of coffee is certainly far healthier than on a paperback. Nor am I much concerned about the coffee chain on the corner, which serves a different clientele. [[27|My concern is that nowhere do you put a figure on it. Fitting out the space, a licence, at least one more member of staff: what does all that come to, and where would a business with an overdraft find it]]?"],
+            ["P", "I'll work that out. The second was the subscription scheme, in which members pay monthly and receive a book chosen for them, by post. I did wonder whether it would be too slow to bring in any money."],
+            ["H", "I doubt it. Schemes of that kind have been known to cover their costs within months. Think, though, about who does the choosing. In your proposal, every parcel is selected personally by the owner, and that's the attraction. [[28|He already works six days a week, however, and if he's ill, or simply runs out of energy, the scheme collapses. You've designed something that can't function without him]]. Your third recommendation is relocating to the cheaper premises on Tanner's Row, at half the rent."],
+            ["P", "And I did include the expense of the move itself, which the estate agent helped me to estimate."],
+            ["H", "You did, and that's to your credit. What you appear to have overlooked is the floor area. The new unit is barely a third of the size. [[29|Where, in that space, would forty people sit for an author evening? Yet two pages later, you argue that the number of events should be doubled. You can't have both]]."],
+            ["P", "I hadn't put those two together."],
+            ["H", "It's easily done. The last one, supplying books directly to local schools, I thought was your best."],
+            ["P", "Really? I nearly cut it. I assumed the big educational suppliers would simply undercut the shop."],
+            ["H", "They may try. More to the point, [[30|you'd demonstrated, in your own breakdown of the ledgers, that orders from schools were the only category of sales to have grown in each of the last four years]]."],
+            ["P", "Then I'll move it to the top of the list."],
+            ["H", "Do. And let me have the revised version by the 14th."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 26,
+          "items": [
+            {
+              "q": 21,
+              "stem": "What does the tutor regard as the main strength of Chloe's diagnosis?",
+              "options": [
+                "its coverage of competition from online retailers",
+                "its finding about a shift in customers' behaviour",
+                "the way its financial data is presented"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 22,
+              "stem": "What is the tutor's objection to Chloe's SWOT analysis?",
+              "options": [
+                "It fails to distinguish major factors from minor ones.",
+                "It assigns some factors to the wrong category.",
+                "It relies on an approach that is out of date."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 23,
+              "stem": "What does Chloe now consider the main weakness of her interviews?",
+              "options": [
+                "There were too few of them to be meaningful.",
+                "The wording of the questions influenced the replies.",
+                "The replies were not reliably recorded.",
+                "The interviewees were not typical of the customers the shop needs."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 24,
+              "stem": "What does the tutor say about the rent increase?",
+              "options": [
+                "Chloe has miscalculated its size.",
+                "It will probably be followed by another.",
+                "It explains less of the shop's trouble than Chloe claims."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 25,
+              "stem": "What do Chloe and her tutor agree is the shop's most valuable asset?",
+              "options": ["the loyalty of its existing customers", "its central location", "the owner's specialist knowledge", "its stock of rare books"],
+              "answer": "A"
+            },
+            {
+              "q": 26,
+              "stem": "What does the tutor want Chloe to add to her report?",
+              "options": [
+                "the views of people who no longer use the shop",
+                "examples of comparable businesses that have recovered",
+                "a fuller account of the book trade nationally"
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "from": 27,
+          "to": 30,
+          "lead": "What comment does the tutor make about each of Chloe's recommendations?",
+          "boxTitle": "Comments",
+          "options": [
+            "It depends too heavily on one person.",
+            "It is supported by evidence she has collected.",
+            "It has not been costed.",
+            "It would take too long to produce results.",
+            "It underestimates the reaction of competitors.",
+            "It is inconsistent with another of her proposals."
+          ],
+          "items": [
+            { "q": 27, "text": "opening a café", "answer": "C" },
+            { "q": 28, "text": "a book subscription scheme", "answer": "A" },
+            { "q": 29, "text": "moving to cheaper premises", "answer": "F" },
+            { "q": 30, "text": "selling to local schools", "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The history of quarantine",
+      "context": "part of a lecture on the history of quarantine",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good afternoon. In our last session, we considered how medieval physicians accounted for epidemic disease. Today I want to turn to a practice which long predates any accurate understanding of infection: the separation of people who might be carrying a disease from those who are not. We call it quarantine, and its history is a reminder that a policy can be effective even when the reasoning behind it is largely mistaken."],
+            ["L", "The story is usually begun in Venice, which is not quite where it belongs. When the Black Death reached Europe in 1347, towns responded by turning strangers away at their gates, or by expelling the sick. It was the small trading republic of Ragusa, the modern Dubrovnik, on the Adriatic coast, that took a different course. [[31|In 1377, its governing council passed the earliest known statute of the kind, decreeing that anyone arriving from a place affected by plague must first spend thirty days apart]], on an uninhabited islet or in a small town further down the coast."],
+            ["L", "Venice, Ragusa's great rival, adopted comparable rules somewhat later, and it is from the Venetian practice of holding ships for forty days that our word is derived. Venice's real innovation was of another kind. [[32|In 1423, it set aside an island in its lagoon for a plague hospital, built to last and staffed throughout the year, something no state had previously attempted]], and a second island followed in 1468 for those who had merely been exposed. Cargo was detained as well as crews and passengers: bales of cloth were unpacked and aired for weeks, since goods were thought to harbour the infection."],
+            ["L", "For three centuries, such measures were applied by the authorities to people who had little say in the matter. An exception, and a celebrated one, is the Derbyshire village of Eyam. Plague arrived there in 1665. The following summer, persuaded by their rector, [[33|the villagers agreed among themselves that nobody would leave until the outbreak had run its course]]. Food was left for them at stones marking the boundary, and paid for with coins placed in vinegar. Some 260 of them died, while the surrounding district was largely spared."],
+            ["L", "Contrast that with Marseille, which by the early eighteenth century possessed one of the most elaborate systems in Europe. In May 1720, a ship arrived from the eastern Mediterranean on which several of the crew had died. Its cargo of silk and cotton, however, was destined for a great trade fair, and [[34|the merchants who owned it, some of whom sat on the city council, saw to it that the goods were released early]]. The epidemic that followed killed roughly half the city's population. The system had not failed for want of knowledge or resources; it had been overridden."],
+            ["L", "My final example is on land. In the eighteenth century, the Habsburg monarchy established a guarded line along the whole of its frontier with the Ottoman Empire, some 1,900 kilometres, with crossing points at which travellers and merchandise were detained. What is striking is how responsive it was. Informants beyond the border reported on outbreaks, and [[35|the period of detention was lengthened or shortened accordingly: about three weeks when all was quiet, and up to four times that when plague was known to be near]]. The line was enormously expensive, tying down thousands of men, and it was nevertheless kept in place for about a century."],
+            ["L", "So much for the classic period. Alongside isolation itself, a whole apparatus of paperwork grew up. A ship leaving port was issued with a certificate stating whether the place was free of disease, and it is to this that we owe the expression a clean bill of health. Even letters were suspect. At quarantine stations, mail from infected regions was slit open and held with tongs in [[36|smoke]], or else dipped in vinegar, before being sent on."],
+            ["L", "The nineteenth century put the system under strain. Cholera, which reached Europe from India in the early 1830s, was not kept out by measures designed for plague, and the reason was partly one of speed. Whereas a sailing vessel might spend months over a voyage, long enough for an infection on board to declare itself, [[37|steamships]] and, a little later, railways delivered apparently healthy travellers to their destinations within days. Trading nations, meanwhile, complained that every port applied different rules."],
+            ["L", "The outcome was the first International Sanitary Conference, convened in Paris in [[38|1851]] with the aim of agreeing a common code. The delegates, a doctor and a diplomat from each of twelve states, could not agree on what caused cholera, let alone on what to do about it, and it was not until 1892 that a binding convention was finally signed."],
+            ["L", "In the twentieth century, attention shifted from ships to individuals, and with it came harder questions about personal liberty. The best-known case is that of Mary Mallon in New York. She showed no symptoms of typhoid whatever, and yet she carried the bacteria, and in the wealthy households where she was employed as a [[39|cook]], one family after another fell ill. Released after three years on condition that she take up other work, she was for a time a laundress, but was later discovered, under a false name, in the kitchen of a hospital, and she spent the last 23 years of her life confined on an island in the East River."],
+            ["L", "And the idea has travelled further than its inventors could have imagined. When the crew of Apollo 11 returned from the Moon in July 1969, after a mission of 8 days, they were sealed inside a special unit for [[40|21]] days, in case they had brought back some unknown organism. Nothing was found, and after two further landings the precaution was dropped. The principle, though, is one that a magistrate in Ragusa in 1377 would have recognised at once: when you do not know what you are dealing with, you buy time."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 31,
+          "to": 35,
+          "lead": "What does the lecturer say about quarantine in each of the following places?",
+          "boxTitle": "Quarantine",
+          "options": [
+            "Its rules were set aside under pressure from business interests.",
+            "It was the first to make isolation a legal requirement.",
+            "Isolation was chosen by the inhabitants and not forced on them.",
+            "It varied the length of isolation according to the level of risk.",
+            "It was the first to provide permanent facilities for isolation.",
+            "It gave up isolation because the cost was too high.",
+            "It applied isolation to goods but not to people."
+          ],
+          "items": [
+            { "q": 31, "text": "Ragusa", "answer": "B" },
+            { "q": 32, "text": "Venice", "answer": "E" },
+            { "q": 33, "text": "the village of Eyam", "answer": "C" },
+            { "q": 34, "text": "Marseille", "answer": "A" },
+            { "q": 35, "text": "the Habsburg frontier", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "summary",
+          "title": "Quarantine in later centuries",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Quarantine came to involve a good deal of documentation, such as the bills of health carried by ships. Letters from places where there was disease were treated with {36} or vinegar. In the nineteenth century, cholera spread in spite of these precautions, helped by the faster travel that {37} and railways made possible. A conference intended to standardise the rules first met in {38}, although some forty years passed before a binding agreement was reached.",
+            "Later, isolation was applied to individuals. Mary Mallon, a {39} who passed on typhoid without ever being ill herself, was held for many years. In 1969, the first astronauts to walk on the Moon were kept apart for {40} days after their return."
+          ],
+          "answers": { "36": ["smoke"], "37": ["steamships"], "38": ["1851"], "39": ["cook"], "40": ["21", "twenty-one"] }
+        }
+      ]
+    }
+  ],
+  "say": { "Eyam": "Eem", "Ragusa": "Ragooza" }
+}

@@ -1,6 +1,6 @@
 # IELTS Listening and Reading Practice
 
-Forty IELTS Listening practice tests with recordings, and Academic Reading tests, made for one
+Fifty IELTS Listening practice tests with recordings, and thirty Academic Reading tests, made for one
 learner preparing for the exam. Both must be like the Cambridge IELTS tests. README.md describes
 the files and commands; docs/AUTHORING.md is the guide to writing listening tests and the speech
 rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
@@ -20,6 +20,9 @@ rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
   different plan: settings, speakers, tasks, word limits, and how each answer is reached
   (docs/AUTHORING.md, "Variety"). `node tools/variety.cjs N`: at most 30% of typed answers straight
   after a correction word, and no part built like the old tests.
+- Tests 41 on are about 10% harder than 31–40 (docs/AUTHORING.md, "From test 41"): longer
+  sentences, more academic language, closer distractors. Never by speaking faster.
+- Reading tests keep the difficulty of 1–10; the learner found it right.
 
 ## Rules for the recordings (always)
 

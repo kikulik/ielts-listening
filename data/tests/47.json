@@ -1,0 +1,420 @@
+{
+  "id": 47,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Ferry trips to an island",
+      "context": "a visitor asking at a tourist information centre about ferry trips to an island",
+      "speakers": { "A": { "name": "Assistant", "g": "f", "accent": "gb" }, "V": { "name": "Visitor", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 4,
+          "lines": [
+            ["A", "Good morning, and welcome to Portmallow Tourist Information. Is there anything I can help you with?"],
+            ["V", "Hi, yes, I hope so. We're staying in town until Saturday, my wife, our son and me, and we'd like to spend a day out on Skerra Island. I've picked up a couple of leaflets, but frankly they've left me more confused than I was."],
+            ["A", "That's understandable, as there are three different operators. Can I ask what you're hoping to do over there? It makes quite a difference to which boat I'd suggest."],
+            ["V", "Sure. Well, everybody at our guesthouse keeps telling us about the seals, and my son would be happy on any beach you care to put him on. For me, though, [[1|it's the remains of the old monastery that I've wanted to see for years]]. I teach medieval history back home in Vermont, so that's really the point of the trip."],
+            ["A", "Then you'll want a decent length of time ashore. Now, I should warn you about one thing. People tend to assume that the crossings get called off at the slightest excuse, and it's true that every sailing is subject to the weather, although we've only lost a single day all summer. Nor has the timetable been cut back yet, as that doesn't happen until October. What does catch visitors out is that [[2|the boats are small, and by the middle of the week there's often not a seat to be had for several days ahead]]."],
+            ["V", "OK, so we shouldn't leave it until the last minute. And what about eating over there? One of the leaflets mentions a café."],
+            ["A", "There is one, beside the jetty, but it keeps rather unpredictable hours, and I wouldn't want you to rely on it. One of the ferry companies did sell packed lunches at one time, though that was discontinued a couple of years ago. [[3|If I were you, I'd pick up some sandwiches from the bakery on the quay and take them over with you]]."],
+            ["V", "Good to know. And how do people get around on the island? It looks pretty small on the map."],
+            ["A", "It's barely three miles from end to end, but on foot, the monastery and back would take up the greater part of your day. There is a minibus, though it's run for the islanders, twice a day, and it isn't timed to meet the boats. [[4|What nearly everyone does is rent a bicycle from the shed at the top of the jetty when they land]]. You're allowed to take your own across, but that costs £6 each per crossing, which soon adds up."],
+            ["V", "Renting sounds like the answer for us, then."]
+          ]
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "lines": [
+            ["A", "Right, let me take you through the three trips. The simplest is the direct ferry, which is the one the majority of day visitors take. It leaves at 9.40 every morning."],
+            ["V", "From the harbour here, in front of the office?"],
+            ["A", "No, and that's a common mistake. The boats you can see from the window are the harbour tours. The island ferry goes from [[5|Pendry]] Pier, which is about ten minutes' walk along the seafront, just beyond the lifeboat station."],
+            ["V", "Pendry. How are you spelling that?"],
+            ["A", "It's P-E-N-D-R-Y."],
+            ["V", "Got it. And what does that one cost?"],
+            ["A", "A return is £14.50 for anyone under sixteen, while adults pay [[6|£23.50]], and that gives you roughly five hours ashore before the boat brings you back at 4.15."],
+            ["V", "Our son's fifteen, so he'd go at the lower rate. What's the second one?"],
+            ["A", "That's the wildlife cruise, which a lot of families go for. The boat doesn't head straight across: it goes out round the rocks on the north side, where the seals come out of the water to rest, and only then lands you on the island. It's a later start, at [[7|10.50]], to catch the low tide."],
+            ["V", "Ten fifteen. OK."],
+            ["A", "No, ten fifty. Five, oh."],
+            ["V", "I see. And is there somebody on board who can tell us what we're looking at?"],
+            ["A", "There is, and it's by no means left to the skipper. A [[8|marine biologist]] from the university goes out on every sailing to give a commentary, and she'll lend you binoculars as well. The drawback, from your point of view, is that you'd have little more than two hours on the island itself, and the fare's higher, at £31 a head."],
+            ["V", "Two hours wouldn't be nearly enough for the monastery. You said there was a third?"],
+            ["A", "Yes, the heritage sailing trip, which goes across on a restored fishing boat built in the 1920s and carries only twelve passengers."],
+            ["V", "I think I saw a poster for that outside. Isn't it on Tuesdays?"],
+            ["A", "The poster you saw would have been for the harbour race, which is every Tuesday evening. The sailing trip goes out on [[9|Thursdays]], as it has for years, at nine o'clock sharp, from the same pier as the ferry."],
+            ["V", "That could work, since Thursday's the day after tomorrow. What do you get for your money?"],
+            ["A", "Well, it's £44 each, with no reduction for children, I'm afraid. For that you have the crossing under sail, about four hours ashore, and a [[10|guided walk]] with one of the islanders, who takes the group out to the monastery and tells you its history on the way. What the price doesn't cover is admission to the little museum beside the ruins, which is a further £4, or anything to eat."],
+            ["V", "Being shown round by somebody who grew up on the island. Honestly, that sounds ideal, even at that price. Could I reserve three places for this Thursday?"],
+            ["A", "Let me just check. Yes, there are five left, so you're in luck. I'll just take a name and a card for the deposit."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 1,
+          "to": 4,
+          "items": [
+            {
+              "q": 1,
+              "stem": "What is the man's main reason for wanting to visit the island?",
+              "options": ["to watch its wildlife", "to see a historic site", "to spend time on its beaches"],
+              "answer": "B"
+            },
+            {
+              "q": 2,
+              "stem": "What does the assistant say about the ferries at this time of year?",
+              "options": ["They are frequently cancelled.", "Fewer of them are running.", "They fill up well in advance."],
+              "answer": "C"
+            },
+            {
+              "q": 3,
+              "stem": "What does the assistant recommend the family should do about lunch?",
+              "options": ["buy food before they set off", "eat at the café on the island", "order a meal from a ferry company"],
+              "answer": "A"
+            },
+            {
+              "q": 4,
+              "stem": "How does the assistant suggest the family should travel around the island?",
+              "options": ["on the island's minibus", "on foot", "on bicycles brought from the mainland", "on bicycles hired on arrival"],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 10,
+          "layout": "table",
+          "title": "Boat trips to Skerra Island",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "table": [
+            ["Trip", "Departure", "Adult fare", "Other details"],
+            ["Direct ferry", "9.40 am daily, from {5} Pier", "£{6}", "about five hours on the island"],
+            ["Wildlife cruise", "{7} daily", "£31", "commentary provided by a {8}\nabout two hours on the island"],
+            ["Heritage sailing trip", "9 am, {9} only", "£44", "price includes a {10}\nabout four hours on the island"]
+          ],
+          "answers": {
+            "5": ["Pendry"],
+            "6": ["23.50", "£23.50"],
+            "7": ["10.50", "10.50am", "10.50 am"],
+            "8": ["marine biologist"],
+            "9": ["Thursdays", "Thursday"],
+            "10": ["guided walk"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The city's community gardens",
+      "context": "part of a local radio programme in which a presenter talks to a guest about the city's community gardens",
+      "kind": "interview",
+      "speakers": { "P": { "name": "Presenter", "g": "m", "accent": "gb" }, "A": { "name": "Amira", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["P", "You're listening to Ellerton Life, and it's time for our weekly look at what's going on around the city. My guest today is Amira Haddad, who coordinates the Ellerton Community Gardens Network. Amira, welcome. For anyone who's unfamiliar with the idea, what exactly is a community garden?"],
+            ["A", "Thanks, Martin. Essentially, it's a piece of land that local residents cultivate together, as opposed to an allotment, where each person rents a plot of their own. The network has nine of them at present, and no two are alike, so perhaps I could describe a few."],
+            ["P", "Please do. Where shall we begin?"],
+            ["A", "Let's start with the Riverside garden, behind the bus depot. Visitors notice at once that everything there is grown in raised wooden beds, and they tend to assume that's for the benefit of wheelchair users. In fact, [[11|a dye works stood on that ground for the best part of a century]], and the soil it left behind is too contaminated to plant in directly, so clean earth had to be brought in from elsewhere."],
+            ["P", "I'd never have guessed. And Hollin Road? I pass that one on my way in to the studio."],
+            ["A", "Hollin Road is our most productive garden by some distance. Several restaurants have approached the committee offering to buy its herbs and salad leaves, and the committee has always turned them down. [[12|Whatever the members don't take home is delivered every Friday to the food bank at the Methodist church]], which, I'm sorry to say, has never been busier."],
+            ["P", "Then there's St Anne's, which I believe had some work done on it recently."],
+            ["A", "It did. St Anne's is one of the few gardens where there are still places to be had, incidentally. Last year the paths were widened and given a firm surface, and [[13|a number of the beds were rebuilt at table height, so that somebody who can't bend or kneel, or who gardens from a wheelchair, can work at them in comfort]]. They run the occasional workshop there too, on pruning and so on, though nothing that leads to a certificate."],
+            ["P", "And Meadow Lane? I've heard some rather worrying rumours."],
+            ["A", "Well, Meadow Lane has eighty members and a great deal of energy, and anyone who wished to could join tomorrow. The difficulty is that the council, which owns the site, [[14|has renewed the lease for twelve months only, and it's no secret that it has been holding talks with a housing developer]]. The members are carrying on planting regardless, but none of us can say whether they'll still be there in two years' time."],
+            ["P", "Let's hope they are. And finally, Northgate."],
+            ["A", "Northgate is run in partnership with the further education college. It began as an ordinary neighbourhood garden, and to the casual eye it still looks like one, but [[15|the people who work there two days a week for a year come away with a certificate in horticulture that employers accept]], and several of them have gone on to jobs with landscaping firms."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["P", "Now, you carried out a survey of your members earlier this year. What do they say they get out of it all?"],
+            ["A", "The results weren't quite what we'd anticipated. We'd supposed that cheaper vegetables would come top, but the quantity any one household takes home is fairly modest, and few people mentioned it. A fair number said they felt fitter for all the digging. By a wide margin, though, the commonest answer was that [[16|for the first time they knew the people in their own street by name]]."],
+            ["P", "It hasn't been an easy summer for gardeners, has it?"],
+            ["A", "No, it hasn't, although, ironically, the things we'd braced ourselves for never materialised. Vandalism, which plagued us a few years back, has all but disappeared, and since we installed lockable containers, the tools have stopped going missing. Even blight, which ruined the tomatoes two summers ago, barely showed itself. What did the damage was [[17|the six-week ban on hosepipes: the rainwater tanks were empty by July, and members were carrying cans from home]]."],
+            ["P", "And how is all this paid for? I'd assumed the council footed the bill."],
+            ["A", "That's the general assumption, and it's mistaken. Members pay a nominal subscription of £10 a year, which does little more than cover the insurance. [[18|The bulk of our income is a three-year award from a charitable foundation]], for which we'll have to reapply next spring. As for the council, it lets us have most of the land rent-free, which matters enormously, but it doesn't contribute a penny in cash."],
+            ["P", "And what's on the horizon for next year?"],
+            ["A", "Well, the engineers' report has finally come back, and [[19|we've been given the go-ahead to build a garden on the roof of the central library]], which I've wanted for years. The idea of a seed exchange was floated at the same meeting, but it has been shelved for lack of anyone to run it. And the produce show returns in September, as it has for a decade, so that's hardly news."],
+            ["P", "And if a listener would like to get involved, what's the first step?"],
+            ["A", "The sensible thing is simply to turn up. [[20|Every garden holds an open morning on the first Saturday of the month]], when you can look round and talk to the people who work there. There is a membership form on our website, which you'll have to complete sooner or later, but I wouldn't begin there, and I certainly wouldn't ring the office, since it's staffed by volunteers on two mornings a week and the phone often goes unanswered."],
+            ["P", "Amira Haddad, thank you very much for coming in."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 11,
+          "to": 15,
+          "lead": "What does Amira say about each of the following community gardens?",
+          "boxTitle": "Comments",
+          "options": [
+            "It cannot take on any new members at present.",
+            "Its long-term future is uncertain.",
+            "It provides food for people in need.",
+            "It has been adapted for disabled gardeners.",
+            "It occupies land once used by industry.",
+            "It offers a recognised qualification.",
+            "It earns money by selling what it grows."
+          ],
+          "items": [
+            { "q": 11, "text": "Riverside", "answer": "E" },
+            { "q": 12, "text": "Hollin Road", "answer": "C" },
+            { "q": 13, "text": "St Anne's", "answer": "D" },
+            { "q": 14, "text": "Meadow Lane", "answer": "B" },
+            { "q": 15, "text": "Northgate", "answer": "F" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 16,
+          "to": 20,
+          "items": [
+            {
+              "q": 16,
+              "stem": "According to the survey, what do members value most about the gardens?",
+              "options": ["lower food bills", "better physical health", "contact with their neighbours"],
+              "answer": "C"
+            },
+            {
+              "q": 17,
+              "stem": "What was the gardens' main difficulty this summer?",
+              "options": ["deliberate damage", "stolen equipment", "plant disease", "a lack of water"],
+              "answer": "D"
+            },
+            {
+              "q": 18,
+              "stem": "Where does most of the network's money come from?",
+              "options": ["a grant from a charity", "the city council", "membership fees"],
+              "answer": "A"
+            },
+            {
+              "q": 19,
+              "stem": "What will be new next year?",
+              "options": ["a show of members' produce", "a rooftop garden", "a scheme for exchanging seeds"],
+              "answer": "B"
+            },
+            {
+              "q": 20,
+              "stem": "What does Amira advise people who are interested in joining to do first?",
+              "options": ["attend an open morning", "fill in a form online", "telephone the network's office"],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Planning a science lesson for teaching practice",
+      "context": "two trainee teachers and their tutor planning a science lesson for a teaching practice",
+      "kind": "discussion",
+      "speakers": {
+        "T": { "name": "Dr Reyes", "g": "f", "accent": "us" },
+        "C": { "name": "Joel", "g": "m", "accent": "gb" },
+        "P": { "name": "Anita", "g": "f", "accent": "gb" }
+      },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["T", "Come in, both of you. So, you're teaching a joint lesson at Marsh Lane School the week after next. Remind me which class it is."],
+            ["C", "It's a Year 8 science group, so twelve- and thirteen-year-olds, thirty of them, and the topic we've been given is density. We've brought a draft of the plan."],
+            ["T", "Good. Talk me through how it opens."],
+            ["C", "Well, my first thought was to put the definition on the board and get it out of the way, or perhaps to show a video clip of objects floating and sinking."],
+            ["P", "We've talked ourselves out of both, though, haven't we? A definition means nothing to them at that stage, and they watch clips all day long. What we'd like to open with is a [[21|demonstration]]: two unopened cans of cola, one regular and one diet, lowered into a tank of water."],
+            ["T", "And the regular one sinks while the diet one floats. It rarely fails to get a class's attention, because the cans look identical. It's the sugar, of course: there's so much of it dissolved in the regular drink that the can as a whole is slightly denser than water."],
+            ["P", "Exactly. Before the cans go in, we want every pupil to commit themselves. We thought each of them could write a hypothesis on a mini whiteboard and hold it up."],
+            ["T", "I'd hesitate to call it that. A hypothesis implies a reason that can be tested, which is more than they can supply before they've met the idea. All you require from them at that point is a [[22|prediction]], sink or float, for each can."],
+            ["C", "Fair enough. And the purpose of asking is to bring their existing ideas to the surface. It's the classic [[23|misconception]], isn't it, that whatever is heavy goes to the bottom and whatever is light stays up, regardless of its size."],
+            ["T", "It is, and it's remarkably persistent, even among adults. What follows?"],
+            ["P", "The practical. Each group receives a set of objects, a wooden block, a stone, a rubber stopper and a lump of modelling clay, and for each one they measure the mass and the volume."],
+            ["T", "How are you organising the groups?"],
+            ["C", "Ideally they'd work in pairs, so that nobody is left watching. The constraint is the equipment. The technician tells us there are plenty of measuring cylinders, whereas the department owns only ten [[24|electronic balances]], so it will have to be groups of three."],
+            ["T", "That's manageable. And where will they write their measurements?"],
+            ["C", "I'd assumed they would rule a table in their exercise books."],
+            ["T", "In my experience, that takes a class of that age the best part of ten minutes, and it teaches them nothing about density."],
+            ["P", "That's what I said. I'd rather print a [[25|results table]] for each group, with the headings already filled in, so that the time is spent on measuring."],
+            ["T", "I agree. And how does the lesson end?"],
+            ["P", "With a written question that makes them apply the idea to something unfamiliar. I'd suggested asking why an iceberg floats."],
+            ["T", "I'd steer clear of ice. It raises the whole matter of water expanding as it freezes, which deserves a lesson of its own."],
+            ["C", "What about a [[26|steel ship]], then? Steel is roughly eight times as dense as water, and yet the ship stays afloat, because the hull encloses so much air that its overall density is lower."],
+            ["T", "Much better. It forces them to consider the whole object and not merely the material."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["T", "Let's look at the timing. You've allowed ten minutes for the opening, twenty-five for the practical and ten at the end."],
+            ["C", "Is the introduction too long? I wondered whether we were being over-generous."],
+            ["T", "No, ten minutes is reasonable for a demonstration with predictions, and with the printed table I doubt the practical will overrun. You've also protected the discussion at the end, which trainees all too often sacrifice. What you haven't allowed for is that [[27|the quicker groups will have measured everything in fifteen minutes and will then be sitting idle]], and idle twelve-year-olds find their own entertainment."],
+            ["P", "So we need an extension task, such as a mystery object to identify."],
+            ["T", "That would do nicely. Now, the formula. Density equals mass divided by volume. At what point does it appear?"],
+            ["C", "I'd have given it to them at the outset, to be honest, so that they know what the measurements are for."],
+            ["P", "And I argued the opposite, that it could wait until the following lesson, so that this one stays purely practical."],
+            ["T", "And where have you ended up?"],
+            ["C", "Somewhere in between, I suppose. Once they've got their figures, we'll ask each group to divide the mass by the volume and to look at which objects come out above one gram per cubic centimetre, the figure for water, and which below."],
+            ["P", "[[28|They'll see for themselves that the ones above it are the ones that sank, and by that stage the formula is just a name for what they've already done]]."],
+            ["T", "Which is far more likely to stay with them than something copied off the board. How will you know, by the end, what they've actually understood?"],
+            ["C", "I'll ask some questions around the room during the final discussion."],
+            ["T", "By all means, but be realistic about what that tells you: [[29|you'll hear from the four or five who put their hands up, and you'll learn very little about the rest]]. I've no objection to a short quiz, incidentally, since five questions needn't take more than a few minutes. I'd place less trust in homework, because you can never be certain whose work it is."],
+            ["P", "Then the written answer about the ship could serve that purpose, if we collect it in."],
+            ["T", "Precisely. One last question. Is anything about the lesson worrying either of you?"],
+            ["C", "The cans, frankly. If they both sink, the whole lesson collapses."],
+            ["P", "Joel's convinced they will, but I've tried it a dozen times at home and it hasn't let me down once. Nor do I mind the thought of a question I can't answer, since I'll simply say that we'll look it up together. [[30|What keeps me awake is the idea of thirty children on their feet with tubs of water, and whether they'll take any notice of me once they are]]."],
+            ["T", "That's a very common anxiety, and the remedy is routine. Agree a signal for silence before anyone leaves their seat."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "layout": "summary",
+          "title": "The plan for the lesson on density",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "The lesson, for a class of thirty, will begin with a {21} in which two cans of cola are placed in water. Before this, every pupil will be asked to note down a {22} on a small whiteboard. The aim is to expose the widespread {23} that an object's weight alone decides whether it sinks.",
+            "In the practical that follows, pupils will measure a number of objects. As the school has only ten {24}, they will work in groups of three, and to save time each group will be given a printed {25}. Finally, pupils will explain in writing why a {26} is able to float."
+          ],
+          "answers": {
+            "21": ["demonstration"],
+            "22": ["prediction"],
+            "23": ["misconception"],
+            "24": ["electronic balances", "balances"],
+            "25": ["results table"],
+            "26": ["steel ship", "ship"]
+          }
+        },
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What weakness does the tutor identify in the timing of the lesson?",
+              "options": [
+                "The introduction takes up too much time.",
+                "The practical is likely to overrun.",
+                "Too little time is left for the final discussion.",
+                "Some pupils will run out of things to do."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 28,
+              "stem": "What do Joel and Anita finally decide about the formula for density?",
+              "options": [
+                "Pupils will arrive at it through their own results.",
+                "It will be presented at the start of the lesson.",
+                "It will be held back until the next lesson."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "What point does the tutor make about checking what pupils have understood?",
+              "options": [
+                "A quiz would take up too much of the lesson.",
+                "Oral questions reveal what only a few pupils know.",
+                "Homework provides the most reliable evidence."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 30,
+              "stem": "What is Anita most anxious about?",
+              "options": ["being unable to answer a pupil's question", "the demonstration going wrong", "keeping order during the practical"],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The linguistics of politeness",
+      "context": "part of a lecture on the linguistics of politeness",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good afternoon. In this session I want to consider politeness, which may strike you as a matter for books on etiquette and hardly a topic for a linguistics course. In everyday usage, the word suggests good manners: holding a door open, or remembering to say thank you. What interests linguists is something rather broader, namely the choices of wording by which speakers, in every society that has been studied, keep the risk of [[31|conflict]] between them to a minimum. Seen in this way, politeness is not an ornament added to language but one of the principal reasons why we so seldom say exactly what we mean."],
+            ["L", "By far the most influential account is that of Penelope Brown and Stephen Levinson, first published in 1978 and reissued in an expanded form in 1987. Their theory rests on a single notion, that of face. By this they do not mean a person's reputation in the community at large, nor simply their dignity. They define face as the [[32|public self-image]] that every competent adult wishes to claim, and which, crucially, can be maintained only with the cooperation of other people."],
+            ["L", "Face, they argue, has two aspects. Positive face is the desire to be liked and approved of, and to have one's wishes regarded as desirable by others. Negative face, which despite its name carries no suggestion of anything bad, is the desire for [[33|freedom of action]], that is, to go about one's business unimpeded. A good deal of ordinary talk puts one or the other at risk. A criticism damages the hearer's positive face, whereas a request, however trivial, intrudes on the negative face, since it makes a claim on the hearer's time or effort. Utterances of this kind are known as face-threatening acts."],
+            ["L", "How serious is a given threat? According to the model, speakers weigh up three variables. The first is the relative power of the hearer over the speaker, which is why we phrase things more carefully to a manager than to a younger brother. The second is the degree of imposition: asking to borrow a pen is one thing, and asking to borrow a car quite another. The third, which is independent of the other two, is the [[34|social distance]] between the parties, in other words, how well they know one another. The greater the total, the more extensive the politeness that is called for."],
+            ["L", "The speaker then selects a strategy. The most direct, used when urgency outweighs everything else, is the plain command, as in a shouted warning. Alternatively, the speaker may soften the act in one of two ways. Negative politeness, the kind that English speakers tend to think of first, displays a reluctance to impose, through apology, hedging and indirect questions: I'm sorry to bother you, but could you possibly move your bag? Positive politeness works in the opposite direction. Far from holding back, the speaker emphasises the [[35|common ground]] between the two, by means of a nickname, a shared joke or a compliment. Finally, the speaker may do no more than hint, remarking that the room is rather cold in the hope that somebody will shut the window. The attraction of a hint is that, should it be unwelcome, the speaker can always deny having asked for anything."],
+            ["L", "Brown and Levinson were neither the first nor the last to address the subject, and I'd like to devote the rest of the session to five other scholars. To begin with, the notion of face was not their own invention. [[36|They took it, as they readily acknowledged, from the American sociologist Erving Goffman]], who in the 1950s had described the face-work by which people protect their own standing, and one another's, in everyday encounters."],
+            ["L", "Among linguists, the pioneer was Robin Lakoff. In a paper of 1973, at a time when the study of meaning was largely confined to isolated sentences, [[37|she summed up polite behaviour in just three instructions]]: do not impose, give the hearer options, and make the hearer feel good. Which of the three takes priority, she suggested, varies from one culture to another."],
+            ["L", "Ten years later, Geoffrey Leech approached the matter from a different angle. For Leech, [[38|what determines the politeness an utterance requires is how far the act it proposes is to the hearer's advantage or disadvantage]]. An offer of another sandwich can be put quite bluntly, precisely because the hearer profits by it, while an instruction to peel a bucket of potatoes needs a good deal of softening."],
+            ["L", "All of these accounts treat politeness as a strategy which an individual speaker adopts in pursuit of some goal, and it was this assumption that was challenged in the late 1980s by the Japanese linguist Sachiko Ide. In Japanese, she pointed out, a speaker cannot utter even a plain statement of fact without selecting a level of honorific language, and [[39|the selection is dictated by social convention; it is not something the individual is at liberty to decide]]. She termed this discernment, as distinct from volition, and concluded that a theory derived largely from English could not simply be extended to every language."],
+            ["L", "Lastly, it came to be noticed that the whole field had concentrated on harmony and neglected its opposite. In 1996, the British linguist Jonathan Culpeper [[40|turned Brown and Levinson's model upside down in order to analyse rudeness that is fully intended]], drawing some of his examples from army training, where the attack on a recruit's face is the entire point. His work has since given rise to a substantial literature of its own. Next week, we'll consider how children acquire these skills. Thank you."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "sentences",
+          "title": "Brown and Levinson's theory of politeness",
+          "limit": "NO MORE THAN THREE WORDS",
+          "rows": [
+            "For linguists, politeness is essentially a means of making {31} less likely.",
+            "Brown and Levinson describe 'face' as the {32} which a person wants others to accept.",
+            "A person's 'negative face' is their wish to keep their {33}.",
+            "The seriousness of a face-threatening act depends on power, on the size of the imposition and on the {34} separating speaker and hearer.",
+            "A speaker who uses positive politeness draws attention to the {35} that he or she shares with the hearer."
+          ],
+          "answers": {
+            "31": ["conflict"],
+            "32": ["public self-image", "public self image"],
+            "33": ["freedom of action"],
+            "34": ["social distance"],
+            "35": ["common ground"]
+          }
+        },
+        {
+          "type": "match",
+          "from": 36,
+          "to": 40,
+          "lead": "What does the lecturer say about the work of each of the following scholars?",
+          "boxTitle": "Contributions",
+          "options": [
+            "reduced polite behaviour to a small set of rules",
+            "examined language that is designed to cause offence",
+            "compared the way requests are made in several languages",
+            "supplied the concept on which a later theory was founded",
+            "argued that polite forms can be imposed by society and not chosen by the speaker",
+            "related politeness to what the hearer stands to gain or lose",
+            "showed how the choice of pronoun reflects differences in status"
+          ],
+          "items": [
+            { "q": 36, "text": "Erving Goffman", "answer": "D" },
+            { "q": 37, "text": "Robin Lakoff", "answer": "A" },
+            { "q": 38, "text": "Geoffrey Leech", "answer": "F" },
+            { "q": 39, "text": "Sachiko Ide", "answer": "E" },
+            { "q": 40, "text": "Jonathan Culpeper", "answer": "B" }
+          ]
+        }
+      ]
+    }
+  ],
+  "say": { "Sachiko Ide": "Sachiko Eeday", "Robin Lakoff": "Robin Laykoff" }
+}

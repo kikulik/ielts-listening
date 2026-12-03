@@ -1,0 +1,227 @@
+{
+  "id": 27,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Rubber: from the Amazon to the plantation",
+      "paras": [
+        "Long before Europeans reached the Americas, the peoples of the Amazon basin knew that when the bark of certain forest trees was cut, a milky fluid called latex oozed out and dried into a material that stretched, bounced and kept out water. Europe learned of it slowly. In 1736 the French scientist Charles Marie de La Condamine, [[1|who had been sent to South America to measure the shape of the Earth]], dispatched samples to Paris. For decades it remained a curiosity. Its English name dates from 1770, when the chemist Joseph Priestley remarked that a piece of it would rub out pencil marks.",
+        "The first person to build an industry on the material was a Scottish chemist, Charles Macintosh. He found that rubber dissolved in naphtha, a liquid obtained from coal tar, and in 1823 he patented a cloth made by pressing a layer of the solution between two sheets of fabric. The cloth had serious faults, however, and they were the faults of raw rubber itself: [[2|in summer it turned soft and sticky, and in a hard frost it grew stiff and cracked]].",
+        "The remedy was found by Charles Goodyear, [[3|an American who had failed as a hardware merchant]] and had no scientific training. For years, some of them spent in prison for debt, he mixed rubber with every substance he could think of. In 1839 he discovered that rubber heated with sulphur became tough, elastic and indifferent to heat and cold, a process that was named vulcanisation. Goodyear obtained an American patent in 1844, but [[4|an English manufacturer, Thomas Hancock, who had examined pieces of Goodyear's rubber, had taken out a British patent a few weeks earlier]]. Goodyear passed much of the rest of his life in the law courts and died in 1860 owing a great deal of money. The tyre company that carries his name [[5|was founded nearly forty years later by people who had no connection with him]].",
+        "Vulcanised rubber found a thousand uses, but it was the wheel that made it indispensable. In 1888 John Boyd Dunlop, a Scottish veterinary surgeon living in Belfast, fitted air-filled tyres to his young son's tricycle; within a few years the bicycle, and then the motor car, had created a demand that seemed to have no limit. Almost all the world's rubber then came from one species, Hevea brasiliensis, which grew wild in the Amazon forest. Each tapper walked a trail from tree to tree, cutting the bark and collecting the latex, which he hardened over a smoky fire. [[6|He bought his food and tools on credit from the trader who took his rubber]], at prices that kept him permanently in debt. The profits went elsewhere. Manaus, some 1,500 kilometres up the river from the sea, acquired electric street lighting and, in 1896, an opera house built largely of materials shipped from Europe.",
+        "Such wealth invited competition. In 1876 Henry Wickham, an Englishman living in Brazil who had been commissioned by the Royal Botanic Gardens at Kew, gathered some 70,000 Hevea seeds near the town of Santarém and shipped them to London. Hevea seeds soon lose their power to grow, and at Kew fewer than three thousand of them germinated. The seedlings were sent on in sealed cases of [[7|glass]] to the botanic gardens of Ceylon and, afterwards, Singapore.",
+        "For twenty years little came of them. Planters in Malaya were doing well out of other crops and saw no reason to change. That they eventually did so was largely the work of Henry Ridley, who took charge of the Singapore garden in 1888. Ridley showed that a Hevea tree need not be slashed with a hatchet, as was the practice in the Amazon. If a sloping cut was made in the trunk and a thin strip of [[8|bark]] shaved from its lower edge every day or two, the latex would flow steadily for years without harm to the tree. When disease and falling prices ruined [[9|coffee]] in the 1890s, the planters at last took his advice. By 1914 the plantations of Asia were producing more rubber than the forests of the Amazon, and at a fraction of the cost. The price collapsed, and the boom on the river was over.",
+        "Why did Brazil not plant estates of its own? The answer is a disease, South American leaf blight, caused by a fungus that is native to the Amazon. In the forest, where Hevea trees stand far apart, it does limited damage; in a plantation it passes from tree to tree and strips them of their leaves. Its most famous victim was the American car maker Henry Ford, who in 1928 acquired a vast tract of land on the Tapajós river so that he need not depend on Asian producers for the rubber in his [[10|tyres]]. The blight ruined his trees, and in 1945 the estate was sold back to Brazil for a small part of what it had cost. The fungus has never reached Asia, and the rubber-growing countries there rely on strict [[11|quarantine]] to keep it out.",
+        "The success of the plantations created a danger of another kind. When Japan occupied Malaya and the Dutch East Indies in 1942, the Allies lost about nine-tenths of their supply of natural rubber almost overnight. The United States responded with a crash programme to manufacture a synthetic substitute, for which the chief raw material came to be [[12|petroleum]]. Synthetic rubber has not driven out the natural product, however, which is stronger and heats up less under strain: the tyres of [[13|aircraft]], for example, still contain a high proportion of it. Most natural rubber still comes from South-East Asia, much of it from trees descended from the seeds that Wickham sent to Kew."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "La Condamine travelled to South America for the purpose of studying rubber.", "answer": "FALSE" },
+            { "q": 2, "text": "Macintosh's waterproof cloth performed badly in both hot and cold weather.", "answer": "TRUE" },
+            { "q": 3, "text": "Goodyear had been in business before he began to work with rubber.", "answer": "TRUE" },
+            { "q": 4, "text": "Hancock made more money from vulcanised rubber than Goodyear did.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "The Goodyear tyre company was set up by one of Goodyear's descendants.", "answer": "FALSE" },
+            { "q": 6, "text": "Rubber tappers in the Amazon were paid according to the weight of rubber they brought in.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "table",
+          "title": "Rubber as a plantation crop",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Person", "What he did", "What followed"],
+            [
+              "Henry Wickham",
+              "shipped Hevea seeds from Brazil to London in 1876",
+              "most did not grow; the young plants reached Asia in cases made of {7}"
+            ],
+            [
+              "Henry Ridley",
+              "developed a way of tapping in which a narrow piece of {8} was removed every day or two",
+              "planters turned to rubber once {9} had stopped making money for them"
+            ],
+            [
+              "Henry Ford",
+              "started an estate in Brazil to provide rubber for his {10}",
+              "the trees were destroyed by disease and the land was sold at a loss"
+            ]
+          ],
+          "answers": { "7": ["glass"], "8": ["bark"], "9": ["coffee"], "10": ["tyres", "tires"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "What do the rubber-growing countries of Asia depend on to protect their trees from leaf blight? {11}",
+            "What became the main raw material for man-made rubber? {12}",
+            "What form of transport has tyres that still contain a large share of natural rubber? {13}"
+          ],
+          "answers": { "11": ["quarantine"], "12": ["petroleum"], "13": ["aircraft"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Glaciers in retreat",
+      "letters": true,
+      "paras": [
+        "In the summer of 1644 the people of Chamonix, in the French Alps, [[16|asked a bishop to come and bless the glacier]] above their valley. For decades the ice had been creeping down towards them, burying pasture and threatening houses. Their descendants face the opposite problem. The same glacier, the Mer de Glace, has shrunk so far that visitors who once stepped from the mountain railway almost directly onto the ice have in recent years had to descend several hundred steps to reach it. What is happening at Chamonix is happening, with few exceptions, in every mountain range on Earth.",
+        "A glacier is born wherever more snow falls in winter than melts in summer. Year after year the old snow is buried and squeezed until it turns to ice, and when the ice is thick enough it begins to flow slowly downhill under its own weight. In its upper part a glacier gains material; in its lower part, where the air is warmer, it loses it. If the two amounts are equal, the glacier's front stays where it is. If the losses are greater, the glacier thins and its front retreats up the valley. The response is not immediate, for [[18|ice takes many years to travel from the top of a large glacier to the bottom]], so that the position of the front today reflects the climate of past decades and not that of last year.",
+        "The traditional way of measuring these gains and losses is laborious. In spring, researchers dig [[19|pits]] in the snow to find out how much has accumulated over the winter, and drill long [[20|stakes]] into the ice lower down. When they return in autumn, the length of each stake that has emerged shows how much ice has melted. Such work can be carried out on only a few hundred of the world's 200,000 or so glaciers, and those chosen tend to be small and easy to reach. A far fuller picture has come from space. In 2021 a team led by the French glaciologist Romain Hugonnet used pairs of satellite images, taken from slightly different [[21|angles]], to calculate how the [[22|height]] of the surface of almost every glacier on Earth had changed. Between 2000 and 2019, they found, glaciers lost about 270 billion tonnes of ice a year, and they were thinning twice as fast at the end of the period as at the beginning.",
+        "The consequences reach far beyond the mountains. Glaciers hold less than one per cent of the ice on land; nearly all the rest lies in the great ice sheets of Greenland and Antarctica. Yet because glaciers are small and many of them lie in relatively mild climates, they react quickly to warming, and over the period of the study they lost more ice than either ice sheet. Their meltwater accounted for about a [[23|fifth]] of the rise in sea level during those years. A further large share was due not to ice at all but to the [[24|expansion]] of sea water as it warms.",
+        "For many people the more urgent matter is fresh water. In the Andes, in Central Asia and along the rivers that rise in the Himalaya, glaciers act as reservoirs, storing winter snow and releasing it in the hot, dry months when rain is scarce and crops need water most. As a glacier shrinks, the flow of the rivers it feeds at first increases, [[15|because ice built up over centuries is being added to each summer's melt]]. But the increase cannot last. Once the glacier has become too small to sustain it, the flow declines, and it does so in precisely the season when it is most needed. Hydrologists call the turning point 'peak water', and in many valleys of the tropical Andes it is thought to have passed already.",
+        "A retreating glacier can also be dangerous. The ridge of rock and gravel that it leaves behind at its furthest point often acts as a dam, and meltwater collects behind it in a lake. Such dams are loose and unstable; if one gives way, the whole lake may empty within hours. In 1941 a flood of this kind from Lake Palcacocha, high in the Peruvian Andes, destroyed a large part of the town of Huaraz and killed thousands of its inhabitants. Peru has since [[17|lowered the level of dozens of its mountain lakes by cutting channels and tunnels through their dams]], but the lakes are growing in number and size, in the Himalaya above all, faster than engineers can deal with them.",
+        "Can anything be done for the glaciers themselves? In Switzerland, part of the Rhône glacier is [[14|wrapped each summer in white blankets, which reflect sunlight]] and greatly reduce the melting of the ice beneath them. The method works, but it protects only a small area around a tourist attraction, and nobody supposes that it could be applied to an entire mountain range. Nor would an end to warming bring an end to the retreat, since [[25|most glaciers are larger than the present climate can support and would go on shrinking for decades even if temperatures rose no further]]. A study published in 2023 concluded that even if warming is held to 1.5 degrees Celsius above pre-industrial levels, about half of the world's glaciers will have vanished by 2100. Most of those will be small ones, however, and [[26|together they contain only about a quarter of the ice]]; and with every further fraction of a degree, the study found, the losses become markedly greater. The fate of the smallest glaciers is already settled. That of the largest still depends on decisions that have not yet been taken."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "a description of an attempt to shield ice from the sun", "answer": "G" },
+            { "q": 15, "text": "an explanation of why a shrinking glacier may for a time deliver more water than before", "answer": "E" },
+            { "q": 16, "text": "a reference to people seeking religious help against advancing ice", "answer": "A" },
+            { "q": 17, "text": "a mention of engineering work carried out to make a hazard less serious", "answer": "F" },
+            { "q": 18, "text": "an account of how the slow movement of ice delays a glacier's reaction to the weather", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 24,
+          "layout": "summary",
+          "title": "Measuring the loss of ice",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Until recently, scientists relied on fieldwork. They assessed the winter's snowfall from {19} that they had dug, and the summer's melting from {20} fixed in the ice. Only a small minority of glaciers could be studied in this way. A study published in 2021 instead compared pictures taken by satellite from two {21}, which revealed changes in the {22} of the ice surface. It showed that glaciers, though they contain a tiny part of the world's land ice, were responsible for roughly a {23} of the increase in sea level. Another important cause of that increase is the {24} of the water in the oceans as its temperature rises."
+          ],
+          "answers": { "19": ["pits"], "20": ["stakes"], "21": ["angles"], "22": ["height"], "23": ["fifth"], "24": ["expansion"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about the future of glaciers are made in paragraph G?",
+          "options": [
+            "Covering the ice is a method that could be extended to whole mountain ranges.",
+            "Some further loss of ice is unavoidable whatever happens to the climate.",
+            "Keeping warming to 1.5 degrees would save nearly all the glaciers that now exist.",
+            "The amount of future warming will make little difference to the outcome.",
+            "The glaciers expected to disappear hold a smaller share of the ice than their number suggests."
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Can experts predict the future?",
+      "intro": "Forecasts are in constant demand. How far do they deserve to be trusted?",
+      "paras": [
+        "Newspapers, broadcasters and governments have an insatiable appetite for predictions. Economists are asked where interest rates will stand in a year's time, political analysts which governments will fall, scientists what the world will look like in 2050. The answers are given with assurance and reported with respect. What is curious is how seldom anyone goes back to them. [[27|A commentator whose forecast turns out to be wrong is rarely reminded of it, and is invited to give another the following week.]]",
+        "A famous case shows what can happen when a forecast is put to the test. In 1968 the American biologist Paul Ehrlich published The Population Bomb, which declared that the battle to feed humanity had been lost and that hundreds of millions of people would starve to death in the 1970s. Nothing of the kind occurred. The economist Julian Simon, who held that human inventiveness would always find a way round shortages, challenged Ehrlich to a wager. In 1980 Ehrlich [[37|picked five metals whose prices he expected to rise]] as they became scarcer; if they were cheaper, in real terms, ten years later, he would pay Simon the difference. [[31|In 1990 all five were cheaper, and Ehrlich sent a cheque.]] Simon's admirers treated the result as proof of his theory. It was nothing of the sort. Later studies have shown that [[28|in many other ten-year periods of the twentieth century the same metals rose in price]], and Simon would have lost. Each man was certain; one of them was fortunate in his dates.",
+        "The most thorough inspection of expert forecasts was carried out by Philip Tetlock, a psychologist then at the University of California. Beginning in the mid-1980s, he persuaded 284 people who earned their living by commenting or advising on political and economic trends to make predictions, tens of thousands in all, about questions with definite answers. The results, published in 2005, were humbling. [[29|Taken together, the experts were scarcely more accurate than if they had picked their answers at random]]; Tetlock compared them to a chimpanzee throwing darts. Simple rules such as 'expect no change' did at least as well. [[32|Specialists were no better at forecasting in their own field than in fields they knew less about.]] And the experts most in demand from journalists tended to have the poorest records of all.",
+        "Tetlock was less interested in the average, however, than in the differences. He divided his experts into hedgehogs and foxes, borrowing the terms from the philosopher Isaiah Berlin, [[38|who had used them in an essay on the novelist Tolstoy]] and had himself found them in a line by an ancient Greek poet. The hedgehog 'knows one big thing': he explains everything by a single grand theory and is seldom troubled by doubt. The fox 'knows many things': she draws on scraps of knowledge from many sources, changes her mind when the facts change. The foxes were consistently the better forecasters. Unhappily, [[33|it is the hedgehog whom television prefers, for a bold and simple message makes a better programme than a list of qualifications]].",
+        "It would be wrong to conclude that prediction is impossible. Weather forecasters were once a standing joke, yet a forecast for five days ahead is now as reliable as a forecast for three days ahead was some decades ago. Better instruments and faster computers are part of the explanation, but so is the nature of the work. [[34|A meteorologist who announces a seventy per cent chance of rain]] learns the next day whether it rained, and over a year can discover whether it rained on seventy per cent of such occasions. [[30|Few other forecasters receive correction so promptly or so often.]] Even here there is a limit. In the 1960s the American meteorologist Edward Lorenz found that when he fed very slightly different starting figures into a computer model of the atmosphere, the forecasts it produced soon bore no resemblance to one another. Since no measurement is perfectly exact, [[39|there is a horizon, of perhaps two weeks, beyond which the weather on a given day cannot be foretold]].",
+        "Tetlock's later work suggests that the forecasting of human affairs can be improved in a similar way. In 2011 an American intelligence research agency launched a tournament in which teams competed to forecast world events, and Tetlock recruited several thousand volunteers to take part. A small proportion of them, whom he called 'superforecasters', proved remarkably and persistently accurate. They had no access to secret information, and [[35|what set them apart was less brilliance than habit]]: they expressed their views as probabilities, adjusted them a little at a time as news came in, and kept a record of how they had done. Yet the questions they answered looked no more than a year or so ahead, and [[40|Tetlock himself accepts that when questions reach further than a few years into the future, the accuracy of any forecaster falls away towards chance]].",
+        "None of this means that experts should be ignored. [[36|To understand how the world is at present is a different skill from knowing what it will become, and a geologist or an economist may be an excellent guide to the first without being any guide to the second.]] What the evidence does suggest is how a forecast ought to be received. It should state a probability and a date, so that it can afterwards be shown to have been right or wrong; the person who offers it should be able to point to a record; and great confidence should be taken as a warning, not a recommendation. As for the distant future, which no method has yet been shown to reveal, the sensible course is not to predict it but to prepare for more than one version of it."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make in the first paragraph?",
+              "options": [
+                "Forecasts are in less demand than they used to be.",
+                "Scientists make better forecasts than economists do.",
+                "People who make predictions in public are seldom held responsible for their mistakes.",
+                "The media treat forecasts with too little respect."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "What does the writer say about the bet between Ehrlich and Simon?",
+              "options": [
+                "It was proposed by Ehrlich as a way of defending his book.",
+                "Its outcome might well have been different if it had been made at another time.",
+                "It was concerned with the future price of food.",
+                "It demonstrated that Simon's view of natural resources was sound."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 29,
+              "stem": "According to the writer, Tetlock's study found that the experts as a group",
+              "options": [
+                "performed hardly better than guesswork would have done.",
+                "were more reliable on economic questions than on political ones.",
+                "avoided questions to which there was a clear answer.",
+                "became more accurate as the study went on."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "The writer discusses weather forecasters in order to show that",
+              "options": [
+                "forecasts expressed as percentages are easily misunderstood.",
+                "the public's low opinion of forecasters is deserved.",
+                "computers now matter more than human judgement.",
+                "forecasting improves where results are checked quickly and regularly."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 31,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 31, "text": "Ehrlich changed his opinions about natural resources after losing the bet.", "answer": "NOT GIVEN" },
+            { "q": 32, "text": "The experts in Tetlock's study were at their most accurate when dealing with their own specialism.", "answer": "NO" },
+            { "q": 33, "text": "Broadcasters favour the kind of expert who expresses certainty.", "answer": "YES" },
+            { "q": 34, "text": "Meteorologists were the first forecasters to express their predictions as percentages.", "answer": "NOT GIVEN" },
+            { "q": 35, "text": "The superforecasters owed their success more to their ways of working than to exceptional ability.", "answer": "YES" },
+            { "q": 36, "text": "The repeated failure of forecasts shows that expert knowledge is of little value.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 37,
+          "to": 40,
+          "lead": "Look at the following statements (Questions 37–40) and the list of people below. Match each statement with the correct person, A–E.",
+          "boxTitle": "List of People",
+          "options": ["Paul Ehrlich", "Julian Simon", "Philip Tetlock", "Isaiah Berlin", "Edward Lorenz"],
+          "items": [
+            { "q": 37, "text": "He lost money because the cost of certain materials did not move as he had predicted.", "answer": "A" },
+            { "q": 38, "text": "He applied a distinction between two kinds of mind to the study of a writer of fiction.", "answer": "D" },
+            { "q": 39, "text": "He showed that tiny inaccuracies in the initial data restrict how far ahead a forecast can reach.", "answer": "E" },
+            { "q": 40, "text": "He conceded that even the most skilful forecasters lose their advantage over longer periods.", "answer": "C" }
+          ]
+        }
+      ]
+    }
+  ]
+}

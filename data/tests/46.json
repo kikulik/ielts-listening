@@ -1,0 +1,368 @@
+{
+  "id": 46,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Planning a new kitchen",
+      "context": "a couple talking to a kitchen designer in a showroom",
+      "speakers": {
+        "D": { "name": "Priya", "g": "f", "accent": "gb" },
+        "M": { "name": "Simon", "g": "m", "accent": "gb" },
+        "W": { "name": "Dana", "g": "f", "accent": "us" }
+      },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["D", "Good morning, and welcome to Harlow Kitchens. I'm Priya, one of the designers. How can I help?"],
+            ["M", "Morning. We're Simon and Dana Reeve. We've finally decided to replace our kitchen, and we thought we'd talk it through before committing ourselves to anything."],
+            ["D", "Very wise. Have a seat, and I'll make some notes as we go. Could you give me a rough idea of the room?"],
+            ["W", "Sure. It's a long, narrow room at the back of the house, and I measured it last night. The wall with the window in it is 290 centimetres, and the one that most of the units would go along, opposite the door, came out at [[1|412]]."],
+            ["D", "That's a decent run of cupboards. And is there anything in the room that we'd have to design around?"],
+            ["M", "Well, there's a radiator under the window, which I assume we're stuck with."],
+            ["D", "Not necessarily. A plumber can shift a radiator in a morning, and for that matter, the sink can go more or less wherever you'd like it. What we'd be very reluctant to touch is anything connected to the gas supply."],
+            ["W", "That would be the [[2|boiler]], then. It's on the wall in the corner, and it was only installed two years ago."],
+            ["D", "Then we'll build a tall cupboard round it, so that it's out of sight. Have you had any thoughts about the style you're after?"],
+            ["W", "I was very taken with the dark walnut doors on the kitchen by the entrance, though Simon pointed out that our room doesn't get a great deal of light."],
+            ["M", "It faces north, so anything dark would make it feel like a cave. I'd assumed we'd end up with something painted, in white or cream, until we saw the [[3|oak]] ones over there, which are pale enough to keep the room bright and a good deal warmer to look at than paint."],
+            ["W", "I have to admit they've grown on me. Let's put those down."],
+            ["D", "Good. And for the worktop? It accounts for a surprisingly large proportion of the budget."],
+            ["M", "What would you recommend? We cook a lot, and we're not especially careful."],
+            ["D", "In that case, I'd steer you away from marble, however lovely it looks in the magazines, because it marks the moment you spill wine on it. Laminate is the economical option, although a hot pan will ruin it in seconds. For people who cook as much as you do, [[4|granite]] is hard to beat. It's practically impossible to scratch, and heat doesn't affect it at all."],
+            ["M", "Then I think we'd regret choosing anything else."],
+            ["D", "I think you would. The next step is for one of our surveyors to come and measure up properly. Could I take the address?"],
+            ["M", "It's 9 Tavener Lane."],
+            ["D", "Is that Taverner, like someone who keeps a tavern?"],
+            ["M", "Not quite. There's only one R in it, right at the end. It's [[5|Tavener]]. T-A-V-E-N-E-R."],
+            ["D", "Thank you. And when would suit you? The surveyor's in your part of town on Tuesdays and Fridays, and the earliest dates I can offer in March are Friday the 14th or the following Tuesday, the 18th."],
+            ["W", "I'm away at a conference until the 15th, and I'd really like to be there when he comes, so it'll have to be the [[6|18th]]."],
+            ["D", "That's fine. He'll need about an hour."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["M", "Could you give us even a rough idea of what all this is likely to come to?"],
+            ["D", "With the doors and the worktop you've chosen, you'd be looking at somewhere in the region of £11,500. That covers the units, the worktop and the fitting, and it also covers the plumbing, which people are often surprised by."],
+            ["W", "So what's left out, apart from the appliances?"],
+            ["D", "The only thing of any significance is the [[7|electrical work]]. By law, that has to be approved by a registered electrician, so we leave it to you to arrange. And should any plastering turn out to be necessary, our own fitters do it as part of the job."],
+            ["M", "And what happens once the surveyor's been?"],
+            ["D", "Within about a week, you'll receive a [[8|scale drawing]] of the new kitchen, showing every unit in position, together with a firm quotation. For some years, we produced computer images that you could, as it were, walk through, though they told you very little that the drawing doesn't."],
+            ["W", "How long would we be without a kitchen? That's the part I'm dreading."],
+            ["D", "The fitting itself normally takes eight working days. Most of our customers get by perfectly well with their own kettle and microwave in another room. What they tend to miss is running water, which is why we lend out a [[9|temporary sink]], which the fitters plumb in on the first morning."],
+            ["W", "That would make a real difference. We'd been planning to wash up in the bath."],
+            ["M", "And how does payment work? I imagine you want some of it in advance."],
+            ["D", "We ask for a deposit of 25% when you place the order, and a further 50% falls due on the day of delivery. The balance isn't payable when the fitters leave, as you might expect, or even when the invoice arrives. It's only requested after you've gone round the kitchen with our inspector and signed a [[10|completion certificate]] to say that you're satisfied with everything."],
+            ["M", "That seems very fair."],
+            ["W", "It does. Shall we go ahead and book the survey, then?"],
+            ["D", "I'll put you in the diary this minute. In the meantime, have a think about handles, because there are over forty to choose from."],
+            ["M", "Forty? We'd better sit down again."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "notes",
+          "title": "Kitchen consultation: Mr and Mrs Reeve",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# The room",
+            "- longer wall measures {1} cm",
+            "- the {2} cannot be moved",
+            "# Decisions made",
+            "- cupboard doors: {3}",
+            "- worktop: {4} (the most hard-wearing option)",
+            "# Home survey",
+            "- address: 9 {5} Lane",
+            "- date: {6} March"
+          ],
+          "answers": { "1": ["412"], "2": ["boiler"], "3": ["oak"], "4": ["granite"], "5": ["Tavener"], "6": ["18th", "18"] }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "sentences",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Apart from appliances, the estimate does not include any {7}.",
+            "Following the survey, the company will send the couple a {8} and a fixed price.",
+            "While their kitchen is being fitted, customers can borrow a {9}.",
+            "The last instalment is paid once the couple have put their names to a {10}."
+          ],
+          "answers": { "7": ["electrical work"], "8": ["scale drawing", "drawing"], "9": ["temporary sink"], "10": ["completion certificate"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Marshalling a charity cycle ride",
+      "context": "an organiser briefing volunteer marshals before a charity cycle ride",
+      "kind": "talk",
+      "speakers": { "C": { "name": "Colin", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["C", "Good evening, everyone, and thank you for giving up a Thursday evening as well as most of your Sunday. I'm Colin Pryce, and I organise the Wendale Fifty on behalf of the hospice. A good many of you have marshalled for us before, though enough is different this time that I'd ask you to bear with me."],
+            ["C", "Let me begin with the scale of the thing. When the ride started, we were delighted to attract 300 cyclists. This year, we set a ceiling of 1,500 places, largely because the showground can't park any more cars than that, and by the time entries closed on Monday night, [[11|1,340]] people had registered, which is some 200 more than we've ever had."],
+            ["C", "As for timings, the first group of riders will be released from the showground at 8.30, and the rest follow in waves at ten-minute intervals. Those of you posted on the first half of the route need to be standing at your junction, with your equipment, by [[12|7.45]] at the latest, which means collecting your pack from the marshals' tent when it opens at 7 o'clock."],
+            ["C", "It's worth being clear about what a marshal is and is not. You're there to direct riders and to warn them of hazards. What you are not is a police officer. However helpful it might seem at a busy junction, you have no legal authority to [[13|stop traffic]], and if you step into the road and hold up your hand to a car, you're putting yourself at risk, and the event's insurance along with you."],
+            ["C", "In your pack, you'll find a high-visibility jacket, a radio, a whistle and a red flag. The whistle is for getting the attention of a fellow marshal further along the road. Should there be something ahead that they need to slow down for, a fallen branch, say, or a patch of gravel, hold the [[14|red flag]] out at arm's length, where they can see it in good time."],
+            ["C", "Riders will be able to stop for water and a great deal of cake at roughly the halfway point. Those of you who were with us before will remember the queues outside the village hall in Ashby, which simply wasn't built for a thousand cyclists. The owners of the [[15|garden centre]] a mile further on have very generously offered us their car park and their toilets, so that's where the feed station will be."],
+            ["C", "Finally, when can you go home? Please don't judge it by the clock, or by the fact that nobody has come past for a quarter of an hour, because it's precisely the slow, tired riders at the back who most need you. The very last cyclist will be followed by our [[16|support van]], which is white and has a large sign reading End of Ride in the rear window. Once that has gone by, and not before, you're free to stand down."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["C", "Let me turn to the route, since there's been a certain amount of rumour. The distance is unchanged at fifty miles, and despite a suggestion that we might end at the hospice itself, riders will start and finish at the showground exactly as before. Several residents asked us to keep the ride out of the town centre on a Sunday morning, and I have some sympathy with them, though the council wouldn't approve the only alternative, so we'll be coming through the market square as usual. What is different is that the old stone bridge at Ferring is closed for repairs until the autumn. [[17|Riders will therefore be sent over the new cycle bridge half a mile downstream]]."],
+            ["C", "If I had to name the one place that worries me, it would be the junction where Mill Lane meets the main road. People tend to assume the danger there is speed, and it's true that there's a long descent on the route, although that comes two miles later; riders reach Mill Lane at the top of a climb, barely moving. Nor is it the state of the road, which was resurfaced in the spring. The difficulty is that [[18|a high hedge on the bend conceals anything approaching from the right until it's almost upon you]]."],
+            ["C", "Every year, a handful of cyclists who haven't paid tag along, and you'll recognise them by the absence of a number on the handlebars. I'm often asked what should be done about them. Some marshals would like to send them off the route, and you can't, because it's a public road. Others conscientiously radio the control tent each time one passes, which ties up a channel we may need for something serious, or try to take down a description. My advice is to [[19|treat them precisely as you would any other road user and let them go by]]."],
+            ["C", "And so to the end of the day. In previous years, we asked you to carry your radio and flag back to the showground, and then to stay for a meeting at which we went over the day. The second, frankly, was attended by about five people. This time, your sector leader will collect the equipment from you at your post, and the meeting has been dropped. The signs, incidentally, will be taken down by the scouts on Monday. [[20|The one thing I would ask is that you complete the short questionnaire we'll be emailing on Sunday evening]], since it's the only means we have of finding out what went wrong at junctions we never saw."],
+            ["C", "That's everything from me. Please find your sector leader before you leave tonight, and get an early night on Saturday. Thank you all."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 16,
+          "layout": "sentences",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "The number of people who have entered this year's ride is {11}.",
+            "Marshals on the first half of the route must be in position by {12}.",
+            "Marshals are reminded that the law does not allow them to {13}.",
+            "To make riders reduce their speed, marshals should hold out a {14}.",
+            "This year, riders can get refreshments at a {15}.",
+            "A {16} with a sign in its window tells marshals that they may leave."
+          ],
+          "answers": {
+            "11": ["1,340", "1340"],
+            "12": ["7.45", "7.45 am", "7:45", "7:45 am"],
+            "13": ["stop traffic"],
+            "14": ["red flag", "flag"],
+            "15": ["garden centre", "garden center"],
+            "16": ["support van", "van", "white van"]
+          }
+        },
+        {
+          "type": "mcq",
+          "from": 17,
+          "to": 20,
+          "items": [
+            {
+              "q": 17,
+              "stem": "What is different about the route this year?",
+              "options": [
+                "It covers a shorter distance.",
+                "It ends at a new location.",
+                "It crosses the river in a different place.",
+                "It no longer passes through the town centre."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 18,
+              "stem": "Why does the organiser regard the Mill Lane junction as dangerous?",
+              "options": ["Road users cannot see each other in time.", "Cyclists arrive there too fast.", "The road is in poor condition."],
+              "answer": "A"
+            },
+            {
+              "q": 19,
+              "stem": "What should marshals do about cyclists who have not registered for the ride?",
+              "options": ["tell them to leave the route", "inform the control tent", "make a note of what they look like", "take no action"],
+              "answer": "D"
+            },
+            {
+              "q": 20,
+              "stem": "What are marshals asked to do once the ride is over?",
+              "options": [
+                "return their equipment to the showground",
+                "give their views on the event in writing",
+                "attend a meeting to review the day",
+                "help to remove the signs"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A field study of hedgerows",
+      "context": "two ecology students discussing their field study of hedgerows",
+      "kind": "discussion",
+      "speakers": { "I": { "name": "Isla", "g": "f", "accent": "gb" }, "T": { "name": "Tyler", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["I", "Right, Tyler, the report's due a week on Friday, so let's agree on what we're going to say about each of the three hedges."],
+            ["T", "Good idea. Shall we start with the one beside the main road?"],
+            ["I", "Yes. So that's predominantly hawthorn, about a metre and a half high, and the thing that distinguishes it is the management regime. According to the farmer, a contractor comes with a mechanical flail every [[21|autumn]], as soon as the harvest is in and the machinery's free, whereas the conservation guidance we consulted recommends holding off until the end of the winter."],
+            ["T", "By which point the wildlife would have had the benefit of it through the coldest months. And that showed up in our data, didn't it? I'd assumed that such severe cutting would suppress flowering, yet there was a reasonable amount of blossom in May. It was when we went back in November that the contrast became obvious: on the roadside hedge there were hardly any [[22|berries]], while the other two were covered in them."],
+            ["I", "Which matters, because thrushes and other wintering birds depend on them. I'd leave our bird counts for that hedge out, incidentally."],
+            ["T", "So would I. With lorries going past every few seconds, I doubt we heard half the calls."],
+            ["I", "Then there's the second hedge, along the farm track, which was laid five years ago."],
+            ["T", "We should explain hedge-laying for whoever marks this. The stems are partly cut through near the base and bent over at an angle, so that they carry on growing and form a dense barrier right down to the ground."],
+            ["I", "And it's that density at the base which I think accounts for our main finding there. I'd expected nesting birds to be what set it apart, and in the event, we counted virtually the same number of nests as in the third hedge. Where it was clearly ahead was in signs of small [[23|mammals]]: gnawed hazelnut shells, droppings, and tunnels through the grass."],
+            ["T", "It was also the hardest of the three to work on. We'd pushed a bamboo cane into the ground every twenty metres to mark our sampling points, and when we came back a fortnight later, half of them had vanished."],
+            ["I", "I was convinced it was walkers, since there's a public footpath along the track, and you thought the farmer had flattened them with his tractor. It took a third visit before we caught the [[24|sheep]] from the neighbouring field pulling them out and chewing the tape."],
+            ["T", "And then the third one, the old parish boundary. Nobody seems to have managed it for decades, so strictly speaking, it's turning into a line of trees. It's six or seven metres tall in places, and yet it's so thin at the bottom that there are [[25|gaps]] every few paces which you could walk straight through."],
+            ["I", "It did have the greatest number of woody species, though: eleven in our thirty-metre sections, against five in the roadside hedge."],
+            ["T", "As you'd predict at that age. The trouble was reaching any of it. I thought binoculars would be enough for identifying what was in the canopy, and they were useless once the leaves overlapped. The department has a long-handled cutter, which was out on loan for the entire month."],
+            ["I", "So it wasn't until the farmer lent us his [[26|ladder]] that we could collect proper samples from the upper branches."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["T", "So what can we legitimately conclude?"],
+            ["I", "Nothing that three hedges can't support. I think the effect of yearly cutting is the safest one. If the berries never form, there's nothing for birds to eat through the winter, and that's consistent with every paper we've read."],
+            ["T", "I'm comfortable with that. [[27|Cutting that often deprives wildlife of food]], and I don't see how anyone could dispute it. What about the roadside hedge having so few species? My instinct is that exhaust fumes are damaging the plants."],
+            ["I", "It may well be true, yet we never measured air quality, and the flail could explain it just as easily."],
+            ["T", "Fair enough. I'll drop it. Then there's the nesting. Couldn't we say that laying a hedge makes it more attractive to birds than leaving it alone?"],
+            ["I", "On what evidence? The nest counts were practically identical. If anything, our data undermine that idea."],
+            ["T", "True. The relationship between age and diversity is on firmer ground, surely. The oldest hedge had more than double the woody species of the youngest."],
+            ["I", "Yes, [[28|I'd include that, and it agrees with the historical rule of thumb]] that a hedge gains roughly one woody species a century, crude as that rule is."],
+            ["T", "And the gaps? The literature makes a great deal of hedges acting as corridors, with breaks in them preventing animals from moving through the landscape."],
+            ["I", "It does, and I wouldn't be surprised if that were happening on the boundary hedge. We didn't follow a single animal, though, so anything we said would be speculation."],
+            ["T", "All right. Two firm conclusions, then."],
+            ["I", "The last section is recommendations for further work. What would we do differently with more time and money?"],
+            ["T", "The obvious weakness is sample size. [[29|A follow-up ought to cover a far larger number of hedges]], say ten under each kind of management."],
+            ["I", "That has to go in. I'd also thought about recommending a full twelve months of recording, in place of our visits in spring and autumn."],
+            ["T", "Would it add much? The breeding season and the fruiting season are the periods that matter for what we're asking, and we covered both."],
+            ["I", "You're probably right. What about recruiting volunteers from the village? The wildlife trust does that for its surveys."],
+            ["T", "It does, and then spends half its time checking their identifications. With plants as similar as some of ours, I wouldn't trust the results."],
+            ["I", "No, nor would I. I noticed you'd written the word drone in the margin of the notebook."],
+            ["T", "I had. It could measure a kilometre of hedge in ten minutes. Then I looked into what the licence and the equipment would cost, and it's out of the question."],
+            ["I", "Pity. What I regret most is that our mammal evidence is all indirect. Something was eating those hazelnuts, and we can't say what."],
+            ["T", "[[30|Motion-triggered cameras at the base of each hedge would settle that]], and the department already owns a dozen."],
+            ["I", "Good, then those are our two."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "layout": "table",
+          "title": "Hedgerow field study",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Hedge", "Management", "Main finding", "Practical difficulty"],
+            ["1 beside the main road", "cut by machine every {21}", "hardly any {22} for birds in winter", "bird calls drowned out by traffic"],
+            ["2 along the farm track", "laid five years ago", "most evidence of small {23}", "sampling markers removed by {24}"],
+            [
+              "3 old parish boundary",
+              "none for decades; frequent {25} at ground level",
+              "highest number of woody species",
+              "upper branches reached only with the farmer's {26}"
+            ]
+          ],
+          "answers": { "21": ["autumn"], "22": ["berries"], "23": ["mammals"], "24": ["sheep"], "25": ["gaps"], "26": ["ladder"] }
+        },
+        {
+          "type": "multi",
+          "from": 27,
+          "to": 28,
+          "stem": "Which TWO conclusions do the students decide their data can support?",
+          "options": [
+            "Hedges cut annually provide less food for wildlife.",
+            "Vehicle emissions reduce the number of plant species.",
+            "Birds prefer laid hedges to unmanaged ones for nesting.",
+            "The age of a hedge is related to the variety of its plants.",
+            "Breaks in a hedge stop animals travelling along it."
+          ],
+          "answer": ["A", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 29,
+          "to": 30,
+          "stem": "Which TWO recommendations for future research will the students make?",
+          "options": [
+            "surveying over a complete year",
+            "including many more hedges",
+            "asking local residents to help collect data",
+            "taking measurements from the air",
+            "using automatic cameras to record animals"
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The origins of money",
+      "context": "part of a lecture on the origins of money",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good afternoon. Today's question sounds as though it ought to have a simple answer: where did money come from? If you open almost any introductory economics textbook, you'll find the same account. People once exchanged goods directly, a practice we call barter. Barter was inconvenient, because the person who had what you wanted might not want what you had, and so communities settled on a single commodity that everyone would accept, and money was born."],
+            ["L", "This account is usually traced to Adam Smith, whose book The Wealth of Nations, published in [[31|1776]], asks us to picture a butcher, a brewer and a baker struggling to trade with one another. Smith did not invent the idea, for Aristotle had sketched something similar some two thousand years earlier, yet it was Smith's version that became the orthodoxy."],
+            ["L", "The difficulty is that it appears to be a story about an imaginary past. Smith offered it as a piece of reasoning, without evidence, and when anthropologists subsequently went looking for a society that ran its everyday affairs by barter, they failed to find one. What they found was that, within a village, among neighbours and relatives, people rarely exchanged anything on the spot. They gave, they shared, and they remembered who owed what to whom. Barter in the strict sense did occur, and it was conducted almost exclusively with [[32|strangers]], people whom one might never meet again and could not trust to return a favour."],
+            ["L", "If barter did not come first, what did? The most persuasive answer, on the evidence we have, is credit, and the best documented case is ancient Mesopotamia, in what is today Iraq. Around five thousand years ago, the administrators of the great temples needed a way of keeping track of the grain, wool and labour that passed through their hands, and they adopted a standard unit of account, the shekel. A shekel was not a coin. It was a fixed weight of silver, a little over eight grams, and [[33|60]] of them made up a larger unit known as the mina, in keeping with the Mesopotamian habit of counting in sixties. One shekel was set as the equivalent of a fixed measure of barley, so that anything at all could be given a price."],
+            ["L", "What is striking is how little of that silver ever changed hands. It sat, for the most part, in the temple treasuries. Ordinary people bought their beer, paid their rent and borrowed seed on account, and clay tablets listing such debts survive in their thousands. The sums were calculated in silver and settled, as a rule, in barley, and they were not settled week by week, or at the turn of the year. They fell due at [[34|harvest time]], the one moment at which a farming household had anything to pay with. Money, in other words, existed as a system of accounting long before it existed as a thing in anyone's purse."],
+            ["L", "A much later example makes the same point more vividly. On the Pacific island of Yap, wealth was traditionally held in the form of enormous stone discs, some of them taller than a person. The stone is not found on Yap itself. It is [[35|limestone]], quarried on the islands of Palau, several hundred kilometres away. Because the largest discs were too heavy to move, they stayed where they were when they changed owners; it was enough that everyone knew to whom each one belonged."],
+            ["L", "So where do coins come into the picture? The earliest we know of were struck around 600 BC in the kingdom of Lydia. Because the Greek cities adopted the invention so quickly, it is often assumed that Lydia was part of Greece. In fact, it lay in the west of what is today [[36|Turkey]]. These first coins were made of electrum, a naturally occurring mixture of gold and silver, and what turned a lump of metal into a coin was the stamp upon it. Greek cities would later choose emblems of their own, an owl in the case of Athens and a turtle on the island of Aegina. The Lydian pieces bore the head of a [[37|lion]], the emblem of the kingdom's rulers, and it served as a guarantee that the weight was what it claimed to be."],
+            ["L", "In China, coinage developed along a path of its own. The earliest metal money there took the form of miniature tools, small spades and knives cast in bronze. When the first emperor unified the country in 221 BC, he imposed a single standard, a round bronze coin with a square hole in the centre, and that design remained in use for some two thousand years. The hole had a practical value: coins could be threaded on a [[38|string]], commonly a thousand at a time, and carried or counted as a single unit."],
+            ["L", "It was also in China that paper money first appeared, and the reason was weight. Throughout most of the empire, coins were bronze. In the western province of Sichuan, where copper was scarce, they were cast in [[39|iron]], which was worth so little that even a modest purchase called for more coins than a person could comfortably carry. Around a thousand years ago, merchants in the province began leaving their coins with trusted firms and trading the paper receipts in their place, and within a few decades, the state was issuing such notes itself."],
+            ["L", "Europe was slow to follow. The first European banknotes were not issued until 1661, in Sweden. Sweden had rich copper mines and little silver, and its money therefore did not consist of coins in any ordinary sense. It consisted of rectangular copper [[40|plates]], the largest of which weighed nearly twenty kilograms, and it is hardly surprising that customers preferred a piece of paper."],
+            ["L", "What I'd like you to take away today is that the textbook sequence, barter, then money, then credit, is very probably the reverse of what took place. Credit seems to have come first, and coins many centuries afterwards."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "In which year did the book that made the barter theory widely accepted appear? {31}",
+            "According to anthropologists, who did people mostly barter with? {32}",
+            "How many shekels were there in one mina? {33}",
+            "At what point in the year were debts normally repaid in Mesopotamia? {34}",
+            "What kind of rock is the traditional money of Yap made of? {35}"
+          ],
+          "answers": { "31": ["1776"], "32": ["strangers"], "33": ["60", "sixty"], "34": ["harvest time", "(at) harvest", "(the) harvest"], "35": ["limestone"] }
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "table",
+          "title": "Early forms of money",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Form of money", "Where and when", "Key details"],
+            ["coins of electrum", "Lydia, in present-day {36}, around 600 BC", "stamped with the head of a {37}"],
+            ["round bronze coins", "China, standardised in 221 BC", "a square hole, so that coins could be carried on a {38}"],
+            ["paper notes", "Sichuan, China, about 1,000 years ago", "began as receipts for heavy {39} coins"],
+            ["banknotes", "Sweden, 1661", "issued in place of copper {40} of up to 20 kg"]
+          ],
+          "answers": { "36": ["Turkey"], "37": ["lion"], "38": ["string"], "39": ["iron"], "40": ["plates"] }
+        }
+      ]
+    }
+  ]
+}

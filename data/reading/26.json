@@ -1,0 +1,234 @@
+{
+  "id": 26,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The age of the airship",
+      "paras": [
+        "The balloon, invented in France in 1783, could carry people into the sky, but it could take them only where the wind happened to be blowing. For the next hundred years inventors tried to produce an 'airship': a balloon that could be steered. The first to succeed, after a fashion, was the French engineer Henri Giffard, who in 1852 hung a small steam engine beneath a cigar-shaped bag of hydrogen and travelled some 27 kilometres from Paris at about ten kilometres an hour. [[1|His engine was too feeble to bring him back against the wind.]] It was not until 1884 that an airship, driven by an electric motor, completed a flight that ended where it had begun.",
+        "The man whose name became attached to the airship was a retired German army officer, Count Ferdinand von Zeppelin. As a young man he had [[2|gone up in a balloon while visiting the United States]], and in later life he became convinced that large airships would be of military value. Earlier craft had been simple bags, kept in shape by the pressure of the gas inside them. Zeppelin's design was rigid: a framework of aluminium girders covered with fabric, inside which the hydrogen was held in a row of separate [[7|cells]], so that damage to one would not empty the rest. His first airship, 128 metres long, rose from a floating shed on Lake Constance in July 1900 and stayed in the air for about twenty minutes. Its successors did better, but in 1908 one of them was torn from its moorings in a storm and burned. What looked like the end proved the opposite. [[3|The German public, unasked, sent in more than six million marks]], and the count was able to found a company to build airships in quantity.",
+        "In 1909 an associated company, known as DELAG, became the world's first airline. Most of its flights were pleasure trips over German towns, but [[4|by the outbreak of war in 1914 it had carried more than 30,000 people without injuring one of them]]. The war showed another side of the machine. From 1915 Zeppelins crossed the North Sea by night to bomb British towns, London among them, and at first the defenders could do little against them. Then, in 1916, British fighter aircraft were given [[8|bullets]] that set fire to the hydrogen, and the raiders began to fall in flames. As a weapon the airship was finished.",
+        "As a means of transport, however, its best years lay ahead, for no aeroplane of the 1920s could carry passengers across an ocean. In July 1919 a British airship, the R34, flew from Scotland to New York and back to Britain, [[5|the first return crossing of the Atlantic by air]]. The most successful airship of all was the Graf Zeppelin, completed in 1928 under the count's successor, Hugo Eckener. In 1929 it flew round the world in 21 days, and from the early 1930s it ran a regular service between Germany and [[11|Brazil]]. By the time it was retired it had flown more than a million and a half kilometres and crossed the oceans well over a hundred times.",
+        "Other nations were less fortunate. Britain's R101, bound for India on its first long voyage, came down on a hillside in northern France in October 1930 and caught fire, killing 48 of the 54 people on board; the British government gave up airships soon afterwards. The United States Navy built two huge airships filled not with hydrogen but with helium, a gas which cannot burn and of which the United States was then almost the only producer. Both were lost at sea in [[9|storms]], in 1933 and 1935.",
+        "The Hindenburg, which entered service in 1936, was the largest aircraft that has ever flown, 245 metres from nose to tail. It had been designed for helium, but American law forbade the export of the gas, and it flew on hydrogen. In its first season it made ten return crossings of the North Atlantic, each taking about two and a half days, roughly half the time needed by an ocean liner. Its passengers, of whom there were at first only fifty, had cabins, a dining room, a lounge with a piano built largely of [[10|aluminium]] to save weight, and even a smoking room, sealed off by an airlock so that no stray hydrogen could enter. There, and nowhere else, they might smoke, using the single [[12|lighter]] provided.",
+        "On 6 May 1937, as the Hindenburg came in to land at Lakehurst in New Jersey after its first North Atlantic crossing of the year, flame appeared near its tail. In little more than half a minute the whole ship had burned. Remarkably, [[6|62 of the 97 people on board survived]], but the scene had been filmed by newsreel cameras and described, in a voice breaking with emotion, by a radio reporter, and public confidence in the airship did not recover. The fire is generally thought to have begun when a spark of static electricity ignited hydrogen leaking from one of the cells.",
+        "In truth the airship was already doomed. Aeroplanes were improving rapidly, and in 1939 [[13|flying boats]] began to carry passengers across the Atlantic in little more than a day. The remaining Zeppelins were broken up in 1940 so that their metal could be used for warplanes. Small airships still fly, carrying advertisements, tourists and television cameras, and from time to time engineers propose large ones for lifting heavy cargo to places without roads or runways. So far, none of these has entered regular service."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Giffard's airship returned under its own power to the place from which it had set out.", "answer": "FALSE" },
+            { "q": 2, "text": "It was Zeppelin's balloon flight in America that gave him the idea of building an airship.", "answer": "NOT GIVEN" },
+            { "q": 3, "text": "After the accident of 1908, Zeppelin's work was rescued by gifts of money from ordinary people.", "answer": "TRUE" },
+            { "q": 4, "text": "DELAG was making a profit by the time the First World War began.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "The R34 was the first aircraft of any kind to fly across the Atlantic and back.", "answer": "TRUE" },
+            { "q": 6, "text": "The majority of those on board the Hindenburg died in the fire at Lakehurst.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The gas in a Zeppelin was divided among a number of {7}, which limited the effect of any damage.",
+            "British pilots became able to destroy Zeppelins once they had {8} that could ignite the gas.",
+            "The two helium airships of the American navy were both destroyed by {9}.",
+            "To keep the Hindenburg light, the piano in its lounge was made mainly of {10}."
+          ],
+          "answers": { "7": ["cells"], "8": ["bullets"], "9": ["storms"], "10": ["aluminium", "aluminum"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Which country did the Graf Zeppelin fly to on its scheduled service? {11}",
+            "What was the one object on the Hindenburg with which passengers could light a cigarette? {12}",
+            "What type of aeroplane started taking passengers across the Atlantic in 1939? {13}"
+          ],
+          "answers": { "11": ["Brazil"], "12": ["lighter"], "13": ["flying boats", "flying boat"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Evolution in the city",
+      "letters": true,
+      "paras": [
+        "Charles Darwin believed that evolution by natural selection worked too slowly to be watched: its results, he thought, became visible only after the passage of ages. [[14|On this point he was mistaken, and some of the best evidence comes from a habitat he never thought of studying]]. More than half of the world's people now live in towns and cities. For the plants and animals caught up in it, a city is a new kind of environment, hotter, brighter, noisier and more broken up than any before it. Biologists have come to see it as an experiment in evolution, set up without any intention and running in thousands of places at once, whose results can be read within a human lifetime.",
+        "The first case to be noticed is still the most famous. The peppered moth rests by day on the bark of trees, where its pale, speckled wings are hard to see. In 1848 a black form of the moth was recorded in Manchester, then the centre of England's cotton industry, where soot had darkened every trunk; by the end of the century almost all the moths in the city were black. In the 1950s Bernard Kettlewell released moths of both forms in polluted and unpolluted woods and showed that birds picked off whichever kind stood out. The story has a second half. After laws to clean the air were passed from 1956 onwards, the trees grew paler, and [[15|the black form steadily declined until it became a rarity]].",
+        "Cities do not only alter surfaces; they cut living space into fragments. In the French city of Montpellier a small yellow-flowered weed grows in the squares of bare soil left around the [[21|trees]] that line the streets. The plant makes two kinds of seed: light ones with a tuft of hairs, which float away on the wind, and heavy ones, which drop to the ground beside the parent. In the countryside the light seeds are a means of reaching new ground. In the city nearly all of them land on concrete and die, and Pierre-Olivier Cheptou and his colleagues found that the street plants were producing a markedly higher proportion of [[22|heavy]] seeds than plants of the same species outside the city. [[16|Something similar has happened to the white-footed mice of New York.]] Confined to [[23|parks]] with busy streets between them, the mice of each park have become genetically distinguishable from those of the next, and Jason Munshi-South has found signs of selection on genes concerned with the digestion of [[24|fats]], perhaps a response to the food that people throw away.",
+        "[[17|The structures of the city can reshape bodies as well.]] In Nebraska, Charles Brown and Mary Bomberger Brown studied cliff swallows for thirty years. The birds had taken to building their mud nests under road bridges, and many were struck by vehicles. The Browns collected the dead birds and found that, as the years passed, there were fewer and fewer of them, although the colonies were growing and the traffic had not diminished. The swallows killed on the road had longer wings than the living population, whose wings had become shorter on average over the period; a shorter wing allows a bird to rise more steeply and turn more sharply out of the path of a car. In the towns of Puerto Rico, Kristin Winchell found that lizards which run on walls and fences instead of tree trunks have longer legs than their forest relatives, and toes that grip better.",
+        "Not every difference between town and country animals is evolution, however. In the Dutch city of Leiden, Hans Slabbekoorn and Margriet Peet showed in 2003 that great tits in the noisiest districts sing at a higher pitch than those in quiet ones, so that their songs are not drowned by the low rumble of traffic. But a bird may simply adjust its song to its surroundings, as a person speaks up in a crowded room, without any change in its genes. [[18|To tell the two apart, animals from both places must be reared side by side in identical conditions.]] When Jesko Partecke did this with blackbirds taken as nestlings from the city of Munich and from a forest nearby, the city birds, once adult, reacted far less strongly to stress than the forest birds. They had never known a city; the calmness, it seems, was inborn.",
+        "Most such studies concern one species in one place, which leaves open the possibility that each is a special case. A project led from the University of Toronto set out to test whether cities push evolution in a consistent direction. Nearly three hundred scientists collected white clover, [[25|a plant found in towns almost everywhere]], [[26|along lines running from the centre to the surrounding countryside]] in 160 cities in 26 countries. Clover may or may not produce hydrogen cyanide, a poison that protects it against the animals that eat it. The results, published in 2022, showed that in many of the cities, on every inhabited continent, the plants were less likely to produce cyanide the nearer they grew to the centre. [[19|The same change had arisen again and again, independently.]]",
+        "It would be easy to draw a comforting conclusion from all this: that wildlife will adapt to whatever is done to it. [[20|The evidence does not support it.]] The species that have evolved in cities are those that were already numerous there and that breed quickly, so that selection has plenty of individuals and generations to work on. Large, slow-breeding animals with small populations have no such opportunity, and most simply disappear when their habitat is built over. What urban evolution does offer is knowledge. Every city is warmer than the land around it, and the way its plants and animals cope may show in advance how others will respond as the climate warms everywhere."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "A change that was later undone",
+            "Bodies altered by roads and walls",
+            "How city animals lose their fear of humans",
+            "An unplanned experiment that overturns an old belief",
+            "A single pattern found across the globe",
+            "Limits to what adaptation can achieve",
+            "Life on islands surrounded by streets",
+            "Telling inherited change from simple adjustment",
+            "The poisoning of urban wildlife",
+            "Why plants evolve faster than animals"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iv" },
+            { "q": 15, "text": "Paragraph B", "answer": "i" },
+            { "q": 16, "text": "Paragraph C", "answer": "vii" },
+            { "q": 17, "text": "Paragraph D", "answer": "ii" },
+            { "q": 18, "text": "Paragraph E", "answer": "viii" },
+            { "q": 19, "text": "Paragraph F", "answer": "v" },
+            { "q": 20, "text": "Paragraph G", "answer": "vi" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "layout": "summary",
+          "title": "Living in a divided habitat",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "In Montpellier a wild plant survives in the patches of earth at the foot of street {21}. Because seeds that travel on the wind are usually wasted there, the city plants have come to make more of the {22} type, which stay close to the parent. In New York, mice live in {23} that are cut off from one another by roads, and each group now differs genetically from the others. There is also evidence that natural selection has acted on the genes they need in order to digest {24}."
+          ],
+          "answers": { "21": ["trees"], "22": ["heavy"], "23": ["parks"], "24": ["fats"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about the study of white clover are made in the passage?",
+          "options": [
+            "It concerned a species that is common in urban areas around the world.",
+            "It was the first study to show that plants can evolve in cities.",
+            "It found the same difference between town and country in every city sampled.",
+            "It compared plants growing at different distances from the middle of each city.",
+            "It showed that clover in cities is eaten by more animals than clover elsewhere."
+          ],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Engineering the climate",
+      "intro": "Should we try to cool the planet deliberately? The question hides two very different proposals.",
+      "paras": [
+        "In June 1991 Mount Pinatubo, a volcano in the Philippines, erupted with exceptional violence. It threw between fifteen and twenty million tonnes of sulphur dioxide into the stratosphere, the calm layer of the atmosphere above the weather, where the gas formed a thin haze of droplets that reflected a little of the sun's light back into space. Over the following year the average temperature at the Earth's surface fell by about half a degree Celsius. [[27|To some scientists the eruption looked like a demonstration: what a volcano had done by accident, aircraft might do on purpose.]] For years the notion was scarcely mentioned in public, since researchers feared that even to discuss it would weaken the will to reduce emissions of carbon dioxide. [[28|The silence was broken in 2006 by Paul Crutzen]], a winner of the Nobel Prize for his work on the ozone layer, who argued in an essay that, since emissions were still rising, the idea at least deserved to be investigated.",
+        "'Geoengineering', the word that came to be used for such schemes, is an unfortunate one, [[29|because it ties together two families of proposal that have almost nothing in common]]. The first would remove from the air the carbon dioxide that has already been put there. The second would leave the gas where it is and reduce the amount of sunlight reaching the ground. They differ in cost, in speed and in risk, and an argument that is sound when applied to one is often worthless when applied to the other.",
+        "Carbon removal takes several forms. Machines exist that draw air over chemicals which absorb carbon dioxide, so that the gas can be pumped underground; [[40|a plant of this kind opened in Iceland in 2021, but it was built to capture some 4,000 tonnes a year, whereas the world emits more than thirty billion]]. Crushed volcanic rock spread on farmland takes up the gas as it weathers. In the 1980s the oceanographer John Martin suggested scattering iron over regions of the ocean where the lack of it holds back the growth of microscopic algae, in the hope that they would multiply, absorb carbon and carry it to the sea bed when they died. [[38|Experiments at sea produced the algae, but in one major trial they were promptly eaten by tiny animals, and very little carbon sank.]] [[31|None of these methods can take the place of burning less coal, oil and gas]]: all are slow, and [[32|most are at present very expensive]]. Yet they attack the cause of the problem, they threaten nobody, and nearly every plan for holding warming to 1.5 or 2 degrees assumes that they will be used on a large scale later this century.",
+        "Reflecting sunlight is another matter altogether. The best-studied method is [[39|the one that Pinatubo suggested]]: a fleet of high-flying aircraft releasing sulphur into the stratosphere year after year. A second would spray a fine mist of sea water into low clouds over the ocean to make them whiter; [[37|Australian researchers have tested the equipment over the Great Barrier Reef, in the hope of shading its corals during heatwaves]]. A haze in the stratosphere would begin to cool the planet within months, and its cost has been put at no more than a few tens of billions of dollars a year, a small sum beside the damage that warming is expected to do. [[33|That cheapness is not the advantage it seems. It means that a single country could afford to act alone]].",
+        "And the drawbacks are grave. A sunshade does nothing about the carbon dioxide itself, [[34|which would go on dissolving in the sea and turning it more acidic]]. Nor would it simply restore the old climate: models suggest that rainfall would change, and not equally everywhere, so that a measure which suited one region might bring drought to another. Above all, the haze would have to be renewed without a break for as long as the excess carbon dioxide remained in the air, which may mean for centuries. Were the flights ever to stop, the warming held back over decades would arrive within a few years. Nobody has explained who would decide how cool the world should be, or what would happen when governments disagreed.",
+        "For reasons such as these, several hundred academics signed an open letter in 2022 calling on governments to agree never to use such methods and to give no public money to their development. A year earlier, a team from Harvard University had been obliged to cancel a balloon flight over northern Sweden after protests from environmental groups and from representatives of the Saami, the indigenous people of the region. [[35|The flight would have released nothing at all; it was intended only to test the equipment.]] The objectors understood this perfectly well. Their fear was of what such research might lead to, and of the comfort it would give to those who would prefer not to cut emissions.",
+        "The fear is understandable, but the conclusion drawn from it is mistaken. Refusing to study a technology does not prevent its use; it ensures only that whoever uses it will do so in ignorance. In 2022 a small American company began launching balloons carrying sulphur dioxide from Mexico, having asked nobody's permission, and [[36|when this became known the Mexican government announced that it would prohibit such experiments]]. The quantities were trivial, but the episode shows how low the barrier is. One day a government facing a deadly heatwave or a failed harvest may be tempted to reach for the sulphur, and it would be better if by then the world knew what was likely to follow and had agreed on who was entitled to decide. [[30|Research under international rules, then, but no use]]; and meanwhile the unglamorous work of cutting emissions and removing carbon, which carries none of these dangers."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "Why does the writer begin with the eruption of Mount Pinatubo?",
+              "options": [
+                "to show how much harm a natural disaster can do to the climate",
+                "to argue that volcanoes affect temperature more than human activity does",
+                "to explain what gave rise to one proposal for cooling the Earth",
+                "to illustrate how little was known about the stratosphere at the time"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "What does the writer say about Crutzen's essay?",
+              "options": [
+                "It brought into the open a subject that scientists had avoided.",
+                "It recommended that sulphur should be released without delay.",
+                "It was dismissed because its author was not a specialist in climate.",
+                "It claimed that attempts to cut emissions should be abandoned."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "What is the writer's objection to the word 'geoengineering'?",
+              "options": [
+                "It makes dangerous schemes sound respectable.",
+                "It suggests that the climate can be controlled precisely.",
+                "It is understood differently by scientists and by governments.",
+                "It covers things that ought to be judged separately."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "Which of the following best summarises the writer's view of reflecting sunlight?",
+              "options": [
+                "It should be ruled out completely, including any research into it.",
+                "It should be studied and regulated, but not put into practice.",
+                "It should be started soon, since it is quick and inexpensive.",
+                "It should be left to each country to decide for itself."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 31,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 31, "text": "Taking carbon dioxide out of the air could make it unnecessary to reduce the use of fossil fuels.", "answer": "NO" },
+            { "q": 32, "text": "The cost of capturing carbon dioxide with machines will fall sharply in the coming years.", "answer": "NOT GIVEN" },
+            { "q": 33, "text": "The fact that a haze in the stratosphere would be cheap to create is a source of danger.", "answer": "YES" },
+            { "q": 34, "text": "Reflecting sunlight would leave the effect of carbon dioxide on the oceans unchanged.", "answer": "YES" },
+            { "q": 35, "text": "The balloon flight planned in Sweden would have put the local environment at risk.", "answer": "NO" },
+            { "q": 36, "text": "Other governments are likely to follow Mexico in forbidding experiments of this kind.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 37,
+          "to": 40,
+          "lead": "Look at the following statements (Questions 37–40) and the list of methods below. Match each statement with the correct method, A–E.",
+          "boxTitle": "List of Methods",
+          "options": [
+            "putting sulphur into the stratosphere",
+            "making clouds over the sea whiter",
+            "capturing carbon dioxide with machines",
+            "adding iron to the ocean",
+            "spreading crushed rock on farmland"
+          ],
+          "items": [
+            { "q": 37, "text": "It has been tried out as a way of protecting one particular natural feature.", "answer": "B" },
+            { "q": 38, "text": "A trial showed that living things could cancel out most of the intended benefit.", "answer": "D" },
+            { "q": 39, "text": "It would copy the effect of a particular natural event.", "answer": "A" },
+            { "q": 40, "text": "A working example exists, but it deals with a tiny fraction of the problem.", "answer": "C" }
+          ]
+        }
+      ]
+    }
+  ]
+}

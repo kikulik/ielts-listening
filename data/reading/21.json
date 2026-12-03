@@ -1,0 +1,235 @@
+{
+  "id": 21,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Bazalgette and the sewers of London",
+      "paras": [
+        "In the first half of the nineteenth century London became the largest city in the world, and one of the foulest. Its population, about a million in 1801, more than doubled over the next fifty years. Most houses drained into a cesspool, a brick-lined pit in the cellar or the yard, which was emptied at night by labourers [[1|who sold the contents to farmers as fertiliser]]. At the same time the flushing water closet came into fashion, and [[2|it sent far more liquid into the pits than they had been built to hold]]. The authorities' answer made matters worse. London's sewers had been dug to carry rainwater off the streets, and it had once been an offence to put household waste into them. In the late 1840s householders were instead required to connect their drains to the sewers. The sewers emptied into the Thames, and from the Thames several water companies drew the supply that Londoners drank.",
+        "The consequences were not long in coming. Cholera, a disease previously unknown in Britain, arrived in 1831 and returned in 1848 and again in 1853; [[3|the epidemic of 1848–49 alone killed some 14,000 Londoners]]. Medical opinion blamed 'miasma', the foul air given off by rotting matter, and on this view it was the smell of the river that was deadly, not its water. In 1854 the physician John Snow traced an outbreak in the district of Soho to a single public pump and argued that cholera was carried in water polluted by sewage. [[4|Few of his colleagues were persuaded]], and when Snow died in 1858 his theory was still generally rejected.",
+        "Responsibility for the problem had been given in 1855 to a new body, the Metropolitan Board of Works, whose chief engineer was Joseph Bazalgette, a man who had earlier worked on the railways. Bazalgette drew up a scheme of drainage for the whole city, only to see it sent back repeatedly by the government. Then came the summer of 1858. For weeks the weather was exceptionally hot, the level of the river fell, and the sewage on its banks stank so powerfully that the episode became known as the Great Stink. In the Houses of Parliament, which stand on the riverbank, curtains soaked in chloride of lime were hung at the windows. A bill allowing the Board to borrow three million pounds was introduced by Benjamin Disraeli, and [[5|it became law in eighteen days]].",
+        "Bazalgette did not attempt to clean the river directly. The existing sewers ran downhill towards the Thames from the north and the south. He proposed to cut across them with a set of much larger 'intercepting' sewers running parallel to the river, three on the north side and two on the south, which would catch their flow before it reached the water and carry it away to the east, well beyond the built-up area. The intercepting sewers, 82 miles of them, were laid on a gentle slope so that their contents moved by [[8|gravity]] alone. Where the ground was too low for this, pumping stations were built in which steam [[9|engines]] lifted the sewage to a level from which it could flow onwards. At the end of the journey, at Beckton on the north bank and Crossness on the south, the sewage was collected in vast [[10|reservoirs]]. It was let into the river only as the [[11|tide]] began to go out, so that it would be carried towards the sea and not back into the city.",
+        "The work took some sixteen years and consumed 318 million bricks. To bind them Bazalgette chose [[12|Portland cement]] in place of the lime normally used. It was a fairly new material, stronger than lime and able to harden under water, but unreliable if carelessly made, and he had every delivery tested before it was accepted. [[6|The tunnels were built with capacity to spare]], in the expectation that London would go on growing. On the north side the lowest of the sewers had to follow the bank of the river itself, and to hold it Bazalgette built the Victoria Embankment, a wall of granite behind which a strip of muddy foreshore was filled in. Besides the sewer, the new ground found room for an underground railway, with a road and public gardens on top.",
+        "The system was opened by the Prince of Wales in 1865, though parts of it remained unfinished. The following year cholera returned to London for the last time, and the pattern of deaths was telling: the disease was concentrated in a part of the [[13|East End]] that had not yet been connected to the new sewers, while the rest of the city largely escaped. The irony is that Bazalgette and his employers had built the sewers for the wrong reason. [[7|Like most people of their day, they believed in miasma]] and set out to rid London of a smell. In doing so they removed sewage from the water that people drank, and saved lives by a means that they had not intended.",
+        "The scheme had not so much solved the problem as moved it. Raw sewage still entered the Thames, and the lower river was badly fouled. In 1878 a pleasure steamer, the Princess Alice, sank after a collision close to the outfalls, and more than 600 people died; the filthy state of the water was said to have reduced the chances of those thrown into it. In the years that followed, works were built to separate the solid matter, which was then taken out to sea by ship, a practice that continued until 1998. His sewers remain in use, serving a population far larger than the one for which they were designed."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "At one time the waste taken from London's cesspools had a commercial value.", "answer": "TRUE" },
+            { "q": 2, "text": "The growing popularity of the water closet reduced the pressure on the cesspools.", "answer": "FALSE" },
+            { "q": 3, "text": "The cholera epidemic that began in 1853 caused fewer deaths in London than the one before it.", "answer": "NOT GIVEN" },
+            {
+              "q": 4,
+              "text": "Snow's explanation of how cholera spread was widely accepted by other doctors during his lifetime.",
+              "answer": "FALSE"
+            },
+            {
+              "q": 5,
+              "text": "The law that allowed the Board to raise the money for the sewers was passed in less than three weeks.",
+              "answer": "TRUE"
+            },
+            { "q": 6, "text": "Bazalgette's sewers were bigger than the London of his own time needed.", "answer": "TRUE" },
+            { "q": 7, "text": "Bazalgette eventually came to accept that cholera is spread by water.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 11,
+          "layout": "flow",
+          "title": "How Bazalgette's system dealt with London's sewage",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The old sewers empty into the new intercepting sewers before they can reach the Thames.",
+            "The sewage travels east through tunnels that fall slightly all the way, so that nothing but {8} is needed to move it.",
+            "In low-lying districts, steam {9} raise it so that it can continue its journey.",
+            "At Beckton and Crossness it is held in huge {10}.",
+            "It is released into the river once the {11} has turned and is on its way out."
+          ],
+          "answers": { "8": ["gravity"], "9": ["engines"], "10": ["reservoirs"], "11": ["tide"] }
+        },
+        {
+          "type": "gap",
+          "from": 12,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "What did Bazalgette use to hold the brickwork together instead of the usual lime? {12}",
+            "In which part of London did most of the deaths from cholera occur in 1866? {13}"
+          ],
+          "answers": { "12": ["Portland cement", "cement"], "13": ["East End"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The crows that make tools",
+      "letters": true,
+      "paras": [
+        "For much of the twentieth century the making of tools was regarded as one of the things that set human beings apart. After Jane Goodall watched chimpanzees in Tanzania fishing for termites with twigs in 1960, the study of animal tool use became largely the study of apes. Birds were not thought of as serious rivals. A few species were known to use objects, it is true: the Egyptian vulture breaks ostrich eggs by throwing stones at them, and the woodpecker finch of the Galápagos Islands probes for insects with a cactus spine. [[14|But such habits were generally put down to instinct]]. The bird that overturned this view lives on New Caledonia, a group of islands in the south-west Pacific.",
+        "In the 1990s the New Zealand biologist Gavin Hunt reported that New Caledonian crows not only use tools but manufacture them, and to more than one design. To make a hooked tool, a crow selects a forked twig, snaps it off just below the fork, removes the leaves and bark, and then trims the stump of the side branch with its bill until a neat hook remains. A second kind of tool is cut from the long, stiff leaves of the pandanus tree, whose edges carry rows of small barbs. By a sequence of snips and tears the crow removes a strip, sometimes tapering in steps from a broad base to a narrow tip. [[16|The outline of each tool is left behind on the leaf, like the hole in a sheet of pastry from which a shape has been cut]], and by collecting such leaves Hunt was able to map the designs in use across the main island. He found that they differed from one district to another, and [[19|he argued that the more elaborate forms had been developed by degrees from simpler ones]], each improvement being handed on. The claim is disputed.",
+        "The crows became famous through a single bird. In 2002 researchers in Alex Kacelnik's laboratory at the University of Oxford were testing whether two captive crows, a female called Betty and a male called Abel, would choose the right tool for a task. A morsel of meat lay in a [[23|tiny bucket]] at the bottom of a vertical tube, and the birds were offered a straight piece of wire and a hooked one. [[24|Abel carried off the hooked wire.]] Betty, left with the straight one, tried it without success; then she wedged one end in place, [[25|pulled the other sideways with her bill]] until it bent, and used the hook she had made to lift the bucket by its handle. When the researchers afterwards gave her straight wire alone, she did the same in almost every trial. [[26|Wire is nothing like the twigs and leaves of a forest]], and it seemed that Betty had understood a new problem and invented a solution to it on the spot.",
+        "Later work has made that conclusion look less secure. In 2016 Christian Rutz, of the University of St Andrews, and his team reported that crows freshly caught from the wild regularly bend the twigs they use as tools, holding them underfoot and pulling at the shaft much as Betty had done with her wire. [[18|She may therefore have been applying an ordinary habit of her species to an unfamiliar material]] and not thinking the matter out afresh.",
+        "Other experiments have been harder to explain away. At the University of Auckland, Alex Taylor and his colleagues presented crows with food that could be reached only with a long stick; the long stick lay out of reach behind bars, but a short stick, too short for the food, was available. [[15|Most of the birds used the short stick to pull out the long one]] and then collected their reward. At Cambridge, Christopher Bird tested rooks, close relatives of the New Caledonian crow, with a task taken from one of Aesop's fables: a worm floated in a tube of water, too low to be reached, and stones were provided. The rooks dropped in stones until the water rose high enough. [[20|Rooks are not known to use tools in the wild at all.]] The ability, Bird concluded, may be present throughout the crow family, whether or not a species has any occasion to show it.",
+        "How does a young crow come by its skill? Kacelnik's group reared four chicks by hand, and although two of them were never shown what a tool was for, [[22|all four began to poke twigs into crevices at about the same age]]. An urge to handle sticks is evidently inherited. Competence is another matter. In the wild [[17|a juvenile needs a year or more to become as efficient as an adult]], and it spends that time in the company of its parents, who go on feeding it, tolerate its clumsy efforts and let it use tools that they have put down. The impulse is inborn, in other words, but the craft has to be learned.",
+        "Why should a crow on a Pacific island have become a toolmaker at all? A clue came in 2016, when Rutz showed that a second species, the Hawaiian crow, which then survived only in captivity, is also a skilled user of sticks. [[21|Both species evolved on remote tropical islands where there are no woodpeckers to compete for the grubs hidden in timber, and few predators]] to punish a bird for concentrating on a difficult task, and Rutz believes that these conditions favoured the habit. Both also have unusually straight bills and eyes that look well forward, which allow a stick to be held steady and its tip kept in view. Tool use in crows, then, may owe as much to circumstance and anatomy as to intelligence alone."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "examples of birds using objects in ways that were not taken as evidence of intelligence", "answer": "A" },
+            { "q": 15, "text": "an account of one tool being used in order to obtain another", "answer": "E" },
+            { "q": 16, "text": "a mention of a record of a tool's shape that remains where the tool was made", "answer": "B" },
+            { "q": 17, "text": "a reference to the length of time needed to master a skill", "answer": "F" },
+            { "q": 18, "text": "a suggestion that a celebrated achievement was less original than it had appeared", "answer": "D" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 19,
+          "to": 22,
+          "lead": "Look at the following findings and claims (Questions 19–22) and the list of researchers below. Match each one with the correct researcher, A–E.",
+          "boxTitle": "List of Researchers",
+          "options": ["Gavin Hunt", "Alex Kacelnik", "Christian Rutz", "Christopher Bird", "Alex Taylor"],
+          "items": [
+            {
+              "q": 19,
+              "text": "Variation between the tools made in separate areas shows that designs have been improved step by step.",
+              "answer": "A"
+            },
+            { "q": 20, "text": "A species may have an ability for which it finds no use in its natural surroundings.", "answer": "D" },
+            { "q": 21, "text": "The kind of place in which two species developed helps to explain why they use tools.", "answer": "C" },
+            { "q": 22, "text": "Young birds start to handle tools even when they have had no example to follow.", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 23,
+          "to": 26,
+          "layout": "summary",
+          "title": "Betty and the wire",
+          "options": ["beak", "branch", "companion", "container", "foot", "keeper", "reward", "substance"],
+          "rows": [
+            "The Oxford researchers wanted to know whether crows would pick the more suitable of two tools. Food was placed in a small {23} with a handle, deep inside a tube. Betty's {24} removed the hooked wire, leaving her with one that was straight. After failing with this, she fixed one end, bent the wire by pulling it with her {25}, and lifted out the food. The result attracted great attention because wire is a {26} quite unlike anything that a crow meets in the wild."
+          ],
+          "answers": { "23": "D", "24": "C", "25": "A", "26": "H" }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Citizen science: can amateurs be trusted?",
+      "intro": "Members of the public now collect and sort data for researchers on an enormous scale. How far should the results be believed?",
+      "paras": [
+        "The idea that science is done by scientists is more recent than it seems. The word 'scientist' itself was coined only in the 1830s, and for long afterwards much of the work was done by people who were paid for something else. Charles Darwin held no university post, and he built his theories partly on facts supplied by an army of correspondents: gardeners, pigeon breeders, country clergymen. It was in the later nineteenth century, as research moved into laboratories and universities, that the amateur was pushed to the margins. [[27|Only in a few fields, notably astronomy and the study of birds, did unpaid observers keep a recognised place.]] The Christmas Bird Count, [[37|which began in North America in 1900 as an alternative to the seasonal custom of shooting birds for sport]], has been held every year since.",
+        "In the present century the amateur has returned in force, under the name of 'citizen science', and the cause is the sheer quantity of data that modern instruments produce. In 2007 astronomers at Oxford had about a million photographs of galaxies that needed sorting by shape, a task at which the human eye was then far better than any computer program. They put the images on a website, Galaxy Zoo, and invited the public to help. [[28|Within a day classifications were arriving at a rate of tens of thousands an hour]], and each galaxy was eventually examined by dozens of people. The volunteers also did something no one had planned. A Dutch schoolteacher, Hanny van Arkel, asked about an odd blue smudge in one picture; it turned out to be an object of a kind never previously described. [[33|A program finds only what it has been told to look for.]]",
+        "Not everyone has been pleased. The objections come down to one: that people without training cannot be relied on. They will mistake one species for another, the sceptics say, or report the rare bird they hoped to see instead of the common one that was there. These worries are reasonable enough. [[29|The mistake lies in treating 'amateur' as a fixed measure of quality.]] Some volunteers have watched birds for forty years and know more about them than most biology graduates, while others are schoolchildren on their first outing.",
+        "When volunteers' work is actually checked, it usually stands up well, provided that the task is clearly defined. In the Snapshot Serengeti project, members of the public identified the animals in more than a million photographs taken by automatic cameras in Tanzania. Each picture was shown to several people, and the answer on which most of them agreed matched that of a professional biologist in the great majority of cases. No individual volunteer needs to be dependable, because many independent judgements are combined and the errors of one are outvoted by the rest. [[30|The expert who serves as the standard in such comparisons is not infallible either.]] Specialists grow tired, and they disagree with one another more often than they like to admit.",
+        "The real weakness of citizen science is not error but bias, which is harder to see. [[34|Volunteers go where they like, when they like.]] The records submitted to eBird, the vast database of bird sightings run from Cornell University, are thickest near towns and roads, at weekends, and in places that are pleasant to visit. A blank on the map may mean that a species is absent or merely that nobody went to look. There are two ways of dealing with this. [[38|eBird asks observers to state how long they watched, how far they walked and whether they listed every species they noticed]], so that statisticians can allow for the effort made. The butterfly monitoring scheme that has run in Britain since 1976 takes the opposite course: [[39|its volunteers walk the same fixed route every week through the season]], and so sacrifice freedom for consistency. [[31|Each approach has its uses.]]",
+        "There are limits of other kinds. People volunteer for what they enjoy, and they enjoy birds and butterflies a great deal more than flies, mosses or the worms of the soil, so that the picture of nature assembled by amateurs is tilted towards the attractive. Yet it would be unwise to draw the boundary too confidently. In 2011 the players of Foldit, an online game in which three-dimensional models of proteins are twisted into shape, worked out in about three weeks the structure of an enzyme from a virus that causes a disease like AIDS in monkeys, a puzzle that had defeated researchers for more than a decade. [[40|The players were named among the authors of the paper that reported it.]]",
+        "A different criticism is that citizen science is a polite name for unpaid labour, and that governments will use it as an excuse to dismiss the professionals who monitor rivers or count wildlife. The danger is real, but it rests on a misunderstanding. Volunteers are not free. [[35|Someone must design the survey, train the participants, check what comes in and, above all, tell them what was discovered]], since people who hear nothing soon stop taking part. Nor should too much be claimed for the movement as a means of bringing science to the whole population. [[32|Surveys of participants repeatedly find that they are, on the whole, well educated and comfortably off]].",
+        "Can amateurs be trusted, then? The question is badly put. A professional's results are not believed because of the person's title; they are believed because the methods are described, the data can be examined and others can repeat the work. Exactly the same tests should be applied to results obtained by volunteers, and no others. [[36|A project that is carefully designed, that records how its data were gathered and that is open about their gaps deserves confidence whoever collected them.]] A project that lacks these things does not deserve it, even if every observer has a doctorate."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "Unpaid observers lost their role in every branch of science during the late nineteenth century.", "answer": "NO" },
+            { "q": 28, "text": "The astronomers who set up Galaxy Zoo had expected a large number of people to respond.", "answer": "NOT GIVEN" },
+            { "q": 29, "text": "It is misleading to speak of amateurs as though they were all equally skilled.", "answer": "YES" },
+            { "q": 30, "text": "The judgement of a specialist is a completely reliable standard by which to measure volunteers.", "answer": "NO" },
+            { "q": 31, "text": "The British butterfly scheme yields more valuable data than eBird does.", "answer": "NOT GIVEN" },
+            { "q": 32, "text": "Citizen science has drawn in people from every section of society.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 33,
+          "to": 36,
+          "items": [
+            {
+              "q": 33,
+              "stem": "The writer mentions Hanny van Arkel in order to show that",
+              "options": [
+                "volunteers need very little training to sort images correctly.",
+                "teachers are particularly well suited to this kind of work.",
+                "people may notice things that an automatic search would pass over.",
+                "the photographs used by Galaxy Zoo were often hard to interpret."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 34,
+              "stem": "What does the writer regard as the most serious weakness of data gathered by volunteers?",
+              "options": [
+                "It is spread unevenly, according to the places and times that suit the observers.",
+                "It contains a high proportion of wrongly identified species.",
+                "It arrives in quantities too large for researchers to analyse.",
+                "It is seldom accompanied by any account of how it was collected."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 35,
+              "stem": "According to the writer, it is wrong to think that citizen science costs nothing because",
+              "options": [
+                "volunteers increasingly expect to be paid for their time.",
+                "the instruments that volunteers require are expensive.",
+                "professionals have to repeat much of what volunteers do.",
+                "a project depends on people who organise it and report back to those taking part."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 36,
+              "stem": "Which of the following best summarises the writer's answer to the question in the title?",
+              "options": [
+                "Amateurs can be trusted with simple tasks but not with difficult ones.",
+                "What matters is how a project is planned and documented, not who gathers the data.",
+                "Volunteers are now as reliable as professionals in every respect.",
+                "Results from volunteers should be accepted only after experts have confirmed them."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "restricts where and when its volunteers may make their observations.",
+            "has been used by a government to justify a reduction in professional staff.",
+            "gave formal credit to members of the public for a published discovery.",
+            "was started as a substitute for an activity that killed wildlife.",
+            "relies on a single expert to confirm each identification.",
+            "requests details of the circumstances in which each record was made.",
+            "was closed when too few people were willing to take part."
+          ],
+          "items": [
+            { "q": 37, "text": "The Christmas Bird Count", "answer": "D" },
+            { "q": 38, "text": "The eBird database", "answer": "F" },
+            { "q": 39, "text": "The British butterfly monitoring scheme", "answer": "A" },
+            { "q": 40, "text": "The Foldit project", "answer": "C" }
+          ]
+        }
+      ]
+    }
+  ]
+}

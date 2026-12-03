@@ -1,0 +1,424 @@
+{
+  "id": 44,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Enrolling at a driving school",
+      "context": "a man enrolling for lessons at the office of a driving school",
+      "speakers": { "R": { "name": "Receptionist", "g": "f", "accent": "gb" }, "M": { "name": "Graham", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 4,
+          "lines": [
+            ["R", "Good afternoon, and welcome to Ridgeway Driving School. What can I do for you?"],
+            ["M", "Hi. I'd like to sign up for lessons. I did try to do it through your website last night, and it wouldn't let me get past the second page."],
+            ["R", "I'm afraid that's been happening all week, so you've done the right thing by dropping in. Have you had any lessons before?"],
+            ["M", "A handful, about three years ago, with my uncle in his car."],
+            ["R", "That's still worth knowing. And have you got your provisional licence with you?"],
+            ["M", "Yes, here it is."],
+            ["R", "Lovely. I'll take a copy of that in a moment. Let me talk you through how it works for anybody new. The first step happens right here, before you leave today, and it's an eyesight check."],
+            ["M", "Is that the one where I have to read a number plate from the far side of a car park? What is it, fifty metres?"],
+            ["R", "Nothing like as far as that. The legal requirement is [[1|20]], which is roughly the length of five cars parked end to end, and if you normally wear glasses for distance, you keep them on. We'll step outside for it once we've finished the paperwork."],
+            ["M", "Fine."],
+            ["R", "After that, rather than putting you straight into a course, we book you an assessment drive with one of our senior instructors. An ordinary lesson here runs for an hour and a half, whereas the assessment takes forty minutes, and you'll be at the wheel for most of it."],
+            ["M", "And would the instructor collect me from home? I'm only round the corner, in Albion Street."],
+            ["R", "For regular lessons, yes, by all means. The assessment's different. We don't begin it from this office either, since the one-way system outside is hardly the place for somebody who hasn't driven in three years. Everyone is met at the [[2|stadium]], where the car park stands more or less empty on weekdays, and you'll spend the first ten minutes there before you're taken out on the road."],
+            ["M", "That sounds sensible. And how do I find out how I got on?"],
+            ["R", "Well, it isn't a test, so nobody passes or fails. Within two working days the instructor sends you a [[3|report]], which sets out what you can already do and where the gaps are, and that's what we go by when we suggest how many hours of tuition you're likely to need."],
+            ["M", "That would be useful, because I've honestly no idea. What does the assessment cost?"],
+            ["R", "It's £28, payable on the day. Then, should you decide to go ahead with us, there's a deposit of [[4|£65]] before any lessons can be booked. That comes off the price of your course, so it isn't an additional charge."]
+          ]
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "lines": [
+            ["M", "OK. Supposing the assessment goes reasonably well, what are my options? I'm starting a job in April as a trainee surveyor, and I'll be expected to drive the firm's vans, so I'd like to have passed by then, if that's at all realistic."],
+            ["R", "It may well be. We run three courses. The standard one is a single lesson a week, and at the moment the instructor with space on that is Sandra [[5|Whitlock]]."],
+            ["M", "Could you spell her surname for me?"],
+            ["R", "Of course. It's W-H-I-T-L-O-C-K. One thing people appreciate about the standard course is what's covered by the fee. You'd still pay for your theory test yourself, as that money goes to the government and not to us, whereas a [[6|mock test]] with a different instructor, about a fortnight before the real thing, comes at no extra cost."],
+            ["M", "That's good. A lesson a week does sound rather slow, though, given my deadline."],
+            ["R", "Then there's the semi-intensive course, which is two lessons a week over ten weeks. That's taught by Dev Malik, and I ought to mention his vehicle. He drove a hybrid until the summer, and what he teaches in these days is an [[7|electric car]], which of course has no gears, so you'd come away with a licence for automatics only."],
+            ["M", "Ah. That could be awkward. I'm fairly sure the vans at work are manual."],
+            ["R", "It's certainly worth checking. The other thing to bear in mind with Dev is his availability. He doesn't teach during [[8|school holidays]], on account of his children, although bank holidays are no problem for him, and neither are evenings."],
+            ["M", "So I'd lose a week in February, and more at Easter. Understood. And the third course?"],
+            ["R", "That's the intensive one: five hours a day from Monday to Friday, shared between two instructors, with the test on the Saturday morning. People tend to assume it's nervous drivers we turn away from that, when some of them do remarkably well once everything's compressed into a week. The ones we don't accept are [[9|complete beginners]], for the simple reason that nobody can go from nothing to test standard in five days."],
+            ["M", "Would I count as one, with a few lessons from my uncle?"],
+            ["R", "That's precisely what the assessment would tell us. I should add that the terms are stricter. With the standard and semi-intensive courses, you can pay in monthly instalments, whereas for the intensive week we ask for the whole fee [[10|in advance]], since we have to reserve both the car and the test slot."],
+            ["M", "Right. Well, since I can't do without a manual licence, I think it comes down to the standard course, perhaps with a second lesson in some weeks, if Sandra can fit me in."],
+            ["R", "She often can, particularly on weekday mornings. Shall we get the eyesight check done, and then I'll find you a slot for the assessment?"],
+            ["M", "Yes, let's do that."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "layout": "flow",
+          "title": "Starting at Ridgeway Driving School",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Eyesight check at the office: a number plate is read from {1} metres",
+            "Assessment drive with a senior instructor, beginning at the {2}",
+            "The instructor writes a {3}, on which the recommended hours of tuition are based",
+            "A deposit of £{4} is paid, and lessons can then be booked"
+          ],
+          "answers": { "1": ["20", "twenty"], "2": ["stadium"], "3": ["report"], "4": ["65"] }
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 10,
+          "layout": "table",
+          "title": "Courses",
+          "limit": "NO MORE THAN TWO WORDS",
+          "table": [
+            ["Course", "Instructor", "Details", "Conditions"],
+            ["Standard\n(one lesson a week)", "Sandra {5}", "the fee covers a {6}", ""],
+            ["Semi-intensive\n(two lessons a week)", "Dev Malik", "vehicle: {7}", "no lessons during {8}"],
+            ["Intensive\n(one week)", "two instructors", "test on the Saturday", "not open to {9}\nfull fee payable {10}"]
+          ],
+          "answers": {
+            "5": ["Whitlock"],
+            "6": ["mock test"],
+            "7": ["electric car"],
+            "8": ["school holidays"],
+            "9": ["complete beginners", "beginners"],
+            "10": ["in advance"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A new leisure complex",
+      "context": "the manager of a new leisure complex with a swimming pool talking to local residents",
+      "speakers": { "G": { "name": "Carla", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 14,
+          "lines": [
+            ["G", "Good evening, everyone, and thank you for coming out on such a wet night. I'm Carla Reed, the manager of the Weir Lane Leisure Complex, which, as you'll be aware, was supposed to have welcomed its first swimmers some months ago. I'd like to bring you up to date, and then to take you through the plan of the ground floor that you were handed on your way in."],
+            ["G", "Let me deal with the delay first, since there's been a good deal of speculation. One of the local papers reported that the building had failed a safety inspection. That simply isn't the case: the inspectors aren't due until next month. Nor was there ever a leak that meant the pool had to be dug up and laid again. What held us up was something far more mundane. [[11|The firm that was contracted to manufacture the glass panels for the roof went out of business last winter, with barely a third of them made]], and it took us five months to find another company able to produce the remainder."],
+            ["G", "So, to the pool itself. It's twenty-five metres long with eight lanes, which is entirely standard. Some of you will remember that under the original proposal it was to be heated by solar panels. In the event, the roof couldn't take the weight, and the heat comes from pumps that draw warmth out of the air. I'm also asked whether the water will be free of chlorine. It won't be, I'm afraid, although we'll need a good deal less of it than older pools do. What does set this pool apart is that [[12|the floor at one end can be raised or lowered at the touch of a button]], taking the water from two metres to barely knee height, so that it suits serious swimmers at seven in the morning and toddlers at ten. We did consider a movable wall as well, to divide the pool into two, and concluded that the cost couldn't be justified."],
+            ["G", "I'm conscious that for those of you living on Tanner Street, the pool matters rather less than the traffic. I'd like to be straightforward about what has and hasn't been achieved. We asked the council to introduce parking permits for residents, and that request was turned down. We've also been in discussion with the bus company about bringing the number nine route as far as our door. They're sympathetic, and nothing has been agreed. What lay within our own power, we have done. [[13|Vehicles will no longer come in from Tanner Street at all: the way into the car park has been shifted to the bypass side of the site]]."],
+            ["G", "Finally, before we turn to the plan, a word about what the complex can do for its immediate neighbours, who've put up with eighteen months of lorries and dust. We explored the idea of a permanently reduced membership rate for the four adjoining streets, which our accountants, regrettably, wouldn't hear of. Priority on the waiting list for swimming lessons was another suggestion, and under the terms of our funding, that has to go to the two primary schools. The community room, likewise, will be let to residents at the same modest rate as to anyone else. [[14|What every household in those streets will receive is a pass giving unlimited use of the pool and the gym, without charge, for the first three months]]."]
+          ]
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "lines": [
+            ["G", "Now, if you'd look at the plan. You'll see the main entrance at the bottom, on the south side of the building, opening straight into reception. A corridor runs the full width of the building from west to east, just north of reception, and the main pool lies beyond it, in the centre. The changing rooms are on the west side of the pool."],
+            ["G", "Let's begin with the café, because we'd like people to be able to use it without paying to go any further. [[15|It opens directly off reception, through the doors on your right as you come in from the street]]. In the architect's first drawings it was up beside the pool, and we moved it."],
+            ["G", "For families, there's a soft play room for the under-fives. Parents wanted it near reception, so that small children needn't be walked right through the building. [[16|It's the room that shares a wall with reception on the west side]], and you reach it from the corridor. The smaller room next to it, further west, isn't open to the public, as that's where the staff have their office."],
+            ["G", "Carry on along the corridor to its western end, and [[17|the last door on the left, in the south-west corner of the building]], is the community room, which seats forty. It has its own door onto the street, for groups that meet in the evening."],
+            ["G", "Go back the other way, past reception and the café, and you come to the gym. [[18|It lies on the north side of the corridor at the eastern end, alongside the pool]], and one wall is glass, so you can watch the swimmers from the running machines. The room beyond it, in the north-east corner, contains the pumps and filters."],
+            ["G", "[[19|Directly across the corridor from the gym, in the south-east corner]], is the studio, where there'll be classes in yoga, dance and so on from half past six each morning."],
+            ["G", "That leaves the teaching pool, which is shallow and rather warmer than the main one. [[20|You'll find it in the north-west corner, immediately north of the changing rooms]], and there's no way into it from the corridor: children go through the changing rooms, just as they would for the main pool. Right, let me stop there."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 14,
+          "items": [
+            {
+              "q": 11,
+              "stem": "The opening of the complex was postponed because",
+              "options": [
+                "the building did not pass an official inspection.",
+                "a supplier was unable to complete an order.",
+                "part of the pool had to be rebuilt."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 12,
+              "stem": "What is distinctive about the main pool?",
+              "options": [
+                "It relies on solar power for its heating.",
+                "It can be separated into two smaller pools.",
+                "No chemicals are needed to keep it clean.",
+                "Its depth can be altered."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 13,
+              "stem": "In response to residents' concerns about traffic, the management has",
+              "options": ["relocated the entrance for vehicles.", "arranged for a bus service to be extended.", "obtained parking permits for local households."],
+              "answer": "A"
+            },
+            {
+              "q": 14,
+              "stem": "Households in the neighbouring streets are to be given",
+              "options": [
+                "a lower membership fee for as long as they live there.",
+                "the first places on swimming courses.",
+                "a period of free access to the facilities.",
+                "the use of a meeting room at a discount."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "map",
+          "from": 15,
+          "to": 20,
+          "kind": "plan",
+          "title": "Weir Lane Leisure Complex: ground floor",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "plain" },
+              { "k": "zone", "x": 20, "y": 62, "w": 560, "h": 326, "fill": "building" },
+              {
+                "k": "path",
+                "pts": [[30, 285], [570, 285]],
+                "w": 26,
+                "fill": "corridor"
+              },
+              { "k": "zone", "x": 165, "y": 75, "w": 255, "h": 190, "fill": "water", "label": "Main pool" },
+              { "k": "zone", "x": 30, "y": 75, "w": 125, "h": 90, "fill": "room" },
+              { "k": "zone", "x": 30, "y": 172, "w": 125, "h": 93, "fill": "room", "label": "Changing rooms" },
+              { "k": "zone", "x": 430, "y": 75, "w": 135, "h": 90, "fill": "room" },
+              { "k": "zone", "x": 430, "y": 172, "w": 135, "h": 93, "fill": "room" },
+              { "k": "zone", "x": 35, "y": 305, "w": 65, "h": 75, "fill": "room" },
+              { "k": "zone", "x": 105, "y": 305, "w": 55, "h": 75, "fill": "room" },
+              { "k": "zone", "x": 165, "y": 305, "w": 80, "h": 75, "fill": "room" },
+              { "k": "zone", "x": 250, "y": 305, "w": 100, "h": 75, "fill": "room", "label": "Reception" },
+              { "k": "zone", "x": 355, "y": 305, "w": 70, "h": 75, "fill": "room" },
+              { "k": "zone", "x": 430, "y": 305, "w": 135, "h": 75, "fill": "room" },
+              { "k": "gate", "x": 300, "y": 390, "text": "Main entrance" },
+              { "k": "spot", "x": 497, "y": 218, "letter": "A" },
+              { "k": "spot", "x": 205, "y": 342, "letter": "B" },
+              { "k": "spot", "x": 92, "y": 120, "letter": "C" },
+              { "k": "spot", "x": 132, "y": 342, "letter": "D" },
+              { "k": "spot", "x": 390, "y": 342, "letter": "E" },
+              { "k": "spot", "x": 497, "y": 120, "letter": "F" },
+              { "k": "spot", "x": 497, "y": 342, "letter": "G" },
+              { "k": "spot", "x": 67, "y": 342, "letter": "H" }
+            ]
+          },
+          "items": [
+            { "q": 15, "text": "Café", "answer": "E" },
+            { "q": 16, "text": "Soft play room", "answer": "B" },
+            { "q": 17, "text": "Community room", "answer": "H" },
+            { "q": 18, "text": "Gym", "answer": "A" },
+            { "q": 19, "text": "Studio", "answer": "G" },
+            { "q": 20, "text": "Teaching pool", "answer": "C" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A pitch for a reusable cup scheme",
+      "context": "two marketing students and their tutor discussing a pitch for a reusable cup scheme on campus",
+      "kind": "discussion",
+      "speakers": {
+        "T": { "name": "Tutor", "g": "m", "accent": "gb" },
+        "H": { "name": "Sophie", "g": "f", "accent": "gb" },
+        "J": { "name": "Jordan", "g": "m", "accent": "us" }
+      },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["T", "Come in, Sophie, Jordan. I've been through the draft of your pitch, and I gather the catering committee has given you a slot on the nineteenth."],
+            ["H", "That's right, ten minutes, plus questions. What did you make of it?"],
+            ["T", "Well, there's much to commend. Your figures on disposable cups are properly sourced, and you'd evidently given thought to who'll be sitting round the table. My reservation is one of proportion. [[21|By my reckoning, seven of your ten minutes go on establishing that throwaway cups are a problem, which this committee is hardly going to dispute, and the scheme you're asking them to adopt is squeezed into what's left]]."],
+            ["J", "That's fair. I guess we assumed we had to win the argument first."],
+            ["T", "Now, remind me why you've gone for cups that are borrowed and brought back, when the obvious route would surely be a discount for people who bring their own."],
+            ["J", "Because there already is one. Every café on campus takes twenty pence off if you bring a cup, and has done for four years."],
+            ["T", "And people simply don't know about it, presumably."],
+            ["H", "So we expected, and it turned out otherwise. Nearly everyone in our survey had heard of it. [[22|Even so, fewer than one drink in twenty is sold in a customer's own cup, and that proportion has barely moved since the discount came in]]. People forget, or they don't fancy carrying a dirty cup around all day."],
+            ["T", "And the staff must find it a nuisance when there's a queue."],
+            ["J", "We did ask. It's a single button on the till. Nor does it cost the cafés anything to speak of, given how few people claim it."],
+            ["T", "Good. Say exactly that. So, a customer pays a deposit, takes the drink away in one of your cups, and gets the money back on returning it."],
+            ["H", "Yes, and that's where Jordan and I don't quite see eye to eye."],
+            ["J", "We're agreed on most of it. We both think the cups ought to carry the university crest, since people look after something that feels as if it belongs to the place. And neither of us would withdraw disposable cups on day one, which would only antagonise people."],
+            ["H", "Where we part company is the deposit. [[23|I'd set it at two pounds, on the grounds that unless there's a sum worth getting back, the cups will end up in bedrooms and bins]]."],
+            ["J", "[[23|And my view is that two pounds on top of a three-pound coffee will have people walking away at the till]]. One pound is as high as I'd go."],
+            ["T", "You needn't settle that today. Put both figures to the committee as alternatives."],
+            ["H", "And the two case studies, the universities that already operate schemes like this one? Are they convincing enough?"],
+            ["T", "They're recent, and I've no grounds for doubting the numbers. What I would bear in mind is that [[24|each of those campuses occupies a single site with one catering provider, whereas ours has eleven outlets spread over three sites, several of them run by outside franchises]]. I'd be wary of implying that what worked there will transfer here."],
+            ["J", "Which is really an argument for a trial. My instinct was to launch in every café at once, for the impact."],
+            ["T", "This committee is cautious by temperament, so I'd think again. Mind you, I know of one institution that confined its trial to members of staff, and learned nothing whatever about how students would behave."],
+            ["H", "I'd suggested the library café, as it's the busiest on campus. If the scheme works there, it'll work anywhere."],
+            ["J", "The trouble with the library is that people buy a coffee and carry it off to lectures in half a dozen different buildings. I'd prefer the café on the science site. It's small, and hardly anybody leaves that site during the day, so we could count accurately what goes out and what comes back."],
+            ["H", "I hadn't looked at it that way. [[25|Fine, the science site it is, for one term]]."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["T", "Now, the delivery. Your opening slide at present is a table of figures, and I fear you'll lose the committee within thirty seconds."],
+            ["J", "We wondered about a short video of students being interviewed."],
+            ["T", "Video has a habit of failing at the worst possible moment."],
+            ["H", "Then how about one [[26|photograph]], filling the whole screen: the bins outside the library at nine on a Monday morning, overflowing with cups. Everyone on that committee walks past them."],
+            ["T", "Much better."],
+            ["J", "What worries me is the money. Four hundred cups have to be paid for somehow, and the catering department won't want to find it."],
+            ["H", "I looked into a grant from the students' union, and applications for this year closed in October."],
+            ["T", "What about the alumni fund?"],
+            ["H", "That's reserved for scholarships. What does look promising is [[27|sponsorship]]. The bookshop on campus has said, informally, that it would cover the first order in return for having its name on the lid."],
+            ["T", "Excellent. And how will anyone know whether the trial has succeeded?"],
+            ["J", "We were going to report how many cups had been issued by the end of term."],
+            ["T", "Which tells you about enthusiasm in the first week, and little else."],
+            ["H", "I agree. A reusable cup only does less harm than paper ones if it goes round dozens of times. So the percentage that matters is how many of the cups are [[28|returned]], week by week."],
+            ["T", "Good. Then you should anticipate the questions. The catering manager sits on that committee, and I can tell you what will preoccupy her."],
+            ["J", "Washing them, I'd imagine."],
+            ["T", "I doubt it. Her kitchens run industrial dishwashers all day, and a few hundred cups are neither here nor there. It's [[29|storage]]. Where do four hundred cups go, in a café that's scarcely bigger than this office?"],
+            ["H", "We hadn't considered that at all. We'll measure up, and propose crates under the counter."],
+            ["T", "Do. And lastly, the ending. What's on your final slide?"],
+            ["J", "We thought a [[30|timetable]]: cups ordered in November, staff briefed in December, the trial running from January, and a report to the committee at Easter."],
+            ["T", "Not the budget? Most groups choose to finish on the money."],
+            ["J", "They'll have seen the costs by then, and we'd like agreeing to feel like the natural next step."],
+            ["T", "I couldn't have put it better. Send me the revised version by Friday, would you?"],
+            ["H", "We will. Thanks very much."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 25,
+          "items": [
+            {
+              "q": 21,
+              "stem": "What is the tutor's principal reservation about the draft pitch?",
+              "options": [
+                "Some of its statistics lack a reliable source.",
+                "It takes too little account of the audience.",
+                "It gives too little time to the proposal itself."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 22,
+              "stem": "The students regard a discount as an inadequate solution because",
+              "options": [
+                "the existing one has had a negligible effect on behaviour.",
+                "most customers are unaware that one is offered.",
+                "serving staff find it awkward to apply.",
+                "it reduces the income of the cafés."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 23,
+              "stem": "On which aspect of the scheme do the two students hold differing views?",
+              "options": [
+                "whether the cups should display the university's emblem",
+                "the amount customers should be charged as a deposit",
+                "how quickly disposable cups should be phased out"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 24,
+              "stem": "What does the tutor suggest about the case studies from other universities?",
+              "options": [
+                "Their data may no longer be current.",
+                "The results they report are probably overstated.",
+                "Their circumstances differ considerably from those on this campus."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 25,
+              "stem": "What do the students finally decide to recommend as a first step?",
+              "options": [
+                "introducing the scheme at all outlets simultaneously",
+                "a trial restricted to university employees",
+                "a trial at the outlet with the most customers",
+                "a trial at a small outlet where customers tend to stay nearby"
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "layout": "sentences",
+          "title": "Delivering the pitch",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The pitch will open with a single {26} in place of statistics.",
+            "The initial stock of cups will probably be financed through {27}.",
+            "Success will be judged chiefly by the proportion of cups that are {28}.",
+            "According to the tutor, the catering manager's chief concern will be {29}.",
+            "The final slide will consist of a {30} for the trial."
+          ],
+          "answers": { "26": ["photograph", "photo"], "27": ["sponsorship"], "28": ["returned"], "29": ["storage"], "30": ["timetable"] }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The history of anaesthesia",
+      "context": "part of a lecture on the history of anaesthesia",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good afternoon. In this session I'd like to consider a development that, arguably, did more than any other to make modern surgery possible: anaesthesia, the abolition of pain during an operation. Until the middle of the nineteenth century, a patient facing the knife could be offered little beyond alcohol or opium, and neither was remotely adequate. In consequence, the quality most prized in a surgeon was speed. The London surgeon Robert Liston, to whom I'll return, was reputed to be able to remove a leg in well under three minutes, and operations inside the chest or the abdomen were scarcely attempted at all."],
+            ["L", "The irony is that a solution had been available for decades. In 1800 the young chemist Humphry Davy, who had repeatedly inhaled nitrous oxide in his laboratory in Bristol, published an account of its effects. Having noticed that it dulled the pain of an inflamed tooth, he remarked, almost in passing, that the gas might be used with advantage in surgical operations. The medical profession took no notice whatever. For the next four decades, nitrous oxide belonged less to medicine than to [[31|entertainment]]: it was inhaled at fashionable parties, and travelling showmen charged the public to watch volunteers stagger about a stage under its influence."],
+            ["L", "It was at just such a show, in the American town of Hartford in December 1844, that matters changed. In the audience was a dentist, Horace Wells, and he observed that one of the volunteers, a shop assistant who had stumbled against a bench and gashed his [[32|leg]], sat down again apparently unaware that he was bleeding. Wells drew the conclusion that had eluded everyone since Davy. The very next morning he inhaled the gas himself while a colleague pulled out one of his teeth, and he felt, by his own account, next to nothing. Early in 1845, he was permitted to repeat the procedure in Boston before a class of medical [[33|students]]. The outcome was a humiliation. The gas was probably withdrawn too soon, the patient groaned, and the audience, concluding that the whole thing was a fraud, jeered Wells out of the room."],
+            ["L", "Where Wells failed, his former business partner, William Morton, succeeded, and with a different substance. Morton had been advised by a chemist that ether, a liquid which gives off a powerful vapour, might serve better than the gas. Like Wells, he was a dentist, and at first he used it for nothing more ambitious than pulling a tooth. Then, on the 16th of October 1846, at the Massachusetts General Hospital, he administered it to a young man from whose neck a surgeon proceeded to cut a [[34|tumour]], while the patient lay perfectly still. Morton's conduct afterwards was less admirable. Hoping to grow rich, he refused to say what the liquid was, coloured and scented it to disguise it, gave it the name Letheon, and set about securing a [[35|patent]]. The disguise fooled nobody for long, since the smell of ether was familiar to every doctor in the room, and within weeks the method was being copied freely."],
+            ["L", "News of what was soon being called anaesthesia crossed the Atlantic by steamship, and that December Robert Liston amputated a leg under ether at University College Hospital in London. Ether, however, had its drawbacks: it was slow to act, it irritated the lungs, and its vapour caught fire easily, which was no small matter in rooms lit by gas or candles. In Edinburgh, James Simpson, a professor whose patients were chiefly expectant mothers, went looking for an alternative, testing one chemical after another on himself and his assistants at his own dining table. In November 1847 they tried chloroform, and were found, so the story goes, unconscious on the floor. Within days Simpson was giving it to patients, and it was to ease [[36|childbirth]], some days before anyone tried it in an operating theatre, that he first did so."],
+            ["L", "Chloroform was pleasanter to breathe than ether and quicker, and it did not burn, so it rapidly became the favoured agent in Britain. Its dangers took rather longer to be acknowledged. Early in 1848, a girl of fifteen named Hannah Greener died within minutes of inhaling it, and what makes the case so striking is that she was undergoing nothing more serious than a [[37|minor operation]], the removal of a toenail. There were objections of another kind as well. Some clergymen, and a good many doctors, held that a mother's suffering was natural, even ordained, and ought not to be interfered with. That argument did not long survive 1853, when the physician John Snow gave chloroform to [[38|Queen Victoria]] at the birth of her eighth child. Snow, incidentally, is often regarded as the first doctor to specialise in anaesthesia."],
+            ["L", "All the agents I've mentioned so far render the patient unconscious. The possibility of numbing one part of the body while the patient stays awake arose in 1884 in Vienna, where a young doctor, Carl Koller, was aware that cocaine made the tongue numb. He tried a solution of it in [[39|eye surgery]], for which a general anaesthetic was unsatisfactory, because the patient needed to keep still and cooperate, and it worked. Dentists adopted the technique almost at once."],
+            ["L", "The last piece of the puzzle concerned the muscles. For a surgeon to work deep inside the body, they must be thoroughly relaxed, and with ether or chloroform that required doses perilously near to fatal ones. Curare, which the peoples of the South American rainforest had long used in hunting as an [[40|arrow poison]], paralyses the muscles without affecting consciousness. In 1942, doctors in Montreal gave a purified form of it during an operation, and anaesthesia has since been a matter of combining several drugs, each in a modest amount, rather than relying on a large quantity of one. It's that principle, more than any single discovery, which has made anaesthesia so remarkably safe today. Next week, we'll turn to the control of infection."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "flow",
+          "title": "The road to the first operation under ether",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "1800: Humphry Davy proposes giving nitrous oxide during operations; doctors ignore him, and the gas becomes a form of {31}",
+            "1844: at a show, the dentist Horace Wells sees a volunteer injure his {32} without noticing",
+            "1845: Wells tries the gas in public in Boston; the {33} watching him are not convinced",
+            "October 1846: William Morton gives ether to a patient while a {34} is removed from his neck",
+            "Morton hides the identity of the liquid and tries to obtain a {35}; the secret is soon out"
+          ],
+          "answers": { "31": ["entertainment"], "32": ["leg"], "33": ["students"], "34": ["tumour", "tumor"], "35": ["patent"] }
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "summary",
+          "title": "Anaesthesia after 1846",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "In 1847 James Simpson of Edinburgh began to use chloroform, in the first instance to relieve the pain of {36}. It was easier to inhale than ether and was not flammable. Its risks emerged in 1848, when a teenage girl died in the course of what was only a {37}. Moral objections to its use lost their force once it had been given to {38}.",
+            "Local anaesthesia dates from 1884, when cocaine was shown to be effective for {39}. In 1942 came curare, a substance traditionally employed as an {40}, which relaxes the muscles and so allows other drugs to be given in smaller amounts."
+          ],
+          "answers": { "36": ["childbirth"], "37": ["minor operation"], "38": ["Queen Victoria"], "39": ["eye surgery"], "40": ["arrow poison"] }
+        }
+      ]
+    }
+  ],
+  "say": { "Letheon": "Leethion", "Curare, which": "Cue-rahry, which" }
+}

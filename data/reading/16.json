@@ -1,0 +1,210 @@
+{
+  "id": 16,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Penicillin: from discovery to medicine",
+      "paras": [
+        "In September 1928 Alexander Fleming, a bacteriologist at St Mary's Hospital in London, returned from a holiday to a bench crowded with glass dishes in which he had been growing staphylococci, the bacteria responsible for boils and abscesses. One dish had been spoiled by a patch of mould, [[1|grown from a spore that had presumably drifted in from the air]]. Fleming was about to throw it away when he noticed that the colonies of bacteria nearest the mould had dissolved, leaving a clear ring around it. Something made by the mould was evidently killing them. He grew the mould in broth and found that [[2|the liquid, even when diluted several hundred times, still prevented the growth of many dangerous bacteria]]. He named the active substance penicillin, after Penicillium, the group of moulds to which his specimen belonged.",
+        "Fleming published his observations in 1929, and they attracted little attention. He had shown that the broth did no harm to rabbits and mice or to human white blood cells, but [[3|he never tested whether it would cure an animal that had been infected]]. The chief obstacle was a chemical one. Penicillin was present in the broth only in minute quantities, and it fell apart whenever his young assistants attempted to concentrate it. Fleming, who was no chemist, came to doubt that it could ever be produced in a usable form. In the years that followed he employed it mainly as a laboratory tool, adding it to cultures to suppress unwanted bacteria so that the ones he wished to study could grow. He did, however, keep the mould alive and send samples to other laboratories that asked for them.",
+        "Ten years later, at the Sir William Dunn School of Pathology in Oxford, the Australian Howard Florey and Ernst Chain, a biochemist who had left Germany as a refugee in 1933, [[4|began a systematic study of substances made by microbes that act against bacteria]]. Chain came across Fleming's paper, and penicillin was among the substances chosen for investigation; conveniently, [[5|a culture of Fleming's mould had been kept in the building for years]]. The problem of purification was solved by Norman Heatley, a biochemist with a gift for improvising equipment. Penicillin, he showed, could be transferred from the broth into a solvent and then back into [[7|water]] by altering its acidity, leaving most of the impurities behind; freeze-drying then turned it into a stable brown powder. On 25 May 1940 eight mice were injected with a lethal dose of streptococci, and four of them were then given penicillin. By the next morning the four untreated mice were dead and the four treated ones were alive. [[6|The results were published that August.]]",
+        "A human patient would need thousands of times as much as a mouse, and Britain was at war. Drug companies were fully occupied with other work, so Florey's department turned itself into a factory. Because the mould grows only on the surface of its broth, it needs wide, shallow containers, and the team pressed into service baths, milk churns and biscuit tins. The most satisfactory container proved to be the hospital [[8|bedpan]], and Heatley persuaded a pottery firm to make several hundred ceramic vessels to the same pattern. Six young women were employed to look after them. In February 1941 the first patient, an Oxford policeman named Albert Alexander who was dying of an infection that had spread from his face, was given injections, and within days his fever fell and he began to recover. The stock was so small, however, that the drug was extracted from his [[9|urine]] and injected again. Even so it ran out, and he relapsed and died the following month. The next patients were mostly children, who needed smaller doses, and several made remarkable recoveries.",
+        "Seeing that Britain could not produce the drug in quantity, Florey and Heatley flew to the United States in the summer of 1941, taking the mould with them. They were directed to a government agricultural laboratory at Peoria, Illinois, whose staff were experts in fermentation. The changes made there transformed the yield. The mould was fed on a syrupy liquid left over when [[10|corn]] was processed into starch, a waste product for which the laboratory had been seeking a use, and output rose roughly tenfold. A search for a more productive strain, for which samples of soil were sent in from around the world, ended at a market in Peoria itself, on a mouldy [[11|melon]]. The new strain flourished when submerged in the liquid, with air bubbled through it, and so the shallow vessels gave way to deep [[12|tanks]] holding thousands of litres.",
+        "American pharmaceutical companies took up the method with government support. In the first half of 1942 there was enough penicillin in the whole country to treat only a handful of patients; by the Allied invasion of France in June 1944 there was enough for every wounded soldier who needed it. In 1945 Fleming, Florey and Chain shared the Nobel Prize for medicine. Heatley, without whose ingenuity their experiments could hardly have been done, was left out. In his Nobel lecture Fleming looked ahead to a time when anyone would be able to buy the drug, and he gave a warning: bacteria exposed to doses too small to kill them might acquire [[13|resistance]] to it. The prediction proved all too accurate."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Fleming had added the mould to the dish as part of an experiment.", "answer": "FALSE" },
+            { "q": 2, "text": "The liquid in which the mould had grown still acted on bacteria after being greatly weakened.", "answer": "TRUE" },
+            { "q": 3, "text": "Fleming demonstrated that penicillin could cure infections in laboratory animals.", "answer": "FALSE" },
+            { "q": 4, "text": "Florey and Chain asked Fleming for advice before starting their work on penicillin.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "The Oxford researchers already had a supply of Fleming's mould on the premises.", "answer": "TRUE" },
+            { "q": 6, "text": "The experiment on mice was repeated on a larger scale before the results appeared in print.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "table",
+          "title": "Obstacles on the way to a medicine",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Place", "Difficulty", "How it was overcome"],
+            [
+              "Oxford",
+              "penicillin was destroyed when it was concentrated",
+              "moved into a solvent, then returned to {7} by a change in acidity; dried by freezing"
+            ],
+            ["Oxford", "nothing suitable in which to grow the mould", "special vessels were made, copied from a {8}"],
+            ["Oxford", "too little of the drug for the first patient", "more was recovered from the patient's {9}"],
+            ["Peoria", "the mould produced very little", "it was given a waste liquid from the processing of {10}"]
+          ],
+          "answers": { "7": ["water"], "8": ["bedpan"], "9": ["urine"], "10": ["corn"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The most productive strain of the mould was discovered on a {11} in the town where the laboratory stood.",
+            "Once the mould could be grown beneath the surface of the liquid, production moved into {12} of great size.",
+            "Fleming foresaw that giving too little of the drug could lead to {13} in bacteria."
+          ],
+          "answers": { "11": ["melon"], "12": ["tanks"], "13": ["resistance"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Echolocation: seeing with sound",
+      "letters": true,
+      "paras": [
+        "In the 1790s the Italian priest and naturalist Lazzaro Spallanzani noticed that the bats he kept flew about his room without difficulty in darkness so complete that his tame owl was helpless. Curious, he blinded several bats and released them; they avoided the fine threads he had hung across the room as deftly as before. A Swiss surgeon, Charles Jurine, then found that [[23|bats whose ears had been stopped with wax collided with everything in their path]]. Bats, it appeared, saw with their ears, though they made no sound that anyone could hear. [[14|The leading anatomist of the age, Georges Cuvier, dismissed the idea without performing a single experiment]] and declared that bats felt their way by a refined sense of touch in their wings. His opinion prevailed for more than a century.",
+        "The puzzle was that the bats seemed silent. In 1912 the engineer Hiram Maxim, prompted by the loss of the Titanic to consider how ships might detect icebergs, [[22|suggested that bats sensed the echoes of their own wingbeats, sounds too low in pitch for people to hear]]. He was right about the echoes and wrong about the pitch. The answer came in 1938, when Donald Griffin, a student at Harvard, [[21|carried a cage of bats to the laboratory of a physicist, George Pierce]], who had built an apparatus for detecting sounds above the range of human hearing. [[15|The supposedly silent animals turned out to be producing a stream of loud cries]] at frequencies far higher than any person can perceive. Griffin went on to show that bats use the returning echoes to steer and to hunt, and in 1944 he gave the ability the name it has kept: echolocation.",
+        "A bat's call is a remarkable instrument. It is typically pitched between 20 and 100 kilohertz, and at close range it can be louder than a smoke alarm, so loud that the bat briefly disconnects its own hearing, by tightening a muscle in the middle ear, each time it calls. The high pitch has a purpose: [[16|only sound waves of very short wavelength are reflected clearly by something as small as a mosquito. The price is range]], for high-pitched sound fades quickly in air, and a bat can detect an insect only within a few metres. A bat searching for prey calls about ten times a second. Having found a target, it calls faster and faster as it closes in, until in the final moment it is producing as many as two hundred calls a second.",
+        "The insects have not been passive. Many moths possess simple ears tuned to the frequencies that bats use, and [[17|a moth that hears a distant bat turns away, while one that hears a bat close by folds its wings and drops out of the air]]. Certain tiger moths go further and answer the bat with rapid clicks of their own; in some species the clicks advertise that the moth tastes foul, and in at least one they have been shown to jam the bat's sonar, so that it misjudges where its target is. Bats have responded in turn. Some species call at pitches above or below those to which moth ears are sensitive, and the barbastelle, a European bat, hunts with calls so faint that the moth hears them only when it is too late.",
+        "Echolocation in the sea was recognised later. In the late 1940s staff at an aquarium in Florida noticed that dolphins could avoid nets in murky water at night, and a decade later the American biologist Kenneth Norris [[24|covered a dolphin's eyes with rubber suction cups and watched it swim through a maze of obstacles and pick up pieces of fish as accurately as before]]. [[18|The dolphin's equipment, however, bears no resemblance to the bat's.]] Most bats call with the larynx, as humans speak, and listen with large external ears. A dolphin makes its clicks by forcing air past a pair of structures in the nasal passage below its blowhole, and the clicks are focused into a beam by the [[25|melon]], a rounded mass of fat in the forehead. Returning echoes are received, as Norris was the first to propose, through the lower [[26|jaw]], whose hollow bone is filled with fat that carries the vibrations to the ear.",
+        "Water changes what sound can do. Sound travels more than four times as fast in water as in air and carries much further, so that [[19|a bottlenose dolphin can detect an object the size of a tennis ball at a distance of about a hundred metres]]. Its sonar also tells it a good deal about what the object is. Because flesh has nearly the same density as water, sound passes through it and is reflected mainly from bone and from the air-filled organ that keeps a fish afloat, so that an echo carries information about what lies inside a body. In experiments, blindfolded dolphins have told apart metal plates that differed only slightly in thickness or material.",
+        "Bats and whales are only distantly related, and their common ancestor, a small land mammal, certainly did not echolocate. [[20|The ability arose separately in each group]], an example of what biologists call convergent evolution. In 2010 two research teams reported that a gene called prestin, which makes a protein in the sound-amplifying cells of the inner ear, had undergone many of the same changes in echolocating bats and in dolphins, so that on the evidence of this gene alone the two would be classified as close relatives. Faced with the same problem, how to hear very high-pitched echoes, natural selection appears to have arrived twice at the same answer, not only in outline but in molecular detail."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "A signal suited to small targets at close range",
+            "A contest between hunter and hunted",
+            "The harm done to marine animals by human noise",
+            "Evidence set aside on the word of an authority",
+            "A shared ability with independent origins",
+            "Why bats are not deafened by their own cries",
+            "An instrument reveals what the ear cannot detect",
+            "The same task performed with different equipment",
+            "A disaster at sea that led to a new invention",
+            "Greater reach, and a view beneath the surface"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iv" },
+            { "q": 15, "text": "Paragraph B", "answer": "vii" },
+            { "q": 16, "text": "Paragraph C", "answer": "i" },
+            { "q": 17, "text": "Paragraph D", "answer": "ii" },
+            { "q": 18, "text": "Paragraph E", "answer": "viii" },
+            { "q": 19, "text": "Paragraph F", "answer": "x" },
+            { "q": 20, "text": "Paragraph G", "answer": "v" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 21,
+          "to": 24,
+          "lead": "Look at the following statements (Questions 21–24) and the list of people below. Match each statement with the correct person, A–E.",
+          "boxTitle": "List of People",
+          "options": ["Lazzaro Spallanzani", "Charles Jurine", "Hiram Maxim", "Donald Griffin", "Kenneth Norris"],
+          "items": [
+            { "q": 21, "text": "He made use of a device built by an expert in another field.", "answer": "D" },
+            { "q": 22, "text": "He put forward an explanation that turned out to be only partly correct.", "answer": "C" },
+            { "q": 23, "text": "He showed that animals unable to hear properly could no longer avoid obstacles.", "answer": "B" },
+            { "q": 24, "text": "He found that an animal prevented from seeing could still locate food.", "answer": "E" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 26,
+          "layout": "notes",
+          "title": "How a dolphin echolocates",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "- clicks are made with air inside the nasal passage",
+            "- the {25}, a fatty organ in the head, concentrates the clicks into a beam",
+            "- echoes reach the ear by way of fat inside the bone of the {26}"
+          ],
+          "answers": { "25": ["melon"], "26": ["jaw"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Is bilingualism an advantage?",
+      "intro": "For decades researchers have claimed that speaking two languages sharpens the mind. Does the claim stand up?",
+      "paras": [
+        "For much of the twentieth century, parents who spoke two languages at home were warned that they were harming their children. The warning had the support of research. Studies carried out in Wales in the 1920s, for example, reported that children from Welsh-speaking homes in the countryside scored lower on intelligence tests than children who spoke only English. The tests were often given in the children's weaker language, and [[32|no allowance was made for the poverty of many of the families]]. Opinion turned in 1962, when Elizabeth Peal and Wallace Lambert of McGill University tested ten-year-olds in Montreal. [[33|Taking care to compare children from homes of the same social standing]], they found that those who spoke both French and English did better than those who spoke only French on most of their measures, including tests that did not involve language at all. Bilingualism, it now seemed, was not a burden but a gift.",
+        "The most influential explanation of why this should be so is associated with the Canadian psychologist Ellen Bialystok. It starts from a well-established finding: when a bilingual person speaks, both languages are active in the brain, whichever one is in use. To say 'dog', a speaker of English and Spanish [[28|must prevent 'perro' from coming out instead]]. [[27|The two languages are thus in constant competition]], and the bilingual settles it, many times a minute, without being aware of doing so. Bialystok proposed that this [[29|amounts to a lifetime of practice]] for the mental system that directs attention and holds back unwanted responses, and that the benefit should show itself in tasks having nothing to do with language. In her experiments, bilingual children and older adults were indeed quicker than monolinguals at tasks in which [[30|misleading information had to be ignored]], such as pressing a left-hand key in response to a shape that appears on the right of a screen.",
+        "The claim that attracted most attention concerned old age. In 2007 Bialystok and her colleagues examined the records of patients at a memory clinic in Toronto and found that [[34|those who had used two languages throughout their lives had first shown symptoms of dementia about four years later than those who had used one]]. Bilingualism does not, on this account, prevent the disease; rather, [[31|a brain exercised by two languages is thought to cope for longer with the damage before the effects appear]]. A later study of patients in Hyderabad, in India, reported much the same pattern.",
+        "Then the doubts began. Kenneth Paap, a psychologist at San Francisco State University, gave large groups of students a whole series of the standard tests and found no bilingual advantage on any of them, and other laboratories reported similar failures. In 2019 a study of more than four thousand American children aged nine and ten, far larger than anything attempted before, likewise found none. It emerged that many of the early positive results had come from experiments with only a few dozen participants and a single test.",
+        "A team at the University of Edinburgh led by Angela de Bruin showed how the record had been distorted. They traced what had become of research on the subject presented at conferences over more than a decade. [[35|Studies that clearly supported a bilingual advantage were more than twice as likely to be published in journals afterwards as those that clearly contradicted it.]] Readers of the journals had been seeing only part of the evidence. [[36|No dishonesty need be supposed.]] Small experiments throw up striking results by chance, and striking results are the ones that authors choose to submit and editors to print.",
+        "There are deeper difficulties than publication. [[37|People who speak two languages differ from those who speak one in many ways besides language]]: they are more likely to be immigrants or the children of immigrants, and they may differ in income, education and culture, each of which affects performance on mental tests. Nor is bilingualism one thing. [[38|Someone who learned two languages from birth and switches between them hourly has little in common with someone who learned a second at school and uses it on holiday]], yet both may be counted as bilingual in a study. It would be surprising if an experience so varied had one uniform effect.",
+        "Where does this leave the claim? In its broad form, that speaking two languages makes people of all ages better at controlling their attention, it has not survived careful testing. A narrower version may yet prove true. Positive results have turned up most often among the elderly, whose mental powers are declining and who may therefore have most to gain. The findings on dementia rest on comparisons between patients, not on experiments, and cannot exclude every other explanation; some studies that followed healthy people into old age have found no protective effect. Even so, the pattern has been reported in several countries, and [[39|it is too soon to dismiss it]].",
+        "The more important point is that the question was badly put. The case for knowing two languages never rested on reaction times. A second language gives access to other people, other places and other literatures, and for the children of migrants it is often the only means of talking to their grandparents. These benefits are not in doubt and need no laboratory to confirm them. One result of sixty years of research, moreover, is secure: [[40|the old belief that two languages confuse a child or hold it back has found no support whatever]]. Parents need not be promised cleverer children in order to raise bilingual ones. It is enough that their children will be able to speak to more of the world."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 31,
+          "layout": "summary",
+          "title": "Bialystok's account of the bilingual mind",
+          "options": ["delay", "vocabulary", "rivalry", "training", "restraint", "distractions", "translation", "decline", "cooperation"],
+          "rows": [
+            "Bialystok's account begins with the fact that a bilingual person's two languages are both switched on at all times. The result is a continual {27} between them, and the speaker must exercise {28} over the language that is not required. Bialystok saw this as a kind of {29} for the system that governs attention, and she predicted that its effects would be seen outside language. In her tests, bilinguals responded faster when a task contained {30}. Hospital records also pointed to a {31} in the onset of dementia among bilingual patients."
+          ],
+          "answers": { "27": "C", "28": "E", "29": "D", "30": "F", "31": "A" }
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 32,
+          "to": 35,
+          "options": [
+            "suggested that an illness becomes noticeable later in people who use two languages.",
+            "was carried out with children who had recently arrived in the country.",
+            "took no account of how poor some of the children's families were.",
+            "revealed that unfavourable findings were less likely to reach print.",
+            "proved that learning a language in later life protects the brain.",
+            "made sure that the groups it compared were alike in social background.",
+            "relied on what participants said about their own ability in each language."
+          ],
+          "items": [
+            { "q": 32, "text": "Research carried out in Wales in the 1920s", "answer": "C" },
+            { "q": 33, "text": "The study carried out in Montreal in 1962", "answer": "F" },
+            { "q": 34, "text": "An examination of medical records in Toronto", "answer": "A" },
+            { "q": 35, "text": "A comparison of conference papers with later journal articles", "answer": "D" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 36, "text": "The researchers who first reported a bilingual advantage must have acted in bad faith.", "answer": "NO" },
+            { "q": 37, "text": "Differences between bilingual and monolingual groups may have causes unconnected with language.", "answer": "YES" },
+            {
+              "q": 38,
+              "text": "People who learn two languages from birth gain more than those who learn a second language later.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 39, "text": "The research linking bilingualism with the later appearance of dementia can now be disregarded.", "answer": "NO" },
+            {
+              "q": 40,
+              "text": "Parents can be confident that bringing up a child with two languages will not damage its development.",
+              "answer": "YES"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

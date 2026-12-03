@@ -1,0 +1,403 @@
+{
+  "id": 45,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Joining a car-sharing club",
+      "context": "a man phoning a car-sharing club to become a member",
+      "speakers": { "A": { "name": "Adviser", "g": "f", "accent": "gb" }, "M": { "name": "Martin", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 8,
+          "lines": [
+            ["A", "Good afternoon, Greenlane Car Club, Priya speaking. How can I help?"],
+            ["M", "Oh, hello. My name's Martin Hale. I started filling in the membership application on your website last night, and the page froze halfway through, so I thought it might be quicker to finish it over the phone."],
+            ["A", "I do apologise. Let me see whether anything was saved. Yes, I've got your name and your date of birth and nothing after that. First of all, how long have you held a full driving licence? We ask for a minimum of two years."],
+            ["M", "That won't be a problem. I passed my test [[1|11]] years ago, although I ought to say that I haven't owned a car for the last four of those, which is really why I'm ringing."],
+            ["A", "A good many of our members are in the same position. And what's your address, please?"],
+            ["M", "It's 27 [[2|Tansley Close]]. Tansley is T-A-N-S-L-E-Y."],
+            ["A", "Tansley Road, did you say?"],
+            ["M", "Close. It's a cul-de-sac that runs off Tansley Road, as it happens, which confuses every delivery driver in town."],
+            ["A", "I can imagine. Right, I've found you on the map. There's normally a joining fee of twenty-five pounds, by the way, which we waive for anyone who doesn't own a vehicle, so you won't be charged that. What people usually want to know next is where their nearest car is kept. The one that most members in your part of town think of is in the station car park, which would be a good fifteen minutes on foot for you. There is one closer than that, though: it has a reserved bay on Mill Street, directly outside the [[3|dental surgery]], which can't be more than five minutes from your door."],
+            ["M", "Just along from the pharmacy? I know exactly where you mean."],
+            ["A", "That's the one. It's a small hatchback, and there's an estate car at the station if you should ever need more room. As for the charges, you pay by the hour. The estate is £6.90 and the hatchback is [[4|£5.40]], and both rates come down a little if you book for a whole day."],
+            ["M", "That's rather less than I expected. Does it include petrol?"],
+            ["A", "Fuel's included, yes, up to [[5|60]] miles in any one day. Beyond that, it's 22 pence a mile."],
+            ["M", "Sixteen miles wouldn't get me very far."],
+            ["A", "Sixty. Six oh."],
+            ["M", "Ah, that's more like it. My sister lives about twenty miles away, so a visit to her and back would be covered."],
+            ["A", "Then the last thing I need from you for the moment is proof of your address. Most applicants send us a recent utility bill."],
+            ["M", "That might be awkward. My gas and electricity bills come by email these days, and the same goes for my bank statements."],
+            ["A", "I'm afraid we can't accept anything that's been printed out at home. Is there anything official that still reaches you through the letterbox?"],
+            ["M", "Only my [[6|council tax bill]], I think. That arrived in the post last month."],
+            ["A", "That would be ideal. If you photograph it and upload it, we'll have everything we need."],
+            ["M", "And how soon could I start? I was hoping to book a car for Saturday the 28th of February, because I've promised to help a friend move some furniture."],
+            ["A", "I'm afraid that's cutting it rather fine. Every application is passed to our insurers, who take five working days over it, so realistically the earliest your membership could begin is [[7|3rd March]], which is the Tuesday."],
+            ["M", "That's a pity."],
+            ["A", "I know, it's a nuisance. While we're on the subject of insurance, every booking is covered, with an excess of £750 for you to pay if the car is damaged while it's in your hands. For an extra two pounds a booking, you can bring that down to [[8|£150]]."],
+            ["M", "I think I'd rather pay the two pounds. Put me down for that, please."]
+          ]
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "lines": [
+            ["A", "Done. So, let me explain how it works from day to day. You reserve a car through the app, and your membership card unlocks it. The keys are kept in the glovebox."],
+            ["M", "And is there anything I'm obliged to do when I've finished with it?"],
+            ["A", "One or two things. People assume they'll have to make a note of the mileage, as they would with a hire car, and there's no need, because a tracker in every vehicle records it for us. What the app will ask you for is photographs of the outside of the car. That's before you drive off, though, rather than afterwards, so that you can't be held responsible for a scratch that was already there."],
+            ["M", "And where do I leave it? Can I drop it off at any of your bays?"],
+            ["A", "I'm afraid not. [[9|It has to go back to the bay you took it from]], because the next member will be expecting to find it there. If somebody else has parked in the space, ring us and we'll tell you what to do."],
+            ["M", "Understood. What about the fuel? If it's included, I assume I never have to fill up."],
+            ["A", "Not quite. There's a fuel card in the car, so it won't cost you anything, [[10|but we do ask that a car is never handed back with less than a quarter of a tank]]. If the gauge is below that, you'll need to call in at a petrol station on your way back."],
+            ["M", "Fair enough. And should I give it a clean? I wouldn't want to leave it in a state for the next person."],
+            ["A", "Take your rubbish with you, obviously, but nobody expects you to get the vacuum cleaner out. Our own staff valet each car once a fortnight."],
+            ["M", "Well, that all sounds very reasonable. Thank you very much for your help."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 8,
+          "layout": "form",
+          "title": "GREENLANE CAR CLUB: MEMBERSHIP APPLICATION",
+          "limit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+          "rows": [
+            "Name: Martin Hale",
+            "Full driving licence held for: {1} years",
+            "Address: 27 {2}",
+            "Joining fee: not charged",
+            "# Using the cars",
+            "Nearest car: Mill Street, in front of the {3}",
+            "Hourly charge for the smaller car: £{4}",
+            "Daily limit before fuel is charged for: {5} miles",
+            "# Still to do",
+            "Proof of address to be sent: {6}",
+            "First possible day of membership: {7}",
+            "Excess with the optional extra cover: £{8}"
+          ],
+          "answers": {
+            "1": ["11", "eleven"],
+            "2": ["Tansley Close"],
+            "3": ["dental surgery"],
+            "4": ["5.40"],
+            "5": ["60", "sixty"],
+            "6": ["council tax bill"],
+            "7": ["3rd March", "3 March", "March 3", "March 3rd", "3rd of March", "the 3rd of March", "Tuesday 3rd March", "Tuesday 3 March"],
+            "8": ["150"]
+          }
+        },
+        {
+          "type": "multi",
+          "from": 9,
+          "to": 10,
+          "stem": "Which TWO things must members do at the end of every booking?",
+          "options": [
+            "take pictures of the car's bodywork",
+            "return the car to its original location",
+            "write down the distance driven",
+            "make sure a minimum amount of fuel is left",
+            "clean the interior of the car"
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "How a recycling plant works",
+      "context": "a guide talking to visitors at a recycling plant about how the plant works",
+      "speakers": { "G": { "name": "Travis", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["G", "Good morning, everybody, and welcome to the Marsh Lane Materials Recovery Facility, which is the rather grand name for the place where the contents of your recycling bins end up. My name's Travis, and I'll be showing you round. Before we go out onto the walkway, I'd like to explain what you're about to see, because once we're above the machines it's far too noisy for me to make myself heard."],
+            ["G", "Everything begins on what we call the tipping floor. Around forty lorries a day reverse in and empty their loads there, and a loading shovel pushes the material onto a conveyor belt, which carries it up into the building. Its first stop is a cabin where a team of six sort through it by hand. Visitors tend to assume that they're looking for anything hazardous, and it's true that the odd gas canister does turn up. What they're principally there to remove, though, is [[11|plastic bags]], since a bag that gets past them will wrap itself around a rotating shaft, and sooner or later the whole line has to be shut down while somebody cuts it free."],
+            ["G", "From the cabin, the material travels onto the first of our screens, which is a steep slope made up of rows of rotating discs. Anything large, flat and light is carried up and over the top by the discs, and in practice that means [[12|cardboard]]. Bottles, cans and tins, being heavier and rounder, tumble back down or drop through the gaps, and a second, finer screen further along the line does much the same job for paper."],
+            ["G", "Glass doesn't survive this stage in one piece, and it isn't meant to. It shatters on the discs and falls through as fragments with all the colours mixed together, which rules out melting it down for new bottles and jars. Ours is crushed still further and sold for [[13|road building]], where it takes the place of some of the sand and gravel."],
+            ["G", "What remains on the belt at this point is mostly containers, some of them metal and the rest plastic. They pass beneath a powerful magnet suspended over the line, which lifts off anything made of [[14|steel]], food tins for the most part. Drinks cans are another matter, since aluminium isn't attracted to a magnet at all. For those, we rely on a rapidly spinning rotor at the end of the belt, which sets up an electric current in the metal, and the effect is that the cans are thrown forward, clear of everything else, into a container of their own."],
+            ["G", "That leaves the plastics, and telling one type from another is the cleverest part of the whole process. You might suppose it was done by colour, or perhaps by weight, and neither would work, because two bottles that look identical can be made of quite different materials. What the sorting machines depend on is [[15|infrared light]]. Each kind of plastic reflects it in its own characteristic way, a sensor reads the reflection, and a fraction of a second later a jet of compressed air knocks that particular bottle off the belt. Finally, each material is squeezed into bales weighing around half a tonne and stacked to await collection."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["G", "From the walkway, you'll be able to see those bales in the storage hall, so let me say a word about the different materials and what they mean for us."],
+            ["G", "Take newspapers and magazines first. When this plant opened, they were the biggest single thing coming through the door, and the paper screens were designed with that in mind. [[16|Since so many of us get the news on a phone these days, the tonnage has dropped year after year]], and one of the two paper screens stands idle for much of the week."],
+            ["G", "Cardboard has gone the other way, thanks largely to online shopping, and you'd expect us to be delighted. The trouble is that cardboard soaks things up. [[17|A load with too many greasy pizza boxes in it, or one that's been left out in the rain, will be turned away by the mill]], and that happens to us more often than I'd care to admit."],
+            ["G", "Aluminium cans account for a tiny proportion of what arrives, barely one per cent by weight, and a week's worth would fit in the corner of this room. [[18|Tonne for tonne, though, nothing else in the building comes near them in what a buyer is prepared to pay]], which is why we put so much effort into catching every last one."],
+            ["G", "Plastic bottles are harder to plan for. I'm sometimes asked whether ours are shipped abroad, and the answer is no: every bale goes to a reprocessing company about sixty miles from here. [[19|The difficulty is that what we receive for them tends to follow the price of oil, so a bale can earn us a healthy sum in one quarter and next to nothing in the following one]]. People also imagine that bottles, being bulky, must fill the storage hall, when in fact, once they've been baled, they occupy remarkably little room."],
+            ["G", "And lastly, drinks cartons, the sort that juice and long-life milk are sold in. They look like cardboard, and for years people were told to keep them out of the recycling bin altogether. We do accept them, although there's nothing we can do with them on this site. [[20|A carton consists of layers of card, plastic and often aluminium foil bonded together, and pulling those apart calls for equipment that very few plants possess, so ours are baled and sent on to one that does]]."],
+            ["G", "Right, if you'd all put on your ear defenders and your high-visibility jackets, we'll go up."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 15,
+          "layout": "flow",
+          "title": "How mixed recycling is sorted",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Lorries unload on the tipping floor; a conveyor belt takes the material inside",
+            "Workers in a cabin pick out {11}, which would otherwise become tangled in the machinery",
+            "On the first screen, spinning discs lift the {12} out, while containers fall back or through",
+            "Glass breaks into small pieces, which are later used in {13}",
+            "An overhead magnet takes off items made of {14}; a rotor throws aluminium cans clear",
+            "Types of plastic are identified by means of {15} and blown off the belt",
+            "Each material is pressed into bales"
+          ],
+          "answers": {
+            "11": ["plastic bags", "bags"],
+            "12": ["cardboard"],
+            "13": ["road building", "road-building"],
+            "14": ["steel"],
+            "15": ["infrared light", "infrared", "infra-red light", "infra-red"]
+          }
+        },
+        {
+          "type": "match",
+          "from": 16,
+          "to": 20,
+          "lead": "What does the guide say about each of the following materials?",
+          "boxTitle": "Comments",
+          "options": [
+            "It is worth the most for its weight.",
+            "Less of it is received than in the past.",
+            "It has to be dealt with at a specialist plant.",
+            "The income from it is hard to predict.",
+            "Buyers sometimes refuse it because of its condition.",
+            "It is sent overseas.",
+            "It takes up the most storage space."
+          ],
+          "items": [
+            { "q": 16, "text": "newspapers and magazines", "answer": "B" },
+            { "q": 17, "text": "cardboard", "answer": "E" },
+            { "q": 18, "text": "aluminium cans", "answer": "A" },
+            { "q": 19, "text": "plastic bottles", "answer": "D" },
+            { "q": 20, "text": "drinks cartons", "answer": "C" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Comparing two translations of a novel",
+      "context": "two literature students comparing two English translations of a novel for an assignment",
+      "speakers": { "L": { "name": "Leo", "g": "m", "accent": "gb" }, "H": { "name": "Erin", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["L", "So, Erin, we've both finished the two English versions of The Ice Harbour, Penrose's from 1954 and Marian Holt's from a few years ago. Shall we go through our headings and see whether we agree about which translator comes out ahead on each?"],
+            ["H", "Sure. And let's be strict about it: if neither of them really pulls it off, we say so. First on the list was the fishermen's dialect."],
+            ["L", "Well, Penrose does at least attempt it. He gives the fishermen a sort of rural English from the west of England, all dropped consonants and old-fashioned grammar."],
+            ["H", "Which I found unintentionally comic. We're supposed to be on the Swedish coast in the 1890s, and suddenly everyone sounds like a farmer from Devon."],
+            ["L", "I'll grant you that. I'd assumed you'd say Holt handles it better, then."],
+            ["H", "I wouldn't, though. She's so wary of that trap that she puts every character into the same neutral English, and you can no longer tell a fisherman from the doctor, which matters a great deal when the whole plot turns on social class."],
+            ["L", "[[21|So one of them distorts the dialect and the other erases it. I don't see how we can award that to anybody]]."],
+            ["H", "Agreed. Next, the long descriptive sentences, some of which run to half a page."],
+            ["L", "And Penrose, or possibly his editor, evidently decided that English readers wouldn't tolerate that. He chops each one into three or four short sentences, which makes for a very easy read."],
+            ["H", "Easy, yes, but the slow accumulation is the whole point. The sentence about the harbour freezing over is meant to feel as gradual as the freezing itself. [[22|Holt keeps it as a single sentence, and it still sounds like perfectly natural English]]."],
+            ["L", "I can't really argue with that. Fine. What about the humour?"],
+            ["H", "I assumed that the modern version would win here as well, given how quickly comedy dates."],
+            ["L", "So did I, and yet look at the scene with the customs officer. The original has a pun in it, and Holt translates it word for word and then explains it at the bottom of the page, and nothing kills a joke as effectively as a footnote. Whereas [[23|Penrose abandons the pun altogether and invents a different one that works in English]]. It's a liberty, admittedly, but I laughed, and I'd say that makes his the truer translation of the two."],
+            ["H", "Much as it pains me, yes. Then there are the references to Swedish customs: the food, the midsummer celebrations, the units of measurement."],
+            ["L", "Penrose converts the lot. The midsummer feast becomes something resembling an English village fair, and every distance is given in miles."],
+            ["H", "Painless, I suppose, though you lose any feeling of being somewhere else. Holt leaves the Swedish terms as they are and supplies a glossary at the back. I'll admit that I got tired of turning to it."],
+            ["L", "So did I, to begin with. Would you honestly prefer not to have known what they were eating, though?"],
+            ["H", "No. [[24|On reflection, I'd sooner be made to work a little than be reassured that it's all just like England]]. Hers is the more honest approach."],
+            ["L", "Then the songs. I had the impression that you preferred Holt's versions."],
+            ["H", "I did initially, because hers are accurate, almost line for line. They're set out as prose, though, with neither rhyme nor rhythm, and in the story people are supposed to be singing them in the boats."],
+            ["L", "Exactly. [[25|Penrose takes considerable liberties with the meaning, and yet you could actually sing his verses]], and a song that can't be sung has rather lost its purpose."],
+            ["H", "I've come round to that view. And the last heading was forms of address. Swedish at that period had a formal and an informal word for you, and the moment when the two main characters switch from one to the other is the turning point of the book."],
+            ["L", "And English simply has nothing equivalent. Penrose passes over the switch without a word."],
+            ["H", "Holt does try something. She has him start calling her my dear, which to my ear sounds patronising rather than intimate."],
+            ["L", "[[26|So it's missing from one and misjudged in the other. Perhaps it just can't be done]]."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["L", "Right, the essay itself. The background section ought to explain why the two versions differ so much. Did you look at Penrose's preface?"],
+            ["H", "I skimmed it. Wasn't he a professor of Scandinavian languages?"],
+            ["L", "That's what I'd assumed, and it turns out that he had no Swedish at all. He admits that he worked from a [[27|German edition]], with a French one beside him for comparison, so what we've been studying is a translation of a translation."],
+            ["H", "That explains a great deal."],
+            ["L", "Whereas Holt lived in Sweden for a decade."],
+            ["H", "And she spent seven years on the book, which is what puzzles me. Publishers don't pay for seven years of anybody's time. I'd guessed that she had a university salary to live on."],
+            ["L", "She didn't; she was freelance. In the interview I found, she says that the publisher's advance was tiny, and that what bought her the time was a [[28|translation prize]], which she'd been awarded on the strength of a sample chapter. As for our approach, do you remember what Dr Brandt said in the seminar?"],
+            ["H", "That we should draw on the published reviews?"],
+            ["L", "She did recommend those. Her complaint, if you recall, was that too many essays on translation are founded on nothing more than [[29|personal taste]]: the student prefers one version and then goes hunting for evidence. She wants the criteria set out before the comparison begins."],
+            ["H", "Then our six headings can serve as the criteria, provided that we justify each one."],
+            ["L", "And the conclusion? I'd rather not finish by announcing a winner."],
+            ["H", "Neither would I. Could we argue that each translation is a product of the literary fashion of its day?"],
+            ["L", "Something along those lines, although I'm not convinced that fashion among writers had much to do with it. What each version really reflects is the [[30|publishing industry]] of its time. In the 1950s, a foreign novel was expected to sound as though it had been written in English, and editors cut whatever stood in the way. Today, a certain foreignness is almost a selling point."],
+            ["H", "That's a good deal more precise, and the preface and the interview both support it."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 21,
+          "to": 26,
+          "lead": "Which translation do the students agree is more successful in each of the following respects?",
+          "boxTitle": "Translations",
+          "options": ["the 1954 translation by Penrose", "the recent translation by Holt", "neither translation"],
+          "items": [
+            { "q": 21, "text": "the fishermen's dialect", "answer": "C" },
+            { "q": 22, "text": "the long descriptive sentences", "answer": "B" },
+            { "q": 23, "text": "the humour", "answer": "A" },
+            { "q": 24, "text": "references to Swedish customs", "answer": "B" },
+            { "q": 25, "text": "the songs", "answer": "A" },
+            { "q": 26, "text": "forms of address", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 30,
+          "layout": "notes",
+          "title": "Essay plan: two translations of The Ice Harbour",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "# Background",
+            "- Penrose: knew no Swedish; his source was a {27}",
+            "- Holt: able to take seven years because she had won a {28}",
+            "# Approach",
+            "- give our criteria first (tutor: many essays rest only on {29})",
+            "# Conclusion",
+            "- no winner: each version was shaped by the {30} of its period"
+          ],
+          "answers": { "27": ["German edition"], "28": ["translation prize", "prize"], "29": ["personal taste", "taste"], "30": ["publishing industry"] }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Water clocks and early timekeeping",
+      "context": "part of a lecture on water clocks and early timekeeping",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good afternoon. In this series so far, we've considered how early societies divided up the year. Today I'd like to move to a much finer scale, the division of the day, and in particular to the device that, for the best part of three thousand years, was the principal means of measuring time when the sun wasn't visible: the water clock."],
+            ["L", "It's worth asking first why anyone needed such a thing. Shadow clocks were already in use in ancient Egypt, and for most purposes of ordinary life, for farmers and labourers, they were perfectly adequate. They were, however, useless after sunset, and it was the [[31|priests]] of the Egyptian temples who found that a serious limitation, since certain rituals had to be performed at fixed points during the night."],
+            ["L", "The oldest water clock to have survived was discovered in fragments at the temple of Karnak in 1904, and dates from the fourteenth century BC. It's a stone vessel, shaped rather like a large flowerpot, with a small hole near the base. It was filled at dusk, the water slowly escaped, and the hour could be judged from the level remaining inside. The design had to overcome an awkward physical fact. As a vessel empties, there's less water above the hole, so the [[32|pressure]] there falls and the stream weakens; in a vessel with vertical sides, the level would therefore sink quickly at first and ever more slowly afterwards. By making the sides slope outwards towards the top, the Egyptian makers ensured that the level dropped by roughly the same distance in each hour."],
+            ["L", "On the inner surface there are twelve columns of marks. It would be natural to suppose that these stand for the twelve hours of the night, and that is a mistake that's often made. Each column in fact serves for a different [[33|month]], the reason being that the Egyptians divided the night into twelve hours whatever the season, so that an hour on a long winter night lasted considerably longer than an hour in summer."],
+            ["L", "The Greeks adopted the device and gave it the name by which it's still known, the clepsydra, which translates literally as water thief. Its best-documented use was in the law courts of Athens, where it was intended to guarantee both parties an equal hearing. Each speaker was allotted a measured quantity of water, with more being granted in the more serious cases, and was obliged to stop when it ran out. The flow was halted, incidentally, whenever [[34|evidence]] was being read aloud by the clerk of the court, so that the time this took wasn't deducted from the speaker's allowance."],
+            ["L", "For all its usefulness, the simple clepsydra was never very reliable, and ancient writers were well aware of the fact. The principal difficulty was [[35|temperature]]. Cold water is slightly thicker than warm water and passes through a small hole less readily, with the result that a clock would lose time on a winter morning and gain it on a hot afternoon. In a hard frost, of course, it stopped altogether, and it was for that reason that some Chinese clockmakers of the tenth century dispensed with water and filled their instruments with [[36|mercury]], which remains liquid at far lower temperatures. Sand, which might seem the more obvious substitute, came into use only much later, in medieval Europe."],
+            ["L", "The most important improvement was made in Alexandria in the third century BC by an engineer named Ctesibius, and since his design is shown in the diagram in front of you, let me take you through it. Rather than measuring water as it left a vessel, Ctesibius measured it as it arrived in one. Water enters through the pipe at the top left of the drawing and falls into the upper tank. The supply is deliberately more generous than the clock requires, and the surplus escapes through the overflow pipe, [[37|which leaves the tank just below its rim, on the side facing away from the cylinder, and runs down to the ground]]. As a consequence, the upper tank is always full to exactly the same height, the pressure at its base never varies, and water passes at a constant rate along the narrow pipe that leads from the bottom of the tank into the cylinder."],
+            ["L", "[[38|Resting on the surface of the water inside the cylinder is the float]], which was probably a disc of cork, and fixed to it is a vertical rod. As the cylinder gradually fills, float and rod are lifted together. [[39|The pointer is the small figure mounted on the very top of the rod]]. Its arm is extended towards the tall column that stands on the far side of the cylinder from the tank, and it's on that column that the hours are marked. Once a day, the cylinder had to be emptied so that the process could begin again, and this was done by means of the drain, [[40|the short pipe at the foot of the cylinder, on the same side as the upper tank]]."],
+            ["L", "Clocks built on this principle grew steadily more elaborate, acquiring gears, bells and moving figures, and the tradition culminated in the great astronomical clock tower completed by Su Song in China in the 1090s. Even so, every water clock needed regular checking against the sun, and it wasn't until the pendulum clock appeared in the seventeenth century that anything more accurate became available. The simplest forms proved remarkably durable, all the same: in parts of Iran, a bowl with a hole in its base, which was floated in a larger pot and timed until it sank, was still being used in the twentieth century to share out irrigation water among farmers. That's where we'll begin next week."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 36,
+          "layout": "notes",
+          "title": "Water clocks",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Egypt",
+            "- required by {31}, whose ceremonies took place at set times after dark",
+            "- oldest surviving example: a stone vessel from Karnak",
+            "-- as it emptied, lower {32} at the hole reduced the flow, so it was given sloping sides",
+            "-- inside: twelve sets of marks, one for each {33}",
+            "# Greece",
+            "- known as the 'water thief'",
+            "- Athenian courts: the clock was paused during the reading of {34}",
+            "# Limitations",
+            "- accuracy varied, chiefly because of {35}",
+            "- in China, {36} was sometimes used in place of water, as it did not freeze"
+          ],
+          "answers": { "31": ["priests"], "32": ["pressure"], "33": ["month"], "34": ["evidence"], "35": ["temperature"], "36": ["mercury"] }
+        },
+        {
+          "type": "map",
+          "from": 37,
+          "to": 40,
+          "kind": "diagram",
+          "title": "The water clock of Ctesibius",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 365, "w": 600, "h": 35, "fill": "paving" },
+              {
+                "k": "path",
+                "pts": [[0, 45], [120, 45], [120, 85]],
+                "w": 10,
+                "fill": "road"
+              },
+              { "k": "zone", "x": 70, "y": 85, "w": 150, "h": 115, "fill": "plain" },
+              { "k": "zone", "x": 73, "y": 100, "w": 144, "h": 97, "fill": "water", "label": "Upper tank" },
+              {
+                "k": "path",
+                "pts": [[70, 105], [35, 105], [35, 365]],
+                "w": 10,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[220, 190], [262, 190], [262, 235]],
+                "w": 8,
+                "fill": "road"
+              },
+              { "k": "zone", "x": 240, "y": 235, "w": 130, "h": 130, "fill": "plain" },
+              { "k": "zone", "x": 243, "y": 305, "w": 124, "h": 57, "fill": "water" },
+              {
+                "k": "path",
+                "pts": [[240, 352], [200, 352], [200, 365]],
+                "w": 8,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[310, 287], [310, 110]],
+                "w": 8,
+                "fill": "path"
+              },
+              { "k": "zone", "x": 275, "y": 287, "w": 70, "h": 20, "fill": "building" },
+              {
+                "k": "path",
+                "pts": [[318, 100], [395, 100]],
+                "w": 8,
+                "fill": "path"
+              },
+              { "k": "round", "x": 310, "y": 100, "rx": 16, "ry": 22, "fill": "building" },
+              { "k": "zone", "x": 400, "y": 60, "w": 60, "h": 305, "fill": "room" },
+              { "k": "label", "x": 305, "y": 384, "text": "Cylinder" },
+              { "k": "spot", "x": 60, "y": 45, "letter": "A" },
+              { "k": "spot", "x": 430, "y": 215, "letter": "B" },
+              { "k": "spot", "x": 332, "y": 297, "letter": "C" },
+              { "k": "spot", "x": 35, "y": 235, "letter": "D" },
+              { "k": "spot", "x": 241, "y": 190, "letter": "E" },
+              { "k": "spot", "x": 212, "y": 352, "letter": "F" },
+              { "k": "spot", "x": 310, "y": 100, "letter": "G" }
+            ]
+          },
+          "items": [
+            { "q": 37, "text": "Overflow pipe", "answer": "D" },
+            { "q": 38, "text": "Float", "answer": "C" },
+            { "q": 39, "text": "Pointer", "answer": "G" },
+            { "q": 40, "text": "Drain", "answer": "F" }
+          ]
+        }
+      ]
+    }
+  ],
+  "say": { "Ctesibius": "Tissibius", "clepsydra": "klepsidra", "was being read aloud": "was being red aloud" }
+}

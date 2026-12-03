@@ -1,0 +1,186 @@
+{
+  "id": 12,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The building of the Brooklyn Bridge",
+      "paras": [
+        "In the middle of the nineteenth century New York and Brooklyn were separate cities, divided by the East River, a busy and turbulent stretch of tidal water. Tens of thousands of people crossed it every day by ferry, and [[1|in hard winters, when ice blocked the river, they could not cross at all]]. [[2|A bridge to replace the ferries had long been talked of]], but it would have to be high enough for sailing ships to pass beneath and would have to leap the river in a single span, longer than any yet built. The man who believed that it could be done was John Roebling, a German-born engineer who owned a wire-rope factory and had already built suspension bridges at Niagara and Cincinnati.",
+        "Roebling's plan was accepted, but he did not live to carry it out. In the summer of 1869, as he stood at the water's edge fixing the position of the Brooklyn tower, an arriving ferry crushed his foot. His toes were amputated. [[3|He then dismissed his doctors and insisted on treating the wound himself with water]], and within a month he was dead of tetanus. The post of chief engineer passed to his son Washington, aged thirty-two, who had worked with his father at Cincinnati and had recently been in Europe studying methods of building foundations under water.",
+        "The foundations were the first difficulty. For each tower Washington Roebling built a caisson: an enormous box of [[7|timber]], open at the bottom, which was towed into position and sunk onto the riverbed. Compressed air was pumped in to keep the water out, and inside, by lamplight, labourers dug away the mud and broke up [[8|boulders]], while above their heads masons laid the [[9|granite]] blocks of the tower on the caisson's roof. The growing weight drove the box slowly downwards. Once it rested on firm ground, the interior was packed with [[10|concrete]], and the caisson became the permanent base of the tower.",
+        "The work was hot, dangerous and poorly understood. Men coming up from the deeper Manhattan caisson suffered agonising pains in the joints, and some were paralysed; several died. The cause, a too rapid return from high pressure to normal, is familiar today, but the doctors of the time could not explain it. On the Brooklyn side the caisson had come to rest about fourteen metres down. On the Manhattan side it had gone nearly twice as deep without touching rock when Roebling, alarmed by the deaths, [[4|judged that the hard sand it had reached was firm enough and stopped the digging]]. He was himself a victim. In 1872, after long hours in the caissons, he collapsed, and for the remainder of the project he was an invalid who followed the work through a telescope from the window of his house in Brooklyn.",
+        "That the bridge was finished under his direction was due to his wife, Emily Warren Roebling. At first she simply wrote down his instructions and carried them to the assistant engineers at the site. In time she did far more. She studied the strength of materials and the mathematics of cables until she could discuss technical problems with engineers and contractors on equal terms, and she dealt with politicians and officials on her husband's behalf. When, in 1882, there was [[12|a move to replace the absent chief engineer]], her efforts helped to defeat it.",
+        "With the towers complete in 1876, the four great cables were spun in place, wire by wire. For these Roebling chose [[11|steel]], which had never before been used for the cables of a suspension bridge, in preference to iron. In 1878 it was discovered that the contractor supplying the wire, J. Lloyd Haigh, had been cheating: wire that had failed inspection was secretly being exchanged for good wire on its way to the bridge. A quantity of defective wire was already in the cables and could not be taken out. The cables, however, had been designed to be six times as strong as they needed to be. Roebling calculated that they were still more than strong enough, and [[5|he had extra wires added at Haigh's expense]].",
+        "The bridge was opened on 24 May 1883 in the presence of the President of the United States. [[13|Emily Roebling had already been the first to ride across it]], carrying a rooster as a symbol of victory; her husband was not at the ceremony. The main span of 486 metres was half as long again as that of any earlier suspension bridge, and the towers stood above almost every building in the two cities. The work had taken fourteen years and at least twenty lives, and [[6|it had cost some fifteen million dollars, more than twice the original estimate]].",
+        "Not everyone trusted the result. Six days after the opening, a rumour that the bridge was about to collapse caused panic in a holiday crowd, and twelve people were crushed to death. Confidence returned gradually, helped in 1884 by the showman P. T. Barnum, who led twenty-one elephants across, advertising his circus and the strength of the bridge together. It has carried traffic ever since: carriages, trains hauled by cable, trams and motor vehicles in turn. Pedestrians still use the raised walkway which John Roebling placed above the roadway, and a plaque on one of the towers honours the woman who saw his design completed."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Before the bridge existed, the weather sometimes prevented travel between New York and Brooklyn.", "answer": "TRUE" },
+            { "q": 2, "text": "The companies that ran the ferries tried to stop the bridge from being built.", "answer": "NOT GIVEN" },
+            { "q": 3, "text": "After his accident, John Roebling followed the treatment that his doctors recommended.", "answer": "FALSE" },
+            { "q": 4, "text": "The foundations of both towers were taken down as far as solid rock.", "answer": "FALSE" },
+            { "q": 5, "text": "Haigh was sent to prison for supplying faulty wire.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "The bridge turned out to be over twice as expensive as had been forecast.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 11,
+          "layout": "flow",
+          "title": "Stages in the construction of the bridge",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "A huge box made of {7} is floated into place and lowered to the bottom of the river.",
+            "Air under pressure keeps the river out while workers inside clear away mud and smash {8}.",
+            "On top of the box, a tower of {9} is built up, and its weight pushes the box deeper.",
+            "When the box can go no further, it is filled solid with {10} and forms the foot of the tower.",
+            "After both towers are finished, cables of {11} wire are made between them."
+          ],
+          "answers": { "7": ["timber"], "8": ["boulders"], "9": ["granite"], "10": ["concrete"], "11": ["steel"] }
+        },
+        {
+          "type": "multi",
+          "from": 12,
+          "to": 13,
+          "stem": "Which TWO of the following events are mentioned in the passage as taking place before the bridge was opened?",
+          "options": [
+            "the removal of faulty wire from the cables",
+            "an attempt to take the post of chief engineer away from Washington Roebling",
+            "a fatal accident among people walking on the bridge",
+            "a crossing of the bridge by Emily Roebling",
+            "a crossing of the bridge by circus animals"
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Why do zebras have stripes?",
+      "letters": true,
+      "paras": [
+        "The coat of the zebra is among the most striking in nature, and among the most puzzling. There are three species, all African, and no two animals carry exactly the same pattern. Biologists have argued about its purpose since the nineteenth century. Alfred Russel Wallace, who arrived at the theory of natural selection independently of Charles Darwin, thought that stripes concealed the animal at dusk, when it was most likely to be attacked. [[14|Darwin was not convinced]]: on the open plains, he remarked, a striped animal is conspicuous. More than a dozen explanations have been put forward since then, but only in the past two decades have they been tested systematically.",
+        "The oldest idea is camouflage: the stripes are supposed to merge with tall grass, or to break up the animal's outline. Yet zebras spend most of their time in the open, and when threatened they do not hide but run. The decisive test came in 2016, when Amanda Melin of the University of Calgary calculated [[15|how a zebra would appear to lions and spotted hyenas]], whose eyesight is less sharp than that of human beings. [[20|Beyond about fifty metres in daylight, and thirty at dusk, a lion cannot make out the stripes at all]]: the zebra is simply a grey animal. At shorter range the predator can hear and smell its prey in any case. Stripes cannot be a means of concealment.",
+        "A second idea is that stripes are meant not to hide the animal but to dazzle: a herd in flight becomes a mass of moving lines in which a predator cannot pick out one victim or judge how fast it is going. The illusions are real enough. The biologist Martin How and a colleague showed by computer analysis that moving stripes generate misleading signals of motion, [[16|like the wheel that seems to turn backwards in a film]]. Whether a lion is deceived is another matter. Lions kill zebras in great numbers, and experiments in which human volunteers try to strike moving striped targets on a screen have not shown that stripes make a target harder to hit.",
+        "A third idea concerns temperature. Black hair absorbs more heat than white, and it has been suggested that small currents of air between the stripes cool the animal. In 2015 Brenda Larison of the University of California, Los Angeles, compared plains zebras at sixteen sites and found that [[21|those in the hottest regions had the boldest stripes]]. Alison Cobb, a British naturalist, measured living zebras in Kenya and found [[22|the black stripes at midday as much as fifteen degrees hotter than the white]]. But when a Hungarian team led by Gábor Horváth [[23|filled barrels with water and covered them with hides]] of different colours, the water under a zebra-striped cover was no cooler than the water under a grey one.",
+        "The explanation with the strongest support is the least glamorous. In Africa, blood-sucking flies such as tsetse flies and horseflies carry diseases that are fatal to members of the horse family, and the zebra's coat is unusually thin: its hairs are shorter than the [[25|mouthparts]] of the flies that bite it. [[17|As long ago as the 1930s it was noticed that tsetse flies avoid striped surfaces.]] In 2012 Horváth's group set out models painted black, white or striped on a horse farm in Hungary. The striped ones attracted far fewer horseflies, and the narrower the stripes, the fewer came; the stripes on real zebras fell within the range that flies liked least.",
+        "Tim Caro, of the University of California, Davis, approached the question through geography. In 2014 he and his colleagues mapped the striping of the wild horses, asses and zebras against the possible causes: predators, heat, woodland and biting flies. Only one matched. [[24|Stripes are most pronounced exactly where biting flies are active for most of the year.]] In 2019 he followed this with observations on a farm in the English county of Somerset which kept both horses and captive zebras. Horseflies circled the two kinds of animal equally often. But they came in to the zebras too fast: they failed to reduce their [[26|speed]] as they approached, and either flew past or bumped into the animal and bounced off, so that far fewer landed. [[18|When horses were dressed in striped coats]], the flies avoided the coat but still settled on the animals' uncovered heads.",
+        "Questions remain. Why stripes should baffle a fly at close range is not understood, although the false signals of motion described by How may be part of the answer. Heat and flies may also be connected, since the flies thrive in warm, humid places, and Larison's result may therefore support Caro's instead of competing with it. Nor need stripes serve a single purpose. The fly theory has, at any rate, passed a practical test: in 2019 [[19|researchers in Japan painted white stripes on black cows]] and found that they were bitten only about half as often as cows left unpainted."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "items": [
+            { "q": 14, "text": "a disagreement between two pioneers of evolutionary theory", "answer": "A" },
+            { "q": 15, "text": "an account of what animals that hunt zebras are able to see", "answer": "B" },
+            { "q": 16, "text": "a comparison with an effect seen in moving pictures", "answer": "C" },
+            { "q": 17, "text": "a reference to an early observation that later research confirmed", "answer": "E" },
+            { "q": 18, "text": "a mention of animals being made to wear a patterned garment", "answer": "F" },
+            { "q": 19, "text": "evidence obtained from an experiment on cattle", "answer": "G" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 20,
+          "to": 24,
+          "lead": "Look at the following findings (Questions 20–24) and the list of researchers below. Match each finding with the correct researcher, A–F.",
+          "boxTitle": "List of Researchers",
+          "options": ["Alfred Russel Wallace", "Amanda Melin", "Brenda Larison", "Alison Cobb", "Gábor Horváth", "Tim Caro"],
+          "items": [
+            { "q": 20, "text": "From a certain distance, a zebra's pattern cannot be detected by the animals that prey on it.", "answer": "B" },
+            { "q": 21, "text": "The most strongly marked zebras live in the warmest places.", "answer": "C" },
+            { "q": 22, "text": "One part of a zebra's coat can be much warmer than another.", "answer": "D" },
+            { "q": 23, "text": "A test using containers of liquid gave no sign that stripes lower temperature.", "answer": "E" },
+            { "q": 24, "text": "How striped an animal is depends on how long insects are present in its region.", "answer": "F" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 26,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "A zebra is easily bitten because its hair is not as long as a fly's {25}.",
+            "The flies observed in Somerset had difficulty landing on zebras because they did not lower their {26} in time."
+          ],
+          "answers": { "25": ["mouthparts"], "26": ["speed"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Is homework worthwhile?",
+      "intro": "Few school practices are defended and attacked with as much passion as homework. What does the evidence say?",
+      "paras": [
+        "Arguments about homework are older than might be supposed, and opinion has swung back and forth like a pendulum. In the United States at the start of the twentieth century, doctors and magazine editors campaigned against it as a threat to children's [[33|health]], and in 1901 the state of California prohibited it for pupils under the age of fifteen, a law that stayed in force until 1917. The mood changed abruptly in 1957, when the Soviet Union launched [[34|the first satellite, Sputnik]], and Americans feared that their schools were falling behind; homework became something close to a patriotic duty. It fell from favour again in the late 1960s, and returned after 1983, when [[35|a government report, 'A Nation at Risk']], warned that [[36|academic standards were declining]]. [[27|Each swing was driven by anxiety. None was driven by evidence.]]",
+        "The most thorough attempts to settle the matter by evidence were made by Harris Cooper, a psychologist at Duke University, who combined the results of large numbers of American studies. The pattern was clear. Among secondary school students, those who did more homework obtained better results. [[37|Among children of primary school age the connection was close to zero.]] Cooper added a warning that even for older students the benefit does not grow without limit, levelling off at about two hours a night. From findings of this kind comes the widely quoted 'ten-minute rule', which allows ten minutes of homework a night for each year that a child has spent at school, and [[28|which the national associations of American teachers and parents have endorsed]].",
+        "Such figures need to be read with care. Most of the studies are correlations, and [[29|a correlation can run in either direction]]. Able and motivated students may do more homework because they are succeeding, instead of succeeding because they do more homework. A weak student, on the other hand, may spend longer than others over the same task, which would hide any benefit. Experiments in which classes are deliberately given different amounts are few, and most are short. Critics such as the American writer Alfie Kohn, in [[30|The Homework Myth, published in 2006]], conclude that for younger children there is no evidence of any academic benefit, and that the familiar claim that homework teaches self-discipline and responsibility has never been properly tested at all.",
+        "International comparisons add to the doubts. A survey of fifteen-year-olds by the Organisation for Economic Co-operation and Development (OECD) found that students spent about five hours a week on homework on average. In Shanghai the figure was nearly fourteen hours; in Finland it was under three. Both were among the highest scorers in the organisation's tests, and its analysts concluded that beyond about four hours a week additional time made almost no difference. The same survey showed that in nearly every country [[38|students from wealthier families spent longer on homework than students from poorer ones]]. Homework assumes a quiet room, a desk, a connection to the internet and a parent with the time and the knowledge to help, and where these are missing it is likely to widen the gap between pupils. It was on this ground that the French president, François Hollande, proposed in 2012 that the work of primary school children should be done at school and not at home. Nor is a parent's assistance always an advantage: [[31|studies of it have produced mixed results]].",
+        "At the other extreme lies the danger of excess. Denise Pope and her colleagues at Stanford University questioned more than 4,000 students at high-achieving secondary schools in California and found that they averaged over three hours of homework a night. [[39|Many reported stress, lack of sleep and headaches]], and little time for family or friends. These were young people who were, by the usual measures, doing well, and it is hard to believe that the third hour of an evening's work added much to what the first two had achieved.",
+        "What follows from all this? Not abolition. For older students, moderate amounts of homework go with better results, and there is good reason to think the link is a real one: [[40|psychologists have shown repeatedly that material which is returned to after an interval is retained far better]] than material studied once, and homework is the natural occasion for practice of this kind. But the evidence does not support the setting of tasks to young children, beyond reading for pleasure, and it does not support the assumption that more is better. Quality matters more than quantity. A short exercise that requires pupils to recall last week's lesson is worth more than an hour spent decorating a poster. And if homework is worth doing, every pupil should have the means to do it: [[32|a school can offer a room and supervised time after lessons]] to those who have neither at home. The useful question is not whether homework works, but which homework, for whom, and how much."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "The changes in American attitudes to homework during the twentieth century were based on research.", "answer": "NO" },
+            { "q": 28, "text": "The 'ten-minute rule' is followed in the majority of American schools.", "answer": "NOT GIVEN" },
+            { "q": 29, "text": "A link between homework and good results does not show which of the two causes the other.", "answer": "YES" },
+            { "q": 30, "text": "Kohn's book led a number of schools to reduce the homework they set.", "answer": "NOT GIVEN" },
+            { "q": 31, "text": "Children can be relied on to do better when their parents help them with homework.", "answer": "NO" },
+            { "q": 32, "text": "Schools should give pupils who need it a place and a time in which to do homework.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 36,
+          "layout": "summary",
+          "title": "A century of changing opinions",
+          "options": ["achievement", "legislation", "well-being", "document", "income", "space", "discipline", "warfare"],
+          "rows": [
+            "In the early 1900s, American campaigners claimed that homework endangered children's {33}, and in one state it was made illegal for younger pupils. Opinion was reversed when a Soviet success in {34} made Americans afraid that their education system was inferior. After a period in which homework was again unpopular, an official {35} that appeared in 1983 brought it back by drawing attention to falling {36}."
+          ],
+          "answers": { "33": "C", "34": "F", "35": "D", "36": "A" }
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "going back to something after a gap helps people to remember it.",
+            "the countries that set the most homework obtain the best results.",
+            "homework is of more use to older pupils than to younger ones.",
+            "a heavy load of homework may be bad for students physically and mentally.",
+            "homework teaches children to organise their own time.",
+            "pupils from better-off homes devote more hours to homework.",
+            "parents generally dislike helping with homework."
+          ],
+          "items": [
+            { "q": 37, "text": "Cooper's analysis of American studies indicated that", "answer": "C" },
+            { "q": 38, "text": "The OECD's survey of fifteen-year-olds revealed that", "answer": "F" },
+            { "q": 39, "text": "Research at successful schools in California showed that", "answer": "D" },
+            { "q": 40, "text": "Work by psychologists on memory has established that", "answer": "A" }
+          ]
+        }
+      ]
+    }
+  ]
+}

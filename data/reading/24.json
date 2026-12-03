@@ -1,0 +1,234 @@
+{
+  "id": 24,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The Penny Black and the reform of the post",
+      "paras": [
+        "In the 1830s, sending a letter in Britain was a complicated and costly business. [[1|The charge depended on the distance the letter had to travel]] and on the number of sheets of paper it contained, so that a second sheet, or even an envelope, doubled the price. A single sheet sent from London to Edinburgh cost more than a shilling, far more than most working people could afford. Nor was the money paid in advance. [[2|It was collected on the doorstep from the person to whom the letter was addressed]], which meant that the postman had to knock, wait and often argue, and that a letter might be refused after it had been carried the length of the country for nothing.",
+        "A system so expensive invited evasion. Members of Parliament, who were entitled to send their letters free, obligingly signed the covers of letters written by their friends. [[3|Newspapers travelled without charge, and people sent messages in them]] by marking chosen letters in the columns of print with dots or pinpricks. Others agreed a code with their families: a small variation in the way the address was written conveyed the news, and the recipient, having read it at a glance, handed the letter back to the postman unpaid.",
+        "The man who proposed a remedy [[4|had never worked for the Post Office]]. Rowland Hill was a former schoolmaster with a taste for statistics and public causes, and in 1837 he published a pamphlet entitled 'Post Office Reform: Its Importance and Practicability'. Its argument rested on a calculation. Hill showed that [[5|the actual cost of conveying a letter from London to Edinburgh was a tiny fraction of a penny]]; what made the service expensive was the labour of working out each charge, recording it, and collecting it at the door. If distance hardly mattered, there was no reason to charge for it. He proposed a single rate of one penny for any letter weighing up to half an ounce, whatever its destination within the country, to be paid by the sender.",
+        "The officials of the Post Office were hostile. The Postmaster General, Lord Lichfield, [[6|declared the plan the wildest and most visionary scheme he had ever heard of]]. Merchants, however, saw at once what cheap postage would mean for trade, and a committee of London businessmen organised a campaign of meetings and petitions to Parliament. The government gave way in 1839. [[7|Penny postage began on 10 January 1840, with senders paying in cash over the counter]]; the small adhesive labels that Hill had suggested as one means of paying in advance were not yet ready.",
+        "The Treasury had held a public competition for the design of these labels and had received more than 2,600 suggestions, none of which was thought suitable as it stood. The stamp finally issued, which went on sale on 1 May 1840, showed the head of the young Queen Victoria in profile, copied from a [[8|medal]] by the engraver William Wyon that had been made to mark her visit to the City of London in 1837. It cost one penny and was printed in black, and collectors have called it the Penny Black ever since. The background was filled with fine machine-engraved patterns, and in the lower corners were two [[9|letters]], different on every stamp in a sheet of 240, which showed the place it had occupied; both features were meant to defeat forgers. There were as yet no perforations: the clerk separated each stamp from its neighbours with [[10|scissors]].",
+        "Stamps were not the only novelty, nor at first the one of which most was expected. Alongside them the Post Office sold prepaid envelopes decorated by the artist William Mulready with an elaborate picture of Britannia sending winged messengers to every continent. The public found the design absurd, and it was soon withdrawn, while the stamps were an immediate success. They had one defect. To prevent a stamp from being used twice, each was cancelled at the post office with a cross in [[11|red]] ink, and it was soon discovered that this ink could be cleaned off. From 1841, therefore, the penny stamp was printed in red-brown and cancelled in black, which was much harder to remove. The Penny Black had been in production for less than a year. Even so, some 68 million had been printed, and it is by no means the rarest of stamps.",
+        "The effects of the reform were largely those that Hill had foretold. The number of letters posted in the United Kingdom more than doubled in the first year and went on rising for the rest of the century. The Post Office's [[12|profits]], on the other hand, fell steeply and did not regain their former level for many years, and Hill, who had been given a post at the Treasury to supervise his scheme, was dismissed in 1842 after a change of government. He returned in 1846 and eventually rose to be the most senior official of the Post Office. Meanwhile the idea travelled: Brazil and two Swiss cantons issued stamps in 1843, and the United States followed in 1847. Daily life changed in small ways too. Since there was no longer any money to collect, the postman had no need to wait for an answer to his knock, and householders were urged to cut a [[13|slot]] in the front door through which letters could be dropped."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Before 1840, how far a letter was carried affected what it cost to send.", "answer": "TRUE" },
+            { "q": 2, "text": "It was normally the writer of a letter who paid the postage.", "answer": "FALSE" },
+            { "q": 3, "text": "Some people were taken to court for hiding messages in newspapers.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Rowland Hill had been employed by the Post Office before he wrote his pamphlet.", "answer": "FALSE" },
+            { "q": 5, "text": "Hill worked out that transporting a letter a long way cost the Post Office very little.", "answer": "TRUE" },
+            { "q": 6, "text": "Lord Lichfield later admitted that he had been wrong about Hill's plan.", "answer": "NOT GIVEN" },
+            { "q": 7, "text": "The penny rate was introduced several months before the first stamps could be bought.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "summary",
+          "title": "The first stamp and its consequences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The portrait of the Queen on the Penny Black was taken from a {8} that Wyon had produced three years earlier. As a protection against forgery, each stamp carried two {9} indicating where on the sheet it had been printed. Stamps had to be divided from one another by means of {10}. At first, used stamps were marked with ink that was {11} in colour, but this could be removed, and in 1841 the colours were changed.",
+            "The reform led to a rapid rise in the amount of mail, although the {12} made by the Post Office were sharply reduced. Because nothing had to be paid on delivery, people were encouraged to provide a {13} in the door of the house."
+          ],
+          "answers": { "8": ["medal"], "9": ["letters"], "10": ["scissors"], "11": ["red"], "12": ["profits"], "13": ["slot"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The disappearance of the Aral Sea",
+      "letters": true,
+      "paras": [
+        "In 1960 the Aral Sea, lying in the deserts of Central Asia between what are now Kazakhstan and Uzbekistan, was the fourth largest lake in the world, with an area of about 68,000 square kilometres. It has no outlet. Two great rivers, the Amu Darya and the Syr Darya, brought it water from the snows of distant mountains, and evaporation under the desert sun removed almost exactly as much as they delivered, so that [[14|its level in the first half of the twentieth century was remarkably steady]]. The water was only slightly salty, and it supported a fishery that landed some 40,000 tonnes a year. Tens of thousands of people worked on the boats and in the canneries of Aralsk in the north and Moynaq in the south.",
+        "The rivers, however, had been assigned another purpose. From the 1950s the Soviet government set out to make Central Asia the country's principal source of cotton, a thirsty crop, together with a smaller quantity of [[21|rice]]. Dams were built and canals dug to lead the water of both rivers out into the desert. Most of these channels were simply cut through the sand and given no [[22|lining]], so that a great part of the water soaked away before it reached a field. [[15|The planners were well aware that the sea would shrink.]] They held that a cubic metre of river water was worth far more on a cotton field than in the sea, and some described the Aral as an error of nature, a basin from which water was uselessly lost into the air.",
+        "The retreat gathered speed. In the 1960s the surface fell by about 20 centimetres a year; by the 1980s, when in some years the rivers delivered almost nothing, it was falling by 80 or 90. Because the shores slope gently, each metre of depth that was lost uncovered a wide belt of seabed, and [[16|the ports found themselves stranded]]: Moynaq is now tens of kilometres from the nearest water, and the hulls of its fishing fleet lie rusting on the sand. As the volume shrank, the concentration of [[23|salt]] rose until the native fish could no longer breed, and by the early 1980s commercial fishing had ceased. For some years the cannery at Moynaq was kept working with [[24|frozen]] fish brought by rail from distant oceans. At the end of the 1980s the sea divided into two: a small northern lake fed by the Syr Darya, and a larger southern one.",
+        "The damage did not stop at the shoreline. The exposed bed, now known as the Aralkum desert, is covered with salt mixed with the residues of the fertilisers and pesticides that were washed off the cotton fields over decades. [[17|Storms lift this dust and carry it for hundreds of kilometres]], onto farmland and into towns. In Karakalpakstan, the region of Uzbekistan south of the sea, doctors have reported unusually high rates of anaemia and of diseases of the lungs, though poverty and contaminated drinking water play a part as well as dust. The local climate has altered too. A large body of water moderates temperature, and without it summers have become hotter, winters colder and the growing season shorter, to the cost of the very agriculture for which the sea was given up.",
+        "Why was the water not simply given back? In Soviet times the favoured answer was to find more water elsewhere, by turning part of the flow of Siberia's rivers southwards through a canal some 2,500 kilometres long, but this enormously costly project was abandoned in 1986. After 1991 the basin was divided among five independent states with conflicting interests. [[18|Uzbekistan and Turkmenistan depended on cotton for employment and export earnings and could not readily give it up]]; the mountain republics upstream, Kyrgyzstan and Tajikistan, wished to hold water back in summer and release it in winter to generate electricity, the opposite of what farmers downstream required. All five governments signed declarations on saving the sea. None was prepared to use much less water.",
+        "The one success has been in the north. The Syr Darya still reaches the smaller lake, but for years much of its water ran out through a channel into the southern basin and evaporated there. A dyke of sand built in the 1990s to block the channel was washed away. In 2005 Kazakhstan, with a loan from the World Bank, completed a proper dam, thirteen kilometres long. The result surprised even its designers: the lake rose by several metres far sooner than had been predicted, and its water became less salty. Before the dam almost the only fish caught in the northern lake was [[25|flounder]], a sea fish introduced in Soviet times because it could tolerate the conditions; within a few years pike-perch and other native species had returned from the river, and fish-processing plants have opened again in Aralsk. [[19|The whole scheme cost less than a hundred million dollars.]]",
+        "For the southern sea there is no such prospect. The Amu Darya now rarely reaches it at all, and in 2014 satellite images showed that its eastern basin had dried out completely for the first time in modern history. To refill it would require farmers across the region to give up a large part of their water for decades, and no government proposes this. [[20|Effort there has turned from restoring the sea to living with its absence]]: foresters in Uzbekistan are planting the dry bed with [[26|saxaul]], which survives in salty sand and whose roots hold it in place, and companies are drilling the former seabed for gas. The Aral is often described as a catastrophe that nobody intended. That is too kind. It was the predicted result of a deliberate choice, and its history shows how much easier such a choice is to make than to reverse."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "Obstacles to returning the rivers to the sea",
+            "The part played by a changing global climate",
+            "A limited recovery achieved at modest cost",
+            "A sacrifice that was made knowingly",
+            "An engineering scheme that was completed too late",
+            "A stable sea and the living it provided",
+            "Adapting to a loss that will not be made good",
+            "The water's retreat and the end of a trade",
+            "New industries that have replaced the old",
+            "Harm that spread to land and people"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "vi" },
+            { "q": 15, "text": "Paragraph B", "answer": "iv" },
+            { "q": 16, "text": "Paragraph C", "answer": "viii" },
+            { "q": 17, "text": "Paragraph D", "answer": "x" },
+            { "q": 18, "text": "Paragraph E", "answer": "i" },
+            { "q": 19, "text": "Paragraph F", "answer": "iii" },
+            { "q": 20, "text": "Paragraph G", "answer": "vii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "layout": "flow",
+          "title": "How the Aral fishery was lost",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Water is taken from both rivers to grow cotton and some {21}.",
+            "A large share of it drains away from canals that were made without a {22}.",
+            "Less water arrives in the sea, and its surface drops by up to 90 centimetres a year.",
+            "The remaining water contains more and more {23}, and the original fish stop reproducing.",
+            "Commercial fishing ends; one factory continues for a time by processing {24} fish from elsewhere."
+          ],
+          "answers": { "21": ["rice"], "22": ["lining"], "23": ["salt"], "24": ["frozen"] }
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 26,
+          "layout": "short",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Which fish made up nearly the whole catch in the northern lake before 2005? {25}",
+            "Which plant is being grown on the former seabed to stop the sand from moving? {26}"
+          ],
+          "answers": { "25": ["flounder"], "26": ["saxaul"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The attention economy",
+      "intro": "Is our capacity to concentrate really being bought and sold, and if so, what should be done about it?",
+      "paras": [
+        "In 1971, long before the internet reached the public, the American social scientist Herbert Simon, later a Nobel laureate in economics, made an observation that has been quoted ever since. Information, he pointed out, is not consumed without cost: what it uses up is the attention of those who receive it. [[27|When information is abundant, it is attention that becomes the scarce resource]], and scarce resources acquire a price. Simon was thinking of managers buried in reports. A quarter of a century later the physicist Michael Goldhaber gave the idea the name by which it is now known, the 'attention economy', and applied it to the new medium of the web.",
+        "The trade itself is older than either man. In 1833 Benjamin Day launched a newspaper, the New York Sun, at a price of one cent, a fraction of what its rivals charged. Day made his profit elsewhere: [[28|a large readership was something that advertisers would pay to reach]]. The readers, in other words, were not his customers but his merchandise, and the same arrangement later paid for commercial radio and television. What is new in the digital version is not the principle but the precision. A newspaper editor could only guess which stories held his readers; a modern platform records every pause and every tap of every user, and can test one version of a page against another on millions of people in an afternoon.",
+        "The results of all this testing are familiar. A page that once came to an end now continues without limit as the user scrolls; the next video begins without being asked for; a telephone announces each new message with a sound. Aza Raskin, the designer who devised the endlessly scrolling page in 2006, [[35|has since said that he regrets it]]. Some features draw on old findings in psychology. In the middle of the twentieth century B. F. Skinner showed that a pigeon rewarded with food at unpredictable intervals will go on pecking at a disc far more persistently than one rewarded every time, and [[29|a feed that may or may not hold something interesting each time it is refreshed works on the same principle]]. The aim is always more time, for time can be sold. The head of Netflix, Reed Hastings, [[36|remarked in 2017 that his company's chief competitor was sleep]].",
+        "Has all this damaged our ability to concentrate? It is widely asserted that it has. The most often repeated claim, that the average human attention span has shrunk to eight seconds and is now shorter than that of a goldfish, [[30|can be traced to no reliable study at all]]. Better evidence comes from the psychologist Gloria Mark of the University of California, [[31|who has observed office workers over two decades]] and found that the time they spend on one screen before turning to another has fallen from about two and a half minutes to about forty-seven seconds. But switching more often is not the same as being unable to stay; the same people may watch a television series for hours at a stretch. Nor is the anxiety new. [[32|In the first century the Roman philosopher Seneca was already complaining that a multitude of books distracts the mind]], and similar warnings greeted the novel, the radio and the television in their turn.",
+        "It would be a mistake, though, to conclude that nothing has changed. [[33|A book does not rearrange itself to suit each reader's weaknesses; a feed does]], thousands of times a day, and that is a difference of kind. The usual defence of the industry is that nobody is compelled to use its products, and that people who spend their evenings scrolling have chosen to do so. This is not persuasive. Many users say, when asked, that they spend more time on these services than they would wish, and a choice regretted so regularly is an odd sort of choice. Tristan Harris, [[37|who worked on design ethics at Google before becoming one of the industry's best-known critics]], has described the situation as an unequal contest: on one side a single person's self-control, on the other a large body of engineers employed to overcome it.",
+        "If that is right, the remedies most often recommended are aimed at the wrong target. Holidays from the screen, and the timers that telephone makers have built into their devices since 2018, leave the product unchanged and hand the whole burden of resistance to the user; whatever relief they bring is seldom lasting. [[39|It is more reasonable to regulate the design itself.]] The European Union's Digital Services Act, passed in 2022, forbids online platforms to use interfaces that deceive or manipulate their users, and although critics call such rules paternalistic, they are no more so than the rules that govern the labelling of food. A second approach is to change who pays. A service financed by its users' subscriptions has less reason to detain them than one financed by advertising. [[40|Less reason, however, is not none]]: Mr Hastings's company, after all, charges a subscription.",
+        "The phrase 'attention economy' is therefore apt in one respect and misleading in another. It is apt because something scarce is indeed being collected and sold. [[34|It is misleading because it suggests that users are traders who spend their attention as they please]] and know what they are getting; in a real market the buyer can see the price, and here the price is hidden. There is a further reason for care. The psychologist William James observed in 1890 that [[38|a person's experience is what that person agrees to attend to]], and if that is so, then what is being bought and sold is not a commodity that we own but the substance of our lives. That is no ground for panic, and none for nostalgia. It is a ground for insisting that the terms of the exchange be visible, and open to refusal."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about Herbert Simon's observation in the first paragraph?",
+              "options": [
+                "It was prompted by the arrival of the internet.",
+                "It identified what runs short when there is plenty to read and hear.",
+                "It was the first use of the term 'attention economy'.",
+                "It was addressed mainly to people working in advertising."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "The writer mentions the New York Sun in order to show that",
+              "options": [
+                "cheap newspapers lowered the standard of journalism.",
+                "advertisers once had less influence over the press than they have now.",
+                "early publishers knew exactly which articles their readers preferred.",
+                "making money by delivering an audience to advertisers is nothing new."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "The writer refers to Skinner's pigeons in order to explain",
+              "options": [
+                "why a feed whose contents cannot be foreseen is hard to leave.",
+                "how designers try out new features before releasing them.",
+                "why Raskin changed his mind about his invention.",
+                "how sounds are used to draw a user back to a telephone."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What is the writer's attitude to the claim that attention spans have shortened dramatically?",
+              "options": [
+                "It has been proved by the observation of people at work.",
+                "It is false, since people now concentrate for longer than they used to.",
+                "Its best-known form is baseless, and the sounder evidence shows something more limited.",
+                "It cannot be judged, because no proper research has yet been carried out."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 31,
+          "to": 34,
+          "mode": "YES",
+          "items": [
+            { "q": 31, "text": "Gloria Mark's results have been confirmed by studies carried out in other countries.", "answer": "NOT GIVEN" },
+            { "q": 32, "text": "Fears about the effect of new media on concentration first arose in the twentieth century.", "answer": "NO" },
+            { "q": 33, "text": "Today's digital services raise a problem that earlier media did not.", "answer": "YES" },
+            { "q": 34, "text": "The image of users as people freely spending something of their own is an accurate one.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 35,
+          "to": 38,
+          "options": [
+            "became a prominent opponent of the industry's methods.",
+            "gave the trade in attention its present name.",
+            "named a basic human need as the main rival to his business.",
+            "found that office workers now change screens less often than before.",
+            "held that our experience is made up of what we choose to notice.",
+            "later expressed regret about a piece of his own work.",
+            "demonstrated that rewards are most effective when they are certain."
+          ],
+          "items": [
+            { "q": 35, "text": "The man who created the page that never ends", "answer": "F" },
+            { "q": 36, "text": "The head of a video streaming company", "answer": "C" },
+            { "q": 37, "text": "A former employee of Google", "answer": "A" },
+            { "q": 38, "text": "A nineteenth-century psychologist", "answer": "E" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 39,
+          "to": 40,
+          "stem": "Which TWO of the following views about remedies does the writer express?",
+          "options": [
+            "Taking regular breaks from devices offers a lasting cure.",
+            "Laws about the way products are designed are a justified response.",
+            "The European rules treat adults as if they were children.",
+            "Services paid for directly by users would help, but would not remove the problem.",
+            "Timers on telephones should be made compulsory."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    }
+  ]
+}

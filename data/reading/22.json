@@ -1,0 +1,245 @@
+{
+  "id": 22,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The history of spectacles",
+      "paras": [
+        "Before spectacles existed, the failing of the eyes in middle age was simply the end of a certain kind of working life. A scribe, a scholar or a goldsmith who could no longer focus on what was close to him had to stop, often at the height of his skill. The principle of the remedy had long been known. The Roman writer Seneca remarked in the first century that letters looked larger and clearer when seen through a glass globe filled with water, [[6|but no practical use was made of the observation]]. A thousand years later the Arab scholar Ibn al-Haytham discussed the magnifying power of curved glass in his great treatise on optics, and by the thirteenth century, when this work had become known in Latin, the monks of Europe were using the 'reading stone': a dome of polished glass or rock crystal, flat underneath, which was laid on the [[1|page]] and slid along the line.",
+        "The step from this simple aid to a pair of lenses worn in front of the eyes was taken in northern Italy in the 1280s. The evidence is a sermon preached in Florence in 1306 by a friar, Giordano of Pisa, who told his listeners that it was not yet twenty years since the art of making eyeglasses had been discovered, and added that [[7|he had himself seen and talked to the man who first made them]]. Unfortunately he did not give the man's name, and it has never been established. A Florentine named Salvino degli Armati was long honoured as the inventor, but the story has been shown to be a fabrication of a much later century.",
+        "The earliest spectacles consisted of two lenses, each held in a rim of metal, bone or [[2|leather]] with a short handle; the handles were joined by a rivet, so that the pair could be opened like a pair of compasses and balanced on the nose. Nothing held them there, and the wearer had to keep his head still or steady them with a hand. [[8|The best glass came from Venice]], where the regulations of the glass-workers' guild were already referring to lenses for the eyes by 1300. The oldest known picture of spectacles in use dates from 1352. In a series of portraits of learned churchmen painted on the walls of a religious house at Treviso, near Venice, one cardinal bends over his book with a pair on his nose. [[9|He had in fact died before spectacles were invented]]: the painter, Tommaso da Modena, evidently thought of them as the natural mark of a scholar.",
+        "These first lenses were all convex, thicker at the centre than at the edge, and they did only one thing: they helped ageing eyes with close work. People who were short-sighted from youth had to wait until the fifteenth century for concave lenses, which are thinner at the centre and were harder to make. In the same century the [[12|printing press]] multiplied the number of books and of people who wished to read them, and the trade in spectacles grew with it. Florence became a centre of production on a large scale, supplying courts across Italy with lenses graded by the [[3|age]] of the intended wearer, in steps of five years. Most buyers, however, were served by pedlars. [[10|There was no testing of the eyes: a customer tried one pair after another from the tray]] until the print looked sharp.",
+        "The problem of keeping spectacles on the face remained unsolved for more than four hundred years. In Spain some wearers attached [[13|ribbons]] to the frame and looped them over the ears; in China, cords with small weights were hung behind the ears in the same way; elsewhere frames were made to grip the bridge of the nose, at some cost in comfort. The modern answer appeared in London in the 1720s, when [[11|the optician Edward Scarlett began to sell frames with rigid side pieces]]. These did not hook over the ears, as they do today, but ended in spirals that pressed against the [[4|temples]]. Some years later another London optician, James Ayscough, added hinges so that the sides could fold. Ayscough also recommended lenses tinted blue or green, not as a protection against the sun but because he considered that clear glass produced a harmful glare.",
+        "Two further inventions completed the modern range of lenses. Benjamin Franklin, the American statesman and scientist, needed one pair of spectacles for distance and another for close work, and grew tired of changing them. He had the lenses of both pairs cut in half and mounted together, the upper halves for distant objects and the lower for [[5|reading]]; he described these 'double spectacles' in a letter of 1785, though he may not have been the first to have a pair made. Then, in 1825, the English astronomer George Airy designed a lens to correct his own astigmatism, a fault in the curvature of the eye that blurs vision at every distance and that ordinary lenses cannot help.",
+        "For most of their history spectacles were worn with reluctance. They were associated with age and weakness, and people of fashion in the eighteenth and nineteenth centuries preferred a single lens on a handle, or a monocle, which could be produced when needed and then put away. Attitudes changed in the twentieth century, when plastics made lenses lighter and frames cheaper, and spectacles came to be chosen, like clothes, for their appearance. What has not changed is the simplicity of the device. Two pieces of shaped glass or plastic remain the commonest of all medical aids, and hundreds of millions of people who need them still have none."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 5,
+          "layout": "table",
+          "title": "Stages in the development of spectacles",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Development", "Place and date", "Notes"],
+            ["Reading stone", "European monasteries, by the 13th century", "a curved piece of glass or crystal that rested on the {1}"],
+            ["Rivet spectacles", "northern Italy, 1280s", "lenses set in metal, bone or {2}; nothing to keep them on the nose"],
+            ["Large-scale manufacture", "Florence, 15th century", "lenses sorted according to the {3} of the user"],
+            ["Rigid side pieces", "London, 1720s", "their ends pushed against the wearer's {4}"],
+            ["'Double spectacles'", "described in 1785", "top part of each lens for seeing far off; bottom part for {5}"]
+          ],
+          "answers": { "1": ["page"], "2": ["leather"], "3": ["age"], "4": ["temples", "temple"], "5": ["reading"] }
+        },
+        {
+          "type": "tfng",
+          "from": 6,
+          "to": 11,
+          "mode": "TRUE",
+          "items": [
+            { "q": 6, "text": "Seneca's observation led the Romans to produce magnifying glasses.", "answer": "FALSE" },
+            { "q": 7, "text": "Giordano of Pisa claimed to have met the inventor of spectacles.", "answer": "TRUE" },
+            { "q": 8, "text": "Spectacles from Venice were more expensive than those made in other Italian cities.", "answer": "NOT GIVEN" },
+            { "q": 9, "text": "The painting at Treviso shows a man using something that did not exist during his lifetime.", "answer": "TRUE" },
+            {
+              "q": 10,
+              "text": "In the fifteenth century, pedlars measured their customers' eyesight before selling them spectacles.",
+              "answer": "FALSE"
+            },
+            { "q": 11, "text": "Scarlett's frames were quickly copied by opticians in other countries.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 12,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "What invention greatly increased the demand for spectacles in the fifteenth century? {12}",
+            "What did some people in Spain fasten to their spectacles to keep them in position? {13}"
+          ],
+          "answers": { "12": ["printing press", "printing"], "13": ["ribbons"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "When the frozen ground thaws",
+      "letters": true,
+      "paras": [
+        "[[14|Permafrost is defined not by what it contains but by its temperature]]: it is any ground, whether soil, gravel or solid rock, that has remained at or below the freezing point of water for at least two years in succession. By that definition it lies beneath a large share of the land of the Northern Hemisphere, including most of Siberia, Alaska and northern Canada and much of the high plateau of Tibet. In parts of Siberia it reaches a depth of more than a kilometre. Above it lies the so-called active layer, a metre or so of soil which thaws every summer and freezes again in autumn.",
+        "What makes this frozen ground important to the rest of the world is its contents. In the far north plants grow during the short summer, but cold slows decay, and [[15|for tens of thousands of years their remains, together with those of animals, have been buried and frozen before they could rot]]. The result is an enormous store of carbon. Northern permafrost soils are estimated to hold about 1,500 billion tonnes of it, roughly twice as much as the whole atmosphere contains at present. So long as the ground stays frozen, this carbon is locked away.",
+        "The Arctic, however, is warming far faster than the planet as a whole, and as the ground thaws the buried material becomes food for [[22|microbes]]. What they produce depends on the conditions. In soil that is well drained, where [[23|oxygen]] is available, the carbon is released as carbon dioxide. In waterlogged ground, where it is not, a part emerges as methane, a gas which traps far more heat than carbon dioxide does, although it survives in the atmosphere for little more than a [[24|decade]], whereas carbon dioxide persists for centuries. Either way the effect is to warm the climate further, [[16|which thaws more ground, which releases more gas]]. It is this circular process, known as a feedback, that worries climate scientists, because once begun it does not depend on any human action.",
+        "Thaw is not always a gradual affair of a few centimetres a year. Much permafrost contains large bodies of solid ice, and when these melt [[17|the ground above them loses its support and subsides]]. Hollows appear and fill with water, forming lakes that thaw the ground beneath and around them in turn; hillsides slump; and in the forests trees tilt at all angles as the soil shifts under their roots, an effect known in Alaska as 'drunken forest'. Collapse of this kind affects only a small part of the permafrost region, but it exposes deep layers within years, not centuries, and the new lakes are a strong source of methane.",
+        "For the several million people who live on permafrost the consequences are more immediate. Frozen ground is as firm as concrete; thawed, it may turn to mud. Engineers in the north have long known this and have taken care not to warm the soil on which they build. In the Siberian city of Yakutsk, apartment blocks stand on piles driven deep into the permafrost, [[25|with an open space between the lowest floor and the ground]] so that the heat of the building escapes into the air. The pipeline that carries warm oil across Alaska is raised above the surface for much of its length, and [[26|its supports contain sealed tubes that draw heat up out of the soil]] and release it to the winter air. [[18|But such designs assumed a climate that did not change.]] In 2020 a fuel tank near the Russian city of Norilsk collapsed and spilled some 20,000 tonnes of diesel into nearby rivers; its owners blamed the sinking of its supports in thawing ground.",
+        "A less expected danger is to health. In the summer of 2016, during a heatwave on the Yamal Peninsula in north-western Siberia, anthrax broke out among reindeer herders: a boy died and more than two thousand reindeer perished. [[19|The source is thought to have been the carcass of a reindeer that had died of the disease decades earlier and had lain frozen until the ground thawed.]] Nor is anthrax the only organism able to survive in this way: French researchers have revived viruses, of a kind that infects only single-celled creatures, from Siberian permafrost about 30,000 years old. Most specialists regard the risk to people as small, but it is not one that can be measured with any confidence.",
+        "[[20|How much carbon the permafrost will give up, and how fast, is very uncertain.]] Measurements are few, since the region is vast and thinly populated, and a good deal of gas is now known to escape in winter, when hardly anyone is there to record it. There is also an effect working in the other direction: as the north warms, shrubs and trees grow more vigorously and absorb more carbon dioxide, which offsets part of the loss. Most researchers do not expect the sudden, catastrophic release that newspapers have sometimes described as a 'carbon bomb'. They expect a slow leak that continues for centuries and that could not be reversed in any period that matters to human beings.",
+        "Can anything be done on the ground itself? The cooling devices used under pipelines are far too costly to protect whole landscapes. A more ambitious idea is being tried in north-eastern Siberia by the Russian scientist Sergey Zimov, who has fenced a large area and stocked it with horses, bison and other grazing animals. Snow is a good insulator, and a thick, undisturbed layer of it keeps the soil beneath much warmer than the winter air. [[21|Zimov's argument is that herds of large animals, by trampling the snow as they search for grass, allow the cold to penetrate and keep the ground frozen.]] Whether this could ever work across millions of square kilometres is doubtful. For most scientists the only reliable way to protect the permafrost is to limit the warming of the planet as a whole."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 21,
+          "options": [
+            "The threat to Arctic wildlife",
+            "Structures built for conditions that no longer hold",
+            "A vast store laid down over a very long period",
+            "A plan to let animals do the work of cooling",
+            "What counts as permafrost, and where it is found",
+            "A gas more powerful than carbon dioxide",
+            "A process that feeds on its own results",
+            "Reasons for doubt about the size and speed of the loss",
+            "Sudden collapse and the landscapes it creates",
+            "Infection from the distant past",
+            "The rising cost of life in northern cities"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "v" },
+            { "q": 15, "text": "Paragraph B", "answer": "iii" },
+            { "q": 16, "text": "Paragraph C", "answer": "vii" },
+            { "q": 17, "text": "Paragraph D", "answer": "ix" },
+            { "q": 18, "text": "Paragraph E", "answer": "ii" },
+            { "q": 19, "text": "Paragraph F", "answer": "x" },
+            { "q": 20, "text": "Paragraph G", "answer": "viii" },
+            { "q": 21, "text": "Paragraph H", "answer": "iv" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 22,
+          "to": 24,
+          "layout": "summary",
+          "title": "What happens to the carbon",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Once the ground is no longer frozen, the ancient plant and animal matter in it is broken down by {22}. In dry soil, which has a supply of {23}, the gas given off is carbon dioxide; in wet ground some of the carbon becomes methane instead. Methane has the stronger warming effect of the two, but it lasts in the air for only about a {24}."
+          ],
+          "answers": { "22": ["microbes"], "23": ["oxygen"], "24": ["decade"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following ways of keeping the ground frozen beneath structures are described in the passage?",
+          "options": [
+            "leaving a gap for air underneath a building",
+            "burying pipelines below the layer that thaws in summer",
+            "fitting devices that carry warmth out of the soil",
+            "draining the lakes that form where ice has melted",
+            "piling snow around foundations during the winter"
+          ],
+          "answer": ["A", "C"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Talent or practice?",
+      "intro": "What makes an expert: the gifts a person is born with, or the hours of work that follow?",
+      "paras": [
+        "In 1869 the English scientist Francis Galton published Hereditary Genius, a study of the families of eminent judges, statesmen, scientists and musicians. Finding that distinguished men very often had distinguished relatives, he concluded that 'natural ability' was passed from parent to child in the same way as height. [[27|It did not seem to trouble him that eminent families also hand down money, education and useful acquaintances.]] Half a century later the American psychologist John Watson took the opposite position to its limit, declaring that he could take any healthy infant and train it to become any kind of specialist he chose, whatever its supposed talents. The argument has moved back and forth between these two poles ever since.",
+        "Modern research on the question began with chess. In 1973 William Chase and Herbert Simon, working in the United States, showed players a board from a real game for five seconds and asked them to rebuild it from memory. Masters replaced most of the pieces correctly, and beginners managed only a few. But when the same pieces were scattered over the board at random, [[28|the masters did hardly better than the beginners]]. Their advantage, in other words, was not a superior memory. It consisted of a huge stock of familiar patterns, built up through years of play and study, [[32|and it vanished when the patterns were taken away]].",
+        "The most influential study came twenty years later. Anders Ericsson and two colleagues asked the teachers at a music academy in Berlin to divide their violin students into three groups: [[36|those likely to become international soloists]], those who were merely good, and those who were training to be school music teachers. All had begun to play at about the same age. The difference lay in how much they had practised alone. By the age of twenty the best students had accumulated an average of about 10,000 hours, and the future teachers far fewer. Ericsson gave the name 'deliberate practice' to the kind of work that counted: it is aimed at a specific weakness, done with full concentration and corrected by feedback, and [[37|the students themselves did not describe it as a pleasure]]. [[35|With the exception of height and body size, which training cannot alter, he saw no convincing evidence that inborn gifts set a limit]] to what a healthy person can achieve.",
+        "Ericsson's work reached the general public in 2008 through Malcolm Gladwell's book Outliers, which announced a '10,000-hour rule': ten thousand hours of practice, in any field, were said to be the price of greatness. Ericsson himself protested. [[29|The figure was an average, and many of the best violinists had done less; it described students of twenty who were still far from being masters; and the rule said nothing about the quality of the hours]]. The slogan has nevertheless outlived the objections, perhaps because it is flattering to believe that excellence is available to anyone prepared to pay for it in time.",
+        "Other researchers have found the picture a good deal less tidy. Fernand Gobet and Guillermo Campitelli questioned chess players in Argentina about their histories. Among those who had become masters, the amount of practice needed ranged from about 3,000 hours to more than 23,000, and [[31|there were players who had practised for far longer than the average master without reaching that level at all]]. In 2014 Brooke Macnamara and her colleagues combined the results of dozens of studies and calculated how much of the difference between individuals could be explained by the hours they had practised: [[33|about a quarter in games such as chess, about a fifth in music and somewhat less in sport, but almost none in the professions]].",
+        "A different kind of evidence comes from twins. Miriam Mosing and colleagues in Sweden examined several thousand pairs and found that [[34|the inclination to practise music is itself partly inherited]]: identical twins, who share all their genes, resembled each other in their hours of practice much more closely than non-identical twins did. More surprisingly, where one identical twin had practised far more than the other, the two scored no differently on tests of musical ability. The finding is striking, but it should be read with care. [[38|The tests measured the capacity to tell one pitch, rhythm or melody from another, not the ability to perform a sonata]], and nobody supposes that the second can be acquired without work.",
+        "The best-known practical test of the question is a family. László Polgár, a Hungarian teacher, was convinced that genius is made and not born, and set out to prove it with his own children. His three daughters were educated at home and trained intensively at chess from early childhood. All three became outstanding players, and the youngest, Judit, was the strongest woman in the history of the game, ranked for a time among the ten best players in the world of either sex. The case is regularly cited as a triumph for practice. [[30|Yet the sisters, with the same teacher and the same regime, did not reach the same level]], and it is hard to see what training alone can make of that fact.",
+        "The truth is surely that the question has been badly framed. To ask whether talent or practice produces an expert is like asking whether the length or the width contributes more to the area of a rectangle. Nobody becomes excellent at anything difficult without long and well-directed work; that much Ericsson established, and it is no small thing. But the same work carries different people different distances, and no test yet devised can tell us beforehand how far. Both simple views do damage. [[39|Where talent is thought to be everything, children are sorted at an early age and those who develop late are discarded.]] [[40|Where practice is thought to be everything, anyone who falls short stands accused of not having tried.]] A sensible teacher needs neither belief."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What is the writer's criticism of Galton's study?",
+              "options": [
+                "It examined too small a number of families.",
+                "It overlooked the advantages, other than biological ones, that parents pass on.",
+                "It was limited to people in a single profession.",
+                "It confused intellectual ability with physical characteristics."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "The experiment carried out by Chase and Simon showed that chess masters",
+              "options": [
+                "have better memories than other people for material of every kind.",
+                "need less time than beginners to study a position.",
+                "find invented positions easier to recall than real ones.",
+                "remember positions well only if these are of the kind that arise in play."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "What does the writer say about the '10,000-hour rule'?",
+              "options": [
+                "It misrepresents the research from which it was taken.",
+                "It holds for music but not for other fields.",
+                "It was put forward by Ericsson, who later withdrew it.",
+                "It lost its popularity once it had been criticised."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What is the writer's view of the story of the Polgár sisters?",
+              "options": [
+                "It proves that any child can be trained to become a champion.",
+                "It shows that the sisters' success was due to inherited ability.",
+                "It supports the case for practice less clearly than is often claimed.",
+                "It would be more convincing if the sisters had been taught by different people."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 31,
+          "to": 35,
+          "lead": "Look at the following findings and claims (Questions 31–35) and the list of researchers below. Match each one with the correct researcher or researchers, A–F.",
+          "boxTitle": "List of Researchers",
+          "options": ["Francis Galton", "Chase and Simon", "Anders Ericsson", "Gobet and Campitelli", "Brooke Macnamara", "Miriam Mosing"],
+          "items": [
+            { "q": 31, "text": "Some people fail to reach a high standard even after an exceptionally large amount of practice.", "answer": "D" },
+            { "q": 32, "text": "Experts lose their advantage when they are given material that has no familiar structure.", "answer": "B" },
+            { "q": 33, "text": "How much practice matters varies greatly from one kind of activity to another.", "answer": "E" },
+            { "q": 34, "text": "The tendency to practise is itself influenced by a person's genes.", "answer": "F" },
+            { "q": 35, "text": "The dimensions of the body are the only inborn limits on what a person can achieve.", "answer": "C" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 36,
+              "text": "Most of the students placed in the top group at the Berlin academy went on to careers as soloists.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 37, "text": "The violin students found deliberate practice enjoyable.", "answer": "NO" },
+            { "q": 38, "text": "The tests used in the Swedish twin study do not show how well a person can play music.", "answer": "YES" },
+            {
+              "q": 39,
+              "text": "Choosing children for special training when they are very young means that some able ones are overlooked.",
+              "answer": "YES"
+            },
+            { "q": 40, "text": "Believing only in practice does more harm than believing only in talent.", "answer": "NOT GIVEN" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "id": 41,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Hiring a floor sander",
+      "context": "a woman talking to an assistant at the counter of a tool-hire shop",
+      "speakers": { "A": { "name": "Assistant", "g": "m", "accent": "gb" }, "R": { "name": "Rachel", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["A", "Morning. Hargreave Tool Hire. What can I do for you?"],
+            ["R", "Hi. I'm hoping to hire a floor sander, though I've never used one in my life."],
+            ["A", "Let me open a hire record. Which room are you doing?"],
+            ["R", "Well, the idea was to do the whole ground floor. When we lifted the carpet in the hallway, though, we found tiles underneath, and the boards in the living room are too far gone to be worth saving. So it's just the [[1|dining room]]."],
+            ["A", "Roughly how big is it?"],
+            ["R", "About four metres by five."],
+            ["A", "Twenty square metres, then. And could I take the address where the machine's going to be used? Our insurers insist on it."],
+            ["R", "Sure. It's 27 Pendrell Road."],
+            ["A", "Is that with a single L at the end?"],
+            ["R", "No, there are two. It's [[2|Pendrell]], P-E-N-D-R-E-L-L."],
+            ["A", "Right, the machine you want is a drum sander. On a weekday, that's £38 a day. If you take it for the weekend, which means collecting it on Friday afternoon and having it back here first thing on Monday, we charge [[3|£64]], so you're paying for less than two days."],
+            ["R", "The weekend, definitely. Does that cover the smaller machine for the edges?"],
+            ["A", "I'm afraid the edging sander is hired separately. That's a further £15."],
+            ["R", "OK. What about sandpaper?"],
+            ["A", "The sheets come in three grades, coarse, medium and fine, and you're only charged for the ones you've used. What sort of condition are the boards in?"],
+            ["R", "There's some old varnish and a few scratches. Nobody's ever painted them."],
+            ["A", "Then you can leave the coarse sheets in their wrapper. They're meant for boards that are thick with paint, and on a floor like yours they'd take off far more wood than necessary. Make your first pass with the [[4|medium]] grade, and go over everything again with the fine to finish off."],
+            ["R", "Got it. I guess it's a pretty dusty job."],
+            ["A", "Less than you'd think, since both machines have a bag that collects most of it. Even so, what escapes is unpleasant to breathe in. We lend ear defenders free of charge with every sander, because the noise is considerable, and goggles really aren't called for. What we don't supply is a [[5|dust mask]], so you'd have to buy that yourself."],
+            ["R", "Fine. Anything else?"],
+            ["A", "Only the paperwork. I need to see some photo identification, and something that shows your address."],
+            ["R", "I have my driving licence right here. Proof of address is trickier, as we've only just moved in. Would a utility bill do? Oh, wait, those are all still in the previous owner's name. I guess I could show you a [[6|bank statement]]."],
+            ["A", "That would do nicely, provided it's a paper one. We can't accept anything shown to us on a phone."],
+            ["R", "No problem."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["R", "While I'm here, I wanted to ask about a wallpaper steamer. The paper in that room has to come off first."],
+            ["A", "We do hire them out. People sometimes worry that the steam will bring old plaster away from the wall, but if your walls are sound, that's extremely unlikely. And although one of our two steamers is out at the moment, the other came back this morning. To be frank, though, I'd think twice. It's £18 a day, and stripping a room of that size invariably takes longer than people expect. [[7|You can pick up a perfectly good new one for around £30, and then there's no pressure to get it back to us]]."],
+            ["R", "That makes sense. So, how do I get the sander home? I was planning to put it in my car."],
+            ["A", "What do you drive?"],
+            ["R", "A little two-door thing."],
+            ["A", "Then I wouldn't attempt it. The machine has to travel lying flat. We do deliver, at £12 each way, though I ought to warn you that our driver's fully booked this Friday, so it wouldn't reach you before Saturday lunchtime."],
+            ["R", "Which would cost me half a day. Do you rent out vans?"],
+            ["A", "There's a firm on the ring road that does, but for a single trip it would hardly be worth the money."],
+            ["R", "Oh, hold on. [[8|My brother-in-law's a plumber, and his van just sits on his drive all weekend. I'm sure he'd let me have it]]."],
+            ["A", "There you are, then. One more thing is our damage waiver, which is optional and adds 10% to the hire charge. It means you're not liable if the machine is accidentally damaged."],
+            ["R", "Would you recommend it? I am a complete beginner."],
+            ["A", "Experience has very little to do with it. If anything, beginners are more careful than the professionals. For most of what we hire out, a ladder, say, or that steamer, I tell people quite openly that it's money down the drain. A drum sander is the exception. [[9|If the drum catches on a stray carpet tack, it can be ruined in a second, and a replacement costs £140. For the sake of six pounds or so, I'd take the waiver]]."],
+            ["R", "OK, add it on. Is there anything I should do to the floor before I start?"],
+            ["A", "There is. People often ask whether the skirting boards ought to come off. There's no need, as the edging sander gets right up to them. And don't be tempted to wash the floor beforehand, because damp boards clog the paper in no time. Some customers tape round the doors to keep the dust out of the rest of the house, which does no harm, though I wouldn't call it essential. What you absolutely have to do is [[10|go over every board with a hammer and a punch, and knock each nail head down below the surface]]."],
+            ["R", "That sounds tedious."],
+            ["A", "It's an hour well spent. I'll have everything waiting for you on Friday."],
+            ["R", "Great. Thanks so much."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "notes",
+          "title": "HARGREAVE TOOL HIRE: HIRE RECORD",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "# The job",
+            "- sanding the floor of the customer's {1}",
+            "- area: about 20 square metres",
+            "- address: 27 {2} Road",
+            "# Equipment",
+            "- drum sander: £{3} from Friday to Monday",
+            "- edging sander: charged separately",
+            "- sanding sheets: begin with the {4} grade",
+            "- ear defenders lent free; customer has to buy a {5}",
+            "# Documents",
+            "- driving licence",
+            "- a printed {6} as proof of address"
+          ],
+          "answers": { "1": ["dining room"], "2": ["Pendrell"], "3": ["64", "£64"], "4": ["medium"], "5": ["dust mask", "mask"], "6": ["bank statement"] }
+        },
+        {
+          "type": "mcq",
+          "from": 7,
+          "to": 10,
+          "items": [
+            {
+              "q": 7,
+              "stem": "What does the assistant say about the wallpaper steamer?",
+              "options": [
+                "It might damage the walls of an older house.",
+                "It would be more economical to buy one.",
+                "It is unlikely to be in stock this weekend."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 8,
+              "stem": "How will the sander be taken to the customer's house?",
+              "options": [
+                "in the customer's own car",
+                "by the shop's delivery service",
+                "in a vehicle belonging to a relative",
+                "in a van rented from another firm"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 9,
+              "stem": "What is the assistant's view of the damage waiver?",
+              "options": [
+                "It is worth having for this particular machine.",
+                "It is advisable for anyone hiring for the first time.",
+                "It is rarely needed and can safely be declined."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 10,
+              "stem": "According to the assistant, what must the customer do before she begins sanding?",
+              "options": ["take off the skirting boards", "clean the boards with water", "seal the doorways with tape", "sink the nails into the boards"],
+              "answer": "D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Welcome to a sculpture park",
+      "context": "a guide welcoming a group of visitors to a sculpture park",
+      "speakers": { "G": { "name": "Guide", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["G", "Good morning, everybody, and welcome to Elmstead Sculpture Park. My name's Helen, and I'm one of the guides here. I shan't keep you long, as I know you're eager to get out there, but with more than sixty works spread over forty acres, a little orientation will spare you a good deal of wandering. If you look at the plan in your leaflet, you'll see where we are, at the entrance on the southern boundary, with the main path running straight ahead of us towards the lake."],
+            ["G", "Most people want to begin with the Bronze Horse, which appears on all our posters. Those of you who've been here before may remember it on the lawn next to the Visitor Centre. It was moved in the spring, however. [[11|It stands on the opposite side of the main path from the Visitor Centre, in the corner formed by that path and the one branching off towards the Walled Garden]]."],
+            ["G", "Our most recent acquisition, the Mirror Pavilion, was designed to be seen across water. For the best view of it, stop where the main path ends and look over the lake. [[12|The pavilion is on the far side, set back a few paces behind the path that follows the northern shore]]. Whichever way you walk round the lake, it'll take you about ten minutes to reach it."],
+            ["G", "The Stone Circle is easily missed, because it can't be seen from any of the open ground. At the junction at the top of the main path, turn left, go past the lakeside path, and take the next turning, which heads north and climbs into Beech Wood. [[13|The Stone Circle is in a clearing at the very end of that path, deep among the trees]]."],
+            ["G", "The Wind Harp, as its name suggests, depends on a breeze, so it was placed on exposed ground. Walk up the eastern side of the lake until you come to the footbridge. A lot of visitors look for the harp on the near side of the stream and give up. [[14|Carry on over the bridge, and you'll see it on the open slope to your right, north of the stream]]. On a gusty day, you'll hear it well before you reach it."],
+            ["G", "If you've brought your own lunch, please use the picnic area and not the lawns around the sculptures. [[15|It occupies the strip of grass immediately south of Beech Wood, with the woodland path on one side of it and the lakeside path on the other]]. There are tables there, and bins, which I'd ask you to use."],
+            ["G", "And lastly, the studio, where our workshops take place. It's widely assumed to be inside the Walled Garden, and people waste a good deal of time looking for it there. [[16|It's actually in the old gardener's cottage outside the garden's north wall, between that wall and the stream]]."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["G", "Now, a little about the park itself. Visitors tend to assume that a place like this began as the grounds of a country house, which were opened up in order to bring in some money, or else that an art college set it up as a showcase for its students. The truth is rather more prosaic. In 1984, a sculptor named Margaret Elms had quite simply run out of room. [[17|Her pieces had grown too large for her studio, and a cousin who farmed this land offered her a field to put them in]]. Walkers began stopping to look, word got round, and everything else followed from that."],
+            ["G", "A word about touching the works. It's often supposed that anything made of bronze or stone must be robust enough to handle. In fact, the natural oils on our hands gradually discolour bronze, and over the years even granite wears smooth. So please look at the label beside each work. [[18|Where a green hand is printed on it, you're welcome to touch, and where there isn't one, we'd ask you to refrain]]. There's no need to track down a member of staff and ask, since the label tells you all you need to know."],
+            ["G", "There are several things I should mention about this season. Our audio guide, which you can borrow from the Visitor Centre, has been re-recorded, though the guide itself has existed for a good many years. Much the same goes for our artist in residence. There's been one working in the studio every summer since 2015, and this year's, a wood carver, is perfectly happy to be watched. We had hoped to announce a shuttle bus from the railway station, but the funding has yet to be confirmed, so for the time being that remains an aspiration. What is entirely without precedent is that [[19|on Fridays until the end of October, the park will stay open until nine, with the works around the lake lit up once darkness falls]]."],
+            ["G", "Finally, the Walled Garden is currently home to a temporary exhibition of ceramics, entry to which is covered by your ticket. The catalogue is excellent, though it weighs a good deal, so I'd collect it on your way out rather than carry it round with you. The exhibition itself is small, and twenty minutes will be ample. The space is rather confined, however, and when a coach party is in there, it's hard to see anything at all. [[20|The coaches have generally gone by half past three, so my advice is to make it the last thing you do]]. Right, I'll let you go. Enjoy your visit."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "map",
+          "from": 11,
+          "to": 16,
+          "kind": "map",
+          "title": "Elmstead Sculpture Park",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "grass" },
+              { "k": "zone", "x": 20, "y": 20, "w": 180, "h": 135, "fill": "wood", "label": "Beech Wood" },
+              {
+                "k": "path",
+                "pts": [[410, 180], [600, 150]],
+                "w": 12,
+                "fill": "water",
+                "label": "Stream"
+              },
+              { "k": "round", "x": 332, "y": 180, "rx": 78, "ry": 45, "fill": "water", "label": "Lake" },
+              {
+                "k": "path",
+                "pts": [[300, 388], [300, 270]],
+                "w": 14,
+                "fill": "path"
+              },
+              {
+                "k": "path",
+                "pts": [[172, 70], [172, 270], [470, 270]],
+                "w": 12,
+                "fill": "path"
+              },
+              {
+                "k": "path",
+                "pts": [[225, 270], [225, 115], [330, 95], [440, 115], [440, 270]],
+                "w": 12,
+                "fill": "path"
+              },
+              { "k": "zone", "x": 470, "y": 235, "w": 115, "h": 110, "fill": "paving", "label": "Walled Garden" },
+              { "k": "zone", "x": 40, "y": 300, "w": 120, "h": 65, "fill": "building", "label": "Visitor Centre" },
+              { "k": "label", "x": 487, "y": 205, "text": "footbridge" },
+              { "k": "gate", "x": 300, "y": 388, "text": "Entrance" },
+              { "k": "spot", "x": 225, "y": 325, "letter": "A" },
+              { "k": "spot", "x": 330, "y": 55, "letter": "B" },
+              { "k": "spot", "x": 199, "y": 205, "letter": "C" },
+              { "k": "spot", "x": 510, "y": 95, "letter": "D" },
+              { "k": "spot", "x": 345, "y": 310, "letter": "E" },
+              { "k": "spot", "x": 555, "y": 322, "letter": "F" },
+              { "k": "spot", "x": 172, "y": 45, "letter": "G" },
+              { "k": "spot", "x": 548, "y": 208, "letter": "H" }
+            ]
+          },
+          "items": [
+            { "q": 11, "text": "Bronze Horse", "answer": "E" },
+            { "q": 12, "text": "Mirror Pavilion", "answer": "B" },
+            { "q": 13, "text": "Stone Circle", "answer": "G" },
+            { "q": 14, "text": "Wind Harp", "answer": "D" },
+            { "q": 15, "text": "Picnic area", "answer": "C" },
+            { "q": 16, "text": "Studio", "answer": "H" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 17,
+          "to": 20,
+          "items": [
+            {
+              "q": 17,
+              "stem": "Why was the sculpture park first created?",
+              "options": ["to generate income for a country estate", "to display work by students of art", "to provide storage space for one artist's work"],
+              "answer": "C"
+            },
+            {
+              "q": 18,
+              "stem": "What is the park's policy on touching the sculptures?",
+              "options": [
+                "Any work made of metal or stone may be touched.",
+                "Only works whose labels carry a symbol may be touched.",
+                "Works may be touched with the permission of staff."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 19,
+              "stem": "What are visitors able to do this year for the first time?",
+              "options": ["listen to an audio guide", "watch an artist at work", "travel to the park by shuttle bus", "see the sculptures after dark"],
+              "answer": "D"
+            },
+            {
+              "q": 20,
+              "stem": "What does the guide recommend about the exhibition in the Walled Garden?",
+              "options": ["leaving it until late in the afternoon", "buying the catalogue before going in", "allowing a full hour to see it"],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A lab report on enzyme activity",
+      "context": "two biology students discussing a lab report on the activity of an enzyme",
+      "speakers": { "N": { "name": "Naomi", "g": "f", "accent": "gb" }, "C": { "name": "Callum", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["N", "Callum, have you read Dr Whitfield's comments on our draft report?"],
+            ["C", "I skimmed through them on the bus. She wasn't exactly thrilled."],
+            ["N", "Most of what she says concerns the way we've presented things, and not the experiment itself. Shall we go through it, and then settle the procedure for the repeat?"],
+            ["C", "She begins by asking why we took potato as our source of catalase when the handbook recommends liver. Didn't we explain that?"],
+            ["N", "Evidently not well enough. Wasn't it that Ellen refused to handle liver?"],
+            ["C", "She made a fuss about it, certainly, but she'd have gone along with it if we'd insisted. Nor was it a question of supply, since the technicians had both in the fridge. No, it was the trial run. Liver is so rich in the enzyme that [[21|the discs shot back up almost the instant they went in, and none of us could get a meaningful reading off the stopwatch]]."],
+            ["N", "Of course. We ought to state that."],
+            ["C", "Then there's the result at 40 degrees. Our hypothesis was that the rate would go on climbing up to about 40 and decline after that, and yet at 40 the discs took longer to rise than they had at 30."],
+            ["N", "I did wonder whether one of us had simply been slow with the stopwatch."],
+            ["C", "In one trial, conceivably. In all three, though? That strikes me as improbable."],
+            ["N", "True. Could the hydrogen peroxide have been to blame? It does break down if it's left standing."],
+            ["C", "The bottle was only opened that morning, so I doubt it. What I do recall is that we were running short of time by then. [[22|The tubes had barely gone into the water bath before we took them out again, so the extract can't possibly have warmed through]]."],
+            ["N", "In which case, what we recorded as 40 degrees was probably not far above room temperature. Yes, that accounts for it."],
+            ["C", "The comment that irritated me was the one about the graph. She calls it misleading, which is a bit much, considering that the handbook tells us in so many words to draw a curve of best fit."],
+            ["N", "I was rather put out at first as well, I'll admit. Looking at it again, though, we've drawn a beautifully smooth peak at 35 degrees, when we haven't a single reading between 30 and 40. The true peak could lie anywhere in that interval. [[23|We're claiming a degree of precision that our data can't support, so I don't think we've any grounds for complaint]]."],
+            ["C", "Does she at least tell us what she'd prefer?"],
+            ["N", "She does. Each mean is to be plotted as a separate point, with a bar showing the range, and the points are to be left unjoined."],
+            ["C", "All right, I'll give way on that. She also wants a fuller evaluation, with the sources of error ranked in order of importance. What would you put first?"],
+            ["N", "My initial thought was the paper discs, but they were all cut with the same hole punch, so there can't be any appreciable variation in their size."],
+            ["C", "What about the business of deciding when a disc has actually arrived at the top? Three of us were watching, and we never quite agreed."],
+            ["N", "We disagreed by a fraction of a second, though, on times of ten seconds or more. And the tubes were out of the water bath for under a minute, so they won't have cooled to any significant extent. No, what really troubles me is that [[24|we made up fresh extract on each of the three days, from whichever potatoes happened to be in the bag. There's no reason to suppose the enzyme was equally concentrated in all of them]]."],
+            ["C", "So we weren't comparing like with like. That goes at the top of the list."],
+            ["N", "And the discussion section needs more substance. At present, we do little more than describe our own results."],
+            ["C", "[[25|I'll see what figures other researchers have reported for the optimum temperature of catalase, so that we've something to set ours against]]. You're better with graphs than I am, so could you redraw ours?"],
+            ["N", "Happily. And I've already emailed the technicians about booking the lab."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["C", "So, the repeat. Where do we start?"],
+            ["N", "With the extract. A single batch, made from the same few potatoes, blended with distilled water and filtered."],
+            ["C", "Couldn't we prepare it the evening before and leave it in the fridge overnight?"],
+            ["N", "I'd rather not. Once the cells have been broken open, the enzyme loses activity surprisingly quickly. We'll make it on the morning of the experiment and stand the flask on [[26|ice]] until each sample is wanted."],
+            ["C", "Then the tubes of extract and peroxide go into the water bath, for a full ten minutes this time."],
+            ["N", "And we don't rely on the dial on the front of the bath. Those are notoriously inaccurate. Before we start timing anything, one of us lowers a [[27|thermometer]] into the tube itself and confirms that the liquid has reached the temperature we want."],
+            ["C", "Next, the discs. What we did before was dip each one in the extract and give it a shake, which means that some of them must have been carrying twice as much liquid as others."],
+            ["N", "I thought we might wipe each one against the rim of the beaker."],
+            ["C", "That's hardly more consistent than shaking. In the method I found, each disc is soaked and then laid on a [[28|tissue]] for exactly five seconds, so that the surplus drains away."],
+            ["N", "All right. And the timing? I don't want another argument over stopwatches."],
+            ["C", "Well, the department will lend us a tablet, though I can't see how we'd prop it up at the bench. I'd suggest we simply film every trial on my [[29|phone]], which has a slow-motion setting, and read the time off the recording afterwards."],
+            ["N", "Good. Five trials at each temperature?"],
+            ["C", "Five, yes, and we take the mean of them. There's one more thing. Dr Whitfield points out that we plotted the times themselves, so the faster the reaction, the lower the point on the graph, and the whole thing reads upside down."],
+            ["N", "Then they need converting. If we divide one by the mean time in seconds, what we get is a [[30|rate]], and it's that figure which belongs on the vertical axis."],
+            ["C", "Will you write this up as the new method?"],
+            ["N", "I'll do it tonight."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 25,
+          "items": [
+            {
+              "q": 21,
+              "stem": "Why did the students use potato rather than liver in their experiment?",
+              "options": [
+                "A member of the group was unwilling to work with liver.",
+                "The reaction with liver was too rapid to be timed reliably.",
+                "Liver proved more difficult to obtain."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 22,
+              "stem": "What do the students believe caused the unexpected result at 40 degrees?",
+              "options": [
+                "The enzyme had not been heated for long enough.",
+                "The trials had been timed inaccurately.",
+                "The hydrogen peroxide had deteriorated."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 23,
+              "stem": "What is Naomi's opinion of the tutor's criticism of their graph?",
+              "options": [
+                "It is unreasonable in view of the instructions they were given.",
+                "It fails to make clear what alterations are required.",
+                "It is justified, because the graph implies more than was measured."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 24,
+              "stem": "Which source of error do the students agree was the most serious?",
+              "options": [
+                "differences in the size of the paper discs",
+                "uncertainty over when a disc had finished rising",
+                "a fall in the temperature of the tubes during trials",
+                "inconsistency between batches of the enzyme extract"
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 25,
+              "stem": "What will Callum do before the students next meet?",
+              "options": [
+                "look for published findings to compare with their own",
+                "produce a new version of the graph",
+                "reserve the laboratory for the repeat experiment"
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "layout": "flow",
+          "title": "Procedure for the repeat experiment",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Prepare one batch of potato extract on the day; keep the flask on {26}",
+            "Leave tubes of extract and peroxide in the water bath for ten minutes; check each one with a {27}",
+            "Soak a paper disc in extract, then rest it on a {28} for five seconds",
+            "Drop the disc into the peroxide and film it with a {29}; take the time from the recording",
+            "Carry out five trials at each of seven temperatures",
+            "Turn the mean time for each temperature into a {30} and plot it"
+          ],
+          "answers": { "26": ["ice"], "27": ["thermometer"], "28": ["tissue"], "29": ["phone"], "30": ["rate"] }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Urban heat islands",
+      "context": "part of a lecture on urban heat islands",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good afternoon. In this session, I'd like to examine the urban heat island. The term refers to the tendency of a built-up area to be measurably warmer than the countryside surrounding it, and it derives from the appearance of temperature maps, on which a city stands out like an island in a cooler sea."],
+            ["L", "The effect was first documented more than two hundred years ago, by Luke Howard. Howard was not a professional scientist; he earned his living as a manufacturer of chemicals. If his name is familiar to you at all, it will be as the man who gave the [[31|clouds]] the Latin names we still use. For many years, he also kept a daily record of temperatures in London and at sites outside it, and he demonstrated that the city was consistently the warmer of the two. He also noticed that the difference was considerably greater by night than by day."],
+            ["L", "So what accounts for it? Broadly speaking, four factors. The first concerns the materials of which cities are built. Dark surfaces such as asphalt have a low albedo, which is to say that they reflect only a small proportion of the sunlight falling on them and absorb the remainder. Just as important, though less often mentioned, is the fact that brick, stone and concrete possess a high [[32|heat capacity]]: they can take in a great deal of energy in the course of the day, and they give it up only slowly after dark."],
+            ["L", "The second factor is the scarcity of vegetation and of moist soil. In the countryside, a large share of the sun's energy is used up in evaporating water, both from the ground and from the leaves of plants, and energy consumed in that way does nothing to raise the temperature of the air. Rain that falls on open land soaks into the soil or collects in ponds and ditches. In a city, by contrast, it lands on sealed surfaces and disappears into [[33|storm drains]] within minutes, so that very little moisture is left to evaporate."],
+            ["L", "Third, there's the geometry of the city. A street lined on both sides with tall buildings forms what climatologists call an urban canyon. At night, a surface cools by radiating heat upwards, a process which is efficient only where the surface is exposed to the open [[34|sky]]. From the floor of a canyon, no more than a narrow strip of it is visible, and consequently much of the outgoing heat is intercepted by the buildings opposite. Those same walls obstruct the wind as well."],
+            ["L", "The fourth factor is the heat that we generate ourselves, from vehicle engines, from industry and from buildings. In cold climates, the principal source in winter is heating which leaks out through walls and roofs. In summer, it's [[35|air conditioning]], which cools the interior of a building only by pumping heat into the street outside. The hotter the city becomes, of course, the more heavily such equipment is used."],
+            ["L", "The consequences go well beyond discomfort. Demand for electricity rises steeply in hot weather. More seriously, during a heat wave it's the warm nights that do the greatest harm to health, particularly among the elderly, because the body is given no opportunity to recover. Air quality suffers as well. People tend to associate urban pollution with soot, or with the nitrogen dioxide emitted by traffic, and those are harmful enough. Heat itself, however, promotes the chemical reactions by which [[36|ozone]] is formed close to the ground, and that gas aggravates asthma and other diseases of the lungs."],
+            ["L", "How is all this measured? Traditionally, with thermometers at fixed weather stations. Increasingly, though, researchers turn to satellites equipped with thermal sensors, and it's tempting to treat the maps they produce as definitive. I'd urge some caution. It's true that cloud interferes with the readings, but heat waves generally coincide with clear skies, so that's less of a handicap than it sounds. Nor is a lack of detail the difficulty, since modern instruments can distinguish one city block from the next. The real issue is that [[37|what the sensor registers is the temperature of roofs, road surfaces and treetops, which on a summer afternoon may be far higher than that of the air people are actually breathing]]."],
+            ["L", "What can be done? The simplest intervention is the so-called cool roof, which is merely a roof given a white or reflective finish. Since this may involve little more than a coat of paint, expense is hardly an obstacle. The coating does become less reflective as dirt accumulates, though periodic cleaning restores most of the effect, and on a flat roof, glare seldom troubles the neighbours. The more substantial objection is that [[38|a roof which rejects the sun's heat in July also rejects it in January, so in cities with cold winters, part of what is saved on cooling is spent again on keeping the building warm]]."],
+            ["L", "Trees are the other favoured remedy, and they act in two ways, casting shade and cooling the air through evaporation from their leaves. One hears complaints about roots lifting pavements and about the expense of pruning, yet a sensible choice of species takes care of most of that. My own reservation is a different one. [[39|In a prolonged drought, a tree that's short of water closes the pores in its leaves, and the evaporative cooling all but ceases, in precisely the kind of weather for which it was planted]]."],
+            ["L", "Finally, priorities. It might seem fair, and it would certainly be convenient for administrators, to distribute such measures evenly, with so many trees for every street. Heat, however, isn't evenly distributed. In a great many cities, the districts with the least greenery and the most asphalt are also those with the lowest incomes, where residents can least afford to cool their homes. [[40|It is there, I'd argue, that resources ought to be concentrated]]. None of this, of course, is a substitute for reducing greenhouse gas emissions; the two have to proceed together."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 36,
+          "layout": "summary",
+          "title": "Why cities are warmer",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "The urban heat island was first described by Luke Howard, a chemical manufacturer who is chiefly remembered for naming {31}. The materials used in cities not only absorb sunlight; because of their high {32}, they go on giving out warmth after sunset. Cities also benefit little from the cooling that evaporation provides, as rainwater is rapidly carried off by {33}.",
+            "Streets between tall buildings act as 'urban canyons'. Here, cooling at night is slow, since most surfaces do not face the {34}, and there is less wind. Human activity is a further source of warmth; in hot weather, much of this comes from {35}. One result of higher temperatures is an increase in levels of {36}, which is harmful to people with breathing difficulties."
+          ],
+          "answers": {
+            "31": ["clouds", "the clouds"],
+            "32": ["heat capacity"],
+            "33": ["storm drains", "drains"],
+            "34": ["sky", "open sky"],
+            "35": ["air conditioning"],
+            "36": ["ozone"]
+          }
+        },
+        {
+          "type": "mcq",
+          "from": 37,
+          "to": 40,
+          "items": [
+            {
+              "q": 37,
+              "stem": "What limitation of satellite data does the lecturer consider most important?",
+              "options": [
+                "Measurements cannot be made through cloud.",
+                "The data show how hot surfaces are, not the air.",
+                "The images are not sufficiently detailed."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 38,
+              "stem": "According to the lecturer, what is the main disadvantage of reflective roofs?",
+              "options": [
+                "They are costly to install.",
+                "They soon stop working unless maintained.",
+                "They dazzle people in nearby buildings.",
+                "They can add to the need for heating."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 39,
+              "stem": "What reservation does the lecturer have about planting trees in cities?",
+              "options": [
+                "Their cooling effect may fail when it is most needed.",
+                "They cause damage to the surface of streets.",
+                "They are expensive to look after."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 40,
+              "stem": "What does the lecturer conclude about measures to reduce urban heat?",
+              "options": [
+                "They should be shared equally among all districts.",
+                "They matter less than cutting emissions.",
+                "They should be directed mainly at the poorest areas."
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

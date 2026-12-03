@@ -1,0 +1,213 @@
+{
+  "id": 13,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The history of chocolate",
+      "paras": [
+        "Chocolate is made from the seeds of the cacao tree, a small tree of the tropical rainforest which grows wild in the upper basin of the Amazon. Its large ribbed pods grow directly from the trunk, and each holds thirty to forty seeds, known as beans, set in a sweet white pulp. When the Swedish botanist Carl Linnaeus gave the tree its scientific name in 1753, he called it Theobroma, 'food of the gods'. For a long time it was assumed that the peoples of Mexico and Central America had been the first to make use of it. [[1|The oldest evidence now known, however, comes from South America]]: traces of cacao have been identified on pottery about 5,300 years old from a site in Ecuador.",
+        "It was further north, nevertheless, that cacao acquired its importance. The Maya of Central America drank it, and placed vessels of it in the tombs of their rulers. The drink had little in common with the modern one. Roasted beans were ground to a paste, stirred into water and flavoured with chilli, vanilla or other spices; the result was bitter, and it was poured from one vessel into another from a height in order to raise a thick foam, [[2|which was considered the best part]]. The Aztecs, who ruled central Mexico when the Europeans arrived, valued cacao just as highly. [[3|Their capital stood in highlands too cool for the tree]], so the beans reached them through trade and as tribute from conquered provinces in the lowlands. Beans served as money as well as food: Spanish observers noted the prices of goods in the markets counted out in cacao.",
+        "The first Europeans to see cacao did not understand what it was. In 1502 Christopher Columbus, on his last voyage, stopped a large trading canoe off the coast of Honduras. [[4|Among its cargo were beans which the crew picked up with great care whenever any were dropped]], but he never learned what they were used for. The Spanish soldiers who conquered Mexico from 1519 onwards did learn, and at first they found the drink unpleasant. [[5|Only when they began to sweeten it with cane sugar and to serve it hot did it win them over.]] For most of the sixteenth century chocolate was little known outside Spain and its colonies. During the seventeenth it spread to Italy, France and beyond, and in 1657 the first chocolate house opened in London, where the drink was sold, as coffee was, in public rooms devoted to it. [[6|It remained costly]], a pleasure of the wealthy.",
+        "Through all these changes chocolate remained a drink, and a heavy one. About half the weight of the shelled cacao bean is fat, known as cocoa butter, which made the liquid greasy and hard to digest. The remedy came from the Netherlands. In 1828 the Amsterdam firm of Van Houten patented a [[7|press]] that squeezed about half of the cocoa butter out of the ground beans. What was left was a hard cake that could be reduced to a fine powder: cocoa. The firm also found that adding alkaline [[8|salts]] to the powder made it darker in colour, milder in flavour and easier to mix with water.",
+        "The press had a second result which nobody had intended. It left manufacturers with large quantities of cocoa butter for which they had no use. In [[9|1847]] the English firm of J. S. Fry and Sons, of Bristol, found one. Instead of stirring cocoa powder and sugar into water, they blended them with melted cocoa butter, producing a paste that could be poured into a [[10|mould]] and left to set. This was the first chocolate bar made for eating. By modern standards it was coarse and bitter, but it sold well.",
+        "The two remaining steps were taken in Switzerland. Daniel Peter, of the town of Vevey, spent years trying to add milk to chocolate. The obstacle was the water in fresh milk, which caused the mixture to spoil, and he overcame it in 1875 by using [[11|condensed]] milk instead. Four years later, in Bern, Rodolphe Lindt built a machine in which heavy rollers pushed liquid chocolate to and fro in a trough for hours, and sometimes days, on end. It was called a 'conche' because its shape resembled that of a [[12|shell]]. The warmth and the constant movement drove off the sharp-tasting [[13|acids]] in the chocolate and coated every particle of cocoa and sugar with fat. Until then, eating chocolate had been gritty and had needed to be chewed; Lindt's melted on the tongue.",
+        "With these inventions the modern product was complete, and what followed was a matter of scale: in the United States, Milton Hershey began in 1900 to mass-produce a milk chocolate bar cheap enough for almost anyone to buy.",
+        "The tree, meanwhile, had travelled far from its home. Europeans planted cacao in their tropical colonies, and today well over half of the world's crop comes from West Africa, above all from Côte d'Ivoire and Ghana, where it is grown mainly on small family farms. The work there has changed far less than the product. The pods are still cut down and split open by hand. The beans, with the pulp that clings to them, are heaped up and covered, and left for several days to ferment, and it is at this stage that the substances which will later give chocolate its flavour start to form. The beans are then dried in the sun and shipped abroad, to be roasted, shelled and ground in factories thousands of kilometres from the farms."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The earliest known traces of the use of cacao were found in Central America.", "answer": "FALSE" },
+            { "q": 2, "text": "The Maya prized the froth on their cacao drink above the rest of it.", "answer": "TRUE" },
+            { "q": 3, "text": "The Aztecs grew cacao in the area around their capital city.", "answer": "FALSE" },
+            { "q": 4, "text": "Columbus took a quantity of cacao beans back to Spain.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "The Spanish changed the way the drink was prepared before they came to enjoy it.", "answer": "TRUE" },
+            { "q": 6, "text": "In seventeenth-century London, chocolate was more expensive than coffee.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 13,
+          "layout": "table",
+          "title": "Four steps towards modern chocolate",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Maker", "Date", "What was new", "Result"],
+            [
+              "Van Houten, Amsterdam",
+              "1828",
+              "a {7} that took out roughly half of the fat",
+              "cocoa powder; certain {8} were added to give it a gentler taste"
+            ],
+            ["Fry and Sons, Bristol", "{9}", "melted cocoa butter used in place of water", "a paste that hardened in a {10}: the first bar"],
+            ["Daniel Peter, Vevey", "1875", "{11} milk used, as fresh milk made the product go bad", "milk chocolate"],
+            [
+              "Rodolphe Lindt, Bern",
+              "1879",
+              "long stirring in a machine named for its likeness to a {12}",
+              "harsh-tasting {13} removed; a smooth chocolate"
+            ]
+          ],
+          "answers": { "7": ["press"], "8": ["salts"], "9": ["1847"], "10": ["mould", "mold"], "11": ["condensed"], "12": ["shell"], "13": ["acids"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The migration of the monarch butterfly",
+      "letters": true,
+      "paras": [
+        "Each autumn the skies of eastern North America fill with orange and black butterflies heading south-west. A monarch weighs about half a gram, yet those that set out from southern Canada and the northern United States travel as far as 4,500 kilometres. They are economical travellers: instead of beating their wings continuously, they circle upwards on rising warm air and then glide. Their destination is a handful of mountain-tops in central Mexico, where almost the entire population of the eastern half of the continent spends the winter crowded into a few hectares of forest.",
+        "For a long time nobody in the scientific world knew where the eastern monarchs went. The Canadian zoologist Fred Urquhart, of the University of Toronto, gave decades to the question. With his wife Norah he devised a small adhesive label for the wing, and from the 1950s [[21|they recruited volunteers across the continent, eventually several thousand of them, to tag butterflies and report any tagged ones they found]]. The reports traced a line pointing through Texas into Mexico, and there the trail went cold until January 1975, when two of the Urquharts' helpers, Ken Brugger and Catalina Aguado, climbed a mountain in the state of Michoacán and found fir trees bending under the weight of millions of monarchs. The discovery was news only to outsiders. The people of the surrounding villages had always known the butterflies, whose arrival at the beginning of November coincides with the festival of the Day of the Dead, and [[15|which were traditionally said to be the souls of the dead returning]].",
+        "The discovery deepened the puzzle instead of solving it, because no monarch makes the journey twice. The butterflies that leave Mexico in March fly only as far as the southern United States, where the females lay their eggs on [[23|milkweed]], the one kind of plant their caterpillars can eat, and die. Their offspring continue northwards and are followed by two or three further generations over the summer, each adult living for between two and six [[24|weeks]]. The butterflies that emerge at the end of the summer are different. As the [[25|days]] shorten and the nights turn cooler, their reproductive organs fail to mature. Instead of breeding they feed heavily on the nectar of autumn flowers, converting it into [[26|fat]], and turn south, and [[18|they may survive for eight or nine months]], long enough to reach Mexico, pass the winter there and begin the return.",
+        "How does an insect with a brain smaller than the head of a pin hold its course? Its main guide is the sun. Since the sun moves across the sky during the day, a compass based on it has to be corrected for the time, and experiments with monarchs flying on a tether have shown that they do this: butterflies kept for some days under lighting that shifted their internal clocks by several hours flew in a predictably wrong direction. The surprise was the location of the clock. Steven Reppert and his colleagues at the University of Massachusetts found that [[19|monarchs whose antennae had been removed, or coated with black paint, could no longer orient correctly]], whereas those whose antennae were coated with clear paint flew normally. The timekeeper for the sun compass lies in the antennae, not in the brain. What none of this explains is how they find the same few mountains; a compass gives a direction, not a destination.",
+        "Why these mountains? The forests of oyamel fir in which the monarchs gather lie about 3,000 metres above sea level, and their value lies in their climate. [[16|In warmer air a butterfly stays active and burns its store of fat, and in winter there is little nectar with which to replace it.]] On the cold slopes the insects hang in dense clusters from the branches, barely moving, their needs reduced almost to nothing. Yet it must not be too cold, for a monarch freezes at a few degrees below zero, and sooner if it is wet. The American biologist Lincoln Brower showed how the trees solve the problem: the thick canopy holds in warmth at night and keeps off rain and snow. It was Brower, too, who early in his career had explained the monarch's bold colours. [[20|Caterpillars store poisons from the milkweed they eat, the poisons remain in the adult, and a blue jay that swallows a monarch promptly vomits and refuses to touch another.]]",
+        "Because the butterflies cannot be counted one by one, [[14|their numbers are estimated from the area of forest that the colonies occupy each winter]]. In the winter of 1996–97 they covered about 18 hectares; in 2013–14 they covered less than one. Illegal felling in the Mexican forests is one cause, and severe weather another: a single storm in January 2002 killed butterflies in their millions. But many researchers consider that the greatest loss has occurred far to the north. Karen Oberhauser of the University of Minnesota and her colleagues [[22|linked the decline to the disappearance of milkweed from the maize and soya fields of the American Midwest]] after farmers adopted crops engineered to tolerate weedkiller.",
+        "The monarch as a species is in no danger. [[17|It lives in many other parts of the world, among them Hawaii, Spain and Australia, and populations in warm regions breed all year round without making any such journey.]] What could vanish is the journey itself, which Brower described as an endangered phenomenon. Orley Taylor of the University of Kansas founded the organisation Monarch Watch in 1992, and it has encouraged the public to plant many thousands of patches of milkweed and nectar flowers along the route. Whether such patches can make up for what the farmland has lost is uncertain, and the winter figures still swing sharply from year to year. But a migration that depends on three countries and several generations is unlikely to be saved by any single measure."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "an account of the method used to assess the size of the monarch population", "answer": "F" },
+            { "q": 15, "text": "a reference to a belief once held by people living near the wintering sites", "answer": "B" },
+            { "q": 16, "text": "an explanation of why mild conditions in winter would endanger the insects", "answer": "E" },
+            { "q": 17, "text": "the reason why the monarch itself is not at risk of dying out", "answer": "G" },
+            { "q": 18, "text": "a contrast between the lengths of life of different generations", "answer": "C" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 19,
+          "to": 22,
+          "lead": "Look at the following statements (Questions 19–22) and the list of researchers below. Match each statement with the correct researcher, A–E.",
+          "boxTitle": "List of Researchers",
+          "options": ["Fred Urquhart", "Lincoln Brower", "Steven Reppert", "Karen Oberhauser", "Orley Taylor"],
+          "items": [
+            { "q": 19, "text": "demonstrated that a part of the body outside the brain is needed for accurate navigation", "answer": "C" },
+            { "q": 20, "text": "showed that what the young insect feeds on protects the adult from predators", "answer": "B" },
+            { "q": 21, "text": "depended on a large number of amateur helpers to trace where the insects went", "answer": "A" },
+            { "q": 22, "text": "connected falling numbers with a change in agricultural practice", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 23,
+          "to": 26,
+          "layout": "summary",
+          "title": "The monarch's year",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The monarchs that spend the winter in Mexico set off in spring but get no further than the south of the United States. There they leave their eggs on {23}, the only food of their young. The summer generations that come after them survive for no more than six {24}. The last butterflies of the year are unlike the others. They react to the fact that the {25} are becoming shorter, and they do not breed. Before flying south they turn the sugary liquid they take from flowers into {26}, which must last them through the winter."
+          ],
+          "answers": { "23": ["milkweed"], "24": ["weeks"], "25": ["days"], "26": ["fat"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Should extinct species be brought back?",
+      "intro": "Advances in genetics have made the revival of lost animals seem possible. Whether it is desirable is another matter.",
+      "paras": [
+        "In 2003 a team of Spanish and French scientists reversed an extinction, though only for a few minutes. The bucardo, a wild goat of the Pyrenees, had died out three years earlier, when the last animal, a female known as Celia, was found dead beneath a fallen tree. From skin cells frozen while she was still alive, embryos were created by cloning; of the many implanted in surrogate mothers, a single kid survived to be born, and it died almost at once from a defect of the lungs. The bucardo thus became the first animal to go extinct twice. The episode is usually told as a story of failure. [[27|It is better understood as a demonstration]]: it showed both that a cell from a vanished animal can give rise to a living one, and how wasteful and uncertain the process is.",
+        "Three quite different techniques shelter under the name 'de-extinction'. The oldest is selective breeding, in which living descendants of a lost animal are bred to resemble it. The second is cloning, as with the bucardo. [[28|It requires an intact cell, and such cells exist only where somebody took the trouble to freeze tissue before the last animals died.]] The third, genome editing, is the one behind the headlines. The woolly mammoth disappeared about four thousand years ago, and no living cell remains; but fragments of its DNA survive in frozen carcasses and can be read. The proposal is to alter cells of the Asian elephant, its closest living relative, so that they carry mammoth versions of the genes for long hair, thick fat and blood that works in the cold. [[29|What would be born is an elephant able to live in the Arctic, not a mammoth]], and for this reason the International Union for Conservation of Nature, in guidelines issued in 2016, [[30|chose to speak of 'proxies' of extinct species]]. The popular word promises a resurrection that no laboratory can deliver.",
+        "Why attempt it at all? One answer is that we owe it. The passenger pigeon once flew over North America in flocks of many millions, and was hunted until the last bird died in a zoo in 1914. Those who destroyed a species, it is said, have a duty to restore it. The argument has emotional force but little else: a debt cannot be repaid to a creature that no longer exists, and certainly not by manufacturing an imitation. [[31|A more substantial case is ecological.]] The Russian scientist Sergey Zimov has for many years kept horses, bison and other grazing animals in a fenced reserve in north-eastern Siberia which he calls Pleistocene Park, in the belief that herds trampling the snow and feeding on shrubs can turn mossy tundra back into grassland and keep the frozen ground beneath from thawing. [[32|A cold-adapted elephant, on this view, would be a useful addition.]] The idea is serious, although it would take herds of many thousands to affect a region the size of Siberia, and elephants breed very slowly.",
+        "The third argument is the strongest, and it is hardly about extinct animals at all. Methods devised for reviving lost species can be turned to saving living ones. All the black-footed ferrets alive in North America descend from only seven individuals, and the population is dangerously inbred. In 2020 a ferret was cloned from the cells of an animal that had died in 1988 and had left no descendants, [[33|bringing back into the species a set of genes that it had lost]]. Nothing was resurrected here except variety, but that is exactly what many endangered animals lack.",
+        "Against these hopes must be set the cost. In a study published in 2017, Joseph Bennett and his colleagues calculated what it would cost to maintain a number of extinct species from New Zealand and New South Wales if they were restored, and concluded that, [[34|were the bill to be met from public conservation funds, more existing species would be lost than revived ones gained]]. Supporters reply that [[35|the laboratories are financed by private investors whose money would never have gone to nature reserves]]. That is true as far as it goes. But animals, once created, must be housed, guarded and monitored for ever, and investors seldom stay for ever.",
+        "A second objection is known as moral hazard. If extinction ceases to be final, it is feared, governments and the public will feel less urgency about preventing it. [[36|This may be so, but nobody can show that it is]], and those in search of a reason to neglect wildlife have never had difficulty finding one. The objection deserves to be kept in mind; it cannot bear much weight.",
+        "The gravest difficulty concerns the animals themselves. Cloning and embryo transfer fail far more often than they succeed, and in the mammoth project [[37|the females asked to carry the experimental pregnancies would be Asian elephants, members of a species that is itself endangered]]. Suppose a calf is born. Elephants spend years learning from their mothers and the older females of the herd where to find food and water and how to behave. [[38|A proxy mammoth would have no elders to teach it]] how to live in the Arctic, a habitat no elephant has known. On these questions the advocates have the least to say.",
+        "None of this amounts to a case for prohibition. The research is legal, privately funded and already yielding tools that conservation can use. But it should be described honestly and judged by the right test. [[39|The test is not whether a creature resembling a mammoth can be exhibited to the cameras, but whether the living world is richer for the effort]]: whether an ecosystem functions better, or an endangered population is healthier, than it would otherwise have been. [[40|The best use of the science of de-extinction is to make sure that fewer species ever need it.]]"
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "The attempt to clone the bucardo should be seen as nothing more than a failure.", "answer": "NO" },
+            { "q": 28, "text": "Cloning offers a way of reviving animals that vanished thousands of years ago.", "answer": "NO" },
+            { "q": 29, "text": "The term 'de-extinction' exaggerates what genome editing is able to produce.", "answer": "YES" },
+            { "q": 30, "text": "The guidelines issued in 2016 have been followed by most researchers in the field.", "answer": "NOT GIVEN" },
+            { "q": 31, "text": "The ecological case for de-extinction is stronger than the case based on moral obligation.", "answer": "YES" },
+            { "q": 32, "text": "Zimov expects to receive mammoth-like animals in his reserve within a decade.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 33,
+          "to": 36,
+          "options": [
+            "there is no means of establishing whether it is correct.",
+            "cloning has become a dependable method of reproduction.",
+            "methods designed for lost species can help those that survive.",
+            "the money involved would not otherwise be spent on wildlife.",
+            "revived animals would cost little to look after.",
+            "caring for revived species out of state budgets would reduce the total number of species.",
+            "extinction is no longer regarded as a serious problem."
+          ],
+          "items": [
+            { "q": 33, "text": "The cloning of a black-footed ferret is given as evidence that", "answer": "C" },
+            { "q": 34, "text": "The study by Bennett and his colleagues concluded that", "answer": "F" },
+            { "q": 35, "text": "In answer to worries about expense, supporters of de-extinction argue that", "answer": "D" },
+            { "q": 36, "text": "The writer's opinion of the 'moral hazard' objection is that", "answer": "A" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 37,
+          "to": 38,
+          "stem": "Which TWO problems affecting the animals involved does the writer describe?",
+          "options": [
+            "Animals produced by genome editing would be likely to have defective lungs.",
+            "Females of a threatened species would be used to bear the young.",
+            "Revived birds would have to be kept permanently in captivity.",
+            "Grazing animals released in Siberia would find too little to eat in winter.",
+            "The young would grow up without adults able to pass on necessary skills."
+          ],
+          "answer": ["B", "E"]
+        },
+        {
+          "type": "mcq",
+          "from": 39,
+          "to": 40,
+          "items": [
+            {
+              "q": 39,
+              "stem": "According to the final paragraph, how should de-extinction research be assessed?",
+              "options": [
+                "By its benefits to ecosystems and to species that still exist.",
+                "By the amount of private investment it attracts.",
+                "By how closely the animals produced resemble the lost originals.",
+                "By the level of public interest it creates."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 40,
+              "stem": "Which of the following best summarises the writer's overall view?",
+              "options": [
+                "Reviving extinct species is a moral duty that outweighs the practical difficulties.",
+                "The research should be halted until the welfare of the animals can be guaranteed.",
+                "The work is worth continuing, chiefly for what it can do for species not yet lost.",
+                "De-extinction is a harmless curiosity with no significance for conservation."
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

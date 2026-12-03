@@ -1,0 +1,420 @@
+{
+  "id": 42,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Choosing a broadband package",
+      "context": "two flatmates talking to a salesperson in a shop about broadband for their flat",
+      "speakers": {
+        "K": { "name": "Kyle", "g": "m", "accent": "us" },
+        "H": { "name": "Hannah", "g": "f", "accent": "gb" },
+        "O": { "name": "Owen", "g": "m", "accent": "gb" }
+      },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["K", "Hi there. Can I help you guys with anything?"],
+            ["H", "Hello. Yes, please. We've just moved into a flat with no broadband at all, so we'd like to find out what our options are."],
+            ["K", "Sure. I'm Kyle, by the way. How many of you are there, and what do you mostly use the internet for?"],
+            ["O", "There are three of us. Hannah and I mainly stream films and so on, whereas our other flatmate, Jess, works from home most of the week, so she's on video calls a good deal of the time."],
+            ["K", "OK. We've got three packages. The cheapest is called Starter. That gives you an average of 36 megabits a second, and it's [[1|£23.50]] a month. The £19.50 you may have seen on the poster in the window only applies if one of you has a mobile contract with us as well."],
+            ["H", "Which neither of us does, unfortunately. And is that the price for as long as we stay with you?"],
+            ["K", "It's fixed for the length of the contract, which for Starter is [[2|18]] months."],
+            ["O", "Sixteen months?"],
+            ["K", "Eighteen. One, eight. The other two packages run for 12 and 24 months respectively. The good thing about Starter is that it comes down the existing phone line, so nobody has to come round and install anything."],
+            ["H", "Thirty-six doesn't sound like a great deal for three people, though, especially if Jess is on a call while the two of us are watching something."],
+            ["K", "I'd agree with you. The middle one, Fibre Plus, is what most shared households go for. The leaflet says up to 160 megabits, though what the regulator requires us to quote is the average at peak times, in the evening when everybody's online, and that's [[3|145]]. It's £31 a month on a 12-month contract."],
+            ["O", "And only £7.50 more. That's not bad."],
+            ["K", "Right. And every package comes with a router, obviously, whereas with Fibre Plus we also give you a [[4|booster]] free of charge. It carries the signal into the rooms the router can't quite reach. The TV box, I'm afraid, is an extra on any package."],
+            ["H", "That would be useful. My room's at the back, and the walls are incredibly thick."],
+            ["K", "Then the top package is Gigabit: 900 megabits a second, for £45 a month over 24 months. For that one, a brand-new fibre cable has to be brought right into the flat. We don't lay it ourselves. The work's contracted out to a firm called [[5|Corvane]]."],
+            ["O", "Sorry, called what?"],
+            ["K", "Corvane. That's C-O-R-V-A-N-E. It normally takes them a morning."],
+            ["H", "And would they have to drill through the outside wall?"],
+            ["K", "They would, which is why we can't go ahead without written consent."],
+            ["H", "We rent through a letting agency. Would a letter from them be enough?"],
+            ["K", "I'm afraid it wouldn't. The agency only manages the place, so the consent has to come from the [[6|landlord]], and in my experience that can take weeks."],
+            ["O", "Ours spends half the year abroad and takes a fortnight to answer an email. And 900 megabits would be wasted on us anyway."],
+            ["H", "I think so too. Let's say Fibre Plus, then."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["K", "Good choice. Before I put the order through, there are a few extras I'm obliged to mention. The first is a landline phone. The socket's there in any case, and for £5 a month you'd get unlimited calls to UK numbers."],
+            ["O", "My gran would be delighted. She refuses to ring mobiles."],
+            ["H", "Owen, you ring her once a month at most, and all three of us have more minutes on our mobiles than we ever get through. It'd sit in the hall gathering dust."],
+            ["O", "[[7|Fair enough. Leave that off]]."],
+            ["K", "No problem. Next is the TV box, which is £6 a month and gives you around eighty channels, including all the sport."],
+            ["O", "I would quite like that. The football season's about to start again."],
+            ["H", "I hardly ever watch television and Jess doesn't own a set, so I can't see why the cost should be divided three ways. Couldn't you get the matches through one of those apps from another company?"],
+            ["O", "I looked into that, and the app works out dearer than the box. Look, [[8|if it's only me who wants it, put it on my card separately and leave the two of them out of it]]."],
+            ["K", "I can do that. Then there's our security software, which blocks viruses and dodgy websites on up to ten devices. It's free for the first three months and £3.50 a month after that."],
+            ["H", "I've already got something on my laptop that does that."],
+            ["O", "I haven't, and I doubt whether Jess has. Is there any catch if we cancel?"],
+            ["K", "None at all. You can cancel online whenever you like."],
+            ["H", "Then [[9|we may as well have the three free months and drop it before the charge comes in]]. I'll put a reminder in my phone."],
+            ["K", "The last one is what we call the upload upgrade. Ordinarily your upload speed is far lower than your download speed, which doesn't matter for watching films, though it can for anyone sending large files or spending hours on video calls. For £4 a month we double it."],
+            ["O", "That'd be for Jess rather than us. I've no idea whether her calls ever freeze."],
+            ["H", "Nor have I, and it's her work, so I wouldn't want to say no on her behalf. Equally, I'd rather not sign up to £4 a month that nobody needs. Does it have to be settled today?"],
+            ["K", "Not at all. It can be added at any point, and it's active within the hour."],
+            ["H", "[[10|Let's hold off until we've had a word with her this evening]], then."],
+            ["K", "Sure. If I can take an address, I'll check which day the router can be delivered."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "table",
+          "title": "Broadband packages",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Package", "Average speed", "Monthly price", "Contract", "Notes"],
+            ["Starter", "36 megabits a second", "£{1}", "{2} months", "uses the phone line already in the flat; no visit needed"],
+            ["Fibre Plus", "{3} megabits a second", "£31", "12 months", "a {4} is supplied at no extra cost"],
+            [
+              "Gigabit",
+              "900 megabits a second",
+              "£45",
+              "24 months",
+              "new cable put in by a company called {5}\nwritten permission needed from the {6}"
+            ]
+          ],
+          "answers": { "1": ["23.50"], "2": ["18", "eighteen"], "3": ["145"], "4": ["booster"], "5": ["Corvane"], "6": ["landlord"] }
+        },
+        {
+          "type": "match",
+          "from": 7,
+          "to": 10,
+          "lead": "What do the flatmates decide about each of the following extras?",
+          "boxTitle": "Decisions",
+          "options": [
+            "One of them will pay for it alone.",
+            "They will consult someone before deciding.",
+            "They will get it from another supplier.",
+            "They will do without it.",
+            "They will share the cost equally.",
+            "They will have it for a limited period only."
+          ],
+          "items": [
+            { "q": 7, "text": "the landline phone", "answer": "D" },
+            { "q": 8, "text": "the TV box", "answer": "A" },
+            { "q": 9, "text": "the security software", "answer": "F" },
+            { "q": 10, "text": "the upload upgrade", "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A community seed library",
+      "context": "a radio interview with the coordinator of a community seed library",
+      "kind": "interview",
+      "speakers": { "P": { "name": "Presenter", "g": "m", "accent": "gb" }, "Y": { "name": "Yasmin", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["P", "For the past two years, Millbrook Library has housed a seed library as well as books, and its coordinator, Yasmin Farrell, is with me in the studio. Yasmin, for anyone who hasn't come across the idea, what is a seed library?"],
+            ["Y", "It's very simple in principle, Paul. You take home a few packets of vegetable or flower seed, free of charge, you grow them, and at the end of the season you let one or two plants go to seed and bring some of that seed back for the next person."],
+            ["P", "And where do you keep it all?"],
+            ["Y", "When we started, a local shop offered us a glass display case, which would have looked lovely, and light is precisely what seeds shouldn't be exposed to. What we ended up with is a second-hand [[11|filing cabinet]] that the council was throwing out. It's dark, it's dry, and it stands just inside the entrance."],
+            ["P", "Do people have to join a gardening society first?"],
+            ["Y", "That's a common assumption. There's no society to join and no subscription. Provided you have a [[12|library card]], you can help yourself to as many as five packets at a time."],
+            ["P", "Where would you start a complete beginner off?"],
+            ["Y", "Not with squash or pumpkins, which will cross with any other variety in the neighbourhood, so what comes up the following year is anybody's guess. And not with carrots, which don't flower until their second year. The crop I'd hand a novice is [[13|peas]], because the flowers pollinate themselves before they've even opened, and so the plants you get will be just like their parents."],
+            ["P", "And how should seed be kept over the winter?"],
+            ["Y", "The enemy is damp. People reach for plastic bags because they seem airtight, when the fact is that any moisture left in the seed is trapped in there with it, and it goes mouldy. Glass jars have the same drawback unless the seed is bone dry. Ordinary [[14|paper envelopes]] are far safer, kept somewhere cool."],
+            ["P", "I gather tomatoes are a special case."],
+            ["Y", "They are, slightly. If you look closely at a tomato seed, each one sits in its own little bag of [[15|jelly]], and that contains substances which prevent the seed from sprouting while it's still inside the fruit. Rinsing under the tap won't shift it. What you do is squeeze the seeds and juice into a jar with a little water and leave it for three or four days, until a layer of mould has formed on the surface. By that stage the seeds have come free, so they can be washed clean and dried."],
+            ["P", "Has anything not gone according to plan?"],
+            ["Y", "I expected the difficulty to be getting seed back at all, and people have turned out to be remarkably conscientious; more comes back than goes out. Where we do come unstuck is the labelling. The variety is nearly always written on the packet, and usually the grower's name as well, and yet time and again there's no [[16|harvest date]]. That matters more than you'd think, since parsnip seed, to take the extreme case, is next to useless after a single year, and without knowing its age we've no choice other than to discard it."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["P", "Let's turn to what it has achieved. Has it done what you hoped?"],
+            ["Y", "In part. I'd be misleading your listeners if I claimed it had cut anyone's food bills. A packet of seed costs so little that the saving is negligible. And I'm sometimes asked whether we're rescuing rare old varieties from extinction, which is flattering, and really is a job for the national seed banks, with their cold stores and trained staff, not for a cabinet in a public library."],
+            ["P", "So what can a cabinet do?"],
+            ["Y", "Something rather subtler. [[17|When seed is saved year after year from whichever plants coped best with our heavy clay and our late frosts, what you gradually end up with is a strain that tends to cope better than anything out of a catalogue]]. The other thing was pointed out to me by the librarians. [[18|A fair number of the people who come in for seed hadn't set foot in the building for years, and they seldom leave without a book under their arm]], which, when branch libraries everywhere are having to justify their existence, is no small matter."],
+            ["P", "I'd have guessed it would bring the generations together."],
+            ["Y", "So did we, and it's the one real disappointment. Our borrowers are overwhelmingly retired, and the schoolchildren we pictured queuing at the cabinet have yet to materialise."],
+            ["P", "And what about next year?"],
+            ["Y", "We're not short of suggestions. The one we hear most is that we ought to lend out spades and forks as well. It's a nice thought, and there simply isn't the floor space. Someone on the committee proposed a small annual subscription to cover our costs, and that was voted down almost unanimously, because being free is the whole point."],
+            ["P", "So what did get through?"],
+            ["Y", "Two things. The labelling problem I mentioned convinced us that leaflets aren't enough, so [[19|in the autumn we'll be running a series of Saturday sessions where people clean, dry and label seed themselves under supervision]], rather than reading about it. And [[20|the primary school at Thornley has offered us a corner of its entrance hall for a second cabinet]], stocked from ours, which with luck will also bring in the families we've so far failed to reach."],
+            ["P", "Could people further afield take part? By post, perhaps?"],
+            ["Y", "We've been asked, and for a handful of volunteers the packing and postage would be more than we could manage, so for the time being it's a case of coming in person."],
+            ["P", "Yasmin Farrell, thank you very much."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 16,
+          "layout": "notes",
+          "title": "Millbrook Seed Library",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "# How it works",
+            "- seed is stored in a {11} close to the library entrance",
+            "- open to anybody who holds a {12}",
+            "# Advice for new seed savers",
+            "- easiest crop to begin with: {13}",
+            "- at home, seed is best kept in {14}",
+            "- tomato seeds: soak for several days to get rid of the {15} surrounding each one",
+            "# A problem",
+            "- returned packets frequently lack a {16}"
+          ],
+          "answers": {
+            "11": ["filing cabinet"],
+            "12": ["library card"],
+            "13": ["peas"],
+            "14": ["paper envelopes", "envelopes"],
+            "15": ["jelly"],
+            "16": ["harvest date", "date"]
+          }
+        },
+        {
+          "type": "multi",
+          "from": 17,
+          "to": 18,
+          "stem": "Which TWO benefits does Yasmin say the seed library has brought?",
+          "options": [
+            "lower household spending on food",
+            "the survival of rare varieties",
+            "plants that are better suited to local conditions",
+            "more contact between young and old residents",
+            "greater use of the public library"
+          ],
+          "answer": ["C", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 19,
+          "to": 20,
+          "stem": "Which TWO things will the seed library do next year?",
+          "options": ["open at a second site", "introduce an annual charge", "lend gardening equipment", "provide practical training", "send seeds out by post"],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Essays on the factory system",
+      "context": "two history students and their tutor reviewing the students' essays on the factory system in the Industrial Revolution",
+      "kind": "discussion",
+      "speakers": {
+        "T": { "name": "Dr Novak", "g": "f", "accent": "gb" },
+        "C": { "name": "Adam", "g": "m", "accent": "gb" },
+        "B": { "name": "Beth", "g": "f", "accent": "us" }
+      },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["T", "Come in, both of you. So, you've each had a week with the other's draft. Let's take Beth's first. Beth, remind us of your question."],
+            ["B", "Sure. It was \"Why did the factory replace domestic production in the British textile industry between 1760 and 1850?\""],
+            ["T", "Adam, where would you like to begin?"],
+            ["C", "The introduction paints a really vivid picture of a weaver's cottage, with the loom upstairs and the whole family involved, and I enjoyed it. The trouble was that I'd reached the bottom of the second page before I found out what the essay was going to argue."],
+            ["B", "I did wonder about that. Would it help if I shifted the cottage material further down?"],
+            ["T", "I don't think relocating it solves anything, Beth. [[21|A paragraph of scene-setting is ample; three is self-indulgent]], however well written."],
+            ["C", "Then there's the account of Arkwright's mill at Cromford, the textbook case of water-powered spinning. The facts all seemed right to me. What made me uneasy was the footnotes. [[22|Every single one refers to the same biography]], and judging by the extracts, it's a rather admiring one."],
+            ["B", "It's Victorian, so yes, he's portrayed as something of a hero. I couldn't get hold of anything else in time."],
+            ["T", "The library holds at least two modern studies of the Derwent valley mills, so there's really no justification for leaning on one book. Go on, Adam."],
+            ["C", "The part on power, water first and then steam, I found persuasive while I was reading it. You argue that the new machines were simply too large and too heavy to be driven by hand, so production had to move to wherever there was a fast-flowing river."],
+            ["T", "It is persuasive, taken in isolation. And yet, Beth, [[23|two pages previously you tell us that some of the earliest factories were full of hand-operated spinning jennies, with no water wheel in sight]]. If workers were already being gathered under one roof before the machinery required it, the need for power can hardly be the explanation you later claim it is."],
+            ["B", "Oh. I hadn't seen that."],
+            ["T", "Decide which you believe, and adjust the other accordingly."],
+            ["C", "What I liked most was the section on discipline: the factory bell, the fines for lateness, the employers' campaign against the custom of taking Mondays off. That's where the essay really comes alive."],
+            ["B", "Thanks. I was worried the style in that part was too informal."],
+            ["T", "The style is perfectly acceptable. My reservation, which I suspect Adam shares, concerns where it sits."],
+            ["C", "Yes. It comes after everything else, almost as an afterthought, whereas [[24|it accounts for the resistance to factory work that you describe right at the start. I'd have wanted it there, straight after the introduction]]."],
+            ["B", "OK, that makes sense."],
+            ["C", "And then the paragraph on child workers. You say children were employed \"in enormous numbers\", which I'm sure is true."],
+            ["T", "It is true, and \"enormous\" tells the reader nothing. [[25|What proportion of the workforce, in which decade, in which branch of the industry? The factory inspectors published returns from the 1830s onwards, so the figures are there to be used]]."],
+            ["B", "I left those out because I wasn't sure the 1833 Factory Act fell inside my period."],
+            ["T", "Your question runs to 1850, so it falls comfortably inside it. Finally, the conclusion. You end by saying that by the middle of the century the factory had triumphed."],
+            ["B", "Hadn't it?"],
+            ["T", "In cotton, largely. Across manufacturing as a whole, [[26|a good many historians would say that the small workshop and the home remained the norm well beyond 1850, and that the factory's victory has been greatly exaggerated]]. You're under no obligation to agree with them. What you can't do is write as though that case had never been made."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["T", "Right, Adam's turn. Your question was how far the factory system worsened the living standards of working people. Beth, what did you make of it?"],
+            ["B", "Honestly, I was envious. It's a pleasure to read, and the primary sources are so well chosen, the inspectors' reports especially. At first I thought there was too much about machinery, and then I went back to the question and realised that some of that is unavoidable. My real difficulty was something else. [[27|You take us through what happened decade by decade, and by the last page I still couldn't have said whether you think things got worse or not]]."],
+            ["C", "I was trying to be balanced."],
+            ["T", "Balance isn't the same as declining to answer, Adam. On a related point, let's look at your wage figures. They come from a reputable series, and you've interpreted them correctly, so I've no quarrel there. Nor have they been overtaken by later research. The difficulty is that [[28|every one of them relates to adult male spinners, who were the best-paid people in the mill, whereas women and children made up the majority of those employed]]. A rise in spinners' earnings tells us very little about the rest."],
+            ["C", "I see. I'll acknowledge the gap, at the very least."],
+            ["B", "There was one thing I kept expecting and never found, which was the handloom weavers. Their earnings collapsed once the power loom spread, didn't they? Was it that you ran out of words?"],
+            ["C", "No, I was three hundred under the limit, and there's certainly no shortage of material on them. [[29|My reasoning was that they worked at home, so strictly speaking they weren't in the factory system at all]], and the factory system is what I was asked about."],
+            ["T", "I'd dispute that. Their impoverishment was a direct consequence of it, and leaving them out flatters the picture considerably."],
+            ["C", "Fair enough. I'll put them in."],
+            ["T", "Good. Revised versions are due on Friday. Ideally you'd exchange drafts a second time before then."],
+            ["B", "I'd love to, and I've got two other deadlines this week."],
+            ["C", "Same here. Is Thursday's writing workshop any use?"],
+            ["T", "They're worthwhile in general, though this one is on referencing, which neither of you needs, and it clashes with your lecture. Here's a more modest proposal. What both essays lack, in different ways, is a clear line of argument. So [[30|before you alter anything else, write down what you're arguing in one sentence and email it to me by Wednesday]]. If it can't be done in a sentence, you don't yet have an argument."],
+            ["B", "That I can manage."],
+            ["C", "Me too. One sentence, by Wednesday."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 21,
+          "to": 26,
+          "lead": "What comment is made about each of the following parts of Beth's essay?",
+          "boxTitle": "Comments",
+          "options": [
+            "It lacks supporting data.",
+            "It goes beyond the period set by the question.",
+            "It should be shortened.",
+            "It is inconsistent with another part of the essay.",
+            "It is written too informally.",
+            "It ignores an alternative interpretation.",
+            "It depends too much on one source.",
+            "It belongs earlier in the essay."
+          ],
+          "items": [
+            { "q": 21, "text": "the introduction", "answer": "C" },
+            { "q": 22, "text": "the account of the mill at Cromford", "answer": "G" },
+            { "q": 23, "text": "the section on sources of power", "answer": "D" },
+            { "q": 24, "text": "the section on discipline", "answer": "H" },
+            { "q": 25, "text": "the paragraph on child workers", "answer": "A" },
+            { "q": 26, "text": "the conclusion", "answer": "F" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What is Beth's main criticism of Adam's essay?",
+              "options": [
+                "It fails to reach a clear judgement.",
+                "It devotes too much space to technology.",
+                "It makes little use of primary sources.",
+                "It is written in a style that is hard to follow."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 28,
+              "stem": "What does the tutor say about the wage figures in Adam's essay?",
+              "options": [
+                "They are drawn from an unreliable source.",
+                "They have been misunderstood.",
+                "They have been replaced by more recent findings.",
+                "They are not typical of the workforce as a whole."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "Why did Adam not write about the handloom weavers?",
+              "options": ["He had no room left for them.", "He regarded them as falling outside the question.", "He could find little information about them."],
+              "answer": "B"
+            },
+            {
+              "q": 30,
+              "stem": "What do both students agree to do before Friday?",
+              "options": ["read each other's revised essays", "attend a session on academic writing", "send the tutor a brief statement of their argument"],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The archaeology of rubbish",
+      "context": "part of a lecture on what rubbish tells archaeologists",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good afternoon. Most of what you've studied so far in this course has concerned the things that past societies valued: their temples, their tombs, their treasure. Today I'd like to make the case for the things they threw away. Archaeologists have a word for a heap of domestic waste, a midden, and a well-preserved midden can be worth more to us than a palace, for reasons I'll come to at the end."],
+            ["L", "The scientific study of rubbish can be traced to Denmark in the middle of the nineteenth century. Along the Danish coast there are long, low mounds consisting overwhelmingly of oyster shells, some of them hundreds of metres in length. Geologists had taken these to be [[31|natural beaches]], left high and dry when the sea retreated. It was a commission of three scholars, a zoologist, a geologist and an archaeologist, that demonstrated otherwise. The shells, they observed, came almost exclusively from fully grown specimens of edible species, which the sea does not sort so obligingly, and scattered among them were flint tools and charcoal from fires. The mounds were, in short, the remains of meals, accumulated over many centuries by communities of hunters and fishers."],
+            ["L", "My second example is a good deal larger. On the bank of the Tiber in Rome stands Monte Testaccio, a hill some thirty-five metres high which is composed, from top to bottom, of broken pottery: the fragments of amphorae, the large clay jars in which liquids were shipped around the Roman empire. Jars that had carried wine or fish sauce could often be washed out and put to other uses. Those that had carried [[32|olive oil]] could not, since the oil soaked into the clay and turned rancid, so once emptied they were smashed and stacked, and the layers sprinkled with lime to keep down the smell."],
+            ["L", "What makes the hill so informative is that many fragments still bear painted inscriptions, giving the weight of the contents and the names of the merchants and of the officials who checked the cargo. From these we know that although a proportion of the jars originated in North Africa, the great majority had come from [[33|southern Spain]], and that the trade was closely supervised by the state."],
+            ["L", "Rubbish can also preserve the written word itself. Outside the Egyptian town of Oxyrhynchus lay a series of mounds where the inhabitants had dumped their waste for the best part of a thousand years. Because the site receives almost no rain, and lies above the reach of the Nile's floods, what was thrown there never rotted. Two young Oxford scholars began digging in [[34|1896]], and so abundant was the material that the first volume of texts was in print by 1898. Alongside lost poetry and early Christian writings, the mounds yielded tax returns, shopping lists, private letters and school exercises, which is to say the paperwork of ordinary people that no library would have thought worth keeping."],
+            ["L", "A comparable find, from an utterly different environment, was made in 1973 at Vindolanda, a Roman fort just south of Hadrian's Wall in northern England. Excavators cutting through a deposit of rubbish came upon wafer-thin slivers of wood, covered in handwriting in ink. Many hundreds have since been deciphered. There are lists of supplies and a note accompanying a parcel of socks, and the most celebrated of all is an invitation to a [[35|birthday party]], sent by one commanding officer's wife to another."],
+            ["L", "Wood and ink ordinarily perish within a few years of burial, so why did these not? The explanation is the reverse of the Egyptian one. Dryness had nothing to do with it, and nor, as is sometimes supposed, had cold. The deposit was waterlogged and tightly compacted, and consequently contained no [[36|oxygen]], in the absence of which the bacteria responsible for decay cannot function."],
+            ["L", "You might suppose that all this is relevant only to societies remote from our own. In the 1970s an archaeologist at the University of Arizona, William Rathje, set out to show that it isn't, by applying exactly the same methods to the dustbins of the city of Tucson. His students sorted and weighed what households discarded, and compared the results with what the same households told interviewers. The discrepancies were striking. People's accounts of the fruit and vegetables they ate were, if anything, generous, whereas their consumption of [[37|alcohol]] was understated by a wide margin. Nobody was necessarily lying; they were describing the people they believed themselves to be."],
+            ["L", "A second finding was more paradoxical still. For some months in 1973, [[38|beef]] was in short supply across the United States and prices rose steeply. One would expect a scarce commodity to be used with care. The bins revealed the opposite: more of it was discarded during the shortage than either before or afterwards, apparently because shoppers bought in bulk whenever they could, or bought unfamiliar cuts, and then failed to store or cook them properly."],
+            ["L", "Rathje's team subsequently turned to landfill sites, drilling down through decades of buried waste. Public opinion at the time held that landfills were being filled up by plastic, by fast-food containers and by disposable nappies. Measured by volume, these turned out to account for far less than had been assumed. What occupied by far the most space was [[39|paper]], and far from decomposing, it was so well preserved that newspapers several decades old were perfectly legible, and were used to date the layers around them. Food, too, was frequently recognisable."],
+            ["L", "Let me end by returning to the claim I made at the outset. Why should rubbish be better evidence than a monument or a text? A chronicle, an inscription, a set of accounts: each was composed with an [[40|audience]] in mind, and shaped accordingly. Rubbish is not. Nobody arranges what they throw away for the benefit of posterity, and it's for that reason that a midden, whether five thousand years old or fifty, shows us what people did, as distinct from what they wished to be seen doing."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 36,
+          "layout": "table",
+          "title": "Evidence from ancient rubbish",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "table": [
+            ["Site", "The rubbish", "Points made by the lecturer"],
+            ["Shell middens, Denmark", "long heaps of shells, with tools and charcoal", "at first believed to be {31}"],
+            ["Monte Testaccio, Rome", "a hill of broken jars that had been used for {32}", "most of the jars had been imported from {33}"],
+            [
+              "Oxyrhynchus, Egypt",
+              "mounds full of documents, literary and everyday",
+              "excavation started in {34}\nthe dry climate kept the documents intact"
+            ],
+            [
+              "Vindolanda, northern England",
+              "letters on thin pieces of wood, including an invitation to a {35}",
+              "survived in wet ground where there was no {36}"
+            ]
+          ],
+          "answers": {
+            "31": ["natural beaches", "beaches"],
+            "32": ["olive oil", "oil"],
+            "33": ["southern Spain", "Spain"],
+            "34": ["1896"],
+            "35": ["birthday party"],
+            "36": ["oxygen"]
+          }
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "sentences",
+          "title": "The study of modern rubbish",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "People interviewed in Tucson greatly under-reported how much {37} they got through.",
+            "At a time when it was scarce, households wasted more {38} than usual.",
+            "In landfill sites, the material that took up the greatest volume was {39}.",
+            "Written sources are less trustworthy than rubbish because their authors always had an {40} to consider."
+          ],
+          "answers": { "37": ["alcohol"], "38": ["beef"], "39": ["paper"], "40": ["audience"] }
+        }
+      ]
+    }
+  ],
+  "say": { "Oxyrhynchus": "Oxy-rink-us", "Testaccio": "Test-ah-cho", "Rathje": "Rath-jee", "Tucson": "Too-sonn" }
+}

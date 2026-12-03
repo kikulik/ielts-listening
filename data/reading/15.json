@@ -1,0 +1,232 @@
+{
+  "id": 15,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The making of the Oxford English Dictionary",
+      "paras": [
+        "In 1857 the members of the Philological Society of London concluded that the English dictionaries then available were seriously deficient. They left out thousands of words, gave little reliable information about where words had come from, and too often rested on nothing more than the compiler's own opinion. [[1|At first the Society intended only to publish a supplement listing the words that were missing]], but within a year it had adopted a far bolder plan. There was to be an entirely new dictionary, recording every word in use since the middle of the twelfth century and tracing the history of each by means of quotations drawn from the books of every period, beginning with the earliest example that could be found.",
+        "Such a work could be made only with the help of volunteers. Members of the public were asked to read books, copy out sentences that showed how a word was used, and send them in on slips of paper. The first editor, Herbert Coleridge, a grandson of the poet, had a rack of fifty-four pigeonholes built to hold the slips, but he died in 1861 at the age of thirty, when the work had scarcely begun. His successor, Frederick Furnivall, was energetic but disorganised. He recruited many new readers, and [[2|he founded a society to print medieval texts that few of them could otherwise have seen]]; for the patient labour of editing, however, he had little taste. For nearly twenty years almost nothing was made ready for the press, volunteers lost interest, and bundles of slips lay forgotten in houses across the country.",
+        "The project was rescued in 1879, when Oxford University Press agreed to publish the dictionary and James Murray agreed to edit it. Murray, the son of a Scottish tailor, [[3|had left school at fourteen and had since taught himself a remarkable number of languages]]. He was then a master at Mill Hill School, near London, and beside his house there he put up an iron shed, which he named the Scriptorium. Into it went the slips collected over the previous twenty years, some two tons of them. [[4|Many arrived in sacks and in poor condition]], and those for several parts of the alphabet were missing altogether; the slips for the letter H were eventually traced to Italy. Murray issued a fresh appeal for readers throughout the English-speaking world, and before long about a thousand new slips were reaching him every day.",
+        "Every slip followed the same route. A reader copied a quotation onto it, wrote the word it illustrated in the top left-hand [[7|corner]], and added the author and the title of the book. On reaching the Scriptorium the slips were first put into alphabetical order, a task at which Murray's own [[8|children]] earned their pocket money, and were then stored in the pigeonholes, more than a thousand of them, that lined the walls. Next, assistants divided the slips for each word according to its different meanings and arranged those for each meaning by [[9|date]]. Only then did an editor write the definitions and choose which quotations to print. Where the evidence was thin, Murray wrote to [[10|specialists]] in the subject concerned for help, and at last the finished text was sent to the printer.",
+        "Progress was far slower than anyone had foreseen. The agreement with the Press assumed that the dictionary would fill four volumes and take ten years. After five years Murray and his assistants had got no further than the word 'ant', and the first instalment, issued in 1884, covered only A to Ant. The Press, alarmed at the mounting cost, urged him to work faster. [[5|In 1885 he gave up teaching and moved to Oxford]], where a new Scriptorium was built in his garden, so that he could give the dictionary his whole time. [[6|Further editors, each with a staff of his own, were later appointed to work alongside him]] on different letters.",
+        "Among the thousands of volunteers, a few contributed on an astonishing scale. One of the most valuable was William Chester Minor, who had served as a [[11|surgeon]] in the American army. Minor did not simply send in whatever he happened to notice. He made indexes of the words in his own collection of old books, so that he could supply quotations for exactly the words on which the editors were working at the time. His address was Broadmoor, a secure hospital for the criminally insane, where he had been confined after killing a man in London in 1872.",
+        "Murray died in 1915, while still at work on the letter T. The dictionary was completed in 1928, seventy years after it had been proposed: ten volumes defining more than 400,000 words and illustrated by almost two million quotations. It was not free of faults. The word '[[12|bondmaid]]', for instance, had been left out entirely because its slips had been mislaid. In [[13|1933]] the work, formally entitled 'A New English Dictionary' until then, was reissued with a supplement under the name it bears today. A second edition in twenty volumes followed in 1989, and since 2000 the dictionary has been published online, where a complete revision is gradually appearing. Its guiding principle is still the one laid down in the 1850s: to record how the language has actually been used, not to lay down how it ought to be."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The Philological Society set out from the beginning to compile a complete new dictionary.", "answer": "FALSE" },
+            { "q": 2, "text": "Furnivall made it easier for volunteers to consult works that had been difficult to obtain.", "answer": "TRUE" },
+            { "q": 3, "text": "Murray owed his knowledge of languages largely to his own private study.", "answer": "TRUE" },
+            { "q": 4, "text": "Some of the slips that Murray inherited had been damaged by animals.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "Murray stopped working as a schoolmaster as soon as he became editor.", "answer": "FALSE" },
+            { "q": 6, "text": "The editors appointed after Murray completed their sections more quickly than he did.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "flow",
+          "title": "How an entry was prepared in Murray's Scriptorium",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "A volunteer writes out a quotation, putting the word it illustrates in one {7} of the slip.",
+            "The slips are sorted from A to Z, partly by Murray's {8}, and filed.",
+            "Assistants group the slips for a word by sense, then place each group in order of {9}.",
+            "An editor writes the definitions and selects quotations; if more evidence is needed, {10} are asked for it by letter.",
+            "The text goes to the printer."
+          ],
+          "answers": { "7": ["corner"], "8": ["children"], "9": ["date"], "10": ["specialists"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "What had William Minor's job been in the army of the United States? {11}",
+            "Which word was omitted from the first edition by accident? {12}",
+            "In which year was the complete dictionary brought out again with a different title? {13}"
+          ],
+          "answers": { "11": ["surgeon"], "12": ["bondmaid"], "13": ["1933"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Sea otters and the kelp forest",
+      "letters": true,
+      "paras": [
+        "The sea otter, one of the smallest of all marine mammals, lives along the coasts of the North Pacific and spends almost its whole life in the water, even sleeping on its back at the surface. Unlike seals and whales, it has no layer of fat beneath the skin. It keeps warm by means of its fur, the densest of any mammal, which holds a layer of air against the body, and by [[17|burning energy at a rate far higher than that of a land animal of similar size. To fuel this, an otter must eat about a quarter of its own weight every day]]. It dives for crabs, clams, snails and, above all, sea urchins, and breaks open the hardest shells by pounding them against a stone balanced on its chest.",
+        "The same fur came close to destroying the species. After a Russian expedition under Vitus Bering reached Alaska in 1741, traders learned what otter skins would fetch in China, and for a century and a half the animals were hunted along the whole rim of the ocean, from Japan round to Mexico. By the time an international treaty put an end to the hunt in 1911, [[15|perhaps two thousand otters were left]] of a population that had once numbered in the hundreds of thousands. From these the species slowly spread again, but unevenly. By the 1970s otters were once more abundant around some islands of the Aleutian chain off Alaska and still absent from others.",
+        "It was this patchwork that James Estes, a young American biologist who arrived in the Aleutians in 1970, turned to advantage. The islands offered a natural experiment: similar rocky shores washed by the same cold sea, some with otters and some without. With his colleague John Palmisano, Estes examined the seabed at both kinds. At Amchitka, where otters were plentiful, the rock was hidden beneath a dense forest of kelp, and [[19|the sea urchins were few and small. At Shemya, where there were no otters, urchins far larger than any at Amchitka carpeted the bottom]], and kelp was almost entirely absent. Their report, published in 1974, argued that the otter was not merely a resident of the kelp forest but the reason for its existence.",
+        "The explanation lies in the otter's favourite prey. Kelp, a giant brown seaweed, is fixed to the rock by a root-like [[20|holdfast]], and the sea urchin, a spiny grazer, is able to gnaw through it and set the whole plant adrift. Where otters hunt, the urchins that survive stay hidden in [[21|crevices]] and live on scraps of kelp that sink down to them. Where there are no otters, urchins multiply, come out into the open and advance across the reef, until nothing remains but bare rock covered with a pink [[22|crust]] of chalky algae, a condition that ecologists call an urchin [[23|barren]]. A few years earlier another American zoologist, Robert Paine, had removed the starfish from a stretch of shore and watched mussels crowd out most of the other species living there. [[18|He proposed the term 'keystone species']] for an animal whose influence on its community is far greater than its numbers would suggest, and the sea otter soon became the best-known example.",
+        "The chain of cause and effect turned out to have a further link. In the 1990s Estes found that otters were vanishing from the Aleutians; over large areas their numbers fell by about nine-tenths within a decade. The animals that remained were well fed, which ruled out a shortage of food, and very few [[24|carcasses]] were found on the beaches, as would have been expected if disease had been at work. What observers did begin to see were attacks by killer whales, which had previously shown little interest in so small a meal. [[14|Estes and his colleagues suggested that the whales had turned to otters because the seals and sea lions on which they normally fed had themselves become scarce]]. As the otters went, the urchins increased and the kelp thinned, just as the theory predicted.",
+        "The benefits of a healthy kelp forest reach well beyond the kelp itself. Fish are more numerous where it stands. Because kelp grows so fast (a giant kelp can lengthen by as much as half a metre in a day), a forest also absorbs far more carbon dioxide than a reef stripped by urchins. Not everyone welcomes the animal back, however. From the late 1960s otters were moved from the Aleutians to parts of south-east Alaska, British Columbia and Washington State from which hunting had removed them. There they have multiplied, and they eat the crabs, clams and abalone [[16|on which divers and fishing crews, many of them from indigenous communities, had come to depend]]. To these people the otter is a competitor.",
+        "Nor is the story equally tidy everywhere. On the coast of California urchins have other enemies besides the otter, among them lobsters, large fish and a many-armed sea star, and [[25|kelp forests persisted there for decades in places that the otter had not yet reoccupied]]. Then, from 2013, a disease all but wiped out the sea stars, and a prolonged spell of unusually warm water weakened the kelp. In the north of the state, where there are no otters, urchins overran the reefs and most of the kelp was lost. Further south, in Monterey Bay, the otters did not reverse the damage where barrens had formed. Divers found that [[26|they ignored the starving urchins of the barrens, whose shells hold little worth eating]], and hunted instead in the surviving patches of kelp, where the urchins were well nourished. The otter, it seems, is better at defending a healthy forest than at restoring a ruined one."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "items": [
+            { "q": 14, "text": "a suggestion as to why a predator began to hunt prey it had formerly neglected", "answer": "E" },
+            { "q": 15, "text": "a figure for the number of otters that remained when hunting was stopped", "answer": "B" },
+            { "q": 16, "text": "a reference to people whose living is threatened by the otters' return", "answer": "F" },
+            { "q": 17, "text": "an explanation of why the sea otter requires so much food", "answer": "A" },
+            { "q": 18, "text": "the origin of a name for a species with an unusually large effect on others", "answer": "D" },
+            { "q": 19, "text": "a contrast in the size of the animals observed at two sites", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 20,
+          "to": 24,
+          "layout": "summary",
+          "title": "Otters, urchins and kelp",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Kelp is attached to the seabed by a {20}, which sea urchins are able to bite through. In waters where otters feed, urchins remain out of sight in {21}, eating fragments of kelp that fall from above. Without otters, they emerge and graze until only rock is left, coated with a {22} that is pink in colour. Scientists refer to a reef in this state as an urchin {23}.",
+            "When otters became rare in the Aleutians in the 1990s, illness was thought an unlikely cause because hardly any {24} appeared on the shore. Killer whales were blamed instead."
+          ],
+          "answers": { "20": ["holdfast"], "21": ["crevices"], "22": ["crust"], "23": ["barren"], "24": ["carcasses"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about California are made in the passage?",
+          "options": [
+            "A disease greatly reduced the number of otters.",
+            "Kelp survived for many years on parts of the coast to which otters had not returned.",
+            "Otters spread to the north of the state when the sea grew warmer.",
+            "Otters take no interest in urchins that offer them little nourishment.",
+            "Otters have turned areas of bare reef back into kelp forest."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Nudging: should governments steer our choices?",
+      "intro": "Small changes in the way choices are presented can alter what people do. How much should public policy rely on them?",
+      "paras": [
+        "The manager of a staff canteen must put the food somewhere. If the fruit is placed at eye level and the cakes on a lower shelf, more fruit will be eaten; if the positions are reversed, more cake. [[27|There is no arrangement that leaves the customers' choices untouched]]. This small example opens 'Nudge', a book published in 2008 by the economist Richard Thaler and the legal scholar Cass Sunstein. Since the setting in which a choice is made always affects the outcome, those who design the setting may as well do so with people's welfare in mind. A nudge, as they define it, is any feature of that setting that alters behaviour in a predictable way without forbidding any option or significantly changing the financial incentives.",
+        "The idea rests on decades of research showing that people do not behave as economics textbooks once assumed. Above all, they tend to accept whatever happens if they do nothing. The power of this last tendency was demonstrated in a study published in 2001 by Brigitte Madrian and Dennis Shea, who examined the retirement savings plan of a large American company. When employees had to fill in a form to join the plan, fewer than half of recent recruits did so. When the company began enrolling new staff automatically, while leaving them free to withdraw, close to nine in ten stayed in. [[28|Nothing had been forbidden and nobody was paid to take part, yet the result was transformed.]] The authors noticed something less welcome as well: [[38|most of those enrolled automatically simply accepted the low rate of saving that the company had set, among them some who would probably have chosen to put aside more]].",
+        "Governments were quick to see the possibilities. In 2010 the British government set up a Behavioural Insights Team, soon known as the 'nudge unit', and similar bodies have since appeared in many other countries. For a politician the attraction is plain. A nudge costs little, often requires no new law, and offends almost no one. [[29|It is precisely these qualities that ought to make the rest of us cautious]], for a measure that is cheap and painless is always in danger of being preferred to one that would work better.",
+        "The most celebrated example shows how easily the case can be overstated. In 2003 Eric Johnson and Daniel Goldstein compared European countries in which citizens must register if they wish to donate their organs after death with countries in which consent is assumed unless a person has recorded an objection. In the first group only a minority had agreed to donate; in the second, almost everyone was counted as a willing donor. But [[30|a name on a register is not a transplant]]. Doctors in most countries consult the family before organs are removed, whatever the law presumes. Spain, which has long led the world in donation, made consent the default in 1979 and saw little change until a decade later, when it began training specialist hospital staff to identify donors and talk to relatives.",
+        "How well nudges work in general is harder to say than their supporters once implied. [[32|The studies that appear in academic journals are not a fair sample of those carried out]], because striking results are more likely to be written up and accepted. When the economists Stefano DellaVigna and Elizabeth Linos obtained the results of every trial run by two large nudge units in the United States, whether published or not, [[40|they found an average improvement of between one and two percentage points, a small fraction of the effect reported in the academic literature]]. That does not make the units' work worthless. [[33|If rewording an official letter costs nothing and brings in a little more tax, the letter should be reworded.]] But it does mean that nudging is a tool for making modest gains, not for solving large problems.",
+        "A different objection is ethical. A nudge works best when the person nudged does not stop to think, and to critics this looks like manipulation by the state. The German psychologist Gerd Gigerenzer [[37|has argued that the approach treats citizens as incapable of learning, and that governments would do better to teach people to understand risks and statistics so that they can decide for themselves]]. There is something in this, but less than first appears. If no neutral arrangement of choices exists, the charge of manipulation cannot be levelled at nudges as such. What can fairly be demanded is openness. Thaler and Sunstein themselves accept that a government should use no nudge that it would be unwilling to defend in public, and [[34|a policy that succeeds only so long as citizens fail to notice it has no place in a democracy]].",
+        "The most serious criticism has come from within behavioural science. In 2022 George Loewenstein and Nick Chater, both of whom had spent years promoting nudges, argued that [[39|the approach had encouraged the belief that social problems arise from the failings of individuals, and so drawn attention away from changes to the rules under which everyone lives]]. [[35|Letters comparing a household's energy use with that of its neighbours reduce consumption by about two per cent]]; a tax on carbon would do far more, but is much harder to introduce.",
+        "None of this is a reason to give up nudging. Where a choice has to be presented somehow, it should be presented with care. The proper conclusion concerns proportion. [[31|A nudge is a useful refinement of policy and a poor substitute for it.]] [[36|What psychologists have learned about human behaviour is best used not in place of taxes and regulations but in designing ones that people will understand and accept]], and a government that reaches for a nudge should be asked what harder measure it is hoping to avoid."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "The writer describes the canteen in the first paragraph in order to show that",
+              "options": [
+                "people generally prefer unhealthy food when they are free to choose.",
+                "any way of setting out options has some effect on what is selected.",
+                "managers are seldom aware of the influence they have on their staff.",
+                "removing unhealthy items is the surest way of changing what people eat."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "According to the writer, what did the study by Madrian and Shea show?",
+              "options": [
+                "Employees save more when their employer offers them a financial reward.",
+                "Most employees resent being placed in a scheme without being asked.",
+                "Changing what happens when people take no action can greatly alter the outcome.",
+                "New employees are more interested in saving than those who have served longer."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 29,
+              "stem": "What is the writer's attitude to the enthusiasm of politicians for nudges?",
+              "options": [
+                "The features that appeal to politicians are themselves grounds for wariness.",
+                "It is misplaced, since nudges usually require new legislation.",
+                "It is justified by the number of countries that have copied Britain.",
+                "It will fade once the true cost of nudge units is understood."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What point does the writer make about organ donation?",
+              "options": [
+                "Countries that assume consent have fewer registered donors than might be expected.",
+                "The figures used by Johnson and Goldstein were inaccurate.",
+                "Families are less likely to object where the law presumes consent.",
+                "The number of people recorded as willing to donate is a poor guide to the number of operations performed."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best summarises the writer's overall view?",
+              "options": [
+                "Nudges should be abandoned because their effects are too small to matter.",
+                "Nudges have a place, but only alongside more forceful measures.",
+                "Nudges are acceptable only when citizens have voted for them.",
+                "Nudges will become more powerful as psychologists learn more."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "Published research gives a reliable impression of how effective nudges usually are.", "answer": "NO" },
+            { "q": 33, "text": "It can be worth using a nudge even when its effect is slight.", "answer": "YES" },
+            { "q": 34, "text": "A nudge that would stop working if people became aware of it should not be used.", "answer": "YES" },
+            { "q": 35, "text": "Households that are sent letters about their neighbours' energy use find them irritating.", "answer": "NOT GIVEN" },
+            { "q": 36, "text": "Findings from psychology should play no part in the design of taxes and regulations.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 37,
+          "to": 40,
+          "lead": "Look at the following views and findings (Questions 37–40) and the list of people below. Match each one with the correct person or people, A–F.",
+          "boxTitle": "List of People",
+          "options": ["Thaler and Sunstein", "Madrian and Shea", "Johnson and Goldstein", "DellaVigna and Linos", "Gerd Gigerenzer", "Loewenstein and Chater"],
+          "items": [
+            { "q": 37, "text": "Public bodies should give people the knowledge they need to make their own judgements.", "answer": "E" },
+            {
+              "q": 38,
+              "text": "Some people stay with a pre-set arrangement that is less favourable to them than the one they would have picked.",
+              "answer": "B"
+            },
+            { "q": 39, "text": "Concentrating on the behaviour of individuals has distracted from reform of the wider system.", "answer": "F" },
+            { "q": 40, "text": "In routine government use, nudges achieve much less than research papers suggest.", "answer": "D" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": 29,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Louis Braille and reading by touch",
+      "paras": [
+        "Louis Braille was born on 4 January 1809 in Coupvray, a village some forty kilometres east of Paris, where his father made harnesses and saddles. At the age of three, playing in the workshop, the boy injured one of his eyes with a sharp tool. The wound became infected, [[1|the infection passed to the other eye, and by the time he was five he could see nothing at all]]. [[2|He attended the village school with sighted children]], learning by listening, and in 1819, at the age of ten, he was awarded a scholarship to the Royal Institute for Blind Youth in Paris.",
+        "The Institute, [[3|founded in the 1780s by Valentin Haüy]], was the first school of its kind in the world. Haüy had also devised a way for his pupils to read. Ordinary printed letters were pressed into thick, wet paper so that their shapes stood out on the other side and could be traced by touch. Each letter had to be made large in order to be recognised, and had to be followed slowly around its outline, so that a reader had often forgotten the start of a sentence before reaching its end. The books were enormous, costly to produce and very few. Worst of all, the system offered the pupils no means of [[7|writing]]: they could receive what sighted people chose to print for them, but could put nothing on paper themselves.",
+        "In 1821 the school was visited by Charles Barbier, a former artillery officer, who brought with him an invention that he called 'night writing'. According to the usual account, it had been intended for [[8|soldiers]], who would be able to exchange messages in the dark without showing a light. Barbier's code used raised dots, punched into paper, in place of the shapes of letters, and the pupils found at once that dots were far easier to feel than curved lines. But the code had serious faults. Its symbols stood not for letters but for the [[9|sounds]] of French, so that it could show neither spelling nor punctuation, and it had no signs for numbers. Each symbol, moreover, could contain as many as twelve dots in two columns of six, which was too tall to fit beneath a [[10|fingertip]]; the reader had to move the hand up and down to take in a single sign.",
+        "Braille, then twelve, saw both the promise and the faults, and spent much of his spare time over the next three years on a system of his own. [[4|By 1824, at the age of fifteen, he had it.]] He cut Barbier's cell in half, to six dots in two columns of three, small enough to be felt whole at a single touch. Six positions, each of them either raised or flat, give sixty-three possible patterns, and Braille assigned them to the letters of the alphabet, the punctuation marks and the accents of French. The arrangement was orderly. The first ten letters use only the upper four dots; the next ten repeat them with one lower dot added; and the group after that adds both lower dots. The one exception is the letter 'w', [[5|which French scarcely uses and which was fitted in afterwards]].",
+        "The system served for writing as well as reading. A sheet of paper was clamped in a hinged metal frame, known as a slate, and each dot was pressed into it with a pointed stylus; since the dots rise on the far side of the sheet, the writer works from right to left and forms every character in mirror image. Braille published his method in 1829 and a revised version in 1837. He was a gifted musician, who played the organ in Paris churches, and from the first his system included a notation for music. By then he had become a teacher at the Institute where he had been a pupil.",
+        "The pupils took to the dots eagerly; the authorities did not. Many sighted teachers disliked a script that they could not read without learning it afresh, and argued that it would cut the blind off from the world of ordinary print. [[6|For a time in the 1840s the code was actually forbidden at the Institute, and pupils went on using it in secret.]] Braille did not live to see the question settled. He had suffered for years from [[11|tuberculosis]], and it killed him on 6 January 1852, two days after his forty-third birthday. Only in 1854 did the Institute adopt his system officially.",
+        "An international congress held in Paris in 1878 declared braille the best system for the blind, but the English-speaking countries spent decades disputing rival dot codes and rival versions of braille itself, and a single standard for English was not agreed until [[12|1932]]. France's own tribute came in 1952, a century after the inventor's death, when his remains were moved from Coupvray to the Panthéon in Paris.",
+        "The six-dot cell has proved remarkably adaptable. It has been fitted to scores of languages, and today an electronic display placed below a computer keyboard can form a line of braille by raising and lowering small [[13|pins]], then clear it and form the next. Some fear that recorded books and synthetic speech are making braille unnecessary, and in some countries fewer blind children learn it than once did. Its defenders reply that listening is not reading: only a script lets a person see how a word is spelled, lay out a table or check a line of music."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Braille became completely blind at the moment of the accident in his father's workshop.", "answer": "FALSE" },
+            { "q": 2, "text": "Before going to Paris, Braille was taught alongside children who could see.", "answer": "TRUE" },
+            { "q": 3, "text": "Haüy was still in charge of the Institute when Braille arrived there.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Braille had worked out his system before he reached adulthood.", "answer": "TRUE" },
+            { "q": 5, "text": "Every letter of today's braille alphabet was part of Braille's original scheme.", "answer": "FALSE" },
+            { "q": 6, "text": "Pupils found using braille during the 1840s were punished by their teachers.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "table",
+          "title": "Three systems of reading by touch",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["System", "How it worked", "Weaknesses"],
+            [
+              "Haüy's embossed books",
+              "the outlines of normal print stood up from heavy paper",
+              "slow to read; expensive; could not be used by the pupils for {7}"
+            ],
+            [
+              "Barbier's 'night writing'",
+              "dots punched into paper; said to have been created for {8}",
+              "signs represented {9}, so words were not spelled; one sign was too big for a single {10} to cover"
+            ],
+            ["Braille's system", "six dots; sixty-three patterns for letters, punctuation and music", "long resisted by teachers who could see"]
+          ],
+          "answers": { "7": ["writing"], "8": ["soldiers"], "9": ["sounds"], "10": ["fingertip"] }
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "What illness caused Braille's death? {11}",
+            "In which year did the English-speaking world settle on one form of braille? {12}",
+            "What move up and down to make the characters on an electronic braille display? {13}"
+          ],
+          "answers": { "11": ["tuberculosis"], "12": ["1932"], "13": ["pins"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The loss of the night",
+      "letters": true,
+      "paras": [
+        "Before dawn on 17 January 1994 an earthquake struck the Northridge district of Los Angeles and cut off the electricity supply to much of the city. In the hours that followed, it is reported, [[15|some residents telephoned the emergency services and a local observatory to ask about a strange silvery cloud that had appeared overhead]]. What they were seeing, many of them for the first time, was the Milky Way. For almost the whole of human history, darkness arrived every evening and the stars came with it; within little more than a century, artificial light has removed both from the places where most people live.",
+        "The extent of the change was measured in 2016, when a team led by the Italian researcher Fabio Falchi published an atlas of the brightness of the night sky. It concluded that more than 80 per cent of the world's population live under skies polluted by artificial light, and that the Milky Way can no longer be seen by about a third of humanity. The cause is not light that falls where it is wanted but light that escapes sideways and upwards. Scattered by dust and by the molecules of the air itself, it forms [[19|the orange or whitish dome, known as skyglow]], that hangs over every town and can be seen from far out in the surrounding countryside.",
+        "Nor is the problem stable. Satellite images analysed by the physicist Christopher Kyba and his colleagues showed the artificially lit area of the Earth's surface growing by about two per cent a year between 2012 and 2016. Even this, it turned out, understated the trend. When Kyba's group later examined tens of thousands of reports sent in by volunteers around the world, who had simply recorded which stars they could see with the naked eye, they found that the sky had been brightening by almost ten per cent a year between 2011 and 2022. The difference is easily explained. [[17|The satellite's instrument is nearly blind to blue light, and it cannot detect light that travels horizontally]], as the light from windows and illuminated signs does; yet it is exactly such light that adds most to the glow in the sky.",
+        "For astronomers the loss is obvious, but living things are affected in ways that are only beginning to be understood. Young sea turtles emerge from their nests on the beach at night and crawl towards the lowest, brightest [[20|horizon]], which in nature lies over the water; where hotels and roads line the shore, they turn inland instead and die of exhaustion or under the wheels of cars. Birds that migrate at night, steering partly by the stars, are drawn off course by lit buildings, particularly in [[21|fog]], and collide with them or circle until their strength gives out. Insects suffer too. When Swiss researchers set up lamps in meadows that had previously been dark, night-time visits by insects to the flowers fell by almost two-thirds, and the plants went on to produce less [[22|fruit]].",
+        "Human beings are not exempt. The body keeps time by the alternation of light and dark, and at night, in darkness, a gland in the brain releases the hormone [[23|melatonin]], which prepares the body for sleep. Light in the evening delays or reduces its release, and light towards the [[24|blue]] end of the spectrum does so most strongly. Much of the evidence for wider harm comes from people who work at night, among whom certain diseases are more common, and in 2007 the cancer research agency of the World Health Organization classified shift work that disturbs the body's daily rhythm as a probable cause of cancer.",
+        "It might have been expected that new technology would help. The light-emitting diode, or LED, which has replaced older street lamps in much of the world, uses far less electricity for the same amount of light and can be aimed and dimmed with precision. In practice the change has often made matters worse. The white LEDs usually chosen for streets give out more blue light than the yellow sodium lamps they replace, and blue light is scattered more strongly by the atmosphere. And [[14|because light has become cheaper, towns have tended to install more of it]], illuminating places that were formerly left dark, so that the saving in energy is partly or wholly lost.",
+        "Yet of all forms of pollution this is the easiest to cure, for it leaves nothing behind: switch off the lamp and the pollution is gone at once. The remedies are well known. [[25|Lamps can be fitted with shields so that nothing is thrown above the horizontal]]; bulbs of a warmer colour can be chosen; and [[26|lights can be turned down or put out in the small hours]], when the streets are almost empty. Some places have acted. [[18|Flagstaff, in Arizona, which has restricted outdoor lighting since 1958 in order to protect its observatories]], was named the world's first 'dark sky city' in 2001, and France has required shop windows to be unlit late at night since 2013.",
+        "The usual objection to such measures is safety, and it deserves to be taken seriously. But the evidence that brighter streets mean less crime is weak. [[16|When researchers examined local authorities in England and Wales that had dimmed their street lamps or switched them off for part of the night, they found no rise in either crime or road accidents.]] What is lacking, it seems, is not knowledge but attention. A harm that disappears every morning, and that most people have never known life without, is easy to overlook."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "items": [
+            { "q": 14, "text": "a reason why a more efficient product has not brought the benefit that was hoped for", "answer": "F" },
+            { "q": 15, "text": "a reference to people who failed to recognise a natural sight", "answer": "A" },
+            { "q": 16, "text": "a finding that casts doubt on a common belief about security", "answer": "H" },
+            { "q": 17, "text": "an explanation of why one method of monitoring gives too low a figure", "answer": "C" },
+            { "q": 18, "text": "an example of a town that took action long ago for the sake of science", "answer": "G" },
+            { "q": 19, "text": "the name given to the brightness seen above built-up areas", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 20,
+          "to": 24,
+          "layout": "summary",
+          "title": "The effects of artificial light on living things",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Many animals depend on natural darkness. Turtles that have just hatched reach the ocean by moving towards whichever {20} is brighter, and lighting along the coast sends them the wrong way. Birds travelling after dark are attracted to illuminated buildings, especially when there is {21}. In one experiment, lighting fields at night reduced the number of insects coming to flowers, and the plants then bore less {22}.",
+            "In people, light after dark interferes with the production of {23}, a substance that makes the body ready for sleep. Light that is {24} in colour has the greatest effect."
+          ],
+          "answers": { "20": ["horizon"], "21": ["fog"], "22": ["fruit"], "23": ["melatonin"], "24": ["blue"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following ways of reducing light pollution are mentioned in the passage?",
+          "options": [
+            "forbidding advertisements that are lit from inside",
+            "designing lamps so that their light cannot travel upwards",
+            "going back to the type of street lamp used in the past",
+            "placing street lamps further apart",
+            "lowering or cutting lighting at times when few people are about"
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Reading on screens: is deep reading in danger?",
+      "intro": "Many fear that screens are destroying our capacity for slow, attentive reading. What does the evidence show?",
+      "paras": [
+        "In Plato's dialogue Phaedrus, Socrates complains about a dangerous new technology. Writing, he says, will weaken the memory of those who rely on it and give them the appearance of wisdom without the reality. [[27|The story is usually told to make a comforting point: every new medium has alarmed the generation that grew up without it, and the alarm has always passed.]] The present anxiety, that reading from screens is destroying the capacity for long, attentive, reflective reading, is often dismissed in the same way. I think the dismissal is too quick; but so, I shall argue, is the alarm.",
+        "The modern form of the worry was made popular by the American writer Nicholas Carr, who described in his book The Shallows how, after years of working online, he could no longer lose himself in a long book as he once had. The scientific case has been put most fully by Maryanne Wolf, a researcher into the reading brain. Her starting point is that reading, unlike speech, is not natural. No part of the brain evolved for it; each child must build a reading circuit by connecting regions that developed for vision and for language, and [[31|the circuit that is built reflects the kind of reading that is done]]. What Wolf calls 'deep reading', the following of a long argument or of another person's point of view, takes years of practice to develop. Her fear is that a brain trained chiefly on skimming will be good at skimming and at little else.",
+        "What is the evidence? That people read differently on screens is hardly disputed. As long ago as 2005 Ziming Liu reported from a survey that reading on screens involved more browsing and scanning, [[32|more hunting for keywords]], and less sustained attention than reading on paper. The linguist Naomi Baron later questioned university students in several countries and found that roughly nine in ten of them said that they concentrated best when reading in print. [[28|Such findings, however, record habits and preferences. They do not show that anything is understood less well.]]",
+        "For that, experiments are needed, and there have been many. In Norway, Anne Mangen and her colleagues gave teenagers the same texts either on paper or on a computer screen, and found that those who had read on paper scored better in a comprehension test afterwards. [[36|In a later study]], adults who read a short story on an e-reader proved worse than those who read it in a printed booklet at placing the events of the plot in the right order, though in most other respects they had understood the story equally well. Mangen suggests that [[33|a book in the hand gives the reader a sense of where things are]] and that this helps in building a mental map of the text. Experiments in Israel by Rakefet Ackerman point to a further difficulty: [[35|people reading on a screen tend to judge that they have grasped a text more fully than they have]], and so stop studying it too soon.",
+        "The largest review of such work was published in 2018 by Pablo Delgado and colleagues in Spain, who combined the results of 54 studies involving more than 170,000 participants. Paper came out ahead, but three details of the result matter more than the headline. The advantage was modest. [[29|It appeared for informational texts, such as textbook chapters, but not for stories. And it was greater when readers were short of time than when they could take as long as they liked.]] One further finding was unexpected: [[34|the gap had widened, not narrowed, in the studies carried out since 2000]].",
+        "These results are real, but they are easy to exaggerate. [[37|A difference that disappears when the text is a story, or shrinks when the reader is unhurried, cannot simply be a property of glowing glass.]] It looks much more like a matter of habit. Screens are where we skim: where we check messages, glance at headlines and scroll past whatever does not interest us. It would be surprising if the manner of reading learned there were left behind when a textbook appeared on the same device. If this is right, what the experiments measure is not what screens do to readers but what readers have learned to do with screens, and [[38|what has been learned can, in principle, be learned differently]].",
+        "This is not a reason for complacency. Wolf is surely right that the patience needed for a long and difficult book has to be built up by reading long and difficult books. Nor is it sensible to pretend, as some enthusiasts for the digital classroom do, that the medium makes no difference, and [[39|to replace printed textbooks with tablets merely because tablets are modern]]. Where a text has to be studied, and not merely consulted, the evidence at present favours paper, and schools should say so.",
+        "But the remedy cannot be to turn back. [[40|Most of the reading that adults now do, for work and for information, is done on screens, and that will not change.]] Wolf herself hopes instead for what she calls a 'biliterate' reader: one who is able to move between the quick reading that screens encourage and the slow reading that books reward, and who knows which of them is called for. That seems to me the right aim, and it places the responsibility where it belongs, [[30|not on the device but on what readers are taught to do with it]]. Socrates turned out to be wrong about writing, not because writing changed nothing, but because people learned to use it well. The same outcome is open to us, though nobody should suppose that it will arrive without effort."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "The writer refers to Socrates's complaint about writing in order to",
+              "options": [
+                "illustrate an argument often used against those who worry about screens.",
+                "show that the invention of writing really did damage people's memories.",
+                "suggest that philosophers have generally been hostile to technology.",
+                "demonstrate that present fears about screens will prove groundless."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 28,
+              "stem": "What point does the writer make about the surveys carried out by Liu and Baron?",
+              "options": [
+                "Their results have been contradicted by more recent surveys.",
+                "They questioned too narrow a range of people to be useful.",
+                "They exaggerate how much reading behaviour has altered.",
+                "They reveal how people behave and what they like, not how well they comprehend."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "According to the writer, the 2018 review found that the advantage of paper",
+              "options": [
+                "was large enough to surprise the researchers.",
+                "depended on the type of text and on how much time readers had.",
+                "applied to fiction more than to factual material.",
+                "was limited to readers who had grown up without screens."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 30,
+              "stem": "Which of the following best summarises the writer's overall view?",
+              "options": [
+                "Fears about screens are no better founded than Socrates's fears about writing.",
+                "Screens inevitably weaken attention and should be kept out of schools.",
+                "Screens do have an effect on reading, but it depends on habits that teaching can shape.",
+                "The research is too contradictory to allow any conclusion to be drawn."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 31,
+          "to": 35,
+          "lead": "Look at the following ideas (Questions 31–35) and the list of people below. Match each idea with the correct person, A–G.",
+          "boxTitle": "List of People",
+          "options": ["Nicholas Carr", "Maryanne Wolf", "Ziming Liu", "Naomi Baron", "Anne Mangen", "Pablo Delgado", "Rakefet Ackerman"],
+          "items": [
+            { "q": 31, "text": "The way a person usually reads determines what the brain becomes capable of.", "answer": "B" },
+            { "q": 32, "text": "On screens, people are more inclined to search a text for particular terms.", "answer": "C" },
+            { "q": 33, "text": "The physical form of a printed text helps readers to remember the position of what they have read.", "answer": "E" },
+            { "q": 34, "text": "The disadvantage associated with screens has grown over the years instead of shrinking.", "answer": "F" },
+            { "q": 35, "text": "Those who read on screens overestimate how much they have understood.", "answer": "G" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 36, "text": "Mangen's second study involved a larger number of readers than her first.", "answer": "NOT GIVEN" },
+            { "q": 37, "text": "The poorer results obtained on screens are a direct effect of the technology itself.", "answer": "NO" },
+            { "q": 38, "text": "It is possible for the way people read on screens to be altered.", "answer": "YES" },
+            {
+              "q": 39,
+              "text": "Schools that have exchanged printed textbooks for tablets have seen their pupils' results fall.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 40, "text": "Adults are likely to go back to doing most of their reading on paper.", "answer": "NO" }
+          ]
+        }
+      ]
+    }
+  ]
+}
