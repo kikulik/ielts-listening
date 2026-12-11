@@ -31,6 +31,29 @@ need careful reading, 3 hard ones.
   invent researchers, dates, statistics or quotations. If you are not sure of a detail, leave it out.
 - **Each test uses at least six question types**, and no passage has only one.
 
+## Variety (from test 31)
+
+Tests 1–30 share one mould and the learner knows it: Passage 1 the history of an invention with
+True / False / Not Given first; Passage 2 a lettered passage about nature that opens with headings
+or “which paragraph”; Passage 3 a debate with multiple choice and Yes / No / Not Given. The real
+tests (Cambridge IELTS 16–21) are not so regular, so from test 31 on **every test is built to its
+own plan**, and the plan overrides the “Usual tasks” column above.
+
+- **Subjects** from every field, and in any passage: art and music, a life, archaeology, business
+  and management, psychology, language, medicine, sport, transport, maps, astronomy, geology.
+  Not three passages of one kind in a test, and no subject already used (`data/reading-catalog.json`).
+- **Kinds of text:** a biography, a case study, an experiment and its later re-evaluation, rival
+  explanations of one thing, a process, a problem and what was done about it. Passage 3 is still
+  the hardest but need not be a debate; a demanding explanatory text with True / False is fine.
+- **Lettered paragraphs** in any passage, Passage 1 included, and Passage 2 sometimes without.
+- **Tasks in different places.** Passage 1 may open with headings, a table, a flow-chart, short
+  answers or multiple choice. Use two separate choose-TWO questions sometimes, matching features
+  with places, theories or kinds of thing as well as researchers, and a Passage 3 with no Yes / No.
+- **Word limits** differ between the completion tasks of a test.
+- `node tools/variety-reading.cjs 31-40` prints how each passage is built and fails if a passage
+  is built like the old tests, if two tests build the same passage the same way, or if a test
+  opens with the same task as the one before it.
+
 What makes IELTS reading hard, and must be in every passage:
 
 - **Paraphrase.** A question never repeats the passage’s wording. The passage says “no wreck had

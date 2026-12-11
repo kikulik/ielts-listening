@@ -13,6 +13,10 @@ rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
 - Passages are original and their facts must be true. Each question has exactly one answer, and a
   `[[q|words]]` marker in the passage where it is found.
 - After changing one: `node tests/check-tests.cjs rN && node tools/format-test.cjs rN && node tools/catalog.cjs`.
+- Reading tests 1–30 share one mould (invention history with True/False first, lettered nature
+  passage with headings, debate with Yes/No) and the learner knows it. From test 31 on, every test
+  has its own plan: subjects from every field, lettered paragraphs in any passage, tasks in
+  different places (docs/AUTHORING-READING.md, "Variety"). `node tools/variety-reading.cjs 31-40`.
 
 ## Variety (listening)
 

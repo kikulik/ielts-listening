@@ -1,0 +1,245 @@
+{
+  "id": 40,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Bamboo: the giant grass",
+      "paras": [
+        "To the eye, a grove of bamboo is a forest. To a botanist, however, bamboo is not a tree at all but a grass, a member of the same family as wheat, rice and the plants of a garden lawn. There are well over a thousand species. Bamboo is native to every continent except Antarctica and [[1|Europe]]; the bamboos seen in European gardens were brought from Asia.",
+        "What sets bamboo apart from trees is the way it grows. A tree adds a new layer of wood beneath its bark every year, so that its trunk slowly thickens over decades. Bamboo has no means of doing this. A new shoot pushes out of the soil from an underground stem already as thick as it will ever be: its [[2|diameter]] is fixed from the first day, and only its height changes. That height changes at an astonishing rate. The shoot of certain species can lengthen by almost a metre in twenty-four hours, which places them among the fastest-growing plants known. Within two or three months the stem has reached its full height and will never grow taller.",
+        "The stem itself is a remarkable piece of natural engineering. It is hollow, but divided at intervals by solid partitions; these lie at the joints which show on the outside as raised rings, and they stop the tube from collapsing when it is bent. The result is a material that is both light and strong. When pulled, the fibres of some species are, weight for weight, as strong as [[3|steel]]; when squeezed, bamboo compares well with concrete. It is also flexible. In a [[4|typhoon]] a stand of bamboo bows almost to the ground and springs upright again, where the rigid trunk of a tree would snap.",
+        "These qualities explain its many uses. In Hong Kong, even very tall buildings are still built and repaired from scaffolding made of bamboo poles. The poles used to be tied with strips cut from bamboo itself; [[5|today the knots are made with strips of nylon]], and a skilled team can put up such scaffolding considerably faster than a steel one. In Colombia, where a giant species called guadua grows, bamboo-framed houses have a long record of standing through earthquakes, and the material now has a place in the national building regulations. Thomas Edison found that a thread of carbonised bamboo outlasted every other filament he had tested for his electric lamp, and his company used it for a number of years. The young shoots of many species are eaten as a vegetable throughout East Asia, although [[6|some contain a compound that releases cyanide and are safe only after they have been boiled]]. The plant has one serious weakness as a building material. [[7|Its sap is rich in starch, which attracts wood-boring beetles]] and fungi, and a pole that has not been treated may be ruined within a few years.",
+        "The strangest thing about bamboo, however, is the way it reproduces. [[8|A few species flower every year, as most grasses do, and are none the worse for it.]] But many of the larger ones flower only once, after an interval that ranges from about fifteen years to more than a century, and then die. Stranger still, all the plants of such a species in a region tend to flower together, whatever their age, so that whole hillsides turn brown in a single season. How the plants keep count of the years is not known. The explanation most often given for the habit itself was put forward in the 1970s by the American ecologist Daniel Janzen: by producing seed very rarely and all at once, the bamboo provides far more than the local seed-eating animals can consume, so that some is sure to be left to grow.",
+        "For animals that depend on bamboo, a mass flowering is a disaster. The giant panda of central China eats almost nothing else. [[9|When the bamboo in the mountains of Sichuan province flowered and died in the mid-1970s, and again in the early 1980s, well over a hundred pandas are known to have starved.]] [[10|In earlier times, however, pandas simply walked to another valley, or to a different height on the mountain, where a species with a different timetable was growing.]] Farms and roads have since cut their forest into isolated patches, which conservationists are now trying to join together.",
+        "People, too, can suffer. In Mizoram, a hilly state in the north-east of India, much of the land is covered by a single species of bamboo which flowers about every forty-eight years. Instead of the small grain of most grasses it bears a fleshy fruit the size of a pear, and when millions of these fall to the forest floor, the rats that feed on them breed at an extraordinary rate. Once the fruit is finished, the rats move into the fields and devour the rice and the stored grain of the villages. In the late 1950s [[11|village elders]] warned that the flowering was due again; the officials of Assam, the state to which the district then belonged, are said to have dismissed the forecast as superstition. The famine that followed caused great suffering, and anger at the government's response turned a local relief organisation into a [[12|political party]], which in 1966 began an armed revolt that lasted two decades.",
+        "When the bamboo flowered once more, between 2006 and 2008, the authorities were better prepared. A small payment was offered for every rat's tail handed in, and farmers were urged to plant [[13|ginger]], which rats leave alone, in place of some of their rice. Harvests were still badly damaged and many families went hungry, but there was no repeat of the catastrophe of half a century before."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Apart from Antarctica, {1} is the only continent on which bamboo does not grow wild.",
+            "The {2} of a bamboo stem stays the same from the moment it comes out of the ground.",
+            "For its weight, bamboo can resist a pulling force as well as {3} can.",
+            "Because it bends so easily, bamboo can recover from a {4} that might break a tree."
+          ],
+          "answers": { "1": ["Europe"], "2": ["diameter"], "3": ["steel"], "4": ["typhoon"] }
+        },
+        {
+          "type": "multi",
+          "from": 5,
+          "to": 6,
+          "stem": "Which TWO of the following statements about the uses of bamboo are made in the passage?",
+          "options": [
+            "Scaffolding made of bamboo takes longer to put up than scaffolding made of steel.",
+            "The poles of bamboo scaffolding are now fastened together with a man-made material.",
+            "Houses with bamboo frames are no longer permitted in parts of Colombia at risk of earthquakes.",
+            "Edison stopped using bamboo in his lamps because it burned out too quickly.",
+            "The shoots of certain species are poisonous if they are eaten raw."
+          ],
+          "answer": ["B", "E"]
+        },
+        {
+          "type": "tfng",
+          "from": 7,
+          "to": 10,
+          "mode": "TRUE",
+          "items": [
+            { "q": 7, "text": "Bamboo contains a substance that makes it attractive to certain insects.", "answer": "TRUE" },
+            { "q": 8, "text": "Every kind of bamboo dies once it has flowered.", "answer": "FALSE" },
+            { "q": 9, "text": "More pandas died after the bamboo flowered in the 1980s than after it flowered in the 1970s.", "answer": "NOT GIVEN" },
+            { "q": 10, "text": "In the past, pandas dealt with the death of the bamboo in one area by moving somewhere else.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Who gave notice in the 1950s that the bamboo of Mizoram was about to flower? {11}",
+            "What did a group formed to help the hungry later become? {12}",
+            "Which crop were farmers encouraged to grow between 2006 and 2008 because rats do not eat it? {13}"
+          ],
+          "answers": { "11": ["village elders"], "12": ["political party"], "13": ["ginger"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The man who saw nature whole",
+      "intro": "Alexander von Humboldt was once the most famous scientist in the world.",
+      "letters": true,
+      "paras": [
+        "On 14 September 1869, the hundredth anniversary of the birth of Alexander von Humboldt was celebrated across the world. There were processions in Berlin, Buenos Aires and Melbourne, and in New York a crowd of thousands gathered in Central Park to see a bust of him unveiled. Today [[17|his name survives on the map and in the textbooks of natural history: an ocean current off the coast of Peru, a penguin, a giant squid, mountain ranges, rivers and towns]], even a region of the Moon. Yet few people in Britain or the United States could say who he was or what he did.",
+        "He was born in Berlin in 1769 into a wealthy Prussian family. He worked as an inspector of mines, but his ambition was to travel, and when his mother died in 1796 the fortune he inherited set him free. A journey of scientific exploration then required more than money, since Spain allowed almost no foreigners into its American colonies. Humboldt went to Madrid and, to general surprise, came away with a passport from King Carlos IV that let him go wherever he pleased. In June 1799 he sailed from the port of La Coruña with the French botanist Aimé Bonpland and a large collection of scientific instruments.",
+        "They landed in what is now Venezuela, and it was there, at Lake Valencia, that Humboldt made the observation which now seems most far-sighted. The level of the lake had been falling for decades, and [[15|the local people supposed that its water was draining away through some hidden opening underground]]. Humboldt looked at the surrounding hills. The forests which had covered them had been felled to make way for plantations, and the streams that fed the lake had been turned aside to water the crops. Without trees, he reasoned, the soil dried out, rain ran straight off the slopes instead of soaking in, and the springs failed. [[23|The cause of the change was not nature but the settlers themselves]]. It was one of the first scientific accounts of people altering a climate.",
+        "In June 1802, in the Andes near Quito, Humboldt attempted Chimborazo, a volcano which was at that time thought to be the highest mountain on Earth. [[19|He and his companions had no ropes and wore ordinary boots]]. [[20|As the air thinned they grew dizzy and sick]]. At about 5,900 metres, a few hundred metres short of the summit, [[18|a crevasse too wide to cross made them give up]]; even so, nobody was known to have climbed higher. What mattered more than the record was what Humboldt did on the way. [[21|Every few hundred metres he stopped to set up his instruments and note the pressure and temperature of the air]], and even the blueness of the sky. He also saw that the plants changed as he climbed: palms in the valleys gave way to forests like those of Europe, then to low alpine flowers, and finally to lichens just below the snow. It was as though a walk up the mountain were a voyage from the equator towards the pole, [[22|with each zone of vegetation following the last in the same order]]. He later set all this out in a single large drawing: a cross-section of Chimborazo with the names of the plants written at the heights where he had found them.",
+        "Humboldt returned to Europe in 1804 with some 60,000 plant specimens, and settled in Paris to publish what he had found. The task occupied him for the best part of thirty years and filled some thirty volumes. [[14|It also consumed what was left of his inheritance]], and in later life he depended on the salary he received as a chamberlain at the Prussian court. In 1817 he drew on a chart of the northern hemisphere a set of curving lines, each passing through places that had the same average temperature. These 'isotherms', as he named them, did not run parallel to the equator as might have been expected. They bent northwards over western Europe and southwards over the interiors of the continents, [[24|showing at a glance that western Europe is far milder than regions equally far north in North America]].",
+        "Behind the charts and drawings lay a conviction that set Humboldt apart from most naturalists of his day., who were chiefly concerned to collect and classify. He wanted to know how things acted upon one another: how altitude, temperature, soil and moisture together decided what could live in a place. Nature, for him, was a single web, and he tried to describe the whole of it in 'Cosmos', the work of his old age, which was translated and sold across Europe and America. His earlier account of the American journey had an influence of a different kind. The young Charles Darwin read it as a student, carried a copy with him on the Beagle, and [[25|wrote long afterwards that the book had shaped the entire course of his life]].",
+        "Why, then, did so celebrated a figure fade from memory in the English-speaking world? As the sciences divided into specialisms in the later nineteenth century, a man who had written about everything came to look like an amateur. He left behind no single law or theory to which his name could be attached. And [[16|with the outbreak of the First World War in 1914, admiration for anything German became unwelcome]] in Britain and, before long, in the United States. Yet the most important reason may be the opposite of failure. [[26|The idea that the living world is a web of connections, and that human beings can damage it, has become so much a part of ordinary thinking that it no longer seems to need an author.]]"
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "the financial result for Humboldt of making his findings public", "answer": "E" },
+            { "q": 15, "text": "a belief about the cause of a natural change which Humboldt did not share", "answer": "C" },
+            { "q": 16, "text": "a reference to an international conflict that harmed Humboldt's standing", "answer": "G" },
+            { "q": 17, "text": "examples of things that have been named after Humboldt", "answer": "A" },
+            { "q": 18, "text": "a mention of a physical barrier that put an end to an attempt", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 22,
+          "layout": "summary",
+          "title": "The ascent of Chimborazo",
+          "options": ["funding", "illness", "sequence", "equipment", "colours", "measurements", "distance", "reputation"],
+          "rows": [
+            "Chimborazo was believed in 1802 to be the world's highest peak. Humboldt's party attempted it without suitable {19}, and as they went higher they suffered from the {20} that thin air brings on. They did not reach the top, but Humboldt took {21} at regular stages of the climb. He also observed that the types of plant succeeded one another up the mountain in the same {22} as they do between the tropics and the polar regions, and he afterwards recorded this in a single picture."
+          ],
+          "answers": { "19": "D", "20": "B", "21": "F", "22": "C" }
+        },
+        {
+          "type": "mcq",
+          "from": 23,
+          "to": 26,
+          "items": [
+            {
+              "q": 23,
+              "stem": "What did Humboldt conclude about the fall in the level of Lake Valencia?",
+              "options": [
+                "It resulted from water escaping beneath the ground.",
+                "It was part of a natural cycle that would reverse in time.",
+                "It had been brought about by the people who farmed the area.",
+                "It was caused by a decline in rainfall across the whole region."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 24,
+              "stem": "The chart of isotherms that Humboldt drew in 1817 made it clear that",
+              "options": [
+                "temperature falls steadily as altitude increases.",
+                "places equally far from the equator can differ greatly in climate.",
+                "the centres of continents are warmer than their coasts throughout the year.",
+                "average temperatures in Europe had risen during his lifetime."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 25,
+              "stem": "What does the writer say about Charles Darwin?",
+              "options": [
+                "He met Humboldt shortly before setting out on the Beagle.",
+                "He set out to test Humboldt's ideas in the places Humboldt had visited.",
+                "He found 'Cosmos' more useful than Humboldt's earlier writings.",
+                "He believed that Humboldt's account of his travels had decided the direction of his life."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 26,
+              "stem": "In the writer's view, the chief reason why Humboldt is little known today may be that",
+              "options": [
+                "his main ideas have become too familiar to be linked with any one person.",
+                "his books could not be read in English until recently.",
+                "later scientists found serious errors in the figures he collected.",
+                "he gave too little time to any one science to earn lasting respect."
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Why do we put things off?",
+      "intro": "Psychologists disagree about what lies behind the habit of delay.",
+      "paras": [
+        "Almost everyone has at some time left an important task until the last possible moment, and a substantial minority do so habitually: surveys in several countries suggest that [[32|around one adult in five is a chronic procrastinator]]. The Canadian psychologist Piers Steel defines procrastination as voluntarily delaying something one intends to do, despite expecting to be worse off as a result. The procrastinator, then, is not simply lazy. [[33|People who are avoiding a report or a tax return are often remarkably busy]]: they tidy desks, answer trivial messages and clean kitchens. What they are not doing is the one thing that matters.",
+        "The remedy most commonly offered is better organisation: a diary, a list of priorities, a timetable. Such advice assumes that those who delay have misjudged how long a job will take or have failed to notice that a deadline is approaching. This is rarely the case. The typical procrastinator knows precisely what ought to be done and when. [[34|To hand such a person a planner is to treat a symptom that is not there]].",
+        "A more serious account treats procrastination as a matter of motivation. In 2007 Steel published a review of several hundred earlier studies, and from it he developed what he calls temporal motivation theory. According to this, the desire to work on a task rises with the value of the reward it will bring and with one's confidence of succeeding; it falls with the length of time before the reward arrives and with the impulsiveness of the individual. An essay due in a month offers a distant benefit, an evening with friends an immediate one, and so the essay loses. As the deadline draws near, the delay shrinks, the balance tips, and the work is done in a rush. Steel's review also overturned a popular belief. [[27|Perfectionism, long blamed for procrastination, turned out to have almost no connection with it; the trait most closely tied to delay was impulsiveness]], the tendency to act on the wish of the moment.",
+        "Evidence that people understand this weakness in themselves came from a study published in 2002 by Dan Ariely and Klaus Wertenbroch. Students on a course at the Massachusetts Institute of Technology had to write three papers. One class was given fixed deadlines spread equally through the term. Another was allowed to choose its own, although the dates, once chosen, were binding. A perfectly rational student would have named the final day of term for all three papers. Most did not: [[29|they committed themselves to earlier dates, apparently to protect themselves from their own habits]]. The protection was incomplete, however. [[31|The students who set their own deadlines received lower marks than those whose deadlines had been laid down for them.]]",
+        "Yet Steel's theory presents delay as the outcome of a calculation in which the task is merely less attractive than its rivals, and two familiar facts sit awkwardly with that picture. The first is that procrastinators frequently turn not to pleasures but to chores. The second is that they seldom enjoy the time they have gained. The evening stolen from the essay is spoiled by guilt. If delay were simply a matter of choosing the larger immediate reward, it is hard to see why the reward should taste so bitter.",
+        "A rival account begins from exactly this point. In 1997 Dianne Tice and Roy Baumeister followed a group of students through a term. Early on, those who habitually procrastinated reported less stress and less illness than their classmates; [[28|by the end they were more stressed, were ill more often and had earned lower grades]]. Timothy Pychyl and Fuschia Sirois have built on such findings an explanation that they call short-term mood repair. A task is put off, they argue, because the thought of it arouses an unpleasant feeling: anxiety, boredom, doubt about one's ability. Turning away brings not pleasure but [[36|relief]], and relief is immediate. The cost is passed to the 'future self', a figure whom the procrastinator regards almost as a [[37|stranger]]. [[30|On this view procrastination is a failure to manage emotions, not a failure to manage hours.]]",
+        "Of the two explanations, the second seems to me the more persuasive. It accounts for what the first cannot: the guilt, and the preference for a dull chore over the dreaded task. It should not be accepted without reservation, however. Much of the evidence consists of questionnaires in which students describe their own habits and feelings, and people are not always reliable witnesses to themselves. The account also has little to say about why an approaching deadline finally produces action, which Steel's theory explains well. [[35|Nor are the two as opposed as their supporters sometimes suggest.]] Relief from an unpleasant feeling is itself an immediate reward, of just the kind that Steel's equation describes.",
+        "If this is right, the procrastinator needs help with feelings, not with timetables. Self-criticism, the usual response to delay, only adds to the bad feeling attached to the task. In a study in which Pychyl took part, students who forgave themselves for having put off their [[38|revision]] before one examination put off less of it before the next. Since the alarm is greatest at the moment of starting, a common piece of advice is to resolve to work for only [[39|ten minutes]]; the dread usually fades once the work is under way. Steel's analysis suggests putting temptation out of reach, since a distraction that takes effort to get at loses much of its pull. And the experiment at MIT shows that deadlines help most when they are [[40|evenly spaced]] and fixed by somebody else. None of these measures is a cure. Together, though, they are likely to achieve more than another diary."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "features",
+          "from": 27,
+          "to": 31,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 27–31) and the list of researchers below. Match each statement with the correct researcher or researchers, A–D.",
+          "boxTitle": "List of Researchers",
+          "options": ["Piers Steel", "Dan Ariely and Klaus Wertenbroch", "Dianne Tice and Roy Baumeister", "Timothy Pychyl and Fuschia Sirois"],
+          "items": [
+            {
+              "q": 27,
+              "text": "A readiness to follow passing desires is a far better guide to who will procrastinate than the setting of very high standards.",
+              "answer": "A"
+            },
+            {
+              "q": 28,
+              "text": "Over a period of months, people who regularly delay end up in poorer health than others, despite a better start.",
+              "answer": "C"
+            },
+            { "q": 29, "text": "People recognise their own tendency to delay and take steps to guard against it.", "answer": "B" },
+            {
+              "q": 30,
+              "text": "The root of the problem lies in how people deal with their feelings, not in how they plan their time.",
+              "answer": "D"
+            },
+            { "q": 31, "text": "Time limits that individuals pick for themselves work less well than ones imposed on them.", "answer": "B" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 35,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "Procrastination is more widespread now than it was in the past.", "answer": "NOT GIVEN" },
+            { "q": 33, "text": "People who procrastinate generally do nothing at all while they are avoiding a task.", "answer": "NO" },
+            { "q": 34, "text": "Guidance on organising one's time does little for people who procrastinate.", "answer": "YES" },
+            { "q": 35, "text": "Steel's theory and the mood-repair account cannot both be correct.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "notes",
+          "title": "Mood repair and what follows from it",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "# The explanation",
+            "- avoiding a task produces a welcome feeling of {36}, which comes at once",
+            "- the price is paid by a later version of oneself, thought of as a {37}",
+            "# What can be done",
+            "- avoid self-blame: students who pardoned themselves for delaying {38} for an exam delayed less the next time",
+            "- make starting easier: decide to work for just {39}",
+            "- keep sources of distraction at a distance",
+            "- have another person fix deadlines that are {40}"
+          ],
+          "answers": { "36": ["relief"], "37": ["stranger"], "38": ["revision"], "39": ["ten minutes"], "40": ["evenly spaced"] }
+        }
+      ]
+    }
+  ]
+}

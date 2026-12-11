@@ -1,0 +1,222 @@
+{
+  "id": 37,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Krakatoa, 1883",
+      "paras": [
+        "The Sunda Strait, the channel which separates the Indonesian islands of Java and Sumatra, was in the nineteenth century one of the busiest shipping routes in Asia. Sailors passing through it used a small, uninhabited island with three volcanic peaks as a landmark. Krakatoa, as it is known in English, gave nobody cause for alarm. Its last recorded eruption, a modest one, had taken place in [[1|1680]].",
+        "On 20 May 1883 the most northerly of the three peaks came to life. Explosions were heard in Batavia, the capital of the Dutch East Indies and now called Jakarta, about 150 kilometres away, and a column of ash rose several kilometres into the air. Within a week a shipping company was selling tickets for an excursion by steamer, and a party of [[2|tourists]] landed on the island and climbed to the edge of the crater. For the next three months the volcano rumbled on and off.",
+        "The end came on 26 and 27 August. On the afternoon of the 26th a series of explosions began, each more violent than the last, and a black cloud spread until the towns along the strait lay in darkness. On the following morning there were four enormous explosions, of which the third, shortly after ten o'clock, was the greatest. It is thought to be the loudest sound in recorded history. It was heard on Rodrigues, an island in the Indian Ocean nearly 4,800 kilometres from the volcano, where the chief of police wrote of a noise coming from the east like the distant roar of heavy [[3|guns]]. The blast also sent a wave of pressure through the atmosphere. No human ear could detect it, but [[4|barometers]] as far away as Europe and America registered a sudden jump as it passed, and did so again and again as it travelled several times around the globe.",
+        "By then most of the island had ceased to exist. The chamber of molten rock beneath it had been emptied, and about two-thirds of Krakatoa, including the whole of two of its peaks, collapsed into the sea. Waves were raised which in places stood more than 30 metres high. Whole towns on the coasts of Java and Sumatra were swept away, and a total of [[5|165]] villages were destroyed. The official count of the dead was 36,417. Very few of these people were victims of fire or falling rock. [[7|The overwhelming majority were drowned or crushed when the sea came ashore.]] The chief exception was on Sumatra, where a cloud of burning ash raced across the surface of the strait and killed perhaps a thousand. For months afterwards, ships in the Indian Ocean had to push their way through floating rafts of [[6|pumice]], which is so full of gas bubbles that it is lighter than water; some of it was eventually washed up on the coast of Africa.",
+        "Krakatoa was not the greatest eruption of the nineteenth century. That of Tambora, also in Indonesia, in 1815 was several times larger and killed more people. But in 1815 news travelled no faster than a sailing ship, and months went by before Europe heard of the event. By 1883 a network of telegraph cables, many of them lying on the sea bed, linked Batavia with Singapore, India and London. [[8|Within hours a message from an insurance agent in Batavia had reached London, and newspaper readers in Europe and America were following the disaster a day or two later.]] Krakatoa has been described as the first catastrophe that the whole world learned of together.",
+        "The world was soon to see something of it as well. The eruption had thrown fine dust and vast quantities of sulphur gas to a height of tens of kilometres, where strong winds carried them around the equator in about two weeks and then spread them slowly towards the poles. [[9|From the autumn of 1883, sunsets over much of the world turned extraordinary shades of red]], and they continued to do so for many months. In November, in the American cities of Poughkeepsie and New Haven, the glow in the evening sky was so intense that fire engines were sent out to look for a blaze that did not exist. The veil of particles also reflected sunlight back into space, and [[10|in the year after the eruption average temperatures across the northern hemisphere fell by a fraction of a degree]].",
+        "The Dutch authorities asked Rogier Verbeek, a [[11|mining engineer]] who happened to have surveyed Krakatoa three years earlier, to investigate. His report, published in 1885, is regarded as one of the first modern studies of a volcanic eruption. What was left of the island lay under tens of metres of hot ash, and nothing appeared to have survived. A French visitor who landed nine months after the eruption searched for signs of life and found a single [[12|spider]]. Yet seeds arrived on the wind, on the sea and inside birds, and within a few decades forest covered the slopes once more.",
+        "Nor was the volcano finished. In 1927 fishermen saw steam and rock rising from the sea above the drowned crater, and within a few years a new cone had established itself above the waves. Named Anak Krakatau, 'Child of Krakatoa', it has grown steadily and erupts frequently. In December 2018 it showed that the old danger had not passed. There was no great explosion, and no earthquake to give warning. Instead a [[13|landslide]] carried part of the cone into the sea, and the waves that resulted struck the coasts of Java and Sumatra at night, killing more than 400 people."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "notes",
+          "title": "The eruption of Krakatoa",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# Before the disaster",
+            "- year of the previous known eruption: {1}",
+            "- May 1883: activity began; a boat trip soon took {2} to look into the crater",
+            "# 27 August 1883",
+            "- the loudest explosion: on Rodrigues it was compared to the sound of {3}",
+            "- a movement in the air, which people could not hear, was picked up by {4} on other continents",
+            "- waves over 30 m high; number of villages wiped out: {5}",
+            "# Afterwards",
+            "- a light material called {6} drifted across the ocean, and some reached Africa"
+          ],
+          "answers": { "1": ["1680"], "2": ["tourists"], "3": ["guns"], "4": ["barometers"], "5": ["165"], "6": ["pumice"] }
+        },
+        {
+          "type": "tfng",
+          "from": 7,
+          "to": 10,
+          "mode": "TRUE",
+          "items": [
+            { "q": 7, "text": "Most of those who died were killed by hot material thrown out by the volcano.", "answer": "FALSE" },
+            { "q": 8, "text": "People in Europe knew about the eruption before its effects appeared in their own skies.", "answer": "TRUE" },
+            { "q": 9, "text": "The unusual sunsets lasted longer in Europe than in North America.", "answer": "NOT GIVEN" },
+            {
+              "q": 10,
+              "text": "The northern half of the world was slightly cooler than usual in the twelve months that followed the eruption.",
+              "answer": "TRUE"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 11,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "What was the occupation of the man who wrote the official study of the eruption? {11}",
+            "What was the only living creature that a visitor came across on the island in 1884? {12}",
+            "What kind of event on Anak Krakatau produced the deadly waves of 2018? {13}"
+          ],
+          "answers": { "11": ["mining engineer", "engineer"], "12": ["spider", "a spider", "single spider"], "13": ["landslide", "a landslide"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The left-handed minority",
+      "letters": true,
+      "paras": [
+        "Scissors, tin-openers, the lecture-hall desk with a writing surface fixed to one arm: a great many everyday objects are designed on the assumption that the user's stronger hand is the right. For roughly one person in ten, the assumption is wrong. The figure varies a little from country to country, and [[25|men are slightly more likely to be left-handed than women]], but nowhere do left-handers come close to being a majority. An individual mouse will consistently reach for food with the same paw, but among mice as a whole 'lefts' and 'rights' are about equally numerous. A bias as strong as ours, shared by an entire species, is highly unusual, and nobody has fully explained it.",
+        "It is certainly not a product of modern life. The front teeth of Neanderthals carry fine scratches, made when meat was gripped between the jaws and cut with a stone blade held in one hand. The angle of the scratches reveals which hand, and in the great majority of individuals it was the right. And when two psychologists examined more than a thousand paintings, drawings and sculptures produced over the past five thousand years, they found that about 93 per cent of the figures shown using a tool or weapon held it in the right hand. [[14|The proportion was the same in the earliest works as in the latest.]]",
+        "Stability of this kind suggests inheritance, and handedness does run in families. Couples who are both right-handed have a left-handed child about one time in ten; where both parents are left-handed, roughly a [[20|quarter]] of their children are. The evidence of twins, however, points the other way. [[21|Identical twins]] share all their genes, but in about one pair in five, one twin uses the right hand and the other the left. Geneticists have found no single gene for handedness, only dozens of variants, each of which shifts the odds very slightly. Whatever else is involved acts early: ultrasound scans show that most unborn babies already prefer to suck the right thumb, months before birth. [[15|Genes, it seems, play a part, and a limited one.]]",
+        "For most of history, left-handedness was regarded not as a puzzle but as a fault. Language preserves the attitude. The Latin for 'left' was 'sinister'; the French 'gauche' means both 'left' and 'clumsy'; in English, 'right' also means 'correct'. [[16|Schools turned the attitude into practice.]] Well into the twentieth century, children in Europe and North America who picked up a pen with the left hand were punished until they learned to write with the other. The effect can be seen in the statistics. Among Americans born at the beginning of the twentieth century, only three or four per cent wrote with the left hand. Among those born after the middle of the century, by which time teachers had largely given up the struggle, the figure settled at about twelve per cent.",
+        "This history accounts for a finding that once caused alarm. Surveys had shown that left-handers were plentiful among the young but scarce among the [[22|elderly]], and in 1991 two psychologists, who had asked the families of about a thousand Californians which hand a recently dead relative had used, reported that the left-handers had died, on average, nine years earlier than the rest. [[17|But the reasoning was faulty.]] The old people in question had grown up when left-handed writing was not tolerated. Whatever they had done at home, many had been made to change hands at [[23|school]], and they were counted, by themselves and by their families, as right-handed. Those recorded as left-handed therefore came mostly from later generations: when they appeared among the dead, they were bound to be people who had died young.",
+        "Even so, if left-handedness brought no benefit at all, it is hard to see why it should have lasted so long, and sport suggests what the benefit might be. Left-handers are heavily over-represented at the top level in fencing, boxing and tennis. All of these are contests in which one player directly faces another; in activities where a competitor performs alone, there is no such excess. [[18|The advantage, in other words, lies not in greater ability but in unfamiliarity.]] Players practise mostly against right-handers, and are unsettled by an attack that comes from the other side. Two French researchers, Charlotte Faurie and Michel Raymond, have argued that the same was true of hand-to-hand combat in the human past: the 'fighting hypothesis'. In 2005 they reported that across eight traditional societies the proportion of left-handers, which ranged from three per cent to over twenty, was greatest in those with the highest rates of [[24|homicide]]. The idea would also explain why left-handers remain few, since the advantage would vanish if they became common. But eight societies are a small sample, and later work has not consistently confirmed the pattern.",
+        "The brain offers a final puzzle. Each hand is controlled by the opposite half of the brain, and in the 1860s the French surgeon Paul Broca showed that patients who lost the power of speech had suffered damage to the left half. It came to be assumed that left-handers would be built the other way round, with language on the right. [[19|Modern brain scanning shows otherwise.]] Language is based on the left in about 95 per cent of right-handers, and [[26|in some 70 per cent of left-handers as well]]; in the remainder it is found on the right or is spread across both halves. Claims that left-handers are unusually creative rest more on stories about famous artists than on evidence. And the most basic question of all remains open: why the proportion should have settled at one in ten, and not at one in two, or at none."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 19,
+          "options": [
+            "The benefit of being unexpected",
+            "Animals that share the human preference",
+            "An inherited tendency that is only part of the story",
+            "Hostility expressed in words and in the classroom",
+            "Why left-handers do well in every kind of sport",
+            "Signs that the ratio is extremely old",
+            "A prediction about the brain that proved wrong",
+            "Everyday objects that put some users in danger",
+            "A frightening result and its simple explanation"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph B", "answer": "vi" },
+            { "q": 15, "text": "Paragraph C", "answer": "iii" },
+            { "q": 16, "text": "Paragraph D", "answer": "iv" },
+            { "q": 17, "text": "Paragraph E", "answer": "ix" },
+            { "q": 18, "text": "Paragraph F", "answer": "i" },
+            { "q": 19, "text": "Paragraph G", "answer": "vii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 20,
+          "to": 24,
+          "layout": "table",
+          "title": "Three ideas about left-handedness",
+          "limit": "NO MORE THAN TWO WORDS",
+          "table": [
+            ["Idea", "Evidence offered", "Difficulty"],
+            [
+              "It is passed from parents to children",
+              "about a {20} of the sons and daughters of two left-handers are left-handed",
+              "in many pairs of {21}, the two do not use the same hand"
+            ],
+            [
+              "Left-handers have shorter lives",
+              "there are few left-handers among the {22}; a 1991 study of people who had died",
+              "many older left-handers had been forced to switch at {23}, so were not counted"
+            ],
+            [
+              "Left-handers once had the upper hand in combat",
+              "left-handers were most common in societies where {24} was most frequent",
+              "the study covered very few societies"
+            ]
+          ],
+          "answers": { "20": ["quarter"], "21": ["identical twins"], "22": ["elderly"], "23": ["school"], "24": ["homicide"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about left-handed people are made in the passage?",
+          "options": [
+            "They are found more often among males than among females.",
+            "They form a larger share of the population than they did in ancient times.",
+            "Their preference first shows itself when they start to write.",
+            "Most of them use the same side of the brain for language as right-handers do.",
+            "There is firm evidence that they are more creative than other people."
+          ],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Who destroyed the Library of Alexandria?",
+      "intro": "The most famous library of the ancient world is remembered chiefly for its destruction. The truth may be less dramatic, and more instructive.",
+      "paras": [
+        "Few images from the ancient world are as powerful as that of the great Library of Alexandria in flames: the collected learning of Greece, Egypt and the East reduced to ash in a single night. The picture has only one weakness, which is that there is very little reason to believe it. What can be established about the library suggests that it met a fate at once less spectacular and more disturbing.",
+        "Alexandria was founded by Alexander the Great in 331 BC, and after his death Egypt passed to one of his generals, who ruled as Ptolemy I. It was probably he who began the library and his son Ptolemy II who made it great. It formed part of the Museum, in name a shrine to the Muses and in practice a community of scholars maintained by the king. Its members ate their meals together at his expense, were excused from taxes, and each received a [[27|salary]].",
+        "The Ptolemies collected with a determination that bordered on theft. According to the physician Galen, every ship that put in at Alexandria was searched and any books on board were confiscated; scribes then made [[28|copies]], and it was these that the owners got back. The same writer relates that Ptolemy III persuaded Athens to lend him the official texts of the tragedies of Aeschylus, Sophocles and Euripides, depositing fifteen talents of [[29|silver]], an enormous sum, as a guarantee of their return. He kept the texts, sent back new ones, and cheerfully gave up the deposit. How large the collection grew, nobody knows. Ancient authors offer totals ranging from 200,000 scrolls to 700,000, but [[31|they lived long afterwards, they contradict one another, and none of them can have counted; their figures are best treated as guesses]].",
+        "What the scholars did with the scrolls matters more than their number. Zenodotus, the first librarian, compared the differing manuscripts of Homer to establish what the poet had actually composed, and so more or less invented the editing of texts. The poet Callimachus compiled a [[30|catalogue]] of the collection which itself filled 120 scrolls. Eratosthenes, a later librarian, calculated the circumference of the Earth with remarkable accuracy. The library was the place where many of the methods of scholarship were first worked out.",
+        "Who, then, destroyed it? The oldest accusation is against Julius Caesar. In 48 BC, besieged in Alexandria during an Egyptian civil war, he ordered the ships in the harbour to be set on fire to keep them out of his enemies' hands. The flames spread to buildings on the shore. The biographer Plutarch, writing well over a century later, states that the library was consumed. Caesar's own account of the fighting describes the burning of the ships and [[32|says nothing of books]]. Something was certainly lost, perhaps scrolls stored in warehouses beside the docks. But [[33|the institution plainly survived]]. The geographer Strabo, who worked in the city some twenty years later, describes the Museum and its scholars as a going concern, and learned men continued to work there under the Roman emperors for another three centuries.",
+        "The later candidates are no more convincing. In AD 272 the emperor Aurelian, putting down a revolt in Alexandria, laid waste the palace quarter in which the Museum stood; [[36|if anything of the main library remained by then, it presumably perished]]. In 391 a Christian crowd, encouraged by the city's bishop, demolished the temple of Serapis, which had once housed a second, smaller library. Yet the writers who describe that event do not mention books, and there may have been none left to burn. Most colourful of all is the tale that when the Arabs took the city in 642, the Caliph Omar ordered the scrolls to be burned, and they heated the public baths for six months. [[34|The story does not appear in any source until more than five hundred years after the conquest]], and historians have long dismissed it. It is hard not to notice that [[35|the Roman general, the Christian bishop and the Muslim caliph have each been the favourite culprit of people who had other reasons for disliking them]].",
+        "The more probable explanation involves no villain at all. The library's troubles began a full century before Caesar's fire, in 145 BC, when Ptolemy VIII [[37|drove the scholars out of Alexandria, among them the greatest literary critic of the age]]. More fundamental was the nature of the books themselves. Papyrus will last for thousands of years in the dry sand of the Egyptian desert, but Alexandria lies on the coast, and [[38|in its humid air a scroll in regular use could not be expected to survive for many generations]]. Every text in the library had to be copied again and again by trained scribes, and the scribes had to be paid. The early Ptolemies paid for the sake of prestige. [[39|The Roman emperors, whose interests lay elsewhere, had less and less reason to do so]], and a text which nobody copied quietly crumbled. By the time anyone might have wished to burn the library, there was probably little left of it.",
+        "Why, then, does the fire survive in the imagination? Partly because a catastrophe makes a better story than centuries of neglect, and partly because it is comforting: if knowledge is destroyed by enemies carrying torches, the rest of us are blameless. The comfort is false, and [[40|it leads us to guard against the wrong danger]]. Collections of knowledge are rarely murdered; they die when those responsible for them stop paying for their upkeep. The digital records of our own age are quite as perishable as papyrus, and they too will last only as long as someone thinks them worth the trouble of copying."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 30,
+          "layout": "summary",
+          "title": "How the library was built up",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The library belonged to the Museum, a group of learned men supported by the ruler of Egypt. As well as free food and freedom from tax, every member was given a {27}. The kings acquired books by any means available. Those found on vessels entering the port were taken away so that {28} could be produced, and the owners never saw their own books again. One king borrowed the texts of famous plays from Athens, leaving a large quantity of {29} as security, which he was content to lose. The holdings were eventually described in a {30} drawn up by a poet, a work of 120 scrolls."
+          ],
+          "answers": { "27": ["salary"], "28": ["copies"], "29": ["silver"], "30": ["catalogue", "catalog"] }
+        },
+        {
+          "type": "tfng",
+          "from": 31,
+          "to": 35,
+          "mode": "YES",
+          "items": [
+            { "q": 31, "text": "The numbers that ancient writers give for the size of the collection can be trusted.", "answer": "NO" },
+            { "q": 32, "text": "Caesar left the loss of books out of his account in order to protect his reputation.", "answer": "NOT GIVEN" },
+            { "q": 33, "text": "The fire of 48 BC did less harm to the library than is commonly supposed.", "answer": "YES" },
+            { "q": 34, "text": "The report that the Arabs burned the library was written down by people living at the time.", "answer": "NO" },
+            {
+              "q": 35,
+              "text": "The choice of person to blame for the library's end has been influenced by the prejudices of those telling the story.",
+              "answer": "YES"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 36,
+          "to": 40,
+          "options": [
+            "shortened the life of the material on which books were written.",
+            "is described in Caesar's own writings.",
+            "draws attention away from the real threat to stores of knowledge.",
+            "is likely to have destroyed anything that was left of the original collection.",
+            "led to the founding of a second library in the city.",
+            "deprived the library of the money on which it depended.",
+            "cost the library some of its ablest minds.",
+            "was first reported by people who had witnessed it."
+          ],
+          "items": [
+            { "q": 36, "text": "Aurelian's campaign of AD 272", "answer": "D" },
+            { "q": 37, "text": "Ptolemy VIII's treatment of the city's scholars", "answer": "G" },
+            { "q": 38, "text": "The climate of Alexandria", "answer": "A" },
+            { "q": 39, "text": "The declining interest of later rulers", "answer": "F" },
+            { "q": 40, "text": "The popular story of a single great fire", "answer": "C" }
+          ]
+        }
+      ]
+    }
+  ]
+}

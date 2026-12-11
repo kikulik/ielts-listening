@@ -1,0 +1,226 @@
+{
+  "id": 33,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The Shinkansen: Japan's high-speed railway",
+      "letters": true,
+      "paras": [
+        "In the 1950s few people expected railways to have much of a future. Governments everywhere were building motorways and airports instead. Japan, however, faced a problem that neither could solve. The Tokaido main line, linking Tokyo with Nagoya and Osaka, served a narrow coastal strip containing a large part of the nation's population and most of its industry, and by the middle of the decade it could take no more trains. The obvious course was to lay extra tracks beside the existing ones. Shinji Sogo, who became president of Japanese National Railways in 1955, [[1|had something bolder in mind]], and he persuaded the engineer Hideo Shima to design it. Japan's railways had been built in the nineteenth century to a narrow [[7|gauge]], which was cheap to lay through mountainous country but limited the speed at which trains could safely run. Sogo and Shima proposed an entirely separate line with its rails set further apart, with gentle curves and with nothing on it but fast passenger trains. It was named the Shinkansen, or 'new trunk line'.",
+        "The scheme was approved in 1958 and building began the following year. Sogo is widely believed to have understated the likely cost on purpose, fearing that the true figure would frighten the politicians. [[2|By 1963 spending had risen to almost twice the original estimate.]] Sogo accepted the blame and resigned, Shima followed him, and neither took part in the opening ceremony on 1 October 1964, nine days before the Olympic Games began in Tokyo. The journey from Tokyo to Osaka, which had taken six and a half hours by the fastest express, was cut to four hours, and a year later to three hours and ten minutes, with the trains reaching [[8|210]] kilometres an hour. Any doubt about demand soon vanished: the hundred-millionth passenger was carried less than three years after the opening.",
+        "It is the safety record, rather than the speed, that has most impressed engineers abroad. In six decades, [[3|not one passenger has been killed in a collision or derailment]] on the Shinkansen. The first reason is the separation decided on at the outset: the trains share their line with no slow goods wagons, and bridges and tunnels carry it over or under every road, so that there is not a single level crossing. The second is the system of control. Signals beside the track would flash past too quickly to be read reliably, so the permitted speed appears instead on a [[9|display]] in the driver's cab, and if the driver exceeds it the brakes come on automatically. Punctuality is almost as remarkable. On the Tokaido line the average delay to a train, including the delays caused by typhoons and heavy snow, is generally less than a minute.",
+        "One danger cannot be designed out. Japan suffers frequent earthquakes, and a train at full speed needs several kilometres in which to stop. The railway's defence is a network of seismometers, some beside the tracks and others on the [[10|coast]]. An earthquake sends out two kinds of wave: a fast one, which does little harm, and a slower one, which brings the violent shaking. As soon as the instruments detect the first, the power supply to the line is cut, and this alone causes the brakes of every train in the area to be applied, [[4|so that the trains are already slowing when the ground begins to heave]]. The system has been severely tested. In 2004 an earthquake in Niigata threw a train off the rails, yet none of the 154 people on board was hurt. When the great earthquake of March 2011 struck the north-east of the country, every train carrying passengers there was brought to a halt without injury.",
+        "Higher speeds brought a difficulty of another kind. By the 1990s engineers were aiming at 300 kilometres an hour on the line west of Osaka, about half of which runs through [[11|tunnels]]. A train entering one at such a speed drives a wave of compressed air ahead of it, which bursts from the far end with a bang loud enough to be heard 400 metres away, and this would have broken Japan's strict limits on noise. Eiji Nakatsu, the engineer in charge of the tests, was a keen birdwatcher, and he knew of a creature that passes at speed from thin air into something far denser. The [[12|kingfisher]] dives into water after fish with scarcely a splash, thanks to the form of its long beak. The front of the new train was reshaped to match, and when it entered service in 1997 it proved not only quieter but more economical to run. [[5|Nor was this the only lesson Nakatsu took from birds]]: the noise made by the equipment on the roof that collects current from the overhead wire was reduced by copying the wing feathers of the owl, which flies in near silence.",
+        "The Shinkansen's success changed minds far beyond Japan. France opened its own high-speed line between Paris and Lyon in 1981, and Germany and Spain followed within about a decade. [[6|Selling the Japanese system itself has proved harder.]] The first line abroad to use Shinkansen trains opened in [[13|Taiwan]] in 2007, and China, which today has by far the largest high-speed network in the world, bought trains of Japanese design in its early years. But the Shinkansen's strengths lie in the whole package of dedicated track, signalling, maintenance and training, whereas foreign buyers often want only the trains, or hope to run them on lines they already have. What has travelled everywhere is the principle on which Shima insisted from the start: that a fast railway must be designed as a single system, and not as faster trains on old tracks."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 1,
+          "to": 6,
+          "options": [
+            "The threat to rail from road and air",
+            "Designed to prevent accidents and delays",
+            "An influential idea but a difficult product to sell",
+            "Financial trouble followed by swift success",
+            "The damage caused by two major earthquakes",
+            "Ideas borrowed from the natural world",
+            "A bold answer to an overcrowded route",
+            "Buying time against a natural hazard",
+            "A sporting event that transformed a city"
+          ],
+          "items": [
+            { "q": 1, "text": "Paragraph A", "answer": "vii" },
+            { "q": 2, "text": "Paragraph B", "answer": "iv" },
+            { "q": 3, "text": "Paragraph C", "answer": "ii" },
+            { "q": 4, "text": "Paragraph D", "answer": "viii" },
+            { "q": 5, "text": "Paragraph E", "answer": "vi" },
+            { "q": 6, "text": "Paragraph F", "answer": "iii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 13,
+          "layout": "notes",
+          "title": "The Shinkansen",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# The first line",
+            "- built to a wider {7} than the rest of Japan's network",
+            "- highest speed in the 1960s: {8} km/h",
+            "# Safety",
+            "- no goods trains, and no roads cross the line",
+            "- the driver reads the speed limit from a {9} inside the cab",
+            "- earthquake sensors stand next to the railway and on the {10}",
+            "# The train of 1997",
+            "- problem to be solved: a loud bang as trains emerged from {11}",
+            "- its front was based on the beak of a {12}",
+            "# Abroad",
+            "- Shinkansen trains first ran on a foreign line in {13}"
+          ],
+          "answers": { "7": ["gauge"], "8": ["210"], "9": ["display"], "10": ["coast"], "11": ["tunnels"], "12": ["kingfisher"], "13": ["Taiwan"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The birth of a language",
+      "intro": "How deaf children in Nicaragua created a sign language of their own",
+      "paras": [
+        "Every language has a history, but hardly any has a known beginning. The nearest thing to a fresh start that linguists had been able to study was the pidgin, a makeshift means of communication that grows up between groups with no language in common, and the creole into which a pidgin may develop when children are raised speaking it. Yet [[14|even these are assembled from the vocabulary of languages already in existence]]. To watch a language emerge from nothing seemed impossible, until, in the 1980s, exactly that was found to be happening in the playgrounds of Nicaragua.",
+        "Until the late 1970s, Nicaragua had no deaf community. Very little schooling was available to deaf children, and most spent their lives among hearing relatives, rarely if ever meeting another deaf person. Within the family they got by with 'home signs': gestures for eating, drinking, sleeping and a limited number of other everyday needs. [[15|Each household devised its own]], and none of these systems came close to the range of a real language. A deaf person might grow old without ever having exchanged more than the simplest of messages.",
+        "The change began in 1977, when a centre for special education opened in the capital, Managua, with about fifty deaf pupils on its roll. Two years later a revolution brought to power a government which made education one of its priorities, and numbers rose quickly. [[16|In 1980 a vocational school for deaf adolescents was opened]] elsewhere in the city, and by 1983 the two establishments had more than 400 deaf pupils between them. The teaching followed a method then favoured in many countries: [[17|the pupils were to be taught to lip-read Spanish]] and to speak it, and signing was kept out of the classroom, apart from the use of the fingers to spell out words. The results were poor. Most of the children learned very little Spanish, for they were being asked to master the words of a language they had never heard.",
+        "What happened outside the classroom was another matter. In the playground, in the street and on the buses that carried them to and from school, the children had every reason to communicate and no adult to tell them how. They pooled the home signs they had brought with them, kept those that others understood and invented more. Within a few years a rough common system was in use. [[18|The teachers, unable to follow it, took it for a kind of mime]], and for proof that their lessons were failing. In 1986 the Ministry of Education turned for advice to Judy Kegl, an American linguist who specialised in sign languages.",
+        "Kegl soon saw that the pupils did not all sign alike, and that [[19|the dividing line was how old they had been on entering school]]. Those who had arrived as teenagers used a simple system resembling a pidgin: signs were strung together loosely, and [[20|the way of doing so varied from one person to the next]]. The children who had started at four or five, and who had picked up their signing from these older pupils, were doing something different. [[21|Their signing was quicker]] and more fluid, it was much the same from child to child, and it contained grammatical devices that their models did not use. The younger children had not simply learned what the older ones knew. They had turned it into something richer.",
+        "How this came about has been studied in detail by Ann Senghas, who first went to Nicaragua as a student and has returned regularly ever since. In one study, published in 2004, she and her colleagues showed signers of different generations a cartoon in which a cat, having swallowed a bowling ball, rolls down a steep street. Hearing Nicaraguans describing the scene in Spanish accompanied their words with [[22|a single movement of the hand]], which circled as it travelled downwards, and the oldest signers did much the same. Younger signers split the event in two. They made one sign for rolling and another for going down, and [[23|produced them one after the other]]. Something is lost by this, since the result looks less like what actually happened. But what is gained is the defining property of language: separate units which can be taken apart and put together again to express new meanings. The same body of research showed where the innovators' advantage lay. Deaf people who entered the community as young children became its most fluent signers, whereas [[24|those who joined as adults never fully acquired the forms]] that far younger signers used without effort.",
+        "The Nicaraguan case has been drawn into one of the oldest disputes in linguistics. For the psychologist Steven Pinker, and for others who hold that human beings are born with a capacity for grammar, it is the clearest evidence yet: given only fragments, young children supplied the structure themselves. Researchers who place more weight on social life read the events differently. [[25|Deaf Nicaraguans had used home signs for generations without any language arising]], they observe; what changed in 1977 was that hundreds of signers were brought into daily contact, and that each year a new intake of children learned from the last. It seems fairest to say that [[26|both sides have identified something essential]]. Without young minds, the pidgin of the first pupils would not have become a language; without a community, renewed year by year, those minds would have had nothing to work on. Its first users are among the very few people who can say that they were present when their mother tongue began."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 14,
+          "to": 18,
+          "mode": "TRUE",
+          "items": [
+            { "q": 14, "text": "Creoles make use of words taken from older languages.", "answer": "TRUE" },
+            {
+              "q": 15,
+              "text": "Before the late 1970s, deaf people in different Nicaraguan families generally shared the same set of gestures.",
+              "answer": "FALSE"
+            },
+            { "q": 16, "text": "Most pupils at the vocational school had previously attended the special education centre.", "answer": "NOT GIVEN" },
+            { "q": 17, "text": "The lessons were intended to enable pupils to follow speech by watching a speaker's mouth.", "answer": "TRUE" },
+            { "q": 18, "text": "The schools' staff soon realised that their pupils were developing a language.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 23,
+          "layout": "summary",
+          "title": "What the researchers found",
+          "options": ["uniformity", "unison", "age", "hesitation", "motion", "succession", "speed", "distance", "error", "picture"],
+          "rows": [
+            "When Kegl examined the pupils' signing, she found that it differed according to the {19} at which they had begun school. Those who had been in their teens signed in a basic manner that lacked {20}: no two of them did it in quite the same way. Pupils who had started as small children signed at greater {21} and followed rules that the older ones did not have.",
+            "In a later study, Senghas asked signers to describe a scene from a cartoon. The oldest showed it with one {22} of the hand, much as hearing people did while talking. Younger signers used two signs, made in {23}, an arrangement typical of true languages."
+          ],
+          "answers": { "19": "C", "20": "A", "21": "G", "22": "E", "23": "F" }
+        },
+        {
+          "type": "mcq",
+          "from": 24,
+          "to": 26,
+          "items": [
+            {
+              "q": 24,
+              "stem": "What is said about deaf people who became part of the signing community as adults?",
+              "options": [
+                "They introduced most of its grammatical devices.",
+                "They failed to master everything that younger signers could do.",
+                "They preferred to go on using their home signs.",
+                "They learned to sign more quickly than the teenagers did."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 25,
+              "stem": "Researchers who emphasise the role of society point out that",
+              "options": [
+                "the teachers supplied some of the signs the children used.",
+                "young children learn nothing of value from adults.",
+                "Pinker's account is based on only a few fragments of evidence.",
+                "home signs had long existed without turning into a language."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 26,
+              "stem": "What is the writer's own view of the debate described in the final paragraph?",
+              "options": [
+                "The evidence from Nicaragua is too limited to settle it.",
+                "The contribution of the first pupils has been undervalued.",
+                "Each side has grasped a necessary part of the explanation.",
+                "Neither side can account for what the younger children did."
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The power of nothing",
+      "intro": "What the placebo effect is, and what it is not",
+      "letters": true,
+      "paras": [
+        "A placebo is a treatment with no active ingredient: a sugar pill, an injection of salt water, a procedure that only imitates surgery. The word is Latin for 'I shall please'. The 'placebo effect' is the improvement that is said to follow such a treatment simply because the patient believes in it. In the popular imagination it has become proof that the mind can heal the body. [[32|The truth is a good deal more modest than this]], though in my view no less interesting.",
+        "The modern story begins with Henry Beecher, an anaesthetist at Harvard. In 1955 he published a paper entitled 'The Powerful Placebo', in which he pooled the results of fifteen trials involving more than a thousand patients. On average, he reported, 35 per cent of patients given a placebo were satisfactorily relieved. The paper had two consequences. It did much to persuade the medical profession that no new drug should be accepted until it had been tested against a dummy treatment; [[33|that principle remains the foundation of clinical research, and is Beecher's real legacy]]. It also launched his figure on a long career: [[28|for decades, textbooks and newspapers went on stating]] that placebos work for about one patient in three.",
+        "Beecher's conclusion does not survive examination. The trials he drew on compared a placebo with a drug, not with doing nothing, and so they could not show what the placebo itself had achieved. [[30|People who are ill often get better whatever is done]]: colds clear up, and pain after an operation fades. Moreover, patients tend to seek help, and to be enrolled in trials, when their symptoms are at their worst, after which, by the ordinary ups and downs of illness, they are likely to feel somewhat better. In 2001 [[34|two Danish researchers reviewed 114 trials]] in which some patients had received a placebo and others no treatment whatever. Where the outcome was something recorded by an instrument or a laboratory, placebos made no detectable difference. Only where patients rated their own symptoms, and above all pain, was there a small benefit.",
+        "A small benefit is not nothing, however, and laboratory research has shown how it comes about. An early clue came in 1978, when researchers in California gave a placebo to patients who had just had teeth extracted. Some reported less pain; but when they were then given naloxone, a drug that blocks the action of opioids, the relief disappeared. The placebo, it seemed, had prompted the brain to release painkillers of its own. Expectation is the trigger. The Italian neuroscientist Fabrizio Benedetti has shown that [[31|morphine delivered by a hidden pump, at a moment the patient knows nothing of, relieves pain markedly less]] than the same dose given openly by a doctor at the bedside. And the details matter. [[37|Dummy injections generally do more than dummy pills]], and in one experiment volunteers reported more relief from [[38|a pill they were told was expensive]] than from one described as cut-price, though the two were identical.",
+        "If expectation does the work, must the patient be deceived? In a trial published in 2010 by Ted Kaptchuk of Harvard Medical School, 80 people with irritable bowel syndrome were divided into two groups. One received no treatment; the other was given pills and told plainly that they contained no medicine, but that such pills had been shown to help through the body's own healing processes. After three weeks, those taking the 'open-label' placebo reported considerably more improvement than the others. The finding has excited much comment. [[35|This enthusiasm has run ahead of the evidence.]] The trials so far have been small and short, they rely on what patients say about their symptoms, and the encouraging explanation that comes with the pills is itself a powerful suggestion. More telling, to my mind, is a study of asthma that Kaptchuk's group published the following year. [[27|Patients said that a dummy inhaler had eased their breathing about as much as one containing a real drug]], yet tests showed that only the real drug had actually opened their airways.",
+        "The same machinery can work in reverse. Patients who expect harm often experience it, a phenomenon known as the nocebo effect. A British study published in 2020 recruited people who had given up statins, the drugs widely prescribed to lower cholesterol, because of side effects. Over a year they took, in different months, the drug, a placebo or nothing, and recorded how they felt each day. [[29|Some 90 per cent of the symptoms they suffered on statins appeared on the placebo too.]] [[36|This side of the subject has received far less attention than it deserves]]: every warning leaflet and every alarming headline is capable of producing symptoms, and patients abandon useful medicines as a result.",
+        "What, then, should doctors do? A sugar pill given under false pretences requires a lie, and medicine depends on patients being able to trust what they are told. Yet surveys in several countries suggest that many doctors do sometimes prescribe treatments which they do not expect to work in any pharmacological way, and the commonest are not sugar pills but real drugs, such as antibiotics for infections caused by viruses, against which they are useless. [[39|This is the worst of both worlds]]: it adds the hazards of an active drug to the dishonesty. What produces a placebo response is not the pill but everything surrounding it: an unhurried consultation, a clear explanation, a practitioner who appears to know what will happen next. [[40|None of this calls for deception, and all of it can accompany treatments that work.]] The lesson of the placebo is not that doctors should prescribe nothing in disguise, but that the manner in which real care is given is itself part of the treatment."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 27,
+          "to": 31,
+          "items": [
+            { "q": 27, "text": "a study in which patients judged a fake treatment to be roughly as helpful as a genuine one", "answer": "E" },
+            { "q": 28, "text": "a mention of a claim being repeated in print over a long period", "answer": "B" },
+            { "q": 29, "text": "evidence that unpleasant symptoms are not always caused by the drug that is blamed for them", "answer": "F" },
+            { "q": 30, "text": "reasons why patients' health may improve whatever they are given", "answer": "C" },
+            { "q": 31, "text": "an example of a genuine drug working less well when patients are unaware of receiving it", "answer": "D" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "The general public has an inflated idea of what placebos can achieve.", "answer": "YES" },
+            { "q": 33, "text": "Beecher's most important achievement was to establish how many patients benefit from placebos.", "answer": "NO" },
+            { "q": 34, "text": "The Danish researchers were surprised by what their review revealed.", "answer": "NOT GIVEN" },
+            { "q": 35, "text": "The interest aroused by open-label placebos is justified by the research carried out so far.", "answer": "NO" },
+            { "q": 36, "text": "The nocebo effect ought to be discussed more widely than it is.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 37,
+          "to": 38,
+          "stem": "Which TWO of the following are said to affect how strongly people respond to a placebo?",
+          "options": [
+            "how serious their symptoms were at the outset",
+            "the means by which the treatment is given",
+            "how long ago they first became ill",
+            "what they believe the treatment costs",
+            "whether they have met the doctor before"
+          ],
+          "answer": ["B", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 39,
+          "to": 40,
+          "stem": "Which TWO of the following views does the writer express in the final paragraph?",
+          "options": [
+            "Using an active drug as a placebo is worse than using an inert one.",
+            "Surveys exaggerate how often doctors prescribe placebos.",
+            "Deceiving a patient is acceptable when no effective treatment exists.",
+            "Patients are entitled to refuse any treatment they do not understand.",
+            "What makes placebos work can be offered together with effective medicine."
+          ],
+          "answer": ["A", "E"]
+        }
+      ]
+    }
+  ]
+}

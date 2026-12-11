@@ -86,6 +86,7 @@ functions) and `tests/check-tests.cjs` (every test, see below) first, and stops 
 | `tools/say.cjs`, `tools/speech.cjs`, `tools/audio/synth.py` | Making the recordings |
 | `tools/format-test.cjs` | Tidies a test file’s layout |
 | `tools/variety.cjs` | How predictable tests are: answers straight after “but”, the build of each part, parts two tests build alike |
+| `tools/variety-reading.cjs` | The same for reading tests: how each passage is built, and passages built like tests 1–30 or like each other |
 | `tools/map-preview.html` | Every map with its answer key, for checking drawings |
 | `tools/share-card.html` | Source of `img/share.png`, the link preview picture |
 

@@ -1,0 +1,255 @@
+{
+  "id": 32,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The concrete of ancient Rome",
+      "paras": [
+        "Much of what survives of ancient Rome is made not of marble but of concrete. The brick and fine stone that visitors admire were often only a thin facing over a core of something far cheaper. The Romans did not invent mortar. [[9|Builders around the eastern Mediterranean had been burning limestone to make lime, and mixing it with sand and water, for many centuries]] before Rome was a power of any importance. What the Romans added, probably in the third or second century BC, was a new ingredient.",
+        "The ingredient was volcanic [[1|ash]] from the beds that lie around the Bay of Naples, especially near the modern town of Pozzuoli. Ordinary lime mortar hardens slowly, and only where the air can reach it. Lime mixed with this ash behaved quite differently: the two reacted chemically with water and set hard, even when completely submerged. Vitruvius, an architect who [[10|wrote a handbook on building in the first century BC]], marvelled at the result and gave recipes for it: one part of lime to three of ash for work on land, and a richer mixture of one to two for work in the sea. Into this mortar the builders packed lumps of stone or broken brick. Unlike modern concrete, which is poured into moulds as a liquid, the Roman material was laid by hand, a layer at a time, and beaten down firmly.",
+        "The finest thing made in this way is the Pantheon, the temple in Rome completed in about AD 126 under the emperor Hadrian. Its dome is 43 metres across, and [[11|no dome of unreinforced concrete built since has exceeded it]]. Concrete is strong when it is squeezed and weak when it is stretched, and a dome keeps almost all of its material squeezed. The builders also made the structure lighter as it rose by changing the stone mixed into the concrete: dense travertine at the foot of the walls, lighter tuff and brick higher up and, in the highest part of the dome, [[6|pumice]], a stone so full of gas bubbles that it floats. The shell itself thins from more than six metres at its base to little more than one near the top.",
+        "It was in the sea, however, that the material did what no other could. Wooden frames were sunk on the seabed and filled with the mixture. In the first century BC [[7|King Herod]] of Judaea used the method to create a huge artificial harbour at Caesarea and had the ash shipped all the way from Italy for the purpose. The Roman writer Pliny observed that structures of this kind became a single mass of stone once the waves had covered them, and grew stronger every day. Modern analysis has shown that he was right. Sea water seeping through the concrete slowly dissolves part of the ash, and from the solution new [[5|crystals]] grow in the spaces, binding the whole more tightly together as the centuries pass. Modern concrete, by contrast, is steadily weakened by the sea.",
+        "When the western half of the Roman empire collapsed in the fifth century AD, great building projects came to an end and the trade in ash with them. [[12|Medieval builders went back to plain lime mortar]]. Copies of Vitruvius's handbook survived in the libraries of monasteries, but few people had a reason to try his recipe, and interest returned only in the eighteenth century. In the 1750s the English engineer John Smeaton, looking for a mortar for a lighthouse on a rock swept by the sea, found that limestone containing clay gave a lime that would harden under water.",
+        "The decisive step came in [[8|1824]], when Joseph Aspdin, a bricklayer from the north of England, patented a product made by burning a mixture of powdered limestone and [[2|clay]] and grinding the result. He named it Portland cement because he thought that, once set, it looked like the pale stone quarried at Portland on the south coast. By the 1840s other manufacturers had improved it by burning the mixture at far higher temperatures, and it has been the binding material in nearly all concrete ever since.",
+        "Modern concrete has clear advantages. It hardens within days, where the Roman kind took far longer, and it will bear loads several times greater. Since the later nineteenth century it has also been strengthened with bars of [[3|steel]], which resist the stretching forces that concrete alone cannot. This is what makes possible the flat floors and long beams of today's buildings; the Romans, with nothing of the kind, had to rely on arches, vaults and domes. Yet the bars are also the weak point. Water and salt reach them through fine cracks, and the [[4|rust]] that forms occupies more room than the steel it replaces, so that the concrete is split from within. Roman concrete has nothing inside it that can decay in this way.",
+        "There is a further reason for the present interest in the old recipe. The manufacture of cement, which requires far greater heat than Roman lime ever did, accounts for roughly eight per cent of the carbon dioxide released by human activity. Roman concrete also contains small white lumps of lime, which were [[13|long dismissed as the result of careless mixing]]. A study published in 2023 by researchers at the Massachusetts Institute of Technology argued that the lumps are there for a purpose. When a crack opens and water enters, lime from the nearest lump dissolves and then hardens again inside the crack, closing it. A concrete that repaired itself would need replacing less often, and that, rather than any return to domes and arches, is what today's engineers hope to learn from Rome."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 5,
+          "layout": "table",
+          "title": "Roman and modern concrete compared",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Feature", "Roman concrete", "Modern concrete"],
+            ["What binds it", "lime combined with volcanic {1}", "cement produced by heating limestone together with {2}"],
+            ["How it is put in place", "pressed down by hand, one layer after another", "poured while liquid"],
+            ["Resisting forces that pull", "nothing added, so builders depended on curved shapes", "bars of {3} set inside it"],
+            ["Main weakness", "slow to harden and able to carry less weight", "broken open from inside by {4}, which takes up extra space"],
+            ["In sea water", "made stronger by {5} that form gradually", "gradually weakened"]
+          ],
+          "answers": { "1": ["ash"], "2": ["clay"], "3": ["steel"], "4": ["rust"], "5": ["crystals"] }
+        },
+        {
+          "type": "gap",
+          "from": 6,
+          "to": 8,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "Which stone was mixed into the concrete at the top of the Pantheon's dome? {6}",
+            "Which ruler had a port built with material brought by sea from Italy? {7}",
+            "In which year was the cement used in most concrete today first patented? {8}"
+          ],
+          "answers": { "6": ["pumice"], "7": ["King Herod", "Herod"], "8": ["1824"] }
+        },
+        {
+          "type": "tfng",
+          "from": 9,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 9, "text": "The use of lime in building began with the Romans.", "answer": "FALSE" },
+            { "q": 10, "text": "Vitruvius's handbook was widely read by the builders of his own time.", "answer": "NOT GIVEN" },
+            { "q": 11, "text": "The dome of the Pantheon is still the largest ever made of concrete without reinforcement.", "answer": "TRUE" },
+            { "q": 12, "text": "Builders in medieval Europe continued to make concrete in the Roman way.", "answer": "FALSE" },
+            { "q": 13, "text": "The pale lumps in Roman concrete were for many years thought to be a sign of poor workmanship.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The day of two noons",
+      "intro": "How the railways taught the world to keep the same time",
+      "letters": true,
+      "paras": [
+        "Until the middle of the nineteenth century the question 'What time is it?' had as many answers as there were towns. Noon was the moment at which the sun stood highest in the sky, and because the sun reaches that point later the further west one goes, the clocks of Bristol ran about ten minutes behind those of London, and the clocks of Plymouth about sixteen. Nobody was troubled by this. A journey by stagecoach between two cities lasted many hours, and travellers simply put their watches right when they arrived.",
+        "The railway destroyed this easy arrangement. [[14|A train could cross the country in a few hours, and it was impossible to print a timetable that made sense if every station along the line kept a time of its own.]] There was danger as well as inconvenience, since an error of a few minutes could put two trains on the same stretch of track. In November 1840 the Great Western Railway ordered that London time be kept at all its stations. Other companies followed, and in 1847 the Railway Clearing House, the body through which the companies managed their common business, recommended Greenwich time, the time of the Royal Observatory just outside London, for every line in the country. Within a year nearly all had adopted it. No law required them to do so.",
+        "A single time was of little use, however, unless every station could find out what it was. At first watches set in London were carried down the line by the guards of trains and shown to each station master in turn. The lasting solution was the electric telegraph, whose wires already ran beside the tracks. [[15|From 1852 a clock at the Royal Observatory sent regular signals along those wires to railway stations and post offices]], and for the first time the hour could travel faster than any train. Within three years the great majority of the public clocks in Britain were showing Greenwich time.",
+        "Not everybody was pleased. To many townspeople it seemed absurd, even insulting, to be told that noon had arrived when the sun plainly said otherwise. In Bristol [[21|the clock on the Exchange was given a second minute hand]], so that it showed the town's own time and the railway's together; it has both to this day. [[16|The law, meanwhile, had not caught up.]] In 1858 a man lost a case in Dorchester because he was not in the courtroom when the hearing opened at ten o'clock by Greenwich time. He appealed, and [[23|the judges decided that he had in fact been punctual]], since the time that counted in law was that of the town. Not until 1880 did Parliament make Greenwich time the legal time of Great Britain.",
+        "In North America the problem was on a far greater scale. [[17|By the early 1880s the railroads of the United States were run by about fifty different times]], each company generally using that of the city where it had its headquarters, and the station at Pittsburgh needed six clocks. A school principal, Charles Dowd, proposed in 1870 that the country be divided into broad zones exactly one hour apart, and spent years urging the idea on the companies without success. The scheme finally adopted was the work of William Allen, an engineer who edited the national guide to railway timetables. His zones resembled Dowd's, but their boundaries ran through the junctions where lines already met and not along straight lines on the map. On Sunday 18 November 1883, remembered as 'the day of two noons', station clocks across the continent were reset. Once more the change was made by the companies, and Congress did not put it into law until 1918. Most cities fell into line at once, though [[22|Detroit went on using its own local time until 1905]].",
+        "What remained was to join these national systems together, and that required a line from which all the others could be counted. Each seafaring nation measured from a line of its own, usually one that passed through its capital. The loudest voice for reform was that of Sandford Fleming, a Scottish-born engineer who had built railways in Canada and who is said to have taken up the cause after a misprinted timetable made him miss a train in Ireland. In October 1884, at the invitation of the United States government, delegates from twenty-five countries met in Washington. [[18|The line through Greenwich was chosen by twenty-two votes to one]], with France and Brazil declining to vote either way. The argument that carried the day was a practical one: [[25|nearly three quarters of the world's shipping already used charts based on Greenwich]]. [[26|The conference drew up no zones of its own]], and its resolutions were recommendations which no government was obliged to follow.",
+        "Many took their time. Germany adopted a single time in 1893, [[24|after an elderly field marshal, Helmuth von Moltke, had warned its parliament that the several times kept by German railways would hamper the movement of troops]]. France held out until 1911, and even then [[20|its law spoke not of Greenwich but of 'Paris mean time, delayed by nine minutes and twenty-one seconds']], which came to exactly the same thing. By then the nature of the change was clear. Within a single lifetime, [[19|time had ceased to be something each community read from the sky above it and had become something that people agreed among themselves]]: a convention, fixed first by private companies and only afterwards by states. Today's clocks take their time from atomic standards and satellites, and few of their owners could say when the sun is highest over their own town."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 19,
+          "options": [
+            "A proposal that the railways turned down",
+            "Choosing a starting point for the whole world",
+            "Opposition shown in public and tested in court",
+            "Accidents that forced the government to act",
+            "Dozens of times replaced in a single day",
+            "How the correct time reached distant places",
+            "Late converts, and what the change really meant",
+            "A faster form of travel makes the old system unworkable",
+            "The scientific case for measuring time by the sun"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph B", "answer": "viii" },
+            { "q": 15, "text": "Paragraph C", "answer": "vi" },
+            { "q": 16, "text": "Paragraph D", "answer": "iii" },
+            { "q": 17, "text": "Paragraph E", "answer": "v" },
+            { "q": 18, "text": "Paragraph F", "answer": "ii" },
+            { "q": 19, "text": "Paragraph G", "answer": "vii" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 20,
+          "to": 24,
+          "lead": "Look at the following statements (Questions 20–24) and the list of places below. Match each statement with the correct place, A–F.",
+          "boxTitle": "List of Places",
+          "options": ["Bristol", "Dorchester", "Pittsburgh", "Detroit", "France", "Germany"],
+          "items": [
+            { "q": 20, "text": "The wording of its official time avoided any mention of a foreign rival.", "answer": "E" },
+            { "q": 21, "text": "A public timepiece there was altered so that two times could be read from it.", "answer": "A" },
+            {
+              "q": 22,
+              "text": "Unlike most cities in its country, it kept its old time for more than twenty years after the railways changed.",
+              "answer": "D"
+            },
+            { "q": 23, "text": "A legal dispute that began there established that the old time was still the lawful one.", "answer": "B" },
+            { "q": 24, "text": "The case for a single time was made there on military grounds.", "answer": "F" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about the Washington conference of 1884 are made in the passage?",
+          "options": [
+            "It was held because the railway companies had asked for it.",
+            "Its choice was influenced by the maps that most sailors were already using.",
+            "All the countries represented supported the same line.",
+            "It did not itself divide the world into time zones.",
+            "France refused to send anyone to take part."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The man who moved the continents",
+      "intro": "Alfred Wegener's theory of continental drift was rejected for half a century. What does its history tell us about the way science changes its mind?",
+      "paras": [
+        "In the version of the story told in most textbooks, Alfred Wegener is the lonely genius who saw that the continents move, was mocked for it by a narrow-minded establishment, and was proved right only after his death. The story is true as far as it goes. [[27|What it leaves out, however, is the most instructive part]]: Wegener's critics were not fools, and on one matter of real importance it was they who were right and he who was wrong.",
+        "Wegener was not a geologist. He had trained as an astronomer in Berlin and made his career in meteorology. [[37|By the time he addressed a meeting of geologists in Frankfurt in January 1912, he had also spent two winters with an expedition in Greenland.]] What he told that meeting was that the continents had once formed a single mass of land, which had broken up, and that the pieces had been drifting apart ever since. Three years later he set the idea out in a book, 'The Origin of Continents and Oceans', which he revised three times.",
+        "[[38|That the coastlines of South America and Africa would fit together had been remarked on ever since reasonably accurate maps existed]], and Wegener knew that the resemblance alone proved nothing. What impressed him was how much else matched across the join. [[32|Fossils of Mesosaurus, a small reptile of lakes and rivers, are found in southern Africa and in eastern South America and nowhere else]], and a freshwater animal does not swim an ocean. Belts of ancient rock that stop at one coast seemed to start again on the other, and ice sheets had left their marks in parts of Africa that are now tropical. Wegener compared the continents to the pieces of a torn newspaper: [[28|if the edges fit and the lines of print run straight across from one piece to the next]], there is little choice but to conclude that the pieces were once a single sheet.",
+        "Geologists already had an explanation for the fossils. They supposed that strips of dry land had once connected the continents and had afterwards sunk beneath the sea. Wegener's reply was that this was physically impossible. It was by then accepted that [[33|the continents are made of lighter rock than the ocean floor and rest on the denser material beneath much as an iceberg rests in water]]; a land bridge could no more sink than a cork could. Here he was right.",
+        "It was when he tried to say what moved the continents that Wegener ran into trouble. He suggested that the spinning of the Earth and the pull of the sun and moon might be responsible. The British geophysicist Harold Jeffreys calculated that these forces were far too feeble, and pointed out that a continent could not possibly plough its way through the rigid rock of the sea bed. [[29|Both criticisms were sound.]] Nor did Wegener help his cause by announcing that Greenland was moving away from Europe by many metres a year, [[34|a figure that rested on unreliable readings of longitude]] and was enormously too large. Yet the reception he received went beyond reasoned objection. At a meeting held in New York in 1926 most of the speakers were hostile, and one American geologist complained that if Wegener were to be believed, [[30|everything learned in the previous seventy years would have to be forgotten and the science begun again]]. That is a statement not about the evidence but about the cost of accepting it.",
+        "Wegener was not without allies. In South Africa [[39|Alexander du Toit gathered many further correspondences between the rocks of his own country and those of South America]]. In Britain, Arthur Holmes proposed in about 1930 that slow currents of heat in the Earth's interior might carry the continents along. [[35|It was an idea close to the modern one, but at the time there was no means of testing it.]] Wegener did not live to take part in the debate. In November 1930, shortly after his fiftieth birthday, he died on the Greenland ice sheet while returning from a research station far inland.",
+        "Vindication came from a place that nobody in his lifetime had been able to examine: the floor of the ocean. Surveys in the 1950s revealed a chain of mountains running down the middle of the Atlantic. In 1962 the American geologist Harry Hess proposed that new sea floor is created at such ridges and spreads away from them on both sides. A year later two British scientists, Frederick Vine and Drummond Matthews, showed that the rocks on either side of a ridge carry matching stripes of magnetism, [[36|a record of the repeated reversals of the Earth's magnetic field made as each strip of new floor was formed]]. [[40|By the end of the 1960s the theory of plate tectonics was accepted almost everywhere.]] Continents do not plough through the sea bed, just as Jeffreys had insisted; the two travel together, as parts of the same rigid plates.",
+        "The lesson is not simply that the experts ought to have listened. To ask how the continents could move was reasonable, and the answer Wegener offered was mistaken. But his opponents made an error of their own, and a more serious one. Unable to see how the continents could have moved, they concluded that they had not, and so felt free to explain away the fossils, the rocks and the traces of ice. [[31|Evidence that something has happened does not cease to be evidence because nobody can yet say how it happened.]] What finally settled the question, moreover, was not that the old arguments were put more persuasively, but that new observations arrived which only a moving Earth could explain."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer suggest about the usual account of Wegener's career?",
+              "options": [
+                "It exaggerates the hostility that he met with.",
+                "It is accurate but omits what is most worth knowing.",
+                "It was largely created by his supporters after he died.",
+                "It gives him credit for ideas that belonged to others."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "Wegener's comparison with a torn newspaper was intended to show that",
+              "options": [
+                "the outlines of two continents were enough to prove his case.",
+                "much of the evidence had been destroyed in the course of time.",
+                "earlier scientists had failed to read the evidence with care.",
+                "the strength of his case lay in features that continued from one continent to another."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "What is the writer's opinion of the objections raised by Harold Jeffreys?",
+              "options": [
+                "They were justified.",
+                "They depended on calculations that later proved faulty.",
+                "They were directed mainly at the fossil evidence.",
+                "They arose from a dislike of Wegener as an outsider."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "The writer mentions the complaint made at the 1926 meeting in order to show that",
+              "options": [
+                "American geologists had examined the evidence more closely than others.",
+                "Wegener had failed to present his theory clearly.",
+                "some of the resistance came from an unwillingness to give up established knowledge.",
+                "the theory had altered a great deal between one edition and the next."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "Which of the following best expresses the writer's main point in the final paragraph?",
+              "options": [
+                "The lack of an explanation is not a good reason for setting evidence aside.",
+                "Scientists should not be asked to explain how their theories work.",
+                "Outsiders are more likely than specialists to make important discoveries.",
+                "Wegener's opponents were right to wait until the theory was complete."
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 32,
+          "to": 36,
+          "options": [
+            "was similar to present-day thinking but could not be checked when it was put forward.",
+            "was taken by critics as proof that he lacked proper training.",
+            "was difficult to account for if an ocean had always separated the two regions.",
+            "was welcomed by most North American geologists in the 1920s.",
+            "was inconsistent with what was known about the relative weight of different rocks.",
+            "was produced as fresh rock formed while the planet's magnetic field kept changing direction.",
+            "was derived from measurements that could not be trusted.",
+            "was first noticed by a scientist working in the southern hemisphere."
+          ],
+          "items": [
+            { "q": 32, "text": "The distribution of Mesosaurus fossils", "answer": "C" },
+            { "q": 33, "text": "The theory of sunken land bridges", "answer": "E" },
+            { "q": 34, "text": "Wegener's estimate of the speed at which Greenland was moving", "answer": "G" },
+            { "q": 35, "text": "Holmes's suggestion about movement inside the Earth", "answer": "A" },
+            { "q": 36, "text": "The striped pattern found on the sea bed", "answer": "F" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 37,
+          "to": 40,
+          "mode": "TRUE",
+          "items": [
+            { "q": 37, "text": "Wegener had taken part in polar exploration before he first presented his theory.", "answer": "TRUE" },
+            { "q": 38, "text": "Wegener was the first person to point out that Africa and South America have similar outlines.", "answer": "FALSE" },
+            { "q": 39, "text": "Du Toit and Wegener carried out research together.", "answer": "NOT GIVEN" },
+            { "q": 40, "text": "Plate tectonics became generally accepted less than ten years after Hess made his proposal.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    }
+  ]
+}

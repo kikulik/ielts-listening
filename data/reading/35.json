@@ -1,0 +1,244 @@
+{
+  "id": 35,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The emperor's army of clay",
+      "letters": true,
+      "paras": [
+        "In the spring of 1974 the farmers of a village in Lintong district, some thirty-five kilometres east of the Chinese city of Xi'an, were suffering from a [[1|drought]]. Hoping to reach water, a group of them began to dig a well at the edge of their fields. A few metres down, their spades met something hard: not rock but fired clay, the broken head and body of a life-sized human figure, with a scatter of bronze arrowheads beside it. Archaeologists arrived that summer. What the farmers had struck was the corner of an enormous pit, and the pit contained an army.",
+        "The army belonged to the man buried nearby. Ying Zheng became king of the state of Qin in 246 BC, at the age of thirteen. By 221 BC he had conquered the six rival states and declared himself Qin Shi Huang, the First Emperor of a united China. He ruled it with a passion for uniformity: [[8|weights, measures, coinage, the written script and even the width of cart axles were made the same]] throughout the empire. Work on his tomb had begun soon after he came to the throne and was still going on when he died in 210 BC. The historian Sima Qian, writing about a century later, claimed that 700,000 men had laboured on it, and described a burial chamber in which [[2|mercury]] was made to flow like the rivers and the sea beneath a ceiling showing the heavens, while [[3|crossbows]] stood ready to shoot any intruder. Of soldiers made of clay, however, he said not a word, and nobody in 1974 had any reason to expect them.",
+        "The pits lie about a kilometre and a half east of the emperor's burial mound. Three of them hold figures. Pit 1, by far the largest, is some 230 metres long and 62 metres wide. Here the infantry stand in battle order in long corridors separated by walls of rammed earth. The corridors were floored with brick and roofed with [[4|timber]], over which mats and a thick layer of soil were laid. Pit 2 holds archers, cavalry and war chariots, while Pit 3, the smallest, has fewer than seventy figures and seems to represent not a fighting unit but the army's [[5|headquarters]]. Altogether there are thought to be about 8,000 soldiers, most of them still under the ground. Within a few years of the emperor's death his dynasty was overthrown, and blackened remains show that the roofs of the larger pits were set on fire, an act traditionally blamed on the rebel armies. The roofs collapsed onto the figures, and almost every warrior now on display has had to be pieced together from fragments.",
+        "Producing thousands of life-sized figures in a few decades called for something close to a factory system. The [[10|legs]] of each soldier are solid, since they had to bear the weight of everything above; the torso is hollow, built up from coils of clay; the head, arms and hands were made separately and attached afterwards, the heads and hands being formed in moulds. Then a coat of finer clay was spread over each head, and in it craftsmen modelled by hand the ears, moustaches, beards and elaborate knots of hair, so that no two faces are quite alike. Rank is shown by dress and headgear, and also by height: ordinary soldiers stand about 1.8 metres tall, the officers are somewhat taller and the [[11|generals]] tallest of all. Many figures carry, stamped or scratched in an inconspicuous place, the name of the foreman whose team made them. [[6|These were not signatures of pride but a means of control: if a figure was faulty, the officials knew whom to punish.]]",
+        "The warriors that visitors see today are the dull grey-brown of the clay itself, but they were originally brightly painted. Each finished figure was coated with lacquer, made from the sap of a tree, and over this went pigments in red, green, blue, pink and white. The most remarkable is a compound of barium and copper that does not occur in nature and had to be manufactured; it is known as [[12|Chinese purple]]. Unfortunately, after more than two thousand years in damp soil the lacquer cannot survive drying. [[9|Exposed to the air, it begins to curl within minutes and then flakes away]], taking the colours with it. Most of the figures unearthed in the 1970s lost their paint before anyone understood what was happening. Conservators have since developed chemical treatments that hold the lacquer in place, but the process is slow, and it is one reason why the bulk of the army has been left where it lies.",
+        "The soldiers were armed with real weapons: bronze swords, spearheads, crossbow triggers and some [[13|40,000]] arrowheads have been recovered, though the wooden shafts and bows have rotted away. Many blades emerged bright and sharp, and traces of chromium on their surfaces led to the claim that Qin smiths had discovered a method of rust-proofing. A study published in 2019 disagreed: the chromium had come from lacquer on the weapons' wooden fittings, and the metal owed its condition chiefly to the fine, slightly alkaline soil in which it lay. The greatest question, meanwhile, remains under the burial mound, which has never been opened. [[7|Tests have found unusually high levels of mercury in its soil, which suggests that Sima Qian's account was not pure invention.]] The Chinese authorities have said that the chamber will stay sealed until its contents can be properly protected. Having watched the colours of the warriors disappear, archaeologists are in no hurry to repeat the experience on a larger scale."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 5,
+          "layout": "notes",
+          "title": "The First Emperor's tomb complex",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The discovery",
+            "- 1974: made by villagers who were searching for water during a {1}",
+            "# The tomb, as an early historian described it",
+            "- flowing {2} stood for rivers and the sea",
+            "- {3} were set up as a defence against robbers",
+            "# The pits",
+            "- Pit 1: foot soldiers in passages that once lay under a roof of {4}, mats and earth",
+            "- Pit 3: the smallest; probably meant to be the army's {5}"
+          ],
+          "answers": { "1": ["drought"], "2": ["mercury"], "3": ["crossbows"], "4": ["timber"], "5": ["headquarters"] }
+        },
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 6,
+          "to": 9,
+          "items": [
+            { "q": 6, "text": "a mention of a way of finding out who was to blame for poor work", "answer": "D" },
+            { "q": 7, "text": "evidence that lends support to a written description from ancient times", "answer": "F" },
+            { "q": 8, "text": "examples of things that a ruler made standard across his territory", "answer": "B" },
+            { "q": 9, "text": "an account of what happens to a coating when it dries out", "answer": "E" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 10,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+          "rows": [
+            "Which part of each figure's body has no empty space inside it? {10}",
+            "Which members of the army are represented by the largest figures? {11}",
+            "What name is given to the artificial colouring material used on the figures? {12}",
+            "Roughly how many arrow tips have archaeologists collected from the site? {13}"
+          ],
+          "answers": { "10": ["legs", "the legs"], "11": ["generals", "the generals"], "12": ["Chinese purple"], "13": ["40,000", "40000"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "What really happened at Hawthorne?",
+      "intro": "A set of factory experiments gave the social sciences one of their best-known terms. The evidence behind it is weaker than is often supposed.",
+      "paras": [
+        "On the western edge of Chicago, in the town of Cicero, stood the Hawthorne Works of the Western Electric Company, [[14|which made telephones and switching equipment for the Bell system]]. Between 1924 and 1932 this vast plant was the scene of a series of experiments that became the most famous in the history of management. The textbook version is brief: the workers studied produced more, not because of anything done to their conditions, but because somebody was paying attention to them. What actually happened was a good deal less tidy.",
+        "The research began with a question about lighting. The electrical industry, which helped to finance the work through the National Research Council, hoped to learn that brighter factories were more productive ones. In several departments the level of light was therefore raised and lowered in steps while output was counted. The results made little sense. Production went up when the lighting was improved, but it also went up among workers whose lighting had been left alone, and [[15|in some trials it went on rising when the lamps were dimmed]]. [[16|By 1927 the investigators had concluded]] that lighting was at most a minor influence on output, and that something else was at work.",
+        "To find out what, the company set up a longer and more closely controlled study. In April 1927 five women whose job was to assemble relays, small electrical switches, were moved from the factory floor into a separate room. An observer sat with them, and a machine recorded every relay that each woman completed. Over the next five years their conditions were altered in turn: rest pauses of various lengths were introduced, [[17|a mid-morning meal was provided by the company]], and the working day and week were shortened. Their pay was also recalculated, so that it depended on the output of their own small group instead of that of a department of a hundred. Within two years or so output had risen by almost a third. Most strikingly, when all the privileges were withdrawn for twelve weeks, weekly output remained far above the level at which it had started.",
+        "[[18|Elton Mayo, an Australian-born psychologist at the Harvard Business School, had not designed these experiments]]; he joined the project in 1928, but became its most influential interpreter. In his view neither rest nor money explained the result. The women had become a team; they were consulted about each change; and the observer treated them in a friendlier way than any foreman. Two further investigations seemed to him to point in the same direction. [[19|In a huge interviewing programme, some 20,000 employees were encouraged to talk freely about whatever troubled them at work.]] And in the bank wiring observation room, in 1931 and 1932, [[20|fourteen men were simply watched, with no change made to their conditions]]. They turned out to have their own idea of a fair day's work, and put pressure on any colleague who produced much more, or much less. For Mayo the lesson was that a factory is a social system, in which the informal group counts for more than the official rules. The studies ended in 1932, when the Depression brought heavy lay-offs at the plant.",
+        "[[21|The fullest account of the research, 'Management and the Worker', was published in 1939]] by Fritz Roethlisberger, a colleague of Mayo's at Harvard, and William Dickson of Western Electric. It helped to launch what came to be called the human relations movement. It was a reaction against the 'scientific management' of Frederick Taylor, which had treated the worker as an individual who responds chiefly to wages. Supervisors were now trained to listen, on the principle that a contented worker would be a productive one.",
+        "[[22|The phrase 'Hawthorne effect' itself did not appear until the 1950s]], and as it spread it took on a narrower meaning than anything Mayo had argued: that people behave differently when they know they are being studied. In this form it has travelled far beyond the factory. Anyone testing a new medicine or a new method of teaching is expected to ask whether an improvement is due to the treatment or merely to the attention that the participants have received.",
+        "From the 1960s, however, critics began to re-examine the original evidence, and found it thin. The relay assembly study involved [[24|only five people, with no comparison group]]. The Australian psychologist Alex Carey pointed out in 1967 that [[23|two of the five had been removed from the room after eight months]], accused of talking too much, and exchanged for two faster women. In 1974 H. M. Parsons observed that the women were regularly informed of their own output and were paid according to it, a familiar recipe for improvement that needs no special effect to explain it.",
+        "The lighting experiments fared no better. In 2011 the economists Steven Levitt and John List published an analysis of the original lighting data, [[25|which they had tracked down in archives after it had long been thought lost]]. They noticed that the lamps had always been changed on a Sunday, when the plant was closed. Output on the following Monday was duly higher than on the Saturday before; but [[26|it rose on Mondays in ordinary weeks too]]. Some trace of an effect of being observed survived their analysis, but it was far weaker than legend suggested, and studies elsewhere indicate that such effects vary greatly from case to case. The Hawthorne effect, in other words, may well be real; the experiments that gave it its name are poor evidence for it. Their lasting contribution was perhaps a different one: they persuaded a generation of managers that the people they employed were worth listening to."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 14,
+          "to": 18,
+          "mode": "TRUE",
+          "items": [
+            { "q": 14, "text": "The Hawthorne Works produced goods for use in telephone networks.", "answer": "TRUE" },
+            { "q": 15, "text": "In the lighting study, workers always produced less when the level of light was lowered.", "answer": "FALSE" },
+            { "q": 16, "text": "The findings of the lighting study were made public in 1927.", "answer": "NOT GIVEN" },
+            { "q": 17, "text": "At one stage the women in the relay assembly study were given food by their employer.", "answer": "TRUE" },
+            { "q": 18, "text": "The relay assembly study was planned by Elton Mayo.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 19,
+          "to": 22,
+          "options": [
+            "led to a lasting rise in the amount produced.",
+            "was invented long after the research had come to an end.",
+            "gave thousands of employees the chance to voice their complaints.",
+            "assumed that workers cared chiefly about what they earned.",
+            "kept a group of men under observation without altering anything.",
+            "offered the most complete description of what the researchers had done.",
+            "was abandoned because supervisors objected to it."
+          ],
+          "items": [
+            { "q": 19, "text": "The interviewing programme", "answer": "C" },
+            { "q": 20, "text": "The bank wiring study", "answer": "E" },
+            { "q": 21, "text": "The book by Roethlisberger and Dickson", "answer": "F" },
+            { "q": 22, "text": "The expression 'Hawthorne effect'", "answer": "B" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO of the following criticisms of the relay assembly study are mentioned by the writer?",
+          "options": [
+            "Its records of output were inaccurate.",
+            "Some of those taking part were replaced while it was going on.",
+            "The women were not told how much they had produced.",
+            "The number of people studied was very small.",
+            "It did not last long enough to justify firm conclusions."
+          ],
+          "answer": ["B", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about the work of Levitt and List are made by the writer?",
+          "options": [
+            "They used records that were believed to have disappeared.",
+            "They repeated the lighting experiments in a present-day factory.",
+            "They found that changes in lighting had a powerful effect.",
+            "They concluded that being watched never influences behaviour.",
+            "They showed that output regularly increased at the start of the week."
+          ],
+          "answer": ["A", "E"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Planets of other suns",
+      "paras": [
+        "Until the 1990s the only planets known to science were those circling the Sun. That other stars had planets too was only an assumption. The first planets confirmed beyond the solar system, in 1992, were of a kind nobody had predicted: [[27|they circled a pulsar, the tiny, collapsed remnant of a star that had exploded]]. Then, in October 1995, Michel Mayor and Didier Queloz of the University of Geneva reported that 51 Pegasi, an ordinary star much like the Sun, had a companion at least half as massive as Jupiter.",
+        "Mayor and Queloz had not seen the planet, which is lost in the glare of its star; they had inferred it. A star and its planet both circle their common centre of gravity; the star, being vastly heavier, moves only a little, but it does move. Seen from the Earth, it alternately approaches and retreats, and its light is shifted very slightly towards the blue and then towards the red. Measuring the shift gives the star's speed along the line of sight, its radial velocity. The technique has its limits. [[28|Because the tilt of the orbit is unknown, it supplies only the least mass that the planet can have]], and it is most sensitive to heavy planets close to their stars, which tug hardest.",
+        "What astonished everyone was the planet's orbit. It went round its star in just over four days, at about a twentieth of the Earth's distance from the Sun, far inside the orbit of Mercury. Other teams, some with instruments just as precise, had been searching for years. [[29|But they had assumed that planetary systems would resemble our own, in which the giant planets take a decade or more to complete a circuit]], and so they had been patiently accumulating observations instead of examining them for changes from one night to the next. An American group confirmed the Swiss result within days, and soon found further planets in measurements it had already made.",
+        "Such 'hot Jupiters', as they came to be called, were an embarrassment for theory. Planets were held to form in a disc of gas and dust around a young star, and a giant could grow only in the cold outer part of the disc, where water freezes and there is enough solid material to build a large core. The explanation now generally accepted is migration: the giants did form far out, and afterwards moved inwards. Nor are hot Jupiters typical. They orbit only about one Sun-like star in a hundred, and [[30|they dominated the early discoveries simply because they were the easiest things for the method to find]].",
+        "A second technique has since overtaken the first. If a planet's orbit happens to be seen edge-on from the Earth, the planet crosses the face of its star once in every circuit, an event called a transit, and [[31|blocks a little of its light]]: about one per cent for a planet as big as Jupiter, far less for one like the Earth. [[32|The depth of the dimming shows how large the planet is]]; if its mass has been measured as well, its density follows, and with it [[33|a good indication of whether it is made of rock or of gas]]. The drawback is geometrical. [[34|Only a small minority of orbits are tilted in the right way]], so a search must watch enormous numbers of stars without interruption. This is what the Kepler space telescope, launched in 2009, was built to do. For four years it stared at a single patch of sky, monitoring some 150,000 stars, [[35|until the wheels that held it steady failed]]. It found more than 2,600 planets, but its most important result was statistical: planets are at least as numerous as stars, and [[36|the commonest kind, between the Earth and Neptune in size, has no counterpart in our own system]].",
+        "Attention has since turned to the 'habitable zone', the range of distances from a star within which water could remain liquid on a planet's surface. It is a convenient idea but a crude one. On some estimates both Venus and Mars lie close to the edges of the Sun's zone, yet Venus, under a dense blanket of carbon dioxide, is hot enough to melt lead, while Mars, with hardly any air, is a frozen desert. [[37|What surrounds a planet matters as much as where it is.]] Moreover, many of the planets so far found in habitable zones belong to red dwarfs, small, dim stars whose zones lie very close in. [[38|Such stars produce violent flares]] that might strip a planet of its atmosphere. Whether air and water can survive in these conditions is not yet known.",
+        "Even an Earth-sized planet in the right place is therefore only a candidate. The next step is to examine its atmosphere. During a transit a tiny fraction of the starlight passes through the planet's air, and each gas removes its own characteristic colours. [[39|The James Webb Space Telescope, launched in 2021, has used this method to detect carbon dioxide and water vapour around giant planets]]; for small rocky ones the signal lies at the very limit of what it can measure. Interpretation is harder still. On the Earth, oxygen is a product of life, but [[40|it can also accumulate with no help from biology]], for instance when starlight splits water vapour and the hydrogen escapes into space. No single gas would settle the matter, and researchers look instead for combinations of gases that destroy one another unless both are continually renewed. Three decades of searching have shown that planets are commonplace. Whether life is commonplace too is a question that the instruments are only now beginning to be able to ask."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about the planets identified in 1992?",
+              "options": [
+                "Their existence was later disproved.",
+                "They belonged to an object quite unlike the Sun.",
+                "They were detected by the astronomers from Geneva.",
+                "Their discovery confirmed what theorists had forecast."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "Which limitation of the radial-velocity technique does the writer mention?",
+              "options": [
+                "It works only for stars that are about as bright as the Sun.",
+                "It requires the planet itself to be visible.",
+                "It finds distant planets more readily than close ones.",
+                "It cannot establish exactly how massive a planet is."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "According to the writer, other teams had failed to find the planet of 51 Pegasi because",
+              "options": [
+                "they did not expect a giant planet to travel round its star so quickly.",
+                "their equipment was less accurate than that of the Swiss astronomers.",
+                "they had chosen to study stars of a different type from the Sun.",
+                "they had given up their search some years earlier."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What point does the writer make about hot Jupiters?",
+              "options": [
+                "They are now thought to have formed in the places where they are found.",
+                "They have proved to be the most widespread type of planet.",
+                "Their large share of the first finds was a result of the technique in use.",
+                "They show that planets do not form in discs of gas and dust."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "summary",
+          "title": "Finding planets by their transits",
+          "options": ["temperature", "alignment", "fault", "brightness", "weight", "composition", "diameter", "rotation"],
+          "rows": [
+            "The transit method relies on the slight drop in a star's {31} that occurs when a planet passes in front of it. How great this drop is reveals the planet's {32}, and where the mass is known too, astronomers can judge its likely {33}. The weakness of the method is that it depends on the {34} of the orbit as seen from the Earth, which is rarely suitable, so very many stars have to be watched at once. The Kepler telescope did this for four years before a mechanical {35} brought its survey to an end."
+          ],
+          "answers": { "31": "D", "32": "G", "33": "F", "34": "B", "35": "C" }
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "TRUE",
+          "items": [
+            { "q": 36, "text": "The kind of planet that Kepler detected most often is also represented in the solar system.", "answer": "FALSE" },
+            {
+              "q": 37,
+              "text": "The cases of Venus and Mars indicate that a planet's distance from its star does not by itself decide the conditions on it.",
+              "answer": "TRUE"
+            },
+            { "q": 38, "text": "The flares given off by red dwarfs are more powerful than those of the Sun.", "answer": "NOT GIVEN" },
+            {
+              "q": 39,
+              "text": "The James Webb Space Telescope has identified particular gases in the atmospheres of large planets.",
+              "answer": "TRUE"
+            },
+            { "q": 40, "text": "The discovery of oxygen in a planet's atmosphere would prove that life exists there.", "answer": "FALSE" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": 36,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Help yourself: the rise of the self-service shop",
+      "paras": [
+        "At the beginning of the twentieth century, buying groceries in an American or European town meant standing at a counter. The customer read out a list, or handed it over, and an assistant fetched each item from the shelves behind him. Much of the stock arrived at the shop in bulk: sugar, flour, tea and biscuits came in sacks, chests and barrels, and had to be weighed out and wrapped for each customer. Many shops also delivered orders to the home and allowed regular customers to pay at the end of the month. The system was sociable, but it was slow, and it was expensive to run, since a shop needed enough assistants to cope with its busiest hour. Shoppers, for their part, had to take what they were given: [[1|they could seldom examine the goods beforehand]], and prices were often not displayed at all.",
+        "The man who did most to change this was Clarence Saunders. Saunders left school at fourteen to work in a general store and later became a salesman for a wholesale grocery firm in Tennessee. He came to believe that small grocers failed so often because of two things: [[2|the debts of customers who never paid, and the wages of the staff needed to serve them]]. His remedy was radical. He would sell for cash only, make no deliveries, and let the customers do the assistants' work themselves.",
+        "The first Piggly Wiggly store opened in Memphis, Tennessee, in September 1916. Its layout was unlike anything shoppers had seen. They entered through a turnstile, picked up a basket and followed a single winding path between the shelves; since there was no other way through, [[3|everyone walked past everything the shop sold]] before reaching the cashier at the far end. Every item carried a tag showing its price, so that no assistant was needed to answer questions. Saunders was granted a patent for his 'self-serving store' in [[5|1917]], and he allowed other shopkeepers to open Piggly Wiggly stores under licence. By 1923 there were more than 1,200 of them.",
+        "Saunders himself did not enjoy his success for long. In 1923, after a battle with Wall Street speculators over the price of Piggly Wiggly shares, he lost both his fortune and control of the company. He went on inventing. His most ambitious project, a shop called Keedoozle, opened in 1937: customers chose goods from samples displayed behind glass, and machinery carried their orders to the checkout on moving belts. [[4|The equipment broke down too often for the idea to survive]], but the principle of a shop without sales assistants, which he had established twenty years earlier, was by then beyond challenge.",
+        "Self-service made shops cheaper to run; it did not, at first, make them bigger. That step was taken by Michael Cullen, a manager with the Kroger grocery chain. In 1930 Cullen wrote to the company's head office proposing enormous stores, placed away from town centres where rents were low and selling at very low prices. He received no answer, resigned, and that August opened King Kullen in a former [[6|garage]] in New York. It was several times the size of an ordinary grocer's, it offered free [[7|parking]], and its low prices suited customers whose incomes had been cut by the Depression. It is generally regarded as the first supermarket.",
+        "One limit remained: a shopper stopped buying when the basket became too heavy to carry. Sylvan Goldman, who owned the Humpty Dumpty chain in Oklahoma City, is said to have found the answer while looking at a folding [[8|chair]] in his office. He built a metal frame on wheels that held two wire baskets, one above the other, and in June 1937 he placed these trolleys in his stores. To his dismay, almost nobody touched them. Men were afraid of looking weak, and women remarked that they had pushed enough prams already. Goldman's solution was to hire men and women of various ages to wheel trolleys around the store as if they were shopping. The trick worked. In 1946 Orla Watson of Kansas City improved the design with a hinged rear panel, so that one trolley could be pushed inside another and a whole row of them occupied very little [[9|space]].",
+        "Two machines completed the change. A family with a refrigerator [[10|no longer needed to buy fresh food every day]], and a family with a car could carry home a week's supplies at once. As both became common in the United States, supermarkets surrounded by car parks multiplied; by the end of the 1950s they accounted for most of the groceries sold in the country. Britain followed more slowly. Few households there owned either machine, and food rationing continued until 1954. [[11|The earliest British experiments with self-service were made by co-operative societies during the war]], when assistants were hard to find. The grocery firm Sainsbury's [[12|converted its Croydon branch in 1950]] after its future chairman, Alan Sainsbury, had gone to study American methods.",
+        "Self-service changed the goods as well as the shops. Nothing could be weighed out by an assistant, so food had to arrive already sealed in packets, tins and bottles of standard sizes. And with nobody behind a counter to recommend one product over another, [[13|the package itself had to do the persuading]]: its colours, its lettering and above all the maker's name had to be recognised in the second or two that a shopper's eye rested on the shelf. Shopkeepers, meanwhile, discovered that people who walk past everything buy things they had not planned to, and learned to put sweets beside the checkout. But few shoppers, once offered lower prices and the freedom to choose, went back to the counter."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 1,
+          "to": 4,
+          "items": [
+            {
+              "q": 1,
+              "stem": "What does the writer say about grocers' shops at the start of the twentieth century?",
+              "options": [
+                "Most of what they sold reached them already divided into packets.",
+                "Customers had little chance to inspect what they were buying.",
+                "People found them unfriendly places to visit.",
+                "Customers were expected to pay for everything immediately."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 2,
+              "stem": "Saunders concluded that many small grocers went out of business because",
+              "options": [
+                "the wholesale firms that supplied them charged too much.",
+                "they could not afford to take orders to people's homes.",
+                "they insisted on cash and so drove their regular customers away.",
+                "they were owed money and had a large wage bill."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 3,
+              "stem": "The route through the first Piggly Wiggly store meant that shoppers",
+              "options": [
+                "saw the whole of the stock.",
+                "were unable to leave without buying something.",
+                "finished their shopping more quickly than before.",
+                "had no need to ask what anything cost."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 4,
+              "stem": "The Keedoozle shop did not last because",
+              "options": [
+                "Saunders no longer had the money to pay for it.",
+                "customers wanted to handle goods before buying them.",
+                "its machinery could not be relied on.",
+                "other shops without assistants had already taken its customers."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 9,
+          "layout": "table",
+          "title": "Four men who changed the grocery shop",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Innovator", "What he introduced", "Further details"],
+            ["Clarence Saunders", "the first self-service grocery (Memphis, 1916)", "his design was legally protected from {5}"],
+            ["Michael Cullen", "the first supermarket, in a building once used as a {6}", "made no charge for {7}"],
+            ["Sylvan Goldman", "the shopping trolley, suggested by a {8} that could be folded", "ignored until he paid people to pretend to use it"],
+            ["Orla Watson", "trolleys that slide into one another (1946)", "a line of them takes up less {9}"]
+          ],
+          "answers": { "5": ["1917"], "6": ["garage"], "7": ["parking"], "8": ["chair"], "9": ["space"] }
+        },
+        {
+          "type": "tfng",
+          "from": 10,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 10, "text": "Owning a refrigerator allowed people to shop for food less often.", "answer": "TRUE" },
+            { "q": 11, "text": "Sainsbury's was the first British business to try self-service.", "answer": "FALSE" },
+            { "q": 12, "text": "The Croydon branch of Sainsbury's made more money after it was converted.", "answer": "NOT GIVEN" },
+            { "q": 13, "text": "In a self-service shop, packaging took over a job that shop staff had once done.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "How children come to speak",
+      "letters": true,
+      "paras": [
+        "By the age of five, a child brought up in an ordinary home understands several thousand words and uses most of the grammar of the language spoken around it. No one has given the child lessons. [[21|An adult who studies a foreign language for years, with a teacher and a textbook, seldom reaches the ease that any five-year-old shows]] in its mother tongue. How so much is learned, so young and from such informal teaching, has been disputed for well over half a century, and the dispute has turned on a single question: how much of language is already in the child before the first word is heard?",
+        "The first modern answer was: nothing at all. In 'Verbal Behavior', published in 1957, the Harvard psychologist B. F. Skinner treated speech as one more kind of behaviour, to be explained in the same way as the behaviour of the rats and pigeons with which he had made his name. A baby, Skinner proposed, produces sounds at random; when one of them resembles a word, the delighted parents respond with smiles and attention, and the sound becomes more likely to occur again. Imitation and reward, repeated on thousands of occasions, gradually shape babbling into words and words into sentences.",
+        "Two years later a young linguist, Noam Chomsky, reviewed Skinner's book in the journal 'Language' and left little of it standing. Children, he pointed out, constantly produce and understand sentences that they have never heard before, which cannot have been copied. The speech that reaches them, moreover, is [[16|full of hesitations, slips and unfinished sentences, yet from this faulty material]] every normal child arrives at the same intricate system. Their errors are revealing too. [[20|A child who says 'goed' or 'mouses' has heard no adult use those forms]]; the child has worked out a rule and applied it too widely. Chomsky's conclusion was that the basic design of grammar is inborn. Language, he held, grows in children much as an organ of the body grows, provided that there is some speech in the surroundings to set the process going.",
+        "If language is part of human biology, it might be expected to develop on a timetable, as walking does. In 1967 Eric Lenneberg argued exactly this. [[14|There is, he proposed, a critical period for language, beginning at about the age of two and closing at puberty]], after which a first language can no longer be acquired in the normal way. A much-discussed case seemed to support him. In 1970 a girl of thirteen, known as Genie, was discovered in California; she had been shut in a room for almost her whole life and had hardly been spoken to. With years of patient teaching she learned a large number of words, but she never mastered the grammar needed to combine them. [[22|Genie, however, had suffered so much besides silence that it is impossible to be sure what held her back.]] Firmer support has come from deaf people who first met sign language at different ages: those who began in early childhood sign more grammatically, even decades later, than those who began in their teens.",
+        "Not all researchers accept that grammar is inborn. Michael Tomasello has argued that Chomsky's theory credits small children with more than their speech reveals. If a two-year-old possessed abstract rules, a newly learned verb ought to be usable at once in every kind of sentence. In fact, Tomasello found, [[18|children at that age use each verb only in the patterns in which they have heard it]], and extend those patterns to other words cautiously, over many months. Grammar, on this view, is not present from the start but is assembled piece by piece out of remembered examples. What makes this possible, he argues, is a pair of abilities that are not specifically linguistic: a talent for detecting patterns, and the ability to share attention with another person and so to work out what a speaker has in mind.",
+        "Evidence that infants are powerful detectors of patterns had come in 1996 from an experiment led by Jenny Saffran. In flowing speech there are no gaps between words. How, then, does a baby discover where one word ends and the next begins? Saffran played eight-month-old infants a stream of nonsense syllables, produced by a [[24|synthesiser]] in a flat voice without pauses, which lasted just [[23|two minutes]]. Concealed in it were four invented 'words' of three syllables each. Within a word, the same syllables always came in the same order; between words, what came next could not be predicted. Tested afterwards, the infants listened for different lengths of time to the invented words and to unfamiliar combinations of the very same syllables. [[15|They had, in other words, been keeping count of which sounds tend to go together]]. The effect has since been found with [[19|musical notes in place of syllables]], which suggests a general mechanism of learning, not one reserved for language.",
+        "Yet counting is not the whole story, as work by Patricia Kuhl has shown. Kuhl arranged for American infants of nine months to spend twelve sessions with [[25|native speakers]] of Mandarin, who read to them and played with them. Tested afterwards on a distinction between two Mandarin sounds that English lacks, these babies did as well as infants brought up in Taiwan. Other groups saw and heard exactly the same speakers on [[26|video]], or heard their voices alone, and [[17|learned nothing whatever]]. A baby's brain, it seems, will do its counting only for a living person who responds. The argument about how much is inborn continues, but on one point there is now agreement: a child does not learn to speak by overhearing language, but by being spoken to."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "features",
+          "from": 14,
+          "to": 18,
+          "lead": "Look at the following claims (Questions 14–18) and the list of researchers below. Match each claim with the correct researcher, A–F.",
+          "boxTitle": "List of Researchers",
+          "options": ["B. F. Skinner", "Noam Chomsky", "Eric Lenneberg", "Michael Tomasello", "Jenny Saffran", "Patricia Kuhl"],
+          "items": [
+            { "q": 14, "text": "Only during a limited stage of life can a first language develop as it should.", "answer": "C" },
+            { "q": 15, "text": "Infants identify words by registering how regularly certain sounds occur side by side.", "answer": "E" },
+            { "q": 16, "text": "What children hear is too imperfect to be the only source of their knowledge of grammar.", "answer": "B" },
+            { "q": 17, "text": "Hearing a foreign language is of no use to a baby unless someone is actually present.", "answer": "F" },
+            { "q": 18, "text": "Small children are reluctant to put a word into kinds of sentence in which they have not met it.", "answer": "D" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 19,
+          "to": 22,
+          "items": [
+            { "q": 19, "text": "a reference to the same kind of learning taking place with sounds that are not speech", "answer": "F" },
+            { "q": 20, "text": "examples of mistakes which show that children are not simply copying", "answer": "C" },
+            { "q": 21, "text": "a contrast between children and people who take up a second language later in life", "answer": "A" },
+            { "q": 22, "text": "a reason for treating the evidence from one individual with caution", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 23,
+          "to": 26,
+          "layout": "summary",
+          "title": "Two experiments with infants",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "In Saffran's experiment, babies heard a continuous series of meaningless syllables for only {23}. The sounds, which were generated by a {24}, included some made-up words, and the babies' behaviour afterwards showed that they had noticed them. In Kuhl's study, babies who spent time in the company of {25} of Mandarin later recognised a difference between two sounds of that language. Babies who met the language only on {26}, or through sound alone, made no progress."
+          ],
+          "answers": { "23": ["two minutes"], "24": ["synthesiser", "synthesizer"], "25": ["native speakers"], "26": ["video"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The map that would not go away",
+      "intro": "Every flat map of the world distorts it. Does the most famous one deserve its bad reputation?",
+      "paras": [
+        "Peel an orange and try to press the skin flat on a table: it will tear or wrinkle, and no amount of care will prevent it. The same is true of the surface of the Earth, and in the 1820s the German mathematician Carl Friedrich Gauss proved that it must be so: [[27|a curved surface of this kind cannot be transferred to a plane without stretching or squeezing some part of it]]. A world map may show the shapes of countries correctly, or their relative areas, or distances or directions from a chosen point, but it cannot do all of these at once. Every mapmaker must therefore decide what to keep and what to give up, and the decision depends on what the map is for. It is in this sense that no map is neutral.",
+        "The most famous answer was given in 1569 by Gerardus Mercator, a Flemish mapmaker working in the German town of Duisburg. [[28|The long Latin title of his world map announced that it was designed for the use of navigators]], and it solved a problem they faced daily. The simplest way to sail to a distant port is to hold one compass bearing throughout the voyage. On the charts of the time, however, such a course did not appear as a straight line, so it could not easily be plotted. Mercator spaced the lines of latitude further and further apart towards the poles, in such a way that every course of constant bearing became straight. A navigator had only to join two ports with a [[36|ruler]], read off the angle and steer by it. [[29|Mercator himself left no account of his method]]; the mathematics was supplied thirty years later by an Englishman, Edward Wright.",
+        "[[30|Such a course is not the shortest route between two places]], which appears on Mercator's map as a curve, but simplicity mattered more to sailors, and by the eighteenth century the chart had become the standard for navigation at sea. The price of its convenience is paid in area. Because the map stretches the Earth more and more as it moves away from the equator, lands in high latitudes swell. Greenland looks about as large as Africa, which is in reality some fourteen times bigger.",
+        "The trouble began when the map left the ship. In the nineteenth century it was hung on classroom walls and printed in atlases as a general picture of the world, a purpose for which it had never been intended. Critics have since argued that it flattered the imperial powers of Europe by enlarging the northern lands at the expense of the tropics; many printed versions make matters worse by leaving out [[37|Antarctica]], so that the equator lies well below the middle of the sheet. [[31|Whether anyone intended this is doubtful: a rectangular map fits a page neatly, its coastlines were familiar, and habit did the rest.]]",
+        "The charge of deliberate bias was pressed hardest by Arno Peters, a German historian, who presented a map of his own at a press conference in 1973. On it, every country occupies a space in proportion to its true area, so that Africa and South America appear long and large, and Europe small. Peters [[32|described Mercator's map as a relic of the colonial age and offered his own as the just alternative, one which gave the poorer nations of the south their due]]. Aid agencies and church organisations took it up with enthusiasm and distributed it in very large numbers.",
+        "Professional cartographers were unimpressed. They pointed out that the projection was not new, having been described in 1855 by a Scottish clergyman, James Gall. They pointed out, too, that Peters had cured one distortion by introducing another: near the equator his continents are twice as tall, for their width, as they should be. The American cartographer Arthur Robinson compared them to 'wet, ragged, long winter [[38|underwear]] hung out to dry on the Arctic Circle'. [[33|On every technical point the cartographers were right. What they overlooked was that Peters had made the public ask a question which their own profession had long neglected]]: why this map and not another? In 1989 seven North American geographical organisations seemed to concede as much, [[34|urging publishers and broadcasters to stop using rectangular maps of the world altogether, Mercator's and Peters's alike]].",
+        "What such bodies favoured instead were compromises. Robinson had designed one himself in 1963, beginning not with a formula but with a picture of how the continents ought to look, and working out the mathematics afterwards. His projection, keeps neither areas nor angles exactly; [[35|it permits a little of every kind of error so that none becomes glaring]]. The National Geographic Society adopted it for its world maps in 1988 and replaced it ten years later with the Winkel Tripel, whose name refers to the three things it tries to balance: area, direction and [[39|distance]].",
+        "And yet Mercator has returned. When online maps appeared, their makers chose a version of his projection, and for sound reasons. A web map is used far more often to find a street than to compare continents, and Mercator's projection keeps angles true at every point, so that a crossroads looks like a crossroads wherever in the world it lies. It also allows the world to be cut into square [[40|tiles]] that fit together neatly at any scale. The accusation against him is therefore partly unjust. He drew an excellent map for one task; the fault lay with those who used it for another. The safest course is to look at more than one map, or better still at a globe, and to ask of each what it was made to do."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 31,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "With enough skill, a flat map of the world could be made free of distortion.", "answer": "NO" },
+            { "q": 28, "text": "Mercator made it plain what kind of user his map was meant for.", "answer": "YES" },
+            { "q": 29, "text": "Mercator had personal experience of finding his way at sea.", "answer": "NOT GIVEN" },
+            { "q": 30, "text": "A ship that keeps to a single compass bearing travels by the most direct route.", "answer": "NO" },
+            {
+              "q": 31,
+              "text": "The popularity of Mercator's map in schools can be explained without supposing a political purpose.",
+              "answer": "YES"
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 32,
+          "to": 35,
+          "items": [
+            {
+              "q": 32,
+              "stem": "What did Peters claim for his map?",
+              "options": [
+                "It was fairer to countries that Mercator's map had made to look small.",
+                "It showed the outlines of the continents more faithfully.",
+                "It had been produced with the help of aid agencies.",
+                "It could take the place of Mercator's map at sea."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 33,
+              "stem": "What is the writer's view of the way cartographers responded to Peters?",
+              "options": [
+                "It was driven mainly by dislike of someone from outside their field.",
+                "It exaggerated the faults in the shapes on his map.",
+                "It came too late to affect the success of his map.",
+                "It was accurate but failed to recognise what he had achieved."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 34,
+              "stem": "The organisations that issued a statement in 1989",
+              "options": [
+                "asked for Robinson's projection to be used in all atlases.",
+                "advised against every world map drawn as a rectangle.",
+                "defended the continued use of Mercator's map in schools.",
+                "condemned Peters's map but not Mercator's."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 35,
+              "stem": "What does the writer say about Robinson's projection?",
+              "options": [
+                "It was derived from a formula that earlier mapmakers had overlooked.",
+                "It shows areas correctly at the cost of distorting angles.",
+                "It accepts small inaccuracies of all kinds in order to avoid any large one.",
+                "It was created at the request of the National Geographic Society."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "On Mercator's map, a sailor could find the bearing for a voyage by laying a {36} between two harbours.",
+            "On many printed Mercator maps the northern half of the world takes up extra room because {37} is not included.",
+            "Arthur Robinson said that the continents on Peters's map reminded him of {38} left out to dry.",
+            "The Winkel Tripel projection is an attempt to limit errors in area, direction and {39}.",
+            "A form of Mercator's projection suits online maps partly because the world can be divided into {40}, all of one shape, which join up at every level of detail."
+          ],
+          "answers": { "36": ["ruler"], "37": ["Antarctica"], "38": ["underwear"], "39": ["distance"], "40": ["tiles"] }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": 38,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Florence Nightingale, statistician",
+      "paras": [
+        "Florence Nightingale is remembered as the 'Lady with the Lamp', the nurse who walked the wards of a military hospital at night, comforting wounded soldiers. The picture is not a false one, but it leaves out most of what mattered. Nightingale spent less than two years at the war and more than fifty at work afterwards, and it was in those later decades, armed with pen, paper and tables of figures, that she did the most to save lives.",
+        "She was born in 1820 in the Italian city of Florence, after which she was named to wealthy English parents. Her father, who held unusual views on the education of girls, taught his two daughters himself, and Florence showed a particular gift for mathematics. Her wish to become a nurse horrified the family. Nursing was then regarded as work for poor women with no other way of earning a living. She was past thirty before she got her way. In 1851 she spent some months training at a religious institution in [[1|Germany]], and two years later she took charge of a small hospital for women in London.",
+        "In 1854 Britain and France went to war with Russia, and the fighting centred on the Crimean peninsula. Sick and wounded British soldiers were carried by ship across the [[2|Black Sea]] to Scutari, on the Bosphorus opposite Constantinople, where a vast Turkish army barracks had been turned into a hospital. Reports in The Times revealed that men were dying there for lack of the most basic care, and the public was outraged. [[3|Sidney Herbert]], the minister in charge of the army's finances, who knew Nightingale socially, wrote asking her to take a group of nurses to Scutari. She arrived in November 1854 with a party of [[4|38]] women and found patients short of blankets, soap and clean clothing. The army's doctors at first wanted nothing to do with the newcomers, but a fresh wave of casualties soon left them no choice. Nightingale organised kitchens and a laundry, and bought supplies with money sent in by readers of The Times.",
+        "Yet her first winter at Scutari was a catastrophe. [[5|The death rate climbed month after month, reaching its peak in February 1855]], and most of the dead had been killed not by their wounds but by diseases such as typhus, cholera and dysentery. Nightingale blamed the state in which the men reached the hospital, starved, frozen and exhausted. In March 1855 [[6|a Sanitary Commission sent out from London]] found a further cause. The sewers beneath the building were choked with filth, the drinking water was polluted and the wards had almost no ventilation. Once the commission's engineers had dealt with these faults, the death rate fell sharply.",
+        "By the time the war ended in 1856 Nightingale was a national heroine, but she [[7|slipped home almost unnoticed, having declined the receptions planned in her honour]]. What she wanted was an inquiry. She won the support of Queen Victoria, and a Royal Commission on the health of the army was set up the following year. Nightingale was not a member of it, but she supplied much of its evidence, [[8|working closely with William Farr]], the country's leading medical statistician. The figures they assembled showed that deaths from disease in the war had far outnumbered deaths in battle, and that most of them need not have happened. More shocking still, [[9|even in peacetime soldiers living in barracks in England were dying at about twice the rate of civilian men of the same age]].",
+        "Nightingale knew that the politicians she had to convince would not read columns of numbers. Farr believed that statistics ought to be dry; she took the opposite view and turned the figures into pictures. The best known is a circular diagram published in 1858. It is divided into twelve wedges, one for each month of a year of the war, and the [[10|area]] of each wedge represents the number of deaths in that month. Deaths from wounds are coloured red, deaths from preventable disease [[11|blue]], and those from all other causes black. One colour so dominates the page that the message can be grasped at a glance. Nightingale did not invent the statistical chart, since William Playfair had published bar charts and pie charts decades earlier, but few before her had used one so effectively as a weapon in an argument. In the same year the Statistical Society of London elected her as its first female member.",
+        "The results were real. Barracks were rebuilt with better drainage, ventilation and water, an Army Medical School was founded, and the army began to keep proper medical records. Nightingale then turned to civilian hospitals. Finding that each one described its patients in its own way, so that no hospital could be compared with another, she drew up a standard [[12|form]] on which all of them could record their patients, illnesses and results, and an international congress of statisticians approved it in 1860.",
+        "Nursing was not forgotten. A school of nursing opened at St Thomas's Hospital in London in 1860, paid for out of a fund to which the [[13|public]] had contributed in gratitude for her work in the war. Nightingale, whose health had broken down soon after her return, was never able to teach there, and for much of the rest of her life she rarely left her home. The school's graduates nevertheless went on to run hospitals and train nurses in Britain and overseas, and her short book 'Notes on Nursing' sold widely. In 1907 she became the first woman to receive the Order of Merit. She died three years later, at the age of ninety."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "rows": [
+            "In which country did Nightingale first learn the work of a nurse? {1}",
+            "Which sea did injured soldiers have to cross on their way to the hospital at Scutari? {2}",
+            "Who invited Nightingale to lead a team of nurses to the war? {3}",
+            "How many nurses accompanied Nightingale to Scutari? {4}"
+          ],
+          "answers": { "1": ["Germany"], "2": ["Black Sea"], "3": ["Sidney Herbert", "Herbert"], "4": ["38"] }
+        },
+        {
+          "type": "tfng",
+          "from": 5,
+          "to": 9,
+          "mode": "TRUE",
+          "items": [
+            { "q": 5, "text": "A growing proportion of the patients at Scutari died during Nightingale's first months there.", "answer": "TRUE" },
+            { "q": 6, "text": "The Sanitary Commission went to Scutari because Nightingale had asked for it.", "answer": "NOT GIVEN" },
+            { "q": 7, "text": "When she came back to England, Nightingale attended public events held to celebrate her.", "answer": "FALSE" },
+            { "q": 8, "text": "Nightingale and Farr had already worked together before the war.", "answer": "NOT GIVEN" },
+            {
+              "q": 9,
+              "text": "When there was no war, soldiers based in England were more likely to die than other men of their age.",
+              "answer": "TRUE"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 10,
+          "to": 13,
+          "layout": "summary",
+          "title": "Nightingale's work after the war",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Nightingale's most famous diagram is a circle cut into twelve sections. How many soldiers died in a particular month is shown by the {10} of its section, and the colour {11} marks deaths from illnesses that could have been avoided. After the army had been reformed, Nightingale found that the records of ordinary hospitals could not be compared, and she designed a single {12} for all of them to fill in. The nursing school that opened in 1860 was financed by gifts of money from the {13}, although Nightingale herself was too unwell to teach in it."
+          ],
+          "answers": { "10": ["area"], "11": ["blue"], "12": ["form"], "13": ["public"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Remembering what never happened",
+      "intro": "Experiments on false memories have changed the way psychologists think about remembering.",
+      "paras": [
+        "Ask people how memory works and many will reach for the image of a recording: experiences are stored somewhere in the brain, and to remember is to play them back. On this view memories may fade or be lost, but those that survive are faithful copies. [[14|For almost a century, however, psychologists have been collecting evidence that the picture is wrong.]] Memory, they argue, is not played back but rebuilt each time it is used, and the rebuilding draws on whatever materials are to hand, including things learned long after the event.",
+        "The first to demonstrate this was the Cambridge psychologist Frederic Bartlett. In experiments published in 1932, he asked English readers to study a Native American folk tale, 'The War of the Ghosts', and to retell it at intervals afterwards. The tale is full of things that were strange to them. With each retelling the versions grew shorter. More interestingly, [[15|they also grew more familiar]]. Canoes turned into boats, the ghosts tended to disappear, and gaps in the logic were filled with reasons that the original did not contain. The readers had no sense that they were inventing anything. Bartlett concluded that remembering is an 'effort after meaning': people keep the gist of an experience and reconstruct the detail to fit what they expect of the world.",
+        "Four decades later the American psychologist Elizabeth Loftus asked whether the memory of something actually witnessed could be reshaped in the same way. In a study published with John Palmer in 1974, 45 students watched short films of road accidents and answered questions about each one. One question asked how fast the cars had been going when they hit each other. For some students, however, the verb 'hit' was replaced by another, such as 'smashed into' or 'contacted'. The change of a single word was enough to shift the answers: those who read 'smashed into' gave an average estimate of about 41 miles an hour, those who read 'contacted' about 32. The result was open to two interpretations, though. [[16|The verb might have altered what the students remembered of the accident. Alternatively, students who were unsure might simply have taken the verb as a hint and adjusted their figure, while the memory itself stayed as it was.]]",
+        "A second experiment was designed to decide between the two. This time 150 students saw a film of a collision involving several cars. Afterwards a third of them were asked about [[18|speed]] in a question containing 'smashed into' and a third in a question containing 'hit', while the remaining third, as a control group, were not asked about it at all. Nothing more happened for a [[19|week]]. The students then came back and, without being shown the film a second time, answered ten further questions about the accident. Among them was the one that mattered: had they seen any broken [[20|glass]]? There had been none in the film. Of the fifty students in each group, sixteen of those who had heard 'smashed' said yes, more than [[21|twice]] as many as in either of the other groups. A word heard after the event, it seemed, had become part of the memory.",
+        "Loftus and others went on to show that the effect was not confined to matters of degree such as speed. In a later experiment, people who had seen pictures of a car waiting at one kind of road sign were led, by a passing reference in a question, to remember a different sign. [[17|This distortion of memory by information received after the event is now known as the misinformation effect]].",
+        "It would be a mistake to suppose that only the details of real events are at risk, for [[22|an entire episode can be planted in the same way]]. In a study published in 1995, Loftus and Jacqueline Pickrell gave 24 adults written accounts of four incidents from their childhood. Three were genuine, having been supplied by a relative. The fourth described the participant getting lost in a shopping mall at about the age of five. Over the interviews that followed, about a quarter of the participants came to 'remember' the incident. Critics pointed out that getting lost is so common in childhood that some participants might have been recalling a real occasion. [[23|These were fair objections]], but later work has largely answered them. When [[24|researchers in New Zealand showed adults a doctored photograph]] of themselves as children in a hot-air balloon, about half eventually described a ride that had never taken place.",
+        "The consequences are most serious in the courtroom. A witness who has been questioned repeatedly and has talked the event over with others has had every opportunity to absorb details from outside, and cannot tell which parts of the memory are original. Juries nevertheless find a confident eyewitness extremely persuasive. In the United States, mistaken identification by eyewitnesses has been found to have played a part in around 70 per cent of the convictions later overturned by DNA testing. [[25|Nor is the certainty a witness displays at a trial a safe guide]], since it tends to grow each time the story is told.",
+        "None of this means that memory is worthless. For everyday purposes most of what people remember is accurate enough, and [[26|a memory that stored every detail for ever would probably serve its owner worse]] than one that keeps the meaning and lets the rest go. The proper conclusion is a narrower one. A memory should be treated as the police treat physical evidence at the scene of a crime: as something easily contaminated, to be collected early and handled as little as possible. Until the idea of memory as a recording loses its hold, however, innocent people will go on paying for it."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 14,
+          "to": 17,
+          "items": [
+            {
+              "q": 14,
+              "stem": "What point does the writer make in the first paragraph?",
+              "options": [
+                "Memories that last for many years are usually accurate.",
+                "Psychologists have only recently begun to question the popular view of memory.",
+                "A widely held belief about memory is contradicted by research.",
+                "The public is mistaken about the reasons why memories fade."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 15,
+              "stem": "As Bartlett's readers retold the folk tale, their versions",
+              "options": [
+                "moved closer to the kind of story they were used to.",
+                "contained more and more supernatural detail.",
+                "became longer because reasons were added.",
+                "were recognised by the readers as partly made up."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 16,
+              "stem": "According to the writer, the first car-crash experiment left it unclear whether",
+              "options": [
+                "students are able to judge the speed of vehicles shown on film.",
+                "the gap between the highest and lowest estimates was large enough to matter.",
+                "all the students had paid equal attention to the films.",
+                "the wording had affected the students' memories or only their answers."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 17,
+              "stem": "The 'misinformation effect' is the name given to",
+              "options": [
+                "the tendency of witnesses to exaggerate when they are questioned.",
+                "the changing of a memory by something learned afterwards.",
+                "the gradual weakening of a memory as time passes.",
+                "the difficulty of estimating how fast something was moving."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 18,
+          "to": 21,
+          "layout": "flow",
+          "title": "Loftus and Palmer's second experiment",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "150 students watch a film in which several cars crash.",
+            "Two groups of fifty are asked to estimate {18}, in a question using either 'smashed into' or 'hit'; a third group is given no such question.",
+            "After a gap of one {19}, all the students answer more questions without seeing the film again.",
+            "One question concerns broken {20}, which did not appear in the film.",
+            "Result: the answer 'yes' is over {21} as common in the 'smashed' group as in each of the others."
+          ],
+          "answers": { "18": ["speed"], "19": ["week"], "20": ["glass"], "21": ["twice"] }
+        },
+        {
+          "type": "tfng",
+          "from": 22,
+          "to": 26,
+          "mode": "YES",
+          "items": [
+            { "q": 22, "text": "False information can do no more than change parts of a memory of something that really took place.", "answer": "NO" },
+            { "q": 23, "text": "The criticisms made of the shopping-mall study were reasonable ones.", "answer": "YES" },
+            {
+              "q": 24,
+              "text": "The people who took part in the balloon study were upset to discover that they had been deceived.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 25, "text": "How sure a witness appears in court shows how far his or her memory can be trusted.", "answer": "NO" },
+            { "q": 26, "text": "Being able to remember everything permanently would be a disadvantage.", "answer": "YES" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Tracing the stones of Stonehenge",
+      "intro": "Geologists and archaeologists have spent a century working out where the builders of Britain's most famous monument found their stone.",
+      "letters": true,
+      "paras": [
+        "Stonehenge, on Salisbury Plain in southern England, was built and rebuilt over many centuries from about 3000 BC. Its stones are of two main kinds. The sarsens, which form the outer circle and the five great arches at the centre, are blocks of an extremely hard sandstone; [[30|the uprights stand as much as seven metres high and weigh around twenty tonnes on average]]. [[36|Of an estimated eighty that once stood here, fifty-two remain.]] The bluestones are far smaller, at between two and five tonnes, and [[32|are not one rock but several]], most of them formed from molten rock or volcanic ash. Where the builders obtained them has been argued over for centuries.",
+        "The bluestones were the first to give up their secret. In 1923 Herbert Thomas, a geologist, published the results of [[37|comparing thin slices of bluestone, examined under the microscope, with specimens of rock from other parts of Britain]]. The commonest bluestone is a dolerite marked with pale spots, and Thomas knew of only one district with rock of that appearance: the Preseli Hills of Pembrokeshire, in the far west of Wales, some 240 kilometres from Stonehenge. He went so far as to name the rocky outcrops on the hilltops from which he believed the stones had been taken. Thomas had no doubt that human beings had moved them.",
+        "Not everyone agreed that people had done the carrying. From the 1970s a number of geologists argued that glaciers had done the work, picking the rocks up in Wales during an ice age long before and dropping them on or near Salisbury Plain, where the builders merely collected them. Its weakness is that ice capable of delivering eighty blocks ought to have scattered a great many others, and no such trail of Welsh boulders has been found in the surrounding countryside. Those who favoured human transport had difficulties of their own. The route most often proposed took the stones by raft along the Welsh coast and up the Bristol Channel, but [[28|when volunteers tried to repeat the voyage with a single bluestone in 2000, it slid into the sea]] before the journey was far advanced.",
+        "The argument has been largely settled by going back to the source. In the 2010s the geologists Richard Bevins and Rob Ixer, relying on chemical analysis in place of the eye, matched bluestones not to the outcrops Thomas had named but to two others on the northern side of the hills. At both, [[35|natural cracks divide the rock into upright pillars]], so that a block of ready-made shape could be freed by hammering wedges into the joints. When a team led by the archaeologist Mike Parker Pearson dug at the foot of these outcrops, it found stone wedges and hammers, artificial platforms on to which a pillar could be lowered, and the remains of the workers' fires. [[31|Burnt hazelnut shells and charcoal from the fires gave radiocarbon dates of around 3400 to 3000 BC.]] Quarries are the work of people, not ice, and [[38|the glacial theory now has few defenders]].",
+        "The sarsens presented the opposite problem: because the answer seemed obvious, hardly anyone looked for it. Sarsen boulders lie scattered across the Marlborough Downs, about 30 kilometres to the north, and it was assumed that the builders had simply helped themselves there. Testing the assumption was difficult. Sarsen is almost pure silica, so that stones from different places can be told apart only by measuring minute traces of other elements, and that requires a sample from the unweathered interior of a stone, which nobody would be permitted to cut from the monument. The solution came by chance. [[33|During repairs in 1958, engineers had drilled through one of the uprights in order to insert metal rods]] to hold it together. One of the cores they removed was kept as a souvenir by an employee of the drilling firm, [[27|who took it with him when he emigrated to the United States. Sixty years later he sent it back.]]",
+        "A team led by the geographer David Nash of the University of Brighton [[39|first examined all fifty-two surviving sarsens with a portable instrument that does no damage, and found that fifty of them had virtually the same chemistry]] and so, in all likelihood, a common source. Pieces of the core were then analysed in detail and compared with sarsen from twenty areas, from Devon in the west to Norfolk in the east. Only one matched: West Woods, 25 kilometres north of Stonehenge, on the southern edge of the Marlborough Downs. The result was published in 2020. The two sarsens that did not fit must have come from somewhere else, as yet unidentified.",
+        "One stone had still to be accounted for. The Altar Stone, a six-tonne slab of sandstone, [[40|lies flat at the centre of the monument]], partly buried under two fallen sarsens. It resembles neither the sarsens nor the bluestones, yet Thomas supposed that it too was Welsh, and [[34|for a century nobody seriously doubted him]]. In 2024 a team led by Anthony Clarke, a research student working in Australia, measured the ages of tiny mineral grains in fragments of the slab. The pattern of ages did not match Wales at all. It matched the Orcadian Basin of north-east Scotland, at least 750 kilometres away. A further study soon excluded the main island of Orkney so the exact spot remains to be found; nor does anyone know how the slab made its journey. What is clear is that Stonehenge drew its materials from west Wales, from its own region and from the far north of Scotland, which suggests that [[29|the communities of Neolithic Britain were in closer contact, and better able to organise a common effort, than had been supposed]]."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 27,
+          "to": 31,
+          "items": [
+            { "q": 27, "text": "an account of how a piece of stone left the country and later came back", "answer": "E" },
+            { "q": 28, "text": "a reference to a modern attempt to move a stone which ended in failure", "answer": "C" },
+            { "q": 29, "text": "a conclusion about relations between people living in distant parts of prehistoric Britain", "answer": "G" },
+            { "q": 30, "text": "a comparison of the weights of the two main kinds of stone", "answer": "A" },
+            { "q": 31, "text": "the evidence used to work out when stone was removed from its source", "answer": "D" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 32,
+          "to": 35,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 32–35) and the list of stones below. Match each statement with the correct kind of stone, A, B or C.",
+          "boxTitle": "List of Stones",
+          "options": ["the sarsens", "the bluestones", "the Altar Stone"],
+          "items": [
+            { "q": 32, "text": "It is made up of more than one type of rock.", "answer": "B" },
+            { "q": 33, "text": "Its source was identified thanks to material taken out during maintenance work.", "answer": "A" },
+            { "q": 34, "text": "It has turned out to come from much further away than was believed for a hundred years.", "answer": "C" },
+            { "q": 35, "text": "Where it was obtained, nature had already split the rock into pieces of a convenient form.", "answer": "B" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "TRUE",
+          "items": [
+            { "q": 36, "text": "More than half of the sarsens thought to have been put up at Stonehenge are still there.", "answer": "TRUE" },
+            { "q": 37, "text": "Thomas went to the Preseli Hills himself to collect the rock he needed.", "answer": "NOT GIVEN" },
+            { "q": 38, "text": "Most geologists today accept that ice carried the bluestones to Salisbury Plain.", "answer": "FALSE" },
+            { "q": 39, "text": "Nash's team established that the great majority of the sarsens were alike without harming them.", "answer": "TRUE" },
+            { "q": 40, "text": "The Altar Stone originally stood upright.", "answer": "NOT GIVEN" }
+          ]
+        }
+      ]
+    }
+  ]
+}
