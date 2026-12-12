@@ -12,11 +12,16 @@ rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
   `js/reading.js`. A test with `"skill": "reading"` is a reading test.
 - Passages are original and their facts must be true. Each question has exactly one answer, and a
   `[[q|words]]` marker in the passage where it is found.
-- After changing one: `node tests/check-tests.cjs rN && node tools/format-test.cjs rN && node tools/catalog.cjs`.
-- Reading tests 1–30 share one mould (invention history with True/False first, lettered nature
-  passage with headings, debate with Yes/No) and the learner knows it. From test 31 on, every test
-  has its own plan: subjects from every field, lettered paragraphs in any passage, tasks in
-  different places (docs/AUTHORING-READING.md, "Variety"). `node tools/variety-reading.cjs 31-40`.
+- After changing one: `node tests/check-tests.cjs rN && node tools/mechanics-reading.cjs N &&
+  node tools/variety-reading.cjs && node tools/format-test.cjs rN && node tools/catalog.cjs`.
+- The learner found the passages right and the mechanics bad: tests built alike, no pictures,
+  gaps that copy the passage's sentence, answers one sentence after another. So every test has its
+  own plan over the whole range of tasks (docs/AUTHORING-READING.md, "Variety",
+  `tools/variety-reading.cjs`), and no completion task may repeat the passage or walk through it
+  ("Mechanics", `tools/mechanics-reading.cjs`).
+- Every test has a picture in `img/reading/NN-what.svg`: a diagram, map or plan to label, or an
+  illustration in a passage ("Pictures"). A drawing is looked at before it is kept:
+  `node tools/figure.cjs N` writes it as PNG to `build/figures/`.
 
 ## Variety (listening)
 

@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="470" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <line x1="0" y1="6" x2="12" y2="6" stroke="#9A968C" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="dots" width="16" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="1" fill="#C9AE6B"/>
+      <circle cx="11" cy="11" r="1" fill="#C9AE6B"/>
+    </pattern>
+    <pattern id="brick" width="12" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0.5 H12 M0 4.5 H12 M3 0.5 V4.5 M9 4.5 V8" stroke="#A8705A" stroke-width="0.7" fill="none"/>
+    </pattern>
+  </defs>
+
+  <!-- sky -->
+  <rect x="20" y="20" width="680" height="130" fill="#EEF5FB"/>
+  <rect x="512" y="150" width="188" height="56" fill="#EEF5FB"/>
+
+  <!-- natural ground and river bed -->
+  <path d="M20 235 L470 345 L540 352 L700 372 V410 H20 Z" fill="#E8E5DE"/>
+  <path d="M20 235 L470 345 L540 352 L700 372 V410 H20 Z" fill="url(#hatch)"/>
+
+  <!-- ground made behind the wall -->
+  <path d="M20 150 H470 V345 L20 235 Z" fill="#F5E7BF"/>
+  <path d="M20 150 H470 V345 L20 235 Z" fill="url(#dots)"/>
+  <path d="M20 235 L470 345" fill="none" stroke="#1B1F2A" stroke-width="1.6" stroke-dasharray="7 5"/>
+
+  <!-- river -->
+  <path d="M516 205 H700 V372 L540 352 H528 Z" fill="#C4E0F4"/>
+  <path d="M540 352 L700 372" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+  <path d="M516 205 H700" fill="none" stroke="#1B1F2A" stroke-width="1.4"/>
+  <g fill="none" stroke="#6F9CC0" stroke-width="1">
+    <path d="M530 222 q8 -4 16 0 t16 0"/><path d="M640 232 q8 -4 16 0 t16 0"/><path d="M560 300 q8 -4 16 0 t16 0"/>
+    <path d="M636 322 q8 -4 16 0 t16 0"/><path d="M548 250 q8 -4 16 0"/><path d="M668 282 q8 -4 16 0"/>
+  </g>
+
+  <!-- boat on the river -->
+  <path d="M664 176 q10 -14 26 -12 q-4 -12 6 -18" fill="none" stroke="#9AA3AD" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+  <rect x="652" y="176" width="9" height="20" fill="#5B6470" stroke="#1B1F2A" stroke-width="1.3"/>
+  <rect x="628" y="187" width="46" height="9" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.3"/>
+  <path d="M606 196 H690 L682 208 H616 Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M638 208 A12 12 0 0 1 662 208 Z" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.3"/>
+  <path d="M650 208 V197 M643 208 L646 199 M657 208 L654 199" stroke="#1B1F2A" stroke-width=".8"/>
+
+  <!-- river wall: body, outer skin, parapet -->
+  <path d="M470 150 H512 L528 352 H540 V386 H470 Z" fill="#D9A58C"/>
+  <path d="M470 150 H512 L528 352 H540 V386 H470 Z" fill="url(#brick)"/>
+  <path d="M502 150 H512 L528 352 H518 Z" fill="#D2D6DD" stroke="#1B1F2A" stroke-width="1.2"/>
+  <g stroke="#1B1F2A" stroke-width=".8">
+    <path d="M503.6 170 H513.6 M505.2 190 H515.2 M506.8 210 H516.8 M508.3 230 H518.3 M509.9 250 H519.9 M511.5 270 H521.5 M513.1 290 H523.1 M514.7 310 H524.7 M516.3 330 H526.3"/>
+  </g>
+  <path d="M470 150 H512 L528 352 H540 V386 H470 Z" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <rect x="497" y="128" width="16" height="22" fill="#D2D6DD" stroke="#1B1F2A" stroke-width="1.6"/>
+  <rect x="494" y="123" width="22" height="6" fill="#D2D6DD" stroke="#1B1F2A" stroke-width="1.6"/>
+  <path d="M505 123 V102" stroke="#1B1F2A" stroke-width="2.2"/>
+  <circle cx="505" cy="97" r="5.5" fill="#F5E7BF" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- railway tunnel -->
+  <path d="M170 262 V200 Q250 160 330 200 V262 Z" fill="#D9A58C"/>
+  <path d="M170 262 V200 Q250 160 330 200 V262 Z" fill="url(#brick)"/>
+  <path d="M170 262 V200 Q250 160 330 200 V262 Z" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <path d="M180 255 V204 Q250 171 320 204 V255 Z" fill="#FBF8F1" stroke="#1B1F2A" stroke-width="1.5"/>
+  <rect x="180" y="250" width="140" height="5" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1"/>
+  <g fill="#1B1F2A"><rect x="203" y="246" width="4" height="5"/><rect x="233" y="246" width="4" height="5"/><rect x="263" y="246" width="4" height="5"/><rect x="293" y="246" width="4" height="5"/></g>
+  <!-- engine seen from the front -->
+  <rect x="204" y="208" width="32" height="32" rx="3" fill="#8C95A1" stroke="#1B1F2A" stroke-width="1.5"/>
+  <rect x="216" y="199" width="8" height="12" fill="#5B6470" stroke="#1B1F2A" stroke-width="1.2"/>
+  <circle cx="220" cy="225" r="12" fill="#5B6470" stroke="#1B1F2A" stroke-width="1.5"/>
+  <circle cx="220" cy="225" r="2.5" fill="#C9CED6"/>
+  <rect x="201" y="238" width="38" height="5" fill="#D9A58C" stroke="#1B1F2A" stroke-width="1.2"/>
+  <circle cx="208" cy="240.5" r="2.4" fill="#C9CED6" stroke="#1B1F2A" stroke-width=".8"/><circle cx="232" cy="240.5" r="2.4" fill="#C9CED6" stroke="#1B1F2A" stroke-width=".8"/>
+  <rect x="203" y="243" width="5" height="4" fill="#1B1F2A"/><rect x="232" y="243" width="5" height="4" fill="#1B1F2A"/>
+
+  <!-- passage for pipes, behind the wall -->
+  <path d="M398 226 V190 A32 32 0 0 1 462 190 V226 Z" fill="#D9A58C"/>
+  <path d="M398 226 V190 A32 32 0 0 1 462 190 V226 Z" fill="url(#brick)"/>
+  <path d="M398 226 V190 A32 32 0 0 1 462 190 V226 Z" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <path d="M406 219 V190 A24 24 0 0 1 454 190 V219 Z" fill="#FBF8F1" stroke="#1B1F2A" stroke-width="1.5"/>
+  <circle cx="416" cy="211" r="6.5" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.5"/>
+  <circle cx="416" cy="211" r="3" fill="#FBF8F1" stroke="#1B1F2A" stroke-width="1"/>
+  <circle cx="445" cy="213" r="5" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.5"/>
+  <circle cx="445" cy="213" r="2" fill="#FBF8F1" stroke="#1B1F2A" stroke-width="1"/>
+
+  <!-- sewer -->
+  <circle cx="430" cy="270" r="28" fill="#D9A58C"/>
+  <circle cx="430" cy="270" r="28" fill="url(#brick)"/>
+  <circle cx="430" cy="270" r="28" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <circle cx="430" cy="270" r="20" fill="#FBF8F1" stroke="#1B1F2A" stroke-width="1.5"/>
+  <path d="M411.7 278 A20 20 0 0 0 448.3 278 Z" fill="#9DB3A6" stroke="#1B1F2A" stroke-width="1.2"/>
+
+  <!-- surface: gardens, road, pavement -->
+  <rect x="20" y="143" width="132" height="7" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.2"/>
+  <rect x="152" y="145" width="318" height="5" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.2"/>
+  <path d="M20 150 H470" stroke="#1B1F2A" stroke-width="2"/>
+  <!-- trees and bushes -->
+  <path d="M46 143 V112 M118 143 V108" stroke="#8A6A45" stroke-width="5" stroke-linecap="round"/>
+  <path d="M46 84c-12-3-22 5-21 14c-9 4-9 16 0 20c2 9 14 11 21 6c8 6 20 2 21-6c9-4 9-16 0-20c1-10-9-17-21-14Z" fill="#A9CF8C" stroke="#5F8A45" stroke-width="1.3"/>
+  <path d="M118 78c-12-3-22 5-21 14c-9 4-9 16 0 20c2 9 14 11 21 6c8 6 20 2 21-6c9-4 9-16 0-20c1-10-9-17-21-14Z" fill="#A9CF8C" stroke="#5F8A45" stroke-width="1.3"/>
+  <path d="M60 143 a8 8 0 0 1 16 0 Z M90 143 a7 7 0 0 1 14 0 Z" fill="#A9CF8C" stroke="#5F8A45" stroke-width="1.2"/>
+  <!-- railing between gardens and road -->
+  <path d="M152 143 V130 M146 143 V130 M140 143 V130 M138 132 H154" stroke="#1B1F2A" stroke-width="1.2" fill="none"/>
+  <!-- street lamp -->
+  <path d="M330 145 V104" stroke="#1B1F2A" stroke-width="2.2"/>
+  <circle cx="330" cy="99" r="5.5" fill="#F5E7BF" stroke="#1B1F2A" stroke-width="1.5"/>
+  <!-- carriage and people -->
+  <g stroke="#1B1F2A" stroke-linejoin="round">
+    <path d="M196 120 H226 V136 H192 V126 Z" fill="#D9B98A" stroke-width="1.5"/>
+    <rect x="201" y="123" width="9" height="7" fill="#FFFFFF" stroke-width="1"/><rect x="213" y="123" width="9" height="7" fill="#FFFFFF" stroke-width="1"/>
+    <circle cx="200" cy="138" r="6.5" fill="#FFFFFF" stroke-width="1.5"/><circle cx="220" cy="138" r="6.5" fill="#FFFFFF" stroke-width="1.5"/>
+    <path d="M200 131.5 V144.5 M193.5 138 H206.5 M220 131.5 V144.5 M213.5 138 H226.5" stroke-width=".8" fill="none"/>
+    <path d="M226 132 H240" stroke-width="1.3" fill="none"/>
+    <!-- horse -->
+    <path d="M240 127 h20 l5 -8 l5 2 l-2 5 l4 5 l-3 2 l-5 -3 v5 l1 10 h-3 l-2 -9 h-12 l-1 9 h-3 l0 -10 l-4 -3 Z" fill="#8A6A45" stroke-width="1.2"/>
+  </g>
+  <g fill="#1B1F2A">
+    <g transform="translate(372 145) scale(1.5)"><circle cy="-9.3" r="1.7"/><path d="M-1.8-7.3h3.6l2.6 7.3h-8.8Z"/></g>
+    <g transform="translate(384 145) scale(1.5)"><circle cy="-9.3" r="1.7"/><path d="M-2-7.3h4v7.3h-1.6v-3.5h-.8v3.5h-1.6Z"/></g>
+    <g transform="translate(484 150) scale(1.5)"><circle cy="-9.3" r="1.7"/><path d="M-2-7.3h4v7.3h-1.6v-3.5h-.8v3.5h-1.6Z"/></g>
+    <g transform="translate(290 145) scale(1.5)"><circle cy="-9.3" r="1.7"/><path d="M-1.8-7.3h3.6l2.6 7.3h-8.8Z"/></g>
+  </g>
+
+  <!-- frame of the section -->
+  <path d="M20 20 V410 H700 V20" fill="none" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A">
+    <text x="196" y="58">underground railway</text>
+    <text x="560" y="268">River Thames</text>
+    <text x="396" y="446">low-level sewer</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M268 64 L268 192"/>
+    <path d="M444 432 L433 294"/>
+  </g>
+  <g fill="#1B1F2A"><circle cx="268" cy="194" r="2.4"/><circle cx="433" cy="293" r="2.4"/></g>
+
+  <!-- numbered pointers -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M82 60 L82 144"/>
+    <path d="M430 64 L430 184"/>
+    <path d="M597 86 L512 177"/>
+    <path d="M256 427 L299 306"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="82" cy="146.5" r="3"/><circle cx="430" cy="187" r="3"/><circle cx="510" cy="179" r="3"/><circle cx="300" cy="303.4" r="3"/>
+  </g>
+  <g data-q="6"><circle cx="82" cy="46" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="82" y="46" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">6</text></g>
+  <g data-q="7"><circle cx="430" cy="50" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="430" y="50" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">7</text></g>
+  <g data-q="8"><circle cx="608" cy="76" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="608" y="76" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">8</text></g>
+  <g data-q="9"><circle cx="250" cy="440" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="250" y="440" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">9</text></g>
+</svg>

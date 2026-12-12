@@ -1,16 +1,17 @@
 #!/usr/bin/env node
-/* How predictable reading tests are. Tests 1–30 share one mould: Passage 1 the history of an
-   invention with True / False / Not Given first, Passage 2 a lettered passage that opens with
-   headings or "which paragraph", Passage 3 a debate with multiple choice and Yes / No / Not Given.
-   From test 31 on each test has its own plan (docs/AUTHORING-READING.md, "Variety"). This prints
-   how each passage of the tests named is built and what repeats.
+/* How predictable reading tests are. The first version of tests 1–30 shared one mould: Passage 1
+   the history of an invention with True / False / Not Given first, Passage 3 a debate with
+   multiple choice and Yes / No / Not Given. Every test now has its own plan
+   (docs/AUTHORING-READING.md, "Variety"). This prints how each passage of the tests named is
+   built, and fails if one is built like the old mould or like another test, if a test opens with
+   the same task as the one before it, or has no picture or fewer than six kinds of task.
      node tools/variety-reading.cjs            all tests
-     node tools/variety-reading.cjs 31-40      a range; exits 1 if a test in it breaks a rule */
+     node tools/variety-reading.cjs 31-40      a range */
 const fs = require('fs');
 const path = require('path');
 
 const DIR = path.join(__dirname, '..', 'data', 'reading');
-const MOULD_END = 30;
+const MIN_KINDS = 6;
 const pad = n => String(n).padStart(2, '0');
 const LIMIT = {
   'ONE WORD ONLY': '1W', 'ONE WORD AND/OR A NUMBER': '1W#', 'NO MORE THAN TWO WORDS': '2W',
@@ -37,40 +38,44 @@ function named(arg) {
   return allIds().filter(n => n >= a && n <= b);
 }
 
-/* What is wrong with one new test: `seen` maps a passage's build to the test that used it first. */
+const hasPicture = t => t.parts.some(p => p.figure || p.groups.some(g => g.layout === 'diagram'));
+
+/* What is wrong with one test: `seen` maps a passage's build to the first test that uses it. */
 function faultsOf(t, prev, seen) {
   const out = [];
   for (const p of t.parts) {
     const first = seen[key(p)];
-    if (HABIT[p.n](p) || first <= MOULD_END) out.push(`test ${t.id} passage ${p.n}: built like tests 1-${MOULD_END} (${shape(p)})`);
-    else if (first) out.push(`test ${t.id} passage ${p.n}: the same tasks in the same order as test ${first} (${shape(p)})`);
-    else seen[key(p)] = t.id;
+    if (HABIT[p.n](p)) out.push(`test ${t.id} passage ${p.n}: built like the old mould (${shape(p)})`);
+    else if (first !== t.id) out.push(`test ${t.id} passage ${p.n}: the same tasks in the same order as test ${first} (${shape(p)})`);
   }
-  const limits = t.parts.flatMap(p => p.groups).filter(g => g.limit).map(g => g.limit);
+  const groups = t.parts.flatMap(p => p.groups);
+  const limits = groups.filter(g => g.limit).map(g => g.limit);
   if (limits.length > 1 && new Set(limits).size < 2) out.push(`test ${t.id}: every completion task has the same word limit`);
+  if (new Set(groups.map(kind)).size < MIN_KINDS) out.push(`test ${t.id}: fewer than ${MIN_KINDS} kinds of task`);
+  if (!hasPicture(t)) out.push(`test ${t.id}: no picture (a diagram to label, or an illustration in a passage)`);
   const opener = kind(t.parts[0].groups[0]);
-  if (prev && prev.id > MOULD_END && kind(prev.parts[0].groups[0]) === opener) out.push(`test ${t.id}: opens with ${opener}, like test ${prev.id}`);
+  if (prev && kind(prev.parts[0].groups[0]) === opener) out.push(`test ${t.id}: opens with ${opener}, like test ${prev.id}`);
   return out;
 }
 
 function main() {
-  const tests = named(process.argv[2]).map(load);
+  const ids = allIds(), tests = named(process.argv[2]).map(load);
   const seen = {};
-  for (const n of allIds().filter(n => n <= MOULD_END)) for (const p of load(n).parts) seen[key(p)] = seen[key(p)] || n;
+  for (const n of ids) for (const p of load(n).parts) seen[key(p)] = seen[key(p)] || n;
   const faults = [];
   const count = {};
-  tests.forEach((t, i) => {
-    console.log(`Reading ${t.id}`);
-    for (const p of t.parts) console.log(`  P${p.n}  ${p.topic}\n      ${detail(p)}`);
+  for (const t of tests) {
+    console.log(`Reading ${t.id}${hasPicture(t) ? '' : '   (no picture)'}`);
+    for (const p of t.parts) console.log(`  P${p.n}  ${p.topic}\n      ${detail(p)}${p.figure ? ' + illustration' : ''}`);
     for (const g of t.parts.flatMap(p => p.groups)) count[kind(g)] = (count[kind(g)] || 0) + 1;
-    if (t.id > MOULD_END) faults.push(...faultsOf(t, tests[i - 1], seen));
-  });
+    faults.push(...faultsOf(t, ids.includes(t.id - 1) ? load(t.id - 1) : null, seen));
+  }
   console.log(`\nTasks in these ${tests.length} tests: ${Object.entries(count).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ')}`);
   if (faults.length) {
     console.log(`\n${faults.map(f => `REPEAT  ${f}`).join('\n')}`);
     process.exit(1);
   }
-  console.log('\nNo passage built like the old tests, and no two alike.');
+  console.log('\nNo passage built like the old mould, no two alike, and a picture in every test.');
 }
 
 main();

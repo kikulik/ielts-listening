@@ -79,6 +79,7 @@ function main() {
   if (!process.argv[2]) {
     const why = require('../tools/catalog.cjs').stale();
     if (why) { console.log(`ERROR ${why}: run node tools/catalog.cjs`); bad += 1; }
+    for (const f of require('./checks/figure.cjs').unused(KINDS.reading.dir)) { console.log(`ERROR img/reading/${f} is not used by any reading test`); bad += 1; }
   }
   console.log(bad ? `\n${bad} problem(s).` : `\nAll ${list.length} test(s) pass.`);
   process.exit(bad ? 1 : 0);

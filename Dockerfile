@@ -13,6 +13,7 @@ COPY css ./css
 COPY tests ./tests
 COPY tools/*.cjs ./tools/
 COPY data ./data
+COPY img ./img
 RUN node tests/lint.cjs && node tests/check-tests.cjs
 
 FROM nginx:1.29-alpine

@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="520" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="soil" width="22" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="1.1" fill="#A08A5E"/>
+      <circle cx="15" cy="12" r="1.1" fill="#A08A5E"/>
+      <path d="M9 15 h4" stroke="#A08A5E" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <!-- air and soil -->
+  <rect x="30" y="10" width="660" height="340" fill="#EEF5FB"/>
+  <rect x="30" y="350" width="660" height="158" fill="#F5E7BF"/>
+  <rect x="30" y="350" width="660" height="158" fill="url(#soil)"/>
+
+  <!-- roots -->
+  <g fill="none" stroke="#8A6A45" stroke-width="1.6" stroke-linecap="round">
+    <path d="M196 434 q-6 16 2 30 q6 12 -4 26"/>
+    <path d="M222 435 q8 14 0 28 q-6 10 2 22"/>
+    <path d="M262 436 q-8 12 -2 26 q6 12 -2 24"/>
+    <path d="M290 437 q10 10 16 18 q8 8 12 14"/>
+    <path d="M356 437 q-6 14 2 28 q6 10 0 20"/>
+    <path d="M404 437 q8 14 2 28 q-4 12 4 22"/>
+    <path d="M440 436 q-8 14 -2 26 q4 12 -4 24"/>
+    <path d="M500 434 q8 12 2 26 q-6 12 2 24"/>
+    <path d="M540 433 q-6 14 2 26 q6 10 0 20"/>
+    <path d="M236 390 q-18 6 -30 18"/>
+    <path d="M264 390 q18 6 28 18"/>
+  </g>
+
+  <!-- underground stem -->
+  <path d="M96 406 C200 400 400 410 596 402 L630 414 L598 432 C400 440 200 432 96 436 Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.1">
+    <path d="M120 406 v29"/><path d="M144 405 v30"/><path d="M168 405 v30"/><path d="M192 404 v30"/>
+    <path d="M216 404 v31"/><path d="M288 405 v31"/><path d="M312 405 v31"/><path d="M336 406 v31"/>
+    <path d="M360 406 v31"/><path d="M384 406 v31"/><path d="M408 406 v31"/><path d="M432 406 v30"/>
+    <path d="M508 405 v29"/><path d="M532 404 v30"/><path d="M556 404 v29"/><path d="M580 403 v29"/>
+    <path d="M602 404 l4 24"/>
+  </g>
+  <!-- cut end of the underground stem -->
+  <ellipse cx="96" cy="421" rx="6" ry="15" fill="#F5E7BF" stroke="#1B1F2A" stroke-width="1.6"/>
+
+  <!-- bud -->
+  <path d="M548 404 Q551 386 564 380 Q570 392 568 404 Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M554 402 Q557 392 564 384" fill="none" stroke="#1B1F2A" stroke-width="1"/>
+
+  <!-- base of the tall stem, below ground -->
+  <path d="M230 350 L230 372 Q232 396 240 406 L260 406 Q268 396 270 372 L270 350 Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.1">
+    <path d="M230 362 h40"/><path d="M231 374 h38"/><path d="M233 386 h34"/><path d="M237 397 h26"/>
+  </g>
+
+  <!-- tall stem above ground -->
+  <path d="M230 350 V10 H270 V350 Z" fill="#A9CF8C" stroke="#1B1F2A" stroke-width="2"/>
+  <path d="M238 14 V196 M238 314 V346" stroke="#8DB56E" stroke-width="3" fill="none"/>
+
+  <!-- part of the wall cut away: hollow inside -->
+  <path d="M230 212 l7 -5 l7 6 l6 -6 l7 6 l6 -5 l7 4 V298 l-7 5 l-6 -6 l-7 6 l-6 -6 l-7 5 l-7 -5 Z" fill="#FBF7E6" stroke="none"/>
+  <rect x="230" y="210" width="7" height="90" fill="#CFE5B8"/>
+  <rect x="263" y="210" width="7" height="90" fill="#CFE5B8"/>
+  <path d="M237 209 V301 M263 209 V301" stroke="#1B1F2A" stroke-width="1.2" fill="none"/>
+  <path d="M230 212 l7 -5 l7 6 l6 -6 l7 6 l6 -5 l7 4" fill="none" stroke="#1B1F2A" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M230 298 l7 5 l7 -5 l6 6 l7 -6 l6 6 l7 -5" fill="none" stroke="#1B1F2A" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- plate across the inside -->
+  <rect x="237" y="250" width="26" height="10" fill="#8DB56E" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- rings on the outside -->
+  <g fill="#8DB56E" stroke="#1B1F2A" stroke-width="1.5">
+    <rect x="227" y="37" width="46" height="6" rx="3"/>
+    <rect x="227" y="87" width="46" height="6" rx="3"/>
+    <rect x="227" y="142" width="46" height="6" rx="3"/>
+    <rect x="227" y="197" width="46" height="6" rx="3"/>
+    <rect x="227" y="252" width="10" height="6" rx="2"/>
+    <rect x="263" y="252" width="10" height="6" rx="2"/>
+    <rect x="227" y="307" width="46" height="6" rx="3"/>
+  </g>
+  <path d="M230 350 V10 M270 350 V10" stroke="#1B1F2A" stroke-width="2" fill="none"/>
+  <rect x="228" y="6" width="44" height="6" fill="#FFFFFF"/>
+
+  <!-- branches and leaves -->
+  <g fill="none" stroke="#5F8A45" stroke-width="2.4" stroke-linecap="round">
+    <path d="M272 88 Q335 84 405 46"/>
+    <path d="M272 39 Q320 36 366 20"/>
+    <path d="M330 81 l20 -16"/>
+  </g>
+  <g fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(300 87) rotate(35)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(350 65) rotate(-38)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(350 65) rotate(8)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(360 71) rotate(42)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(405 46) rotate(-12)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(405 46) rotate(32)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(385 57) rotate(60)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(298 38) rotate(30)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(326 33) rotate(-16)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(366 20) rotate(-4)"/>
+    <path d="M0 0 Q16 -9 42 0 Q16 8 0 0Z" transform="translate(366 20) rotate(34)"/>
+  </g>
+
+  <!-- new shoot with its overlapping covering -->
+  <path d="M450 408 V330 Q452 282 470 246 Q488 282 490 330 V408 Z" fill="#C9A27A" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="#DDBD98" stroke="#1B1F2A" stroke-width="1.3" stroke-linejoin="round">
+    <path d="M450 404 Q474 392 490 366 L490 404 Z"/>
+    <path d="M490 380 Q466 366 450 340 L450 380 Q470 384 490 380 Z" fill="#C9A27A"/>
+    <path d="M450 352 Q474 340 489 314 L490 352 Q470 356 450 352 Z"/>
+    <path d="M490 326 Q468 314 453 290 L450 326 Q470 330 490 326 Z" fill="#C9A27A"/>
+    <path d="M451 300 Q472 290 482 268 L489 300 Q470 304 451 300 Z"/>
+  </g>
+  <g fill="#8DB56E" stroke="#1B1F2A" stroke-width="1.1" stroke-linejoin="round">
+    <path d="M489 314 l10 -9 l-4 12 Z"/>
+    <path d="M453 290 l-10 -8 l4 12 Z"/>
+    <path d="M482 268 l9 -9 l-3 12 Z"/>
+  </g>
+
+  <!-- ground line and grass -->
+  <path d="M30 350 H230 M270 350 H450 M490 350 H690" stroke="#1B1F2A" stroke-width="2.2" fill="none"/>
+  <g fill="none" stroke="#5F8A45" stroke-width="1.6" stroke-linecap="round">
+    <path d="M70 350 l-4 -10 M74 350 l1 -12 M78 350 l5 -9"/>
+    <path d="M150 350 l-4 -9 M154 350 l1 -11 M158 350 l4 -8"/>
+    <path d="M320 350 l-4 -9 M324 350 l1 -11 M328 350 l4 -8"/>
+    <path d="M400 350 l-4 -9 M404 350 l1 -11 M408 350 l4 -8"/>
+    <path d="M540 350 l-4 -10 M544 350 l1 -12 M548 350 l5 -9"/>
+    <path d="M640 350 l-4 -9 M644 350 l1 -11 M648 350 l4 -8"/>
+  </g>
+  <rect x="30" y="10" width="660" height="498" fill="none" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- bracket: the whole stem above ground -->
+  <path d="M206 16 H198 V346 H206" fill="none" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A">
+    <text x="478" y="70">leaves</text>
+    <text x="528" y="226">new shoot</text>
+    <text x="606" y="372">bud</text>
+    <text x="342" y="499">roots</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M474 66 L436 62"/>
+    <path d="M524 228 L474 256"/>
+    <path d="M602 374 L564 392"/>
+    <path d="M337 489 L313 466"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="436" cy="62" r="2.2"/><circle cx="474" cy="256" r="2.2"/><circle cx="564" cy="392" r="2.2"/><circle cx="313" cy="466" r="2.2"/>
+  </g>
+
+  <!-- numbered pointers -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M366 150 L273 145"/>
+    <path d="M124 190 L198 190"/>
+    <path d="M366 255 L250 255"/>
+    <path d="M586 300 L484 334"/>
+    <path d="M74 450 L130 424"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="273" cy="145" r="3"/><circle cx="198" cy="190" r="3"/><circle cx="250" cy="255" r="3"/>
+    <circle cx="484" cy="334" r="3"/><circle cx="130" cy="424" r="3"/>
+  </g>
+  <g data-q="1"><circle cx="380" cy="150" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="380" y="150" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">1</text></g>
+  <g data-q="2"><circle cx="110" cy="190" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="110" y="190" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">2</text></g>
+  <g data-q="3"><circle cx="380" cy="255" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="380" y="255" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">3</text></g>
+  <g data-q="4"><circle cx="600" cy="296" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="600" y="296" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">4</text></g>
+  <g data-q="5"><circle cx="62" cy="456" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="62" y="456" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">5</text></g>
+</svg>

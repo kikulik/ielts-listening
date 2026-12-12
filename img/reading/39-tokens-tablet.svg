@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="720" height="400" fill="#fff"/>
+<rect y="292" width="720" height="108" fill="#E8E5DE"/>
+<path d="M0 292H720" stroke="#1B1F2A" stroke-width="1"/>
+<g fill="#CFCBC1"><ellipse cx="78" cy="318" rx="40" ry="7"/><ellipse cx="160" cy="312" rx="30" ry="6"/><ellipse cx="112" cy="352" rx="42" ry="7"/><ellipse cx="190" cy="350" rx="20" ry="5"/><ellipse cx="368" cy="330" rx="112" ry="13"/><ellipse cx="610" cy="330" rx="98" ry="10"/><ellipse cx="262" cy="362" rx="34" ry="6"/><ellipse cx="470" cy="360" rx="30" ry="5"/></g>
+<g stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round">
+<path d="M46 312L78 238L110 312Q78 324 46 312Z" fill="#D9A58C"/>
+<path d="M60 300Q78 308 98 300" fill="none" stroke-width=".9"/>
+<circle cx="160" cy="286" r="26" fill="#D9B98A"/>
+<path d="M142 276a22 22 0 0 1 18-12" fill="none" stroke-width=".9"/>
+<path d="M72 340a40 10 0 0 1 80 0v8a40 10 0 0 1-80 0Z" fill="#D9A58C"/>
+<path d="M72 340a40 10 0 0 0 80 0" fill="none" stroke-width="1.2"/>
+<circle cx="190" cy="336" r="15" fill="#D9B98A"/>
+<path d="M180 330a12 12 0 0 1 9-6" fill="none" stroke-width=".9"/>
+</g>
+<g stroke="#1B1F2A" stroke-linejoin="round">
+<circle cx="368" cy="222" r="104" fill="#D9B98A" stroke-width="2.2"/>
+<path d="M296 150a104 104 0 0 0 -24 104" fill="none" stroke="#B8935F" stroke-width="5" stroke-linecap="round"/>
+<path d="M352 120L376 150L362 172L392 196L384 226L420 240L446 222L468 232A104 104 0 0 0 352 120Z" fill="#8F6E45" stroke-width="2"/>
+<path d="M352 120L376 150L362 172L392 196L384 226L420 240L446 222L468 232" fill="none" stroke="#F0DDB8" stroke-width="5" transform="translate(-3 3)"/>
+<path d="M352 120L376 150L362 172L392 196L384 226L420 240L446 222L468 232" fill="none" stroke-width="2"/>
+<path d="M398 206L412 172L426 206Q412 212 398 206Z" fill="#D9A58C" stroke-width="1.6"/>
+<circle cx="440" cy="196" r="13" fill="#E3C9A0" stroke-width="1.6"/>
+<circle cx="416" cy="222" r="11" fill="#D9A58C" stroke-width="1.6"/>
+<path d="M388 150L399 124L410 150Q399 155 388 150Z" fill="#E3C9A0" stroke-width="1.6"/>
+<circle cx="424" cy="156" r="10" fill="#D9A58C" stroke-width="1.6"/>
+<g fill="#C29D69" stroke-width="1.3">
+<circle cx="308" cy="196" r="12"/><circle cx="342" cy="216" r="12"/><circle cx="304" cy="244" r="12"/>
+<path d="M330 262L341 290L319 290Z"/><path d="M366 252L377 280L355 280Z"/><path d="M400 262L411 290L389 290Z"/>
+<circle cx="434" cy="278" r="11"/>
+</g>
+<g fill="none" stroke-width="1.6"><path d="M298 190a12 12 0 0 1 16-5M332 210a12 12 0 0 1 16-5M294 238a12 12 0 0 1 16-5M425 272a11 11 0 0 1 15-4"/></g>
+<path d="M234 356Q246 328 280 334L290 350Q268 346 252 362Z" fill="#D9B98A" stroke-width="2"/>
+<path d="M446 356Q462 338 492 346L484 360Q466 354 456 364Z" fill="#D9B98A" stroke-width="2"/>
+</g>
+<g stroke="#1B1F2A" stroke-linejoin="round">
+<path d="M528 184Q610 172 694 186Q704 254 692 322Q610 334 526 320Q516 252 528 184Z" fill="#E3C9A0" stroke-width="2.2"/>
+<path d="M533 190Q524 252 531 314" fill="none" stroke="#F3E4C6" stroke-width="4" stroke-linecap="round"/>
+<path d="M524 252Q610 246 698 254" fill="none" stroke-width="1.3"/>
+<path d="M618 180Q614 215 618 250" fill="none" stroke-width="1.3"/>
+<g fill="#C29D69" stroke-width="1.3">
+<circle cx="552" cy="208" r="9"/><circle cx="578" cy="208" r="9"/><circle cx="552" cy="232" r="9"/><circle cx="578" cy="232" r="9"/>
+<path d="M637 198l5-10l5 10v14a5 5 0 0 1-10 0Z"/><path d="M661 198l5-10l5 10v14a5 5 0 0 1-10 0Z"/><path d="M637 226l5-10l5 10v14a5 5 0 0 1-10 0Z"/>
+<circle cx="552" cy="276" r="9"/><circle cx="578" cy="276" r="9"/><circle cx="604" cy="276" r="9"/>
+<path d="M549 294l5-10l5 10v14a5 5 0 0 1-10 0Z"/><path d="M573 294l5-10l5 10v14a5 5 0 0 1-10 0Z"/><path d="M597 294l5-10l5 10v14a5 5 0 0 1-10 0Z"/><path d="M621 294l5-10l5 10v14a5 5 0 0 1-10 0Z"/><path d="M645 294l5-10l5 10v14a5 5 0 0 1-10 0Z"/>
+</g>
+</g>
+<g font-size="14" fill="#1B1F2A">
+<text x="40" y="196">tokens</text><path d="M62 202L74 246" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="74.500" cy="248" r="2.400"/>
+<text x="196" y="60">hollow ball, broken open</text><path d="M276 66L318 128" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="319" cy="130" r="2.400"/>
+<text x="470" y="60">tokens kept inside</text><path d="M528 66L443 184" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="442" cy="186" r="2.400"/>
+<text x="580" y="136">early tablet</text><path d="M616 142L628 178" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="628.500" cy="180" r="2.400"/>
+</g>
+<g stroke="#1B1F2A" stroke-width="1.5"><path d="M40 382h60M40 377v10M100 377v10"/></g><text x="110" y="387" font-size="13" fill="#1B1F2A">2 cm</text>
+</svg>

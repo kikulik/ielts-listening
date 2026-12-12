@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="480" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="lost" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#1B1F2A" stroke-width="1.1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="718" height="478"/></clipPath>
+    <clipPath id="isle"><path d="M124 338 C128.5 336.2 136.2 341.5 141 347 C145.8 352.5 149.0 362.3 153 371 C157.0 379.7 161.3 390.2 165 399 C168.7 407.8 174.8 416.2 175 424 C175.2 431.8 171.3 441.2 166 446 C160.7 450.8 150.0 453.8 143 453 C136.0 452.2 128.3 447.2 124 441 C119.7 434.8 118.5 425.2 117 416 C115.5 406.8 115.5 395.7 115 386 C114.5 376.3 112.5 366.0 114 358 C115.5 350.0 119.5 339.8 124 338 Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- sea -->
+    <rect x="0" y="0" width="720" height="480" fill="#C4E0F4"/>
+    <!-- Sumatra, with its two bays -->
+    <path d="M-10 60 C-1.7 64.7 24.2 78.7 40 88 C55.8 97.3 70.0 106.0 85 116 C100.0 126.0 116.2 137.7 130 148 C143.8 158.3 157.5 170.3 168 178 C178.5 185.7 187.0 195.0 193 194 C199.0 193.0 201.0 181.0 204 172 C207.0 163.0 208.3 150.7 211 140 C213.7 129.3 216.8 118.3 220 108 C223.2 97.7 226.7 87.3 230 78 C233.3 68.7 235.8 57.8 240 52 C244.2 46.2 247.7 41.7 255 43 C262.3 44.3 274.2 52.5 284 60 C293.8 67.5 304.0 78.3 314 88 C324.0 97.7 335.3 108.3 344 118 C352.7 127.7 360.0 137.3 366 146 C372.0 154.7 375.3 162.3 380 170 C384.7 177.7 389.3 185.0 394 192 C398.7 199.0 403.7 206.5 408 212 C412.3 217.5 415.8 221.8 420 225 C424.2 228.2 429.0 232.2 433 231 C437.0 229.8 441.3 223.8 444 218 C446.7 212.2 447.2 205.7 449 196 C450.8 186.3 453.0 174.3 455 160 C457.0 145.7 459.2 126.7 461 110 C462.8 93.3 464.5 80.0 466 60 C467.5 40.0 469.3 1.7 470 -10 L470 -10 L-10 -10 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Java -->
+    <path d="M730 252 C722.0 251.3 696.7 251.2 682 248 C667.3 244.8 652.0 232.8 642 233 C632.0 233.2 629.0 244.2 622 249 C615.0 253.8 607.3 261.8 600 262 C592.7 262.2 584.3 255.8 578 250 C571.7 244.2 567.3 233.5 562 227 C556.7 220.5 550.5 210.2 546 211 C541.5 211.8 539.0 225.0 535 232 C531.0 239.0 527.2 245.2 522 253 C516.8 260.8 509.0 270.2 504 279 C499.0 287.8 495.7 296.5 492 306 C488.3 315.5 485.0 326.0 482 336 C479.0 346.0 476.3 356.2 474 366 C471.7 375.8 470.2 386.2 468 395 C465.8 403.8 464.8 412.2 461 419 C457.2 425.8 451.2 432.3 445 436 C438.8 439.7 431.2 439.2 424 441 C416.8 442.8 403.7 443.7 402 447 C400.3 450.3 409.7 457.0 414 461 C418.3 465.0 424.8 466.2 428 471 C431.2 475.8 432.2 486.8 433 490 L730 490 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- smaller islands of the strait -->
+    <ellipse cx="333" cy="240" rx="9.5" ry="8.5" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+    <path d="M353.6 209.2 C353.1 211.4 351.4 214.1 349.9 215.7 C348.4 217.3 345.8 219.4 344.8 218.6 C343.9 217.8 344.1 213.3 344.2 210.6 C344.3 207.9 344.6 204.8 345.7 202.6 C346.8 200.4 349.4 197.3 350.6 197.2 C351.9 197.1 352.7 200.3 353.2 202.3 C353.7 204.3 354.2 207.0 353.6 209.2 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+    <path d="M260.4 192.5 C259.9 193.5 259.1 194.9 257.8 195 C256.5 195.1 253.9 193.8 252.8 192.8 C251.7 191.8 251.4 190.3 251.2 189 C251.0 187.7 250.7 185.6 251.6 185.1 C252.5 184.6 255.2 185.5 256.7 186.2 C258.2 186.9 259.9 188.1 260.5 189.2 C261.1 190.3 260.8 191.5 260.4 192.5 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+    <path d="M96.5 201.4 C97.9 203.7 99.6 207.3 99.6 209.6 C99.6 211.9 98.3 215.1 96.7 215.1 C95.1 215.1 92.2 211.8 90.1 209.7 C88.0 207.6 85.0 204.8 84.2 202.4 C83.4 200.0 84.2 196.2 85.3 195.1 C86.4 194.0 89.2 194.8 91.1 195.9 C93.0 197.0 95.1 199.1 96.5 201.4 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+    <path d="M481.6 240 C481.6 241.2 481.5 243.0 480.6 243.6 C479.7 244.2 477.4 243.7 476 243.4 C474.6 243.1 473.1 242.7 472.4 241.8 C471.7 240.9 471.4 238.9 472 238.1 C472.6 237.3 474.7 237.0 476.1 236.7 C477.5 236.4 479.5 235.9 480.4 236.5 C481.3 237.1 481.6 238.8 481.6 240 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+    <path d="M298.6 286.1 C299.2 287.7 299.4 290.7 299 291.6 C298.6 292.5 297.4 292.2 296.5 291.6 C295.6 291.0 293.8 289.4 293.3 288 C292.8 286.6 293.0 283.9 293.3 282.9 C293.6 281.9 294.5 281.5 295.4 282 C296.3 282.5 298.0 284.5 298.6 286.1 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+    <path d="M324.5 289.7 C324.1 291.1 322.7 292.5 321.9 293 C321.1 293.5 320.3 293.6 319.9 292.8 C319.5 292.0 319.3 289.7 319.6 288.4 C320.0 287.1 321.2 285.8 322 285.2 C322.8 284.6 323.9 284.1 324.3 284.8 C324.7 285.6 324.9 288.3 324.5 289.7 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+    <!-- the volcano -->
+    <path d="M317.6 298.5 C318.6 301.9 317.3 306.3 316.6 309.3 C315.9 312.3 315.0 316.3 313.2 316.4 C311.4 316.4 307.5 312.8 305.8 309.6 C304.1 306.4 303.6 301.4 303.2 297.4 C302.8 293.4 302.0 287.1 303.2 285.7 C304.4 284.3 308.1 286.8 310.5 288.9 C312.9 291.0 316.6 295.1 317.6 298.5 Z" fill="#D9A58C" stroke="#1B1F2A" stroke-width="1.8"/>
+  </g>
+  <rect x="1" y="1" width="718" height="478" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+
+  <!-- towns struck by the waves -->
+  <circle cx="253" cy="45" r="4.2" fill="#1B1F2A" stroke="#FFFFFF" stroke-width="1.2"/><circle cx="381" cy="172" r="4.2" fill="#1B1F2A" stroke="#FFFFFF" stroke-width="1.2"/><circle cx="536" cy="231" r="4.2" fill="#1B1F2A" stroke="#FFFFFF" stroke-width="1.2"/><circle cx="504" cy="279" r="4.2" fill="#1B1F2A" stroke="#FFFFFF" stroke-width="1.2"/><circle cx="468" cy="395" r="4.2" fill="#1B1F2A" stroke="#FFFFFF" stroke-width="1.2"/>
+
+  <!-- names -->
+  <g fill="#1B1F2A" font-size="14">
+    <text x="385" y="70" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="5">SUMATRA</text>
+    <text x="610" y="380" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="5">JAVA</text>
+    <text x="414" y="352" text-anchor="middle" font-style="italic" fill="#2F5F87">Sunda Strait</text>
+    <text x="318" y="452" text-anchor="middle" font-style="italic" fill="#2F5F87">Indian Ocean</text>
+    <text x="560" y="112" text-anchor="middle" font-style="italic" fill="#2F5F87">Java Sea</text>
+    <text x="330" y="312">Krakatoa</text>
+    <text x="516" y="286">Anjer</text>
+    <text x="640" y="302">to Batavia</text>
+  </g>
+  <path d="M640 312 H700 M692 306 L702 312 L692 318" fill="none" stroke="#1B1F2A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- key -->
+  <g font-size="13" fill="#1B1F2A">
+    <circle cx="528" cy="452" r="4.2" fill="#1B1F2A" stroke="#FFFFFF" stroke-width="1.2"/>
+    <text x="540" y="456.5">town destroyed by the sea</text>
+  </g>
+
+  <!-- north arrow and scale -->
+  <g stroke="#1B1F2A" fill="none" stroke-width="1.6">
+    <path d="M676 66 V26"/>
+    <path d="M676 20 L670 34 L676 30 L682 34 Z" fill="#1B1F2A"/>
+    <path d="M520 40 H607.5 M520 34 V46 M563.75 36 V44 M607.5 34 V46"/>
+  </g>
+  <g font-size="13" fill="#1B1F2A">
+    <text x="676" y="82" text-anchor="middle" font-weight="700">N</text>
+    <text x="520" y="62" text-anchor="middle">0</text>
+    <text x="607.5" y="62" text-anchor="middle">25 km</text>
+  </g>
+
+  <!-- the island enlarged -->
+  <path d="M226 318 L301 302" fill="none" stroke="#1B1F2A" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="14" y="296" width="212" height="170" fill="#EEF5FB" stroke="#1B1F2A" stroke-width="1.6"/>
+  <text x="24" y="316" font-size="13" font-weight="700" fill="#1B1F2A">Krakatoa before the eruption</text>
+  <path d="M76 352 C78.3 348.0 83.7 344.3 86 346 C88.3 347.7 89.7 356.0 90 362 C90.3 368.0 87.3 375.3 88 382 C88.7 388.7 94.3 397.7 94 402 C93.7 406.3 89.0 410.0 86 408 C83.0 406.0 78.3 396.3 76 390 C73.7 383.7 72.0 376.3 72 370 C72.0 363.7 73.7 356.0 76 352 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+  <path d="M184 346 C185.3 342.7 191.3 347.7 194 352 C196.7 356.3 200.0 366.3 200 372 C200.0 377.7 196.3 386.0 194 386 C191.7 386.0 187.7 378.7 186 372 C184.3 365.3 182.7 349.3 184 346 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1.5"/>
+  <path d="M124 338 C128.5 336.2 136.2 341.5 141 347 C145.8 352.5 149.0 362.3 153 371 C157.0 379.7 161.3 390.2 165 399 C168.7 407.8 174.8 416.2 175 424 C175.2 431.8 171.3 441.2 166 446 C160.7 450.8 150.0 453.8 143 453 C136.0 452.2 128.3 447.2 124 441 C119.7 434.8 118.5 425.2 117 416 C115.5 406.8 115.5 395.7 115 386 C114.5 376.3 112.5 366.0 114 358 C115.5 350.0 119.5 339.8 124 338 Z" fill="#D9A58C"/>
+  <rect x="104" y="330" width="80" height="101" fill="url(#lost)" clip-path="url(#isle)" opacity="0.55"/>
+  <path d="M124 338 C128.5 336.2 136.2 341.5 141 347 C145.8 352.5 149.0 362.3 153 371 C157.0 379.7 161.3 390.2 165 399 C168.7 407.8 174.8 416.2 175 424 C175.2 431.8 171.3 441.2 166 446 C160.7 450.8 150.0 453.8 143 453 C136.0 452.2 128.3 447.2 124 441 C119.7 434.8 118.5 425.2 117 416 C115.5 406.8 115.5 395.7 115 386 C114.5 376.3 112.5 366.0 114 358 C115.5 350.0 119.5 339.8 124 338 Z" fill="none" stroke="#1B1F2A" stroke-width="1.8"/>
+  <path d="M118 431 L136 428 L152 433 L173 430" fill="none" stroke="#1B1F2A" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M123 361 L128 352 L133 361 Z" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.6" stroke-linejoin="round"/><path d="M129.5 396 L137 382.5 L144.5 396 Z" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.6" stroke-linejoin="round"/><path d="M137 440.8 L148 421 L159 440.8 Z" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="24" y="442" width="16" height="11" fill="#D9A58C" stroke="#1B1F2A" stroke-width="1"/>
+  <rect x="24" y="442" width="16" height="11" fill="url(#lost)" opacity="0.55"/>
+  <text x="45" y="451" font-size="12" fill="#1B1F2A">lost in 1883</text>
+
+  <!-- numbered pointers -->
+  <path d="M163.9 32.0 L253 45" fill="none" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="253" cy="45" r="3" fill="#1B1F2A"/>
+  <path d="M601.2 176.9 L536 231" fill="none" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="536" cy="231" r="3" fill="#1B1F2A"/>
+  <path d="M259.6 258.6 L326 242" fill="none" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="326" cy="242" r="3" fill="#1B1F2A"/>
+  <path d="M190.2 428.1 L152 434" fill="none" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="152" cy="434" r="3" fill="#1B1F2A"/>
+  <g data-q="1"><circle cx="150" cy="30" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="150" y="30" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">1</text></g>
+  <g data-q="2"><circle cx="612" cy="168" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="612" y="168" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">2</text></g>
+  <g data-q="3"><circle cx="246" cy="262" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="246" y="262" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">3</text></g>
+  <g data-q="4"><circle cx="204" cy="426" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="204" y="426" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">4</text></g>
+</svg>

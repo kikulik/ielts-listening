@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="470" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="carbon" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="4.5" x2="9" y2="4.5" stroke="#5B6470" stroke-width="1"/>
+    </pattern>
+    <pattern id="grit" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#8C877B"/>
+      <circle cx="6" cy="6" r="0.9" fill="#8C877B"/>
+    </pattern>
+  </defs>
+
+  <!-- floor -->
+  <path d="M20 414 H700" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <rect x="176" y="404" width="30" height="10" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.5"/>
+  <rect x="494" y="404" width="30" height="10" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- steel outer case -->
+  <path d="M130 168 H570 V404 H130 Z" fill="#C9CED6" stroke="#1B1F2A" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- inner layer -->
+  <path d="M138 168 H562 V396 H138 Z" fill="#A3A8B0"/>
+  <path d="M138 168 H562 V396 H138 Z" fill="url(#carbon)"/>
+  <path d="M138 168 V396 H562 V168" fill="none" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- the molten contents -->
+  <rect x="178" y="184" width="344" height="140" fill="#F6C58E"/>
+  <rect x="178" y="324" width="344" height="28" fill="#EEF0F3"/>
+  <rect x="178" y="160" width="344" height="24" fill="#FFFFFF"/>
+  <path d="M178 324 H522" fill="none" stroke="#1B1F2A" stroke-width="1.3"/>
+  <path d="M196 338 H250 M286 334 H330 M372 340 H430 M462 335 H504" fill="none" stroke="#8C95A3" stroke-width="1.2"/>
+  <path d="M178 168 V352 H522 V168" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+
+  <!-- gas in the bath -->
+  <g fill="#FFFFFF" stroke="#1B1F2A" stroke-width="0.9">
+    <circle cx="246" cy="291" r="3"/><circle cx="272" cy="290" r="2.4"/><circle cx="300" cy="291" r="3"/><circle cx="320" cy="290" r="2.2"/>
+    <circle cx="388" cy="291" r="3"/><circle cx="414" cy="290" r="2.4"/><circle cx="440" cy="291" r="3"/><circle cx="462" cy="290" r="2.2"/>
+    <circle cx="219" cy="272" r="2.6"/><circle cx="216" cy="246" r="3"/><circle cx="220" cy="222" r="2.4"/>
+    <circle cx="337" cy="268" r="2.4"/><circle cx="363" cy="250" r="2.8"/><circle cx="338" cy="228" r="2.4"/>
+    <circle cx="481" cy="270" r="2.6"/><circle cx="483" cy="240" r="2.4"/>
+  </g>
+
+  <!-- frozen top of the bath -->
+  <g fill="#E8E5DE" stroke="#1B1F2A" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M178 186 L186 181 L196 185 L206 180 L216 184 L226 181 V202 H178 Z"/>
+    <path d="M330 183 L338 180 L346 185 L356 180 L364 184 L370 181 V202 H330 Z"/>
+    <path d="M474 182 L482 185 L490 180 L504 184 L514 180 L522 185 V202 H474 Z"/>
+  </g>
+  <g fill="url(#grit)">
+    <path d="M178 186 L186 181 L196 185 L206 180 L216 184 L226 181 V202 H178 Z"/>
+    <path d="M330 183 L338 180 L346 185 L356 180 L364 184 L370 181 V202 H330 Z"/>
+    <path d="M474 182 L482 185 L490 180 L504 184 L514 180 L522 185 V202 H474 Z"/>
+  </g>
+
+  <!-- the two hanging blocks -->
+  <rect x="226" y="128" width="104" height="156" fill="#A3A8B0"/>
+  <rect x="370" y="128" width="104" height="156" fill="#A3A8B0"/>
+  <rect x="226" y="128" width="104" height="156" fill="url(#carbon)"/>
+  <rect x="370" y="128" width="104" height="156" fill="url(#carbon)"/>
+  <g fill="none" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round">
+    <rect x="226" y="128" width="104" height="156"/>
+    <rect x="370" y="128" width="104" height="156"/>
+  </g>
+  <!-- rods and the beams that carry them -->
+  <g fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.8">
+    <rect x="273" y="70" width="10" height="54"/>
+    <rect x="417" y="70" width="10" height="54"/>
+    <rect x="264" y="50" width="28" height="22"/>
+    <rect x="408" y="50" width="28" height="22"/>
+    <rect x="262" y="122" width="32" height="8"/>
+    <rect x="406" y="122" width="32" height="8"/>
+  </g>
+
+  <!-- tube to the vessel that takes the metal away -->
+  <path d="M498 344 V114 Q498 100 512 100 H626 Q640 100 640 114 V336" fill="none" stroke="#1B1F2A" stroke-width="10"/>
+  <path d="M498 343 V114 Q498 100 512 100 H626 Q640 100 640 114 V335" fill="none" stroke="#C9CED6" stroke-width="6"/>
+  <!-- the vessel -->
+  <path d="M600 290 H680 V384 Q680 404 660 404 H620 Q600 404 600 384 Z" fill="#C9CED6" stroke="#1B1F2A" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M610 298 H635 V336 H645 V298 H670 V382 Q670 394 658 394 H622 Q610 394 610 382 Z" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M610 362 H670 V382 Q670 394 658 394 H622 Q610 394 610 382 Z" fill="#EEF0F3" stroke="#1B1F2A" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M618 378 H650" fill="none" stroke="#8C95A3" stroke-width="1.2"/>
+  <rect x="594" y="284" width="92" height="8" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.8"/>
+  <rect x="612" y="404" width="12" height="10" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.5"/>
+  <rect x="656" y="404" width="12" height="10" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- gas leaving -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.8" stroke-linecap="round">
+    <path d="M192 176 C184 164 200 154 192 142 C186 133 196 126 192 116"/>
+    <path d="M212 174 C204 162 220 152 212 140 C206 131 216 124 212 100"/>
+  </g>
+  <path d="M186 118 L192 104 L198 118 Z" fill="#1B1F2A"/>
+  <path d="M206 102 L212 88 L218 102 Z" fill="#1B1F2A"/>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A">
+    <text x="446" y="44">anode</text>
+    <text x="100" y="267" text-anchor="end">bath</text>
+    <text x="100" y="333" text-anchor="end">liquid</text>
+    <text x="100" y="350" text-anchor="end">aluminium</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M462 50 L452 142"/>
+    <path d="M105 262 L200 262"/>
+    <path d="M105 338 L200 338"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="452" cy="142" r="2.2"/><circle cx="200" cy="262" r="2.2"/><circle cx="200" cy="338" r="2.2"/>
+  </g>
+
+  <!-- numbered pointers, clockwise from the left -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M70 112 L190 134"/>
+    <path d="M350 44 L350 192"/>
+    <path d="M588 52 L572 100"/>
+    <path d="M350 432 L350 376"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="190" cy="134" r="3"/><circle cx="350" cy="192" r="3"/><circle cx="572" cy="100" r="3"/><circle cx="350" cy="376" r="3"/>
+  </g>
+  <g data-q="5"><circle cx="56" cy="110" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="56" y="110" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">5</text></g>
+  <g data-q="6"><circle cx="350" cy="30" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="350" y="30" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">6</text></g>
+  <g data-q="7"><circle cx="592" cy="38" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="592" y="38" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">7</text></g>
+  <g data-q="8"><circle cx="350" cy="446" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="350" y="446" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">8</text></g>
+</svg>

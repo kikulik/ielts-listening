@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="480" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="grains" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2.5" r="1" fill="#8CA3B8"/>
+      <circle cx="6.5" cy="7" r="1" fill="#8CA3B8"/>
+    </pattern>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <line x1="0" y1="6" x2="12" y2="6" stroke="#9A968C" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+
+  <!-- solid ice -->
+  <rect x="110" y="166" width="450" height="240" fill="#C4E0F4"/>
+  <!-- yearly layers, thinner with depth -->
+  <g fill="none" stroke="#6F9CC0" stroke-width="0.9">
+    <path d="M110 186 Q335 190 560 186"/>
+    <path d="M110 204 Q335 208 560 204"/>
+    <path d="M110 220 Q335 224 560 220"/>
+    <path d="M110 246 Q335 250 560 246"/>
+    <path d="M110 258 Q335 262 560 258"/>
+    <path d="M110 269 Q335 273 560 269"/>
+    <path d="M110 279 Q335 283 560 279"/>
+    <path d="M110 288 Q335 292 560 288"/>
+    <path d="M110 296 Q335 300 560 296"/>
+    <path d="M110 303 Q335 307 560 303"/>
+    <path d="M110 309 Q335 313 560 309"/>
+    <path d="M110 315 Q335 319 560 315"/>
+    <path d="M110 320 Q335 324 560 320"/>
+    <path d="M110 325 Q335 329 560 325"/>
+    <path d="M110 330 Q335 334 560 330"/>
+    <path d="M110 335 Q335 339 560 335"/>
+    <path d="M110 340 Q335 344 560 340"/>
+    <path d="M110 345 Q335 349 560 345"/>
+    <!-- lowest ice, folded -->
+    <path d="M110 358 C150 350 185 368 230 358 S310 346 360 360 S450 372 500 358 S540 352 560 358"/>
+    <path d="M110 370 C150 358 190 384 235 370 S315 352 365 374 S455 388 505 368 S545 362 560 370"/>
+    <path d="M110 384 C150 372 195 396 240 382 S320 366 370 388 S460 398 510 380 S545 376 560 384"/>
+  </g>
+  <!-- band left by an eruption -->
+  <path d="M110 232 Q335 236 560 232" fill="none" stroke="#5B6470" stroke-width="3.2"/>
+  <!-- air sealed in the ice -->
+  <g fill="#FFFFFF" stroke="#1B1F2A" stroke-width="0.9">
+    <circle cx="140" cy="178" r="2.6"/><circle cx="182" cy="196" r="3"/><circle cx="236" cy="180" r="2.4"/>
+    <circle cx="290" cy="198" r="3"/><circle cx="338" cy="179" r="2.6"/><circle cx="452" cy="196" r="2.8"/>
+    <circle cx="492" cy="180" r="2.4"/><circle cx="523" cy="211" r="3.6"/><circle cx="508" cy="198" r="2.4"/>
+    <circle cx="536" cy="196" r="2.6"/><circle cx="160" cy="214" r="2.6"/><circle cx="262" cy="216" r="2.6"/>
+    <circle cx="352" cy="214" r="2.8"/><circle cx="440" cy="218" r="2.4"/><circle cx="210" cy="244" r="2.4"/>
+    <circle cx="310" cy="246" r="2.6"/><circle cx="470" cy="244" r="2.6"/><circle cx="150" cy="264" r="2.2"/>
+    <circle cx="254" cy="268" r="2.4"/><circle cx="346" cy="266" r="2.2"/><circle cx="530" cy="252" r="2.2"/>
+    <circle cx="196" cy="290" r="2"/><circle cx="300" cy="292" r="2"/><circle cx="144" cy="312" r="1.8"/>
+    <circle cx="240" cy="314" r="1.8"/><circle cx="340" cy="318" r="1.8"/><circle cx="470" cy="352" r="1.8"/>
+    <circle cx="520" cy="366" r="1.8"/><circle cx="180" cy="350" r="1.8"/><circle cx="300" cy="362" r="1.8"/>
+  </g>
+
+  <!-- compacted snow above the ice -->
+  <rect x="110" y="106" width="450" height="60" fill="#EEF5FB"/>
+  <rect x="110" y="106" width="450" height="60" fill="url(#grains)"/>
+  <path d="M110 166 H560" fill="none" stroke="#1B1F2A" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <!-- this year's snow -->
+  <rect x="110" y="92" width="450" height="14" fill="#FFFFFF"/>
+  <path d="M110 106 H560" fill="none" stroke="#1B1F2A" stroke-width="1"/>
+
+  <!-- rock under the ice -->
+  <path d="M110 404 L150 398 L196 406 L250 397 L306 405 L362 399 L420 407 L476 398 L524 404 L560 400 L560 462 L110 462 Z" fill="#E8E5DE"/>
+  <path d="M110 404 L150 398 L196 406 L250 397 L306 405 L362 399 L420 407 L476 398 L524 404 L560 400 L560 462 L110 462 Z" fill="url(#hatch)"/>
+  <path d="M110 404 L150 398 L196 406 L250 397 L306 405 L362 399 L420 407 L476 398 L524 404 L560 400" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+
+  <!-- bore hole and its liquid -->
+  <rect x="392" y="92" width="16" height="258" fill="#7FB0D8" stroke="#1B1F2A" stroke-width="1.5"/>
+  <rect x="393" y="86" width="14" height="10" fill="#FFFFFF"/>
+  <!-- the drill at the bottom of the hole -->
+  <rect x="395" y="296" width="10" height="48" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.5"/>
+  <path d="M395 306 L405 312 M395 316 L405 322 M395 326 L405 332 M395 336 L405 342" stroke="#1B1F2A" stroke-width="1"/>
+  <path d="M395 344 L397.5 350 L400 344 L402.5 350 L405 344 Z" fill="#1B1F2A"/>
+  <path d="M397 296 L400 288 L403 296 Z" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.2"/>
+
+  <!-- outline of the section -->
+  <path d="M110 92 V462 H560 V92" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <path d="M96 92 H574" fill="none" stroke="#1B1F2A" stroke-width="2.2"/>
+
+  <!-- tower, pulley and winch on the surface -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M372 92 L398 26 M428 92 L402 26"/>
+    <path d="M380 72 H420 M388 50 H412" stroke-width="1.5"/>
+    <path d="M380 72 L412 50 M420 72 L388 50" stroke-width="1.1"/>
+  </g>
+  <circle cx="400" cy="26" r="6" fill="#C9CED6" stroke="#1B1F2A" stroke-width="2"/>
+  <rect x="468" y="80" width="40" height="12" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1.8"/>
+  <circle cx="488" cy="72" r="12" fill="#C9CED6" stroke="#1B1F2A" stroke-width="2"/>
+  <circle cx="488" cy="72" r="3" fill="#1B1F2A"/>
+  <!-- hut -->
+  <path d="M236 92 V70 L262 56 L288 70 V92 Z" fill="#D9A58C" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="256" y="74" width="12" height="18" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.3"/>
+  <!-- the line that holds the drill -->
+  <path d="M400 288 V26" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+  <path d="M403 21 L484 60.5" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A">
+    <text x="524" y="68">winch</text>
+    <text x="582" y="118">this year's snow</text>
+    <text x="582" y="282">bore hole, kept</text>
+    <text x="582" y="299">full of liquid</text>
+    <text x="582" y="346">hollow drill</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M520 66 L502 70"/>
+    <path d="M578 112 L540 100"/>
+    <path d="M578 284 L405 262"/>
+    <path d="M578 342 L403 322"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="540" cy="100" r="2.2"/><circle cx="404" cy="262" r="2.2"/><circle cx="402" cy="322" r="2.2"/>
+  </g>
+
+  <!-- numbered pointers -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M556 30 L444 41"/>
+    <path d="M66 138 L150 138"/>
+    <path d="M66 232 L124 232.5"/>
+    <path d="M626 211 L530 211"/>
+    <path d="M66 438 L160 432"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="444" cy="41" r="3"/><circle cx="150" cy="138" r="3"/><circle cx="124" cy="232.5" r="3"/>
+    <circle cx="530" cy="211" r="3"/><circle cx="160" cy="432" r="3"/>
+  </g>
+  <g data-q="14"><circle cx="570" cy="30" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="570" y="30" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">14</text></g>
+  <g data-q="15"><circle cx="52" cy="138" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="52" y="138" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">15</text></g>
+  <g data-q="16"><circle cx="52" cy="232" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="52" y="232" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">16</text></g>
+  <g data-q="17"><circle cx="640" cy="211" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="640" y="211" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">17</text></g>
+  <g data-q="18"><circle cx="52" cy="438" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="52" y="438" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">18</text></g>
+</svg>

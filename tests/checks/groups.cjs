@@ -65,7 +65,7 @@ function checkGap(g, marks, where, r) {
   const want = S.range(g.from, g.to);
   if ([...nums].sort((a, b) => a - b).join() !== want.join()) r.err(`${where}: answer boxes {n} should be ${want.join(', ')}, each once (found ${nums.join(', ')})`);
   if (['sentences', 'short'].includes(g.layout) && Array.isArray(g.rows)) g.rows.forEach(row => { if (M.gaps(row).length !== 1) r.warn(`${where}: sentence "${row}" should hold one gap`); });
-  if (g.layout === 'diagram') checkMap(g, where, r, { labels: want.map(String), compass: false });
+  if (g.layout === 'diagram' && !g.figure) checkMap(g, where, r, { labels: want.map(String), compass: false });
   if (g.options) {
     checkOptions(g.options, 5, 12, where, r);
     const used = want.map(q => g.answers && g.answers[q]);

@@ -6,8 +6,9 @@
   const letterList = k => (k === 3 ? 'A, B or C' : k === 4 ? 'A, B, C or D' : `A–${L(k - 1)}`);
   const fromBox = (n, k, range) => `Choose <b>${IL.count(n)}</b> answers from the box, <b>A–${L(k - 1)}</b>, for questions ${range}.`;
 
-  const TASK = { sentences: 'Complete the sentences below.', short: 'Answer the questions below.', diagram: 'Label the diagram below.' };
-  const gapTask = g => TASK[g.layout] || `Complete the ${NOUN[g.layout]} below.`;
+  const TASK = { sentences: 'Complete the sentences below.', short: 'Answer the questions below.' };
+  /* A labelled picture is a diagram unless the test calls it a map or a plan. */
+  const gapTask = g => (g.layout === 'diagram' ? `Label the ${g.kind || 'diagram'} below.` : TASK[g.layout] || `Complete the ${NOUN[g.layout]} below.`);
 
   /* The instruction lines above a group, worded as in the exam. */
   function instruction(g) {

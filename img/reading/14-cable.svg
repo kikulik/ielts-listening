@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="440" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="strands" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <rect width="13" height="13" fill="#C9CED6"/>
+      <line x1="1" y1="0" x2="1" y2="13" stroke="#1B1F2A" stroke-width="1.3"/>
+      <line x1="7" y1="0" x2="7" y2="13" stroke="#8D95A3" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="fibre" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)">
+      <rect width="6" height="6" fill="#D9B98A"/>
+      <line x1="0" y1="3" x2="6" y2="3" stroke="#7A5C36" stroke-width="1"/>
+    </pattern>
+    <pattern id="twist" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <rect width="7" height="7" fill="#E3A574"/>
+      <line x1="1" y1="0" x2="1" y2="7" stroke="#8A4B2A" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="sand" width="14" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="0.9" fill="#B79C5E"/><circle cx="10" cy="7" r="0.9" fill="#B79C5E"/>
+    </pattern>
+  </defs>
+
+  <!-- the ship laying the cable -->
+  <rect x="40" y="16" width="640" height="58" fill="#EEF5FB"/>
+  <rect x="40" y="74" width="640" height="100" fill="#C4E0F4"/>
+  <path d="M40 156 Q130 148 230 155 T430 160 T680 157 V174 H40 Z" fill="#F5E7BF"/>
+  <path d="M40 156 Q130 148 230 155 T430 160 T680 157 V174 H40 Z" fill="url(#sand)"/>
+  <path d="M40 156 Q130 148 230 155 T430 160 T680 157" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+  <g fill="none" stroke="#6F9CC0" stroke-width="1">
+    <path d="M60 86 q8 -4 16 0 t16 0"/><path d="M330 92 q8 -4 16 0 t16 0"/><path d="M470 84 q8 -4 16 0 t16 0"/><path d="M590 96 q8 -4 16 0 t16 0"/><path d="M200 100 q8 -4 16 0 t16 0"/>
+  </g>
+  <!-- cable from the stern to the sea bed -->
+  <path d="M286 55 C330 70 380 150 470 157.5 S640 157 680 155" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <!-- hull, masts, funnel -->
+  <g stroke="#1B1F2A" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 58 V20 M204 57 V15 M256 56 V22" fill="none" stroke-width="2"/>
+    <path d="M134 30 H166 M138 42 H162 M186 26 H222 M190 40 H218 M242 32 H270 M246 44 H266" fill="none" stroke-width="1.5"/>
+    <path d="M150 20 L112 55 M204 15 L150 22 M256 22 L204 16 M256 22 L286 54" fill="none" stroke-width="0.8"/>
+    <rect x="224" y="34" width="11" height="24" fill="#C9CED6" stroke-width="1.5"/>
+    <path d="M78 47 L108 56" fill="none" stroke-width="2"/>
+    <path d="M104 55 L152 58 L250 57 L290 53 L283 74 L122 74 Z" fill="#5B6470" stroke-width="1.8"/>
+    <path d="M112 62 L286 60" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <circle cx="287" cy="54" r="3.2" fill="#C9CED6" stroke-width="1.3"/>
+  </g>
+  <path d="M40 74 H680" fill="none" stroke="#1B1F2A" stroke-width="1.2"/>
+  <rect x="40" y="16" width="640" height="158" fill="none" stroke="#1B1F2A" stroke-width="1.8"/>
+  <!-- the piece that is enlarged below -->
+  <circle cx="600" cy="157" r="8" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+  <path d="M593.5 162 L586 303 M606.5 162 L674 303" fill="none" stroke="#1B1F2A" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <!-- the cable cut away, layer by layer -->
+  <path d="M50 274 C43 296 58 300 50 320 C42 340 57 346 50 366 H210 V274 Z" fill="url(#strands)"/>
+  <path d="M50 274 C43 296 58 300 50 320 C42 340 57 346 50 366 M50 274 H210 M50 366 H210" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <ellipse cx="210" cy="320" rx="10" ry="46" fill="#C9CED6" stroke="#1B1F2A" stroke-width="2"/>
+  <rect x="210" y="284" width="110" height="72" fill="url(#fibre)"/>
+  <path d="M211 284 H320 M211 356 H320" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <ellipse cx="320" cy="320" rx="8" ry="36" fill="#D9B98A" stroke="#1B1F2A" stroke-width="2"/>
+  <rect x="320" y="294" width="110" height="52" fill="#8E6F58"/>
+  <path d="M326 303 H426" fill="none" stroke="#B89A84" stroke-width="2"/>
+  <path d="M321 294 H430 M321 346 H430" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+  <ellipse cx="430" cy="320" rx="6" ry="26" fill="#8E6F58" stroke="#1B1F2A" stroke-width="2"/>
+  <rect x="430" y="310" width="92" height="20" fill="url(#twist)"/>
+  <path d="M431 310 H522 M431 330 H522" fill="none" stroke="#1B1F2A" stroke-width="1.8"/>
+  <ellipse cx="522" cy="320" rx="3.5" ry="10" fill="#E3A574" stroke="#1B1F2A" stroke-width="1.8"/>
+
+  <!-- the same cable seen end on -->
+  <circle cx="630" cy="320" r="46" fill="#C9CED6" stroke="#1B1F2A" stroke-width="2"/>
+  <circle cx="670" cy="320" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="667.6" cy="333.7" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="660.6" cy="345.7" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="650" cy="354.6" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="636.9" cy="359.4" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="623.1" cy="359.4" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="610" cy="354.6" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="599.4" cy="345.7" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="592.4" cy="333.7" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="590" cy="320" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="592.4" cy="306.3" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="599.4" cy="294.3" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="610" cy="285.4" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="623.1" cy="280.6" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="636.9" cy="280.6" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="650" cy="285.4" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="660.6" cy="294.3" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="667.6" cy="306.3" r="5.6" fill="#DDE1E7" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="630" cy="320" r="34" fill="url(#fibre)" stroke="#1B1F2A" stroke-width="1.6"/>
+  <circle cx="630" cy="320" r="24" fill="#8E6F58" stroke="#1B1F2A" stroke-width="1.6"/>
+  <circle cx="630" cy="320" r="17.5" fill="none" stroke="#B89A84" stroke-width="0.9"/>
+  <circle cx="630" cy="320" r="13" fill="none" stroke="#B89A84" stroke-width="0.9"/>
+  <circle cx="630" cy="320" r="3" fill="#E3A574" stroke="#1B1F2A" stroke-width="1"/>
+  <circle cx="636" cy="320" r="3" fill="#E3A574" stroke="#1B1F2A" stroke-width="1"/>
+  <circle cx="633" cy="325.2" r="3" fill="#E3A574" stroke="#1B1F2A" stroke-width="1"/>
+  <circle cx="627" cy="325.2" r="3" fill="#E3A574" stroke="#1B1F2A" stroke-width="1"/>
+  <circle cx="624" cy="320" r="3" fill="#E3A574" stroke="#1B1F2A" stroke-width="1"/>
+  <circle cx="627" cy="314.8" r="3" fill="#E3A574" stroke="#1B1F2A" stroke-width="1"/>
+  <circle cx="633" cy="314.8" r="3" fill="#E3A574" stroke="#1B1F2A" stroke-width="1"/>
+
+  <!-- width of the cable -->
+  <path d="M584 384 H676 M584 378 V390 M676 378 V390" fill="none" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A">
+    <text x="372" y="42">cable paid out over the stern</text>
+    <text x="60" y="136">sea bed, more than 3 km down</text>
+    <text x="330" y="408">seven wires twisted together</text>
+    <text x="630" y="408" text-anchor="middle">about 1.5 cm across</text>
+    <text x="50" y="408">cable with its layers cut back</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M368 44 L323 75"/>
+    <path d="M430 392 L476 323"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="322" cy="76" r="2.2"/><circle cx="476" cy="322" r="2.2"/>
+  </g>
+
+  <!-- numbered pointers -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M120 236 L130 296"/>
+    <path d="M258 236 L266 306"/>
+    <path d="M372 236 L378 318"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="130" cy="296" r="3"/><circle cx="266" cy="306" r="3"/><circle cx="378" cy="318" r="3"/>
+  </g>
+  <g data-q="1"><circle cx="118" cy="222" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="118" y="222" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">1</text></g>
+  <g data-q="2"><circle cx="256" cy="222" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="256" y="222" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">2</text></g>
+  <g data-q="3"><circle cx="370" cy="222" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="370" y="222" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">3</text></g>
+</svg>

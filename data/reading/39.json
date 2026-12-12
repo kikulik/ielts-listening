@@ -6,68 +6,56 @@
       "n": 1,
       "topic": "How writing began",
       "letters": true,
+      "figure": { "src": "39-tokens-tablet.svg", "caption": "Clay tokens, a hollow clay ball that has been broken open, and an early tablet", "after": 2 },
       "paras": [
-        "The oldest writing yet found is generally agreed to come from Uruk, a city that once stood beside the river Euphrates in what is now southern Iraq. There, in the ruins of a temple district, German archaeologists recovered some five thousand clay tablets and fragments, the earliest of them made in about 3300 BC. It might be supposed that the first writers set down prayers, laws or the deeds of kings. They did nothing of the kind. [[1|The great majority of the tablets are accounts]]: measures of barley, numbers of sheep, the beer issued to workers, the areas of fields. The remainder are lists of words, [[6|which seem to have been used in the training of scribes]]. There is not a story, a letter or a hymn among them. Writing, it appears, began as a tool of administration, and its inventors were bookkeepers.",
-        "Why should bookkeeping have led to writing? An influential answer was put forward in the 1970s by Denise Schmandt-Besserat of the University of Texas. She had been studying small clay objects, among them cones, spheres and discs, which turn up at sites across the Middle East in levels dating from about 8000 BC onwards, and which excavators had generally set aside as toys, beads or gaming pieces. [[2|She argued that they were counters.]] Each shape stood for a particular commodity, and one token meant one unit of it, so that five cones meant five measures of grain. Later, such tokens were sometimes sealed inside a hollow ball of clay as the record of a transaction. Since the contents could not be checked without breaking the ball, the tokens were first pressed into its soft surface to leave their outlines. From there it was a short step to seeing that the tokens themselves were unnecessary: marks on a flat piece of clay would do as well. [[7|Not every specialist is persuaded.]] Critics point out that few of the later signs look like any token, though the connection between tokens and the signs for numbers is widely accepted.",
-        "The earliest signs were pictures, scratched into damp clay with a pointed tool: the head of an ox, an ear of barley, a jar. Drawing, however, proved awkward. A point dragged through clay moves slowly and throws up rough edges, particularly on curves. Scribes therefore began to press the cut end of a reed into the surface instead. Each touch left a short, straight mark, broad at one end and narrow at the other, and every sign was now built up from a group of these wedges. [[3|As a result, the signs soon ceased to resemble the objects they had once pictured.]] The script takes its modern name, cuneiform, from 'cuneus', the Latin word for a wedge. A finished tablet was usually left in the sun to dry. Clay treated in this way lasts well, and when a city was burned, its tablets were simply baked harder.",
-        "Pictures and numbers are enough for a list of goods, but they cannot record a person's name and accounts needed names. The solution was to use a sign not for its meaning but for its sound. In Sumerian, the language of Uruk, the word for 'arrow' was 'ti', and the word for 'life' sounded the same; [[8|a well-known early example]] shows the arrow sign used to write 'life' as part of a name. [[4|Once signs could stand for syllables, any word in the language could be spelled out]], and by about 2600 BC scribes were writing down hymns, proverbs and myths, to be followed in time by letters, laws and contracts. Cuneiform was later adapted to Akkadian, a language quite unrelated to Sumerian, and to several others, and it remained in use for some three thousand years.",
-        "The mature script had several hundred signs, many of which could be read in more than one way, and learning it took years. [[5|Training took place in a school known in Sumerian as the 'tablet house'.]] Its pupils, nearly all of them boys from wealthy families, began by copying single signs after a model written out by the teacher, went on to long lists of words, and ended with works of literature. Large numbers of their exercise tablets survive, [[9|complete with the mistakes they made]]. One Sumerian composition describes a schoolboy's day, in the course of which he is beaten for arriving late, for talking and for untidy writing. The rewards were considerable, since a trained scribe could expect a career in the service of a temple or a palace.",
-        "By the beginning of the Christian era nobody could read cuneiform. The first real progress came in 1802, when Georg Grotefend, a German [[10|schoolteacher]], guessed that certain short texts from Persepolis contained the names and titles of Persian kings, and so identified a number of signs. The decisive evidence was at Behistun in western Iran, where King Darius had had an account of his victories carved high on a cliff in three languages. From 1835 Henry Rawlinson, a British army officer posted to Persia, copied it, working for the upper lines from a [[11|ladder]] that stood on a narrow ledge. The version in Old Persian, which used only about forty signs, was read first, and served as a key to the far more complicated version in Babylonian. That part of the text lay beyond Rawlinson's reach until 1847, when a local boy climbed across the rock face and took impressions of it in wet [[12|paper]]. In 1857 the Royal Asiatic Society in London sent a newly discovered inscription to four scholars and asked each to translate it without consulting the rest. Their versions, returned in sealed [[13|envelopes]], agreed so closely that the decipherment was no longer in doubt."
+        "The oldest writing yet found is generally agreed to come from Uruk, a city that stood beside the Euphrates in what is now southern Iraq. There, in the ruins of a temple district, German archaeologists recovered some five thousand clay tablets and fragments, the earliest of them made in about 3300 BC. It might be supposed that the first writers set down prayers, laws or the deeds of kings. They did nothing of the kind. The great majority of the tablets are [[3|accounts]]: measures of barley, numbers of sheep, the beer issued to workers, the areas of fields. The remainder are lists of words, [[10|which seem to have been used in the training of scribes]]. There is not a story, a letter or a hymn among them. Writing, it appears, began as a tool of administration, and its inventors were bookkeepers.",
+        "Why should bookkeeping have led to writing? An influential answer was put forward in the 1970s by Denise Schmandt-Besserat of the University of Texas. She had been studying small clay objects, among them cones, spheres and discs, which turn up at sites across the Middle East in levels dating from about 8000 BC onwards, and [[8|which excavators had generally set aside as toys, beads or gaming pieces]]. She argued that they were counters. Each [[1|shape]] stood for a particular commodity, and one token meant one unit of it, so that five cones meant five measures of grain. Later, such tokens were sometimes sealed inside a hollow ball of clay as the record of a transaction. Since the contents could not be checked without breaking the ball, the tokens were first pressed into its soft surface to leave their [[2|outlines]]. From there it was a short step to seeing that the tokens themselves were unnecessary: marks on a flat piece of clay would do as well. Not every specialist is persuaded. Critics point out that few of the later signs look like any token, [[11|though the connection between tokens and the signs for numbers is widely accepted]].",
+        "The earliest signs were pictures, scratched into damp clay with a pointed tool: the head of an ox, an ear of barley, a jar. Drawing, however, proved awkward. A point dragged through clay moves slowly and throws up rough edges, particularly on curves. Scribes therefore began to press the cut end of a [[4|reed]] into the surface instead. Each touch left a short, straight mark, broad at one end and narrow at the other, and every sign was now built up from a group of these wedges. As a result, the signs soon ceased to resemble the objects they had once pictured. The script takes its modern name, cuneiform, from 'cuneus', the Latin word for a wedge. A finished tablet was usually left in the sun to dry. Clay treated in this way lasts well, and [[7|when a city was burned, its tablets were simply baked harder]].",
+        "Pictures and numbers are enough for a list of goods, but they cannot record a person's [[5|name]], and accounts needed names. The solution was to use a sign not for its meaning but for its sound. In Sumerian, the language of Uruk, the word for 'arrow' was 'ti', and the word for 'life' sounded the same; a well-known early example shows the arrow sign used to write 'life' as part of a name. Once signs could stand for syllables, any word in the language could be spelled out, and by about 2600 BC scribes were writing down hymns, proverbs and myths, to be followed in time by letters, laws and contracts. [[9|Cuneiform was later adapted to Akkadian, a language quite unrelated to Sumerian]], and to several others, and it remained in use for some three thousand years.",
+        "The mature script had several hundred signs, many of which could be read in more than one way, and learning it took years. Training took place in a school known in Sumerian as the 'tablet house'. Its pupils, nearly all of them boys from wealthy families, began by copying single signs after a model written out by the teacher, went on to long lists of words, and ended with works of literature. Large numbers of their exercise tablets survive, complete with the mistakes they made. [[12|One Sumerian composition describes a schoolboy's day]], in the course of which he is beaten for arriving late, for talking and for untidy writing. The rewards were considerable, since a trained scribe could expect a career in the service of a temple or a palace.",
+        "By the beginning of the Christian era nobody could read cuneiform. The first real progress came in 1802, when Georg Grotefend, a German schoolteacher, guessed that certain short texts from Persepolis contained the names and titles of Persian kings, and so identified a number of signs. The decisive evidence was at Behistun in western Iran, where King Darius had had an account of his victories carved high on a cliff in three languages. From 1835 Henry Rawlinson, a British army officer posted to Persia, copied it, working for the upper lines from a ladder that stood on a narrow ledge. The version in Old Persian, which used only about forty signs, was read first, and served as a key to the far more complicated version in Babylonian. [[13|That part of the text lay beyond Rawlinson's reach until 1847, when a local boy climbed across the rock face and took impressions of it in wet paper.]] In 1857 the Royal Asiatic Society in London sent a newly discovered inscription to four scholars and asked each to translate it without consulting the rest. [[6|Their versions, returned in sealed envelopes, agreed so closely that the decipherment was no longer in doubt.]]"
       ],
       "groups": [
         {
-          "type": "match",
-          "style": "headings",
+          "type": "gap",
           "from": 1,
           "to": 5,
-          "options": [
-            "The spread of one script to other languages",
-            "A possible ancestor of the written sign",
-            "A long and strict education",
-            "Marks that record speech, not just objects",
-            "Records of goods, not of events or beliefs",
-            "Why clay documents have lasted so well",
-            "A change of tool and a change of appearance",
-            "The earliest known works of literature"
+          "layout": "flow",
+          "title": "From counting to a complete script",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "From about 8000 BC: clay counters keep track of goods; what kind of goods is meant can be told from a counter's {1}",
+            "Counters are shut inside a clay ball; so that nobody has to open it, their {2} are stamped on the outside first",
+            "Counters are given up for signs on flat clay; of the oldest tablets known, all but a small share are {3}",
+            "Drawing with a point is found to be slow and untidy; the instrument that takes its place is a {4}",
+            "Bookkeepers have to identify individuals by {5}, and for this a sign is borrowed for the way it is pronounced",
+            "By about 2600 BC: religious and literary texts are being written"
           ],
+          "answers": { "1": ["shape"], "2": ["outlines"], "3": ["accounts"], "4": ["reed"], "5": ["name"] }
+        },
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 6,
+          "to": 9,
           "items": [
-            { "q": 1, "text": "Paragraph A", "answer": "v" },
-            { "q": 2, "text": "Paragraph B", "answer": "ii" },
-            { "q": 3, "text": "Paragraph C", "answer": "vii" },
-            { "q": 4, "text": "Paragraph D", "answer": "iv" },
-            { "q": 5, "text": "Paragraph E", "answer": "iii" }
+            { "q": 6, "text": "a description of how a reading of the script was shown to be sound", "answer": "F" },
+            { "q": 7, "text": "a reason why documents could outlast the place where they were kept", "answer": "C" },
+            { "q": 8, "text": "a mention of finds whose purpose was misjudged by the people who dug them up", "answer": "B" },
+            { "q": 9, "text": "a reference to a writing system being applied to a language of a different family", "answer": "D" }
           ]
         },
         {
           "type": "tfng",
-          "from": 6,
-          "to": 9,
-          "mode": "TRUE",
-          "items": [
-            { "q": 6, "text": "Some of the tablets found at Uruk probably had an educational purpose.", "answer": "TRUE" },
-            { "q": 7, "text": "Schmandt-Besserat's theory is now accepted in full by experts in the field.", "answer": "FALSE" },
-            { "q": 8, "text": "The arrow sign is the oldest known case of a sign being used for its sound.", "answer": "NOT GIVEN" },
-            { "q": 9, "text": "Evidence remains of the errors made by people who were learning to write.", "answer": "TRUE" }
-          ]
-        },
-        {
-          "type": "gap",
           "from": 10,
           "to": 13,
-          "layout": "notes",
-          "title": "Reading cuneiform again",
-          "limit": "ONE WORD ONLY",
-          "rows": [
-            "# First steps",
-            "- 1802: Grotefend, who earned his living as a {10}, recognised royal names in texts from Persepolis",
-            "# The Behistun inscription",
-            "- Rawlinson used a {11}, placed on a shelf of rock, to reach the top lines",
-            "- the Old Persian text was understood before the Babylonian one",
-            "- 1847: a copy of the Babylonian text was made by pressing damp {12} against it",
-            "# Proof",
-            "- 1857: four experts worked separately on the same text and handed in their translations in closed {13}"
-          ],
-          "answers": { "10": ["schoolteacher"], "11": ["ladder"], "12": ["paper"], "13": ["envelopes"] }
+          "mode": "TRUE",
+          "items": [
+            { "q": 10, "text": "Some of the tablets found at Uruk probably had an educational purpose.", "answer": "TRUE" },
+            { "q": 11, "text": "Most specialists deny that tokens had anything to do with the way numbers came to be written.", "answer": "FALSE" },
+            { "q": 12, "text": "The Sumerian text about a day at school was composed by a teacher.", "answer": "NOT GIVEN" },
+            { "q": 13, "text": "Rawlinson did not copy every part of the Behistun inscription in person.", "answer": "TRUE" }
+          ]
         }
       ]
     },
@@ -75,77 +63,73 @@
       "n": 2,
       "topic": "When the equipment changes the game",
       "paras": [
-        "At the Olympic Games in Mexico City in 1968, an American student named Dick Fosbury won the high jump in a manner that few of the spectators had seen before. Instead of rolling over the bar face down, as his rivals did, he ran at it in a curve, turned away from it at the last moment and went over head first and face up. Fosbury had worked out the method for himself as a schoolboy in Oregon, [[23|in spite of coaches who urged him to go back to the accepted style]], and a local newspaper had remarked that he looked like a fish flopping in a boat. The name stuck. Within a decade or so, nearly every leading high jumper in the world was using the 'Fosbury flop'.",
-        "The story is usually told as a triumph of one person's imagination, and so it is. [[14|What tends to be left out is the part played by the landing area.]] For most of the sport's history jumpers came down in a pit of sand or sawdust, and every earlier technique was designed to let them land on their feet or on their side. To drop from above head height onto the [[18|shoulders]] would have been to risk a broken neck. In the early 1960s, however, American schools and colleges began to replace their pits with thick mats of foam, and Fosbury's school was among the first to do so. His invention was possible only because the ground had, quite literally, become softer. Nobody objected. The mats were there for everyone, and anyone prepared to learn the flop was free to use it.",
-        "Another event had already been through something similar. Pole vaulters once used poles of bamboo and later of steel or aluminium, which were stiff and returned little of the energy put into them. The pole made of [[19|fibreglass]], which came into general use in the early 1960s, bends deeply under the vaulter's weight and then straightens, throwing the athlete upwards. In the twenty years before 1960 the world record had risen by about twenty centimetres; in the ten years that followed it rose by nearly seventy. [[15|No improvement in training could explain a leap of that size.]] [[24|Some of the men who had won titles with the metal pole protested that the vaulter had become a passenger on a catapult]], but in truth the new pole demanded new skills, closer to those of a gymnast, and the authorities let it stand. To this day the rules set no limit on the material of a pole or on its [[20|length]].",
-        "Speed skating met its own revolution in the 1990s. On a traditional skate the blade is fixed to the boot at both toe and heel, so that it leaves the ice as soon as the skater's heel rises. On the clap skate, developed by researchers in human movement at a university in Amsterdam during the 1980s, the blade is attached only at the toe, by a [[21|hinge]], and a spring pulls it back into place after each stroke. Because the blade stays flat on the ice for longer, the skater can push for longer. For years the leading skaters would have nothing to do with it, being unwilling to relearn their technique for the sake of an untested idea. [[25|It was a group of Dutch juniors who tried it in the mid-1990s and improved so sharply that their elders had to take notice.]] At the Winter Olympics of 1998 records fell in one race after another, and by then almost every competitor was on the new skate. The sport's governing body saw no reason to interfere.",
-        "Swimming was less fortunate. In February 2008 a manufacturer launched a full-length suit with panels of polyurethane, a plastic, bonded to the fabric. It squeezed the body into a smoother shape and, by trapping a little air, helped the swimmer to float higher. At the Beijing Olympics that summer world records were broken 25 times, nearly always by swimmers in the new suit, and [[26|competitors who were under contract to other companies found that they were not at first allowed to wear it]]. Rival firms replied in 2009 with suits made entirely of polyurethane. At the world championships in Rome that year, [[22|43]] world records fell in eight days. The suits were expensive, could take twenty minutes or more to put on, and were worn out after a handful of races.",
-        "The sport's governing body, which had itself approved each of these suits, finally acted. [[16|From January 2010 suits had to be made of textile]]. The times set in 2009 were allowed to stand, and several of them remained unbeaten more than ten years later.",
-        "Where, then, does a fair advantage end? It cannot be at the line between the natural and the artificial, for there is no such line: a foam mat is as much a piece of technology as a plastic suit. Two better tests suggest themselves. The first is whether an innovation is open to every competitor on the same terms. The second is whether it rewards the athlete's skill or takes its place. The flop, the fibreglass pole and the clap skate all had to be mastered, and those who mastered them best still won. The polyurethane suit asked nothing of its wearer except the patience to put it on. By that standard the ban was right, although it came nearly two years late, and from a body that should never have passed the suits at all. Nor is the matter closed. [[17|The thick-soled running shoes of recent years have raised exactly the same question, and they will not be the last invention to do so.]]"
+        "At the Olympic Games in Mexico City in 1968, an American student named Dick Fosbury won the high jump in a manner that few of the spectators had seen before. Instead of rolling over the bar face down, as his rivals did, he ran at it in a curve, turned away from it at the last moment and went over head first and face up. Fosbury had worked out the method for himself as a schoolboy in Oregon, in spite of coaches who urged him to go back to the accepted style, and a [[14|local newspaper]] had remarked that he looked like a fish flopping in a boat. The name stuck. Within a decade or so, nearly every leading high jumper in the world was using the 'Fosbury flop'.",
+        "The story is usually told as a triumph of one person's imagination, and so it is. What tends to be left out is the part played by the landing area. For most of the sport's history jumpers came down in a pit of sand or sawdust, and every earlier technique was designed to let them land on their feet or on their side. [[20|To drop from above head height onto the shoulders would have been to risk a broken neck.]] In the early 1960s, however, American schools and colleges began to replace their pits with thick mats of foam, and Fosbury's [[15|school]] was among the first to do so. His invention was possible only because the ground had, quite literally, become softer. Nobody objected. The mats were there for everyone, and anyone prepared to learn the flop was free to use it.",
+        "Another event had already been through something similar. Pole vaulters once used poles of bamboo and later of steel or aluminium, which were stiff and returned little of the energy put into them. The pole made of fibreglass, which came into general use in the early 1960s, bends deeply under the vaulter's weight and then straightens, throwing the athlete upwards. In the twenty years before 1960 the world record had risen by about [[16|twenty]] centimetres; in the ten years that followed it rose by nearly seventy. No improvement in training could explain a leap of that size. [[19|Some of the men who had won titles with the metal pole protested that the vaulter had become a passenger on a catapult]], but in truth the new pole demanded new skills, closer to those of a gymnast, and the authorities let it stand. To this day the rules set no limit on the material of a pole or on its length.",
+        "Speed skating met its own revolution in the 1990s. On a traditional skate the blade is fixed to the boot at both toe and heel, so that it leaves the ice as soon as the skater's heel rises. On the clap skate, [[18|developed by researchers in human movement at a university in Amsterdam]] during the 1980s, the blade is attached only at the toe, by a hinge, and a [[17|spring]] pulls it back into place after each stroke. Because the blade stays flat on the ice for longer, the skater can push for longer. For years the leading skaters would have nothing to do with it, being unwilling to relearn their technique for an untested idea. [[22|It was a group of Dutch juniors who tried it in the mid-1990s and improved so sharply that their elders had to take notice.]] At the Winter Olympics of 1998 records fell in one race after another, and by then almost every competitor was on the new skate. The sport's governing body saw no reason to interfere.",
+        "Swimming was less fortunate. In February 2008 a manufacturer launched a full-length suit with panels of polyurethane, a plastic, bonded to the fabric. It squeezed the body into a smoother shape and, by trapping a little air, [[23|helped the swimmer to float higher]]. At the Beijing Olympics that summer world records were broken 25 times, nearly always by swimmers in the new suit, and [[21|competitors who were under contract to other companies found that they were not at first allowed to wear it]]. Rival firms replied in 2009 with suits made entirely of polyurethane. At the world championships in Rome that year, 43 world records fell in eight days. The suits were expensive, [[24|could take twenty minutes or more to put on]], and were worn out after a handful of races.",
+        "The sport's governing body, which had itself approved each of these suits, finally acted. From January 2010 suits had to be made of textile. The times set in 2009 were allowed to stand, and several of them remained unbeaten more than ten years later.",
+        "Where, then, does a fair advantage end? It cannot be at the line between the natural and the artificial, for there is no such line: a foam mat is as much a piece of technology as a plastic suit. Two better tests suggest themselves. [[25|The first is whether an innovation is open to every competitor on the same terms.]] [[26|The second is whether it rewards the athlete's skill or takes its place.]] The flop, the fibreglass pole and the clap skate all had to be mastered, and those who mastered them best still won. The polyurethane suit asked nothing of its wearer except the patience to put it on. By that standard the ban was right, although it came nearly two years late, and from a body that should never have passed the suits at all. Nor is the matter closed. The thick-soled running shoes of recent years have raised exactly the same question, and they will not be the last invention to do so."
       ],
       "groups": [
         {
-          "type": "tfng",
+          "type": "gap",
           "from": 14,
           "to": 17,
-          "mode": "YES",
-          "items": [
-            { "q": 14, "text": "Accounts of Fosbury's success generally pay too little attention to a change in facilities.", "answer": "YES" },
-            {
-              "q": 15,
-              "text": "Better preparation by athletes was the main reason for the rapid rise in pole vault records in the 1960s.",
-              "answer": "NO"
-            },
-            { "q": 16, "text": "Most leading swimmers were in favour of the restrictions introduced in 2010.", "answer": "NOT GIVEN" },
-            { "q": 17, "text": "Arguments like the one over swimsuits can be expected to occur again.", "answer": "YES" }
-          ]
-        },
-        {
-          "type": "gap",
-          "from": 18,
-          "to": 22,
-          "layout": "table",
-          "title": "Four innovations in sport",
+          "layout": "sentences",
           "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
-          "table": [
-            ["Sport", "Innovation", "Effect", "Response"],
-            ["High jump", "soft mats in place of sand or sawdust", "jumpers could safely come down on their {18}", "no objection"],
-            [
-              "Pole vault",
-              "poles made of {19}, which store and give back energy",
-              "a much faster rise in the world record",
-              "allowed; still no restriction on what a pole is made of or on its {20}"
-            ],
-            ["Speed skating", "a blade joined to the boot only at the front, by means of a {21}", "a longer push with each stroke", "allowed"],
-            [
-              "Swimming",
-              "suits partly, then wholly, of polyurethane",
-              "{22} world records at a single championship in 2009",
-              "only textile suits permitted from 2010"
-            ]
+          "rows": [
+            "The label by which Fosbury's jump is known was the work of a {14}, not of anybody inside the sport.",
+            "Fosbury met foam early, since it was laid down at his {15} sooner than at most other places.",
+            "In the two decades before flexible poles arrived, the best height ever cleared went up by only about {16} centimetres.",
+            "When a skater's push is over, a {17} returns the blade of a clap skate to the heel."
           ],
-          "answers": { "18": ["shoulders"], "19": ["fibreglass", "fiberglass"], "20": ["length"], "21": ["hinge"], "22": ["43"] }
+          "answers": { "14": ["local newspaper", "newspaper"], "15": ["school"], "16": ["twenty", "20"], "17": ["spring"] }
         },
         {
           "type": "match",
-          "style": "endings",
-          "from": 23,
-          "to": 26,
-          "options": [
-            "complained that a new device was doing the athlete's work.",
-            "asked for earlier records to be cancelled.",
-            "were temporarily unable to use the most effective equipment.",
-            "suffered injuries while practising an unfamiliar method.",
-            "tried to make a competitor return to a conventional technique.",
-            "demonstrated the worth of an invention that the best performers had rejected.",
-            "persuaded officials to change the rules of their sport."
-          ],
+          "style": "features",
+          "from": 18,
+          "to": 22,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 18–22) and the list of innovations below. Match each statement with the correct innovation, A–D.",
+          "boxTitle": "List of Innovations",
+          "options": ["the foam landing mat", "the fibreglass pole", "the clap skate", "the polyurethane swimsuit"],
           "items": [
-            { "q": 23, "text": "Fosbury's early coaches", "answer": "E" },
-            { "q": 24, "text": "Certain former champions in the pole vault", "answer": "A" },
-            { "q": 25, "text": "Young skaters in the Netherlands", "answer": "F" },
-            { "q": 26, "text": "Swimmers sponsored by rival manufacturers", "answer": "C" }
+            { "q": 18, "text": "It grew out of the scientific study of how the body moves.", "answer": "C" },
+            { "q": 19, "text": "Some who had won with older equipment complained publicly that it did the athlete's work.", "answer": "B" },
+            { "q": 20, "text": "It took away a danger that had ruled out one way of performing.", "answer": "A" },
+            { "q": 21, "text": "For a time, competitors tied to one company had the use of it and others did not.", "answer": "D" },
+            { "q": 22, "text": "The best performers took it up only after less experienced ones had proved its worth.", "answer": "C" }
           ]
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO of the following statements are made about the swimsuits of 2008 and 2009?",
+          "options": [
+            "They raised the swimmer's position in the water.",
+            "They were brought out by several makers in the same month.",
+            "They could be worn only at the Olympic Games.",
+            "They were forbidden before the world championships of 2009.",
+            "Getting into one was a slow business."
+          ],
+          "answer": ["A", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following points does the writer make about fairness in sport?",
+          "options": [
+            "Equipment made from natural materials is fairer than equipment made from artificial ones.",
+            "It matters whether all competitors can obtain a new piece of equipment equally.",
+            "The authorities in swimming acted as fast as could be expected.",
+            "An innovation is acceptable if ability still decides who wins.",
+            "Running shoes with thick soles ought to be forbidden."
+          ],
+          "answer": ["B", "D"]
         }
       ]
     },
@@ -154,32 +138,34 @@
       "topic": "The bystander effect reconsidered",
       "intro": "A murder in New York gave psychology one of its most famous findings. How much of the story survives?",
       "paras": [
-        "In the early hours of 13 March 1964, Kitty Genovese, a young woman returning from work, was stabbed to death near her home in the New York district of Queens. Two weeks later the New York Times gave the crime a place on its front page, not because of the killing itself but because of what the neighbours were said to have done. According to the report, 38 respectable citizens had watched for more than half an hour as the killer attacked his victim three times, and not one had telephoned the police while she was still alive. [[27|Clergymen, columnists and politicians asked what had become of the American city, and found the answer in the coldness and anonymity of urban life.]]",
-        "Two psychologists in New York, John Darley and Bibb Latané, doubted this explanation. [[28|Perhaps, they reasoned, the witnesses had failed to act not because of the kind of people they were but because there were so many of them]]: each, knowing that others were watching, could suppose that someone else had already made the call. In 1968 they put the idea to the test. Students sat alone in small rooms and took part in a discussion over an intercom, during which one of the voices, in fact a recording, appeared to suffer a seizure and begged for assistance. Of those who believed that nobody else was listening, 85 per cent left the room to fetch somebody before the voice fell silent. Of those who believed that four others could also hear, only 31 per cent did. [[35|Darley and Latané called this the 'diffusion of responsibility'.]] In a second experiment smoke was pumped into a room where students were filling in forms. Three-quarters of those who were alone reported it; when two other people in the room had been instructed to ignore the smoke, only one in ten did. Here the difficulty was of a different kind. [[29|Unsure whether anything was wrong, people read the calm faces around them as evidence that nothing was.]]",
-        "The 'bystander effect', as it came to be known, entered every textbook, usually with the death of Kitty Genovese as its opening illustration. Yet the newspaper's account was badly mistaken. In 2007 three psychologists working in Britain, Rachel Manning, Mark Levine and Alan Collins, went back to [[33|the evidence given at the killer's trial]] and to other records. There had been two attacks, not three, and the second took place inside a stairwell where almost nobody could have seen it. Most of the neighbours heard only fragments, and few understood what they were hearing. One man shouted from his window and frightened the attacker away for a time. A woman from the building went down and held the victim until the ambulance arrived. In 2016 the newspaper itself conceded that its report had 'grossly exaggerated the number of witnesses and what they had perceived'. [[30|The tale of the 38, Manning and her colleagues argued, had taught psychologists to think of the group only as a danger, and to neglect the ways in which the presence of others can lead people to help.]]",
-        "Defenders of the classic experiments reply that a faulty illustration does not make a finding false, and that the results of Darley and Latané have been repeated many times. [[31|This is fair as far as it goes. But the experiments were artificial by design]]: the participants were strangers, shut off from one another, facing an event whose meaning was unclear. When Peter Fischer and his colleagues pooled the results of several decades of such studies in 2011, they confirmed that the effect exists, but [[32|found it far weaker when the emergency was obviously dangerous]]. In such cases there is little doubt about what is happening, and other people may be seen less as an audience than as a source of support.",
-        "What people do in real emergencies was examined in a study published in 2019 by a team led by the psychologist Richard Philpot. The researchers obtained footage from street security cameras in Amsterdam, in the English city of Lancaster and in Cape Town, and picked out 219 [[36|arguments and assaults]] that had taken place in public. In 91 per cent of them at least one onlooker did something: stepped between the parties, pulled someone away or comforted the victim. The more people were present, the more likely it was that somebody would step in. [[37|The team had supposed that people would be more reluctant to act where the risk to themselves was greater]], but [[34|the rates in the three cities were much the same, although violent crime is far commoner in Cape Town than in the other two]].",
-        "Some headlines announced that the bystander effect had been exposed as a myth. That goes too far, because the two bodies of research measure different things. Darley and Latané asked [[38|what any one person would do]]; Philpot's team asked whether the victim received help from anybody. Both results can be true at once. Each member of a crowd of twenty may be slower to move than he or she would be alone, and yet the chance that at least one of the twenty will act may be very high. The footage has limits as well. It comes from busy town centres, where cameras are placed, and it shows open aggression, not [[39|the ambiguous case of a figure lying in a doorway]] who may be ill or merely drunk. What it does contradict is [[40|the moral so long drawn from a street in Queens]]: that a person in trouble among many people is a person alone. For the victim, what matters is whether anyone comes, and it seems that almost always somebody does."
+        "In the early hours of 13 March 1964, Kitty Genovese, returning from work, was stabbed to death near her home in the New York district of Queens. Two weeks later the New York Times gave the crime a place on its front page, [[27|not because of the killing itself but because of what the neighbours were said to have done]]. According to the report, 38 respectable citizens had watched for more than half an hour as the killer attacked his victim three times, and not one had telephoned the police while she was still alive. Clergymen, columnists and politicians asked what had become of the American city, and found the answer in the coldness and anonymity of urban life.",
+        "Two psychologists in New York, John Darley and Bibb Latané, doubted this explanation. [[32|Perhaps, they reasoned, the witnesses had failed to act not because of the kind of people they were but because there were so many of them]]: each, knowing that others were watching, could suppose that someone else had already made the call. In 1968 they put the idea to the test. Students sat alone in small rooms and took part in a discussion over an intercom, during which one of the voices, in fact a [[37|recording]], appeared to suffer a seizure and begged for assistance. Of those who believed that nobody else was listening, 85 per cent left the room to fetch somebody before the voice fell silent. Of those who believed that four others could also hear, only 31 per cent did. Darley and Latané called this the 'diffusion of responsibility'. In a second experiment smoke was pumped into a room where students were filling in forms. Three-quarters of those who were alone reported it; when two other people in the room had been instructed to ignore the smoke, only one in ten did. Here the difficulty was of a different kind. [[33|Unsure whether anything was wrong, people read the calm faces around them as evidence that nothing was.]]",
+        "The 'bystander effect', as it came to be known, entered every textbook, usually with the death of Kitty Genovese as its opening illustration. [[28|Yet the newspaper's account was badly mistaken.]] In 2007 three psychologists working in Britain, Rachel Manning, Mark Levine and Alan Collins, went back to the evidence given at the killer's trial and to other records. There had been two attacks, not three, and the second took place inside a [[38|stairwell]] where almost nobody could have seen it. Most of the neighbours heard only fragments, and few understood what they were hearing. One man shouted from his window and frightened the attacker away for a time. A woman from the building went down and held the victim until the ambulance arrived. In 2016 the newspaper itself conceded that its report had 'grossly exaggerated the number of witnesses and what they had perceived'. [[34|The tale of the 38, Manning and her colleagues argued, had taught psychologists to think of the group only as a danger, and to neglect the ways in which the presence of others can lead people to help.]]",
+        "Defenders of the classic experiments reply that a faulty illustration does not make a finding false, and that the results of Darley and Latané have been repeated many times. This is fair as far as it goes. But the experiments were artificial by design: the participants were strangers, shut off from one another, facing an event whose meaning was unclear. [[29|Few real emergencies are like that.]] When Peter Fischer and his colleagues pooled the results of several decades of such studies in 2011, they confirmed that the effect exists, but [[35|found it far weaker when the emergency was obviously dangerous]]. In such cases there is little doubt about what is happening, and other people may be seen less as an audience than as a source of support.",
+        "What people do in real emergencies was examined in a study published in 2019 by a team under Richard Philpot. The researchers obtained footage from street security cameras in Amsterdam, in the English city of Lancaster and in Cape Town, and [[30|picked out 219 arguments and assaults that had taken place in public]]. In 91 per cent of them at least one onlooker did something: stepped between the parties, pulled someone away or comforted the victim. The more people were present, the more likely it was that somebody would step in. The team had supposed that people would be more reluctant to act where the risk to themselves was greater, but the rates in the three cities were much the same, although violent crime is far commoner in [[39|Cape Town]] than in the other two.",
+        "Some headlines announced that the bystander effect had been exposed as a [[40|myth]]. That goes too far, because the two bodies of research measure different things. Darley and Latané asked what any one person would do; Philpot's team asked whether the victim received help from anybody. [[31|Both results can be true at once.]] Each member of a crowd of twenty may be slower to move than he or she would be alone, and yet the chance that at least one of the twenty will act may be very high. The footage has limits as well. It comes from busy town centres, where cameras are placed, and it shows open aggression, not the ambiguous case of a figure lying in a doorway who may be ill or merely drunk. What it does contradict is the moral so long drawn from a street in Queens: that a person in trouble among many people is a person alone. [[36|For the victim, what matters is whether anyone comes, and it seems that almost always somebody does.]]"
       ],
       "groups": [
         {
-          "type": "mcq",
+          "type": "tfng",
           "from": 27,
           "to": 31,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "The newspaper gave the murder such prominence because the crime itself was unusually violent.", "answer": "NO" },
+            { "q": 28, "text": "The textbooks' favourite example of the bystander effect rested on an inaccurate report.", "answer": "YES" },
+            { "q": 29, "text": "The classic experiments placed people in conditions typical of emergencies outside the laboratory.", "answer": "NO" },
+            { "q": 30, "text": "Philpot's team would have learned more by examining a larger number of incidents.", "answer": "NOT GIVEN" },
+            { "q": 31, "text": "The findings of Darley and Latané and those of Philpot's team are compatible with each other.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 32,
+          "to": 36,
           "items": [
             {
-              "q": 27,
-              "stem": "What does the writer say about the newspaper report of the murder?",
-              "options": [
-                "It appeared on the day after the crime.",
-                "It led public figures to blame the nature of life in big cities.",
-                "It gave most of its attention to the murderer.",
-                "It was questioned by the police at the time."
-              ],
-              "answer": "B"
-            },
-            {
-              "q": 28,
+              "q": 32,
               "stem": "Darley and Latané began from the idea that the witnesses to the murder",
               "options": [
                 "had been influenced by their number more than by their character.",
@@ -190,7 +176,7 @@
               "answer": "A"
             },
             {
-              "q": 29,
+              "q": 33,
               "stem": "The experiment with smoke suggested that people",
               "options": [
                 "respond more slowly to a threat to themselves than to a threat to others.",
@@ -201,7 +187,7 @@
               "answer": "D"
             },
             {
-              "q": 30,
+              "q": 34,
               "stem": "According to Manning, Levine and Collins, the story of the 38 witnesses",
               "options": [
                 "was invented by journalists in order to sell newspapers.",
@@ -212,50 +198,42 @@
               "answer": "C"
             },
             {
-              "q": 31,
-              "stem": "What is the writer's view of the claim that the classic experiments are unaffected by the errors in the Genovese story?",
+              "q": 35,
+              "stem": "The review led by Fischer showed that the bystander effect",
               "options": [
-                "It is mistaken, because the experiments were modelled on the story.",
-                "It is reasonable, but it overlooks weaknesses in the experiments themselves.",
-                "It has been disproved by the work of Fischer and his colleagues.",
-                "It is correct, and the critics of the experiments have exaggerated."
+                "disappears when the people present know one another.",
+                "is much reduced when the danger is plain to see.",
+                "had been produced by faults in the earlier experiments.",
+                "grows stronger as an emergency becomes more serious."
               ],
               "answer": "B"
+            },
+            {
+              "q": 36,
+              "stem": "What is the writer's overall conclusion?",
+              "options": [
+                "Being among many people does not, in practice, leave a victim without help.",
+                "The bystander effect was an invention of the press.",
+                "The classic experiments ought now to be repeated in the street.",
+                "A person acts more quickly in a crowd than alone."
+              ],
+              "answer": "A"
             }
           ]
         },
         {
-          "type": "match",
-          "style": "features",
-          "from": 32,
-          "to": 35,
-          "lead": "Look at the following statements (Questions 32–35) and the list of sources below. Match each statement with the correct source, A–E.",
-          "boxTitle": "List of Sources",
-          "options": [
-            "The New York Times report of 1964",
-            "Darley and Latané",
-            "Manning, Levine and Collins",
-            "Fischer and colleagues",
-            "Philpot and colleagues"
-          ],
-          "items": [
-            { "q": 32, "text": "People in company hold back less when a situation is plainly perilous than when it is not.", "answer": "D" },
-            { "q": 33, "text": "What was established in a court of law does not agree with a famous description of a crime.", "answer": "C" },
-            { "q": 34, "text": "How ready people were to intervene did not depend on how much crime there was locally.", "answer": "E" },
-            { "q": 35, "text": "People may do nothing because they assume that another person has already acted.", "answer": "B" }
-          ]
-        },
-        {
           "type": "gap",
-          "from": 36,
+          "from": 37,
           "to": 40,
-          "layout": "summary",
-          "title": "The 2019 study and what it means",
-          "options": ["anger", "uncertainty", "disputes", "majority", "lesson", "fear", "individual", "accidents", "sympathy"],
+          "layout": "short",
+          "limit": "NO MORE THAN THREE WORDS",
           "rows": [
-            "Philpot's team studied recordings of {36} that had broken out in public places in three countries. In roughly nine cases out of ten somebody took action, and a larger number of onlookers made this more likely. The team had assumed that {37} would hold people back in the most violent of the cities, but this proved not to be so. The writer warns that the study does not disprove the earlier experiments, which measured the behaviour of the {38}, not the outcome for the victim. Nor does it cover events marked by {39}, such as the sight of a person lying in the street. What it does undermine is the {40} that was taken from the Genovese case."
+            "The person who seemed to be taken ill in the first experiment was not really there. What were the students hearing? {37}",
+            "In what part of a building was Kitty Genovese attacked for the last time? {38}",
+            "Of the places in the 2019 study, which has the most violent crime? {39}",
+            "What did some newspapers call the bystander effect once the 2019 study had appeared? {40}"
           ],
-          "answers": { "36": "C", "37": "F", "38": "G", "39": "B", "40": "E" }
+          "answers": { "37": ["recording", "a recording"], "38": ["stairwell", "a stairwell"], "39": ["Cape Town"], "40": ["myth", "a myth"] }
         }
       ]
     }

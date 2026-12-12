@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="720" height="460" fill="#fff"/>
+<rect width="720" height="350" fill="#EEF5FB"/>
+<path d="M0 350H720V460H0Z" fill="#E9D8B8"/>
+<path d="M40 378h14M96 402h12M150 372h10M318 396h14M352 372h10M388 420h12M610 376h12M650 410h14M672 384h10M60 430h12M300 436h10M580 438h12" stroke="#8A6A45" stroke-width="1.4" stroke-linecap="round"/>
+<defs>
+<clipPath id="pl"><path d="M-4 200C-50 196 -58 138 -40 84C-22 102 -6 140 -4 200Z"/></clipPath>
+<clipPath id="pr"><path d="M4 200C50 196 58 138 40 84C22 102 6 140 4 200Z"/></clipPath>
+<clipPath id="pc"><path d="M0 204C-34 190 -30 118 0 76C30 118 34 190 0 204Z"/></clipPath>
+</defs>
+
+<!-- plain tulip -->
+<g transform="translate(225 0)">
+<path d="M0 350C-70 320 -92 250 -78 196C-52 240 -22 290 0 350Z" fill="#A9CF8C" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 350C-40 300 -66 250 -76 204" fill="none" stroke="#5F8A45" stroke-width="1.2"/>
+<path d="M0 350C56 330 84 280 80 232C50 262 20 300 0 350Z" fill="#A9CF8C" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 350C34 312 62 276 78 238" fill="none" stroke="#5F8A45" stroke-width="1.2"/>
+<path d="M0 372C-3 320 4 250 0 200" fill="none" stroke="#1B1F2A" stroke-width="9" stroke-linecap="round"/>
+<path d="M0 372C-3 320 4 250 0 200" fill="none" stroke="#8DBB6C" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M-4 200C-50 196 -58 138 -40 84C-22 102 -6 140 -4 200Z" fill="#C8473D" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M4 200C50 196 58 138 40 84C22 102 6 140 4 200Z" fill="#C8473D" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 204C-34 190 -30 118 0 76C30 118 34 190 0 204Z" fill="#D65B4E" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 196C-3 160 -3 120 0 92" fill="none" stroke="#A8372F" stroke-width="1.2"/>
+<!-- bulb -->
+<path d="M0 364C8 374 34 384 34 408C34 436 -34 436 -34 408C-34 384 -8 374 0 364Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M-4 372C-18 388 -22 410 -14 428M4 372C18 388 22 410 14 428" fill="none" stroke="#8A6A45" stroke-width="1.2"/>
+<path d="M-16 429q-6 10-14 14M-6 430q-2 10-6 18M6 430q2 10 6 18M16 429q6 10 14 14" fill="none" stroke="#1B1F2A" stroke-width="1.3" stroke-linecap="round"/>
+</g>
+
+<!-- broken tulip -->
+<g transform="translate(480 0)">
+<path d="M0 350C-70 320 -92 250 -78 196C-52 240 -22 290 0 350Z" fill="#A9CF8C" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 350C-40 300 -66 250 -76 204" fill="none" stroke="#5F8A45" stroke-width="1.2"/>
+<path d="M0 350C56 330 84 280 80 232C50 262 20 300 0 350Z" fill="#A9CF8C" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 350C34 312 62 276 78 238" fill="none" stroke="#5F8A45" stroke-width="1.2"/>
+<path d="M0 372C-3 320 4 250 0 200" fill="none" stroke="#1B1F2A" stroke-width="9" stroke-linecap="round"/>
+<path d="M0 372C-3 320 4 250 0 200" fill="none" stroke="#8DBB6C" stroke-width="5.5" stroke-linecap="round"/>
+<!-- left petal -->
+<path d="M-4 200C-50 196 -58 138 -40 84C-22 102 -6 140 -4 200Z" fill="#FBF6E6"/>
+<g clip-path="url(#pl)" fill="#C8473D">
+<path d="M-40 84C-38 110 -30 150 -8 198C-28 160 -40 120 -40 84Z"/>
+<path d="M-52 120C-40 124 -32 132 -28 146C-38 138 -46 132 -54 132Z"/>
+<path d="M-54 152C-42 152 -32 160 -24 172C-36 166 -46 164 -54 166Z"/>
+<path d="M-48 182C-36 178 -24 184 -14 194C-28 190 -38 190 -46 194Z"/>
+<path d="M-22 108C-22 122 -18 136 -12 150C-22 138 -26 122 -26 110Z"/>
+</g>
+<path d="M-4 200C-50 196 -58 138 -40 84C-22 102 -6 140 -4 200Z" fill="none" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<!-- right petal -->
+<path d="M4 200C50 196 58 138 40 84C22 102 6 140 4 200Z" fill="#FBF6E6"/>
+<g clip-path="url(#pr)" fill="#C8473D">
+<path d="M40 84C38 110 30 150 8 198C28 160 40 120 40 84Z"/>
+<path d="M52 120C40 124 32 132 28 146C38 138 46 132 54 132Z"/>
+<path d="M54 152C42 152 32 160 24 172C36 166 46 164 54 166Z"/>
+<path d="M48 182C36 178 24 184 14 194C28 190 38 190 46 194Z"/>
+<path d="M22 108C22 122 18 136 12 150C22 138 26 122 26 110Z"/>
+</g>
+<path d="M4 200C50 196 58 138 40 84C22 102 6 140 4 200Z" fill="none" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<!-- centre petal -->
+<path d="M0 204C-34 190 -30 118 0 76C30 118 34 190 0 204Z" fill="#FFFBEF"/>
+<g clip-path="url(#pc)" fill="#C8473D">
+<path d="M0 76C-5 110 -5 160 0 204C5 160 5 110 0 76Z"/>
+<path d="M0 128C-8 120 -15 110 -19 98C-17 114 -10 128 0 140Z"/>
+<path d="M0 124C7 117 12 110 15 102C14 114 8 126 0 134Z"/>
+<path d="M0 162C-12 152 -22 138 -28 122C-25 142 -14 160 0 176Z"/>
+<path d="M0 156C11 148 21 136 27 120C25 138 14 156 0 168Z"/>
+<path d="M0 194C-12 186 -24 172 -31 154C-28 174 -16 190 0 203Z"/>
+<path d="M0 190C12 182 23 170 30 152C28 172 16 188 0 200Z"/>
+</g>
+<path d="M0 204C-34 190 -30 118 0 76C30 118 34 190 0 204Z" fill="none" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<!-- bulb with a small one beside it -->
+<path d="M0 364C8 374 34 384 34 408C34 436 -34 436 -34 408C-34 384 -8 374 0 364Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M-4 372C-18 388 -22 410 -14 428M4 372C18 388 22 410 14 428" fill="none" stroke="#8A6A45" stroke-width="1.2"/>
+<path d="M-16 429q-6 10-14 14M-6 430q-2 10-6 18M6 430q2 10 6 18M16 429q6 10 14 14" fill="none" stroke="#1B1F2A" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M44 398C48 404 58 408 58 420C58 434 30 434 32 420C32 410 40 404 44 398Z" fill="#E4CBA3" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+
+<path d="M0 350H720" stroke="#1B1F2A" stroke-width="2"/>
+
+<g font-size="14" fill="#1B1F2A">
+<text x="36" y="52">flower of a single colour</text>
+<path d="M112 58L196 128" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="197" cy="129" r="2.4"/>
+<text x="556" y="52">'broken' flower</text>
+<path d="M600 58L512 126" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="511" cy="127" r="2.4"/>
+<text x="628" y="318">bulb</text>
+<path d="M640 324L500 396" stroke="#1B1F2A" stroke-width="1.2"/><circle cx="499" cy="397" r="2.4"/>
+<text x="36" y="338" font-size="13">soil surface</text>
+</g>
+</svg>

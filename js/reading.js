@@ -31,7 +31,8 @@
   /* The instruction lines above a group of questions. */
   function instruction(g, p) {
     if (g.type === 'gap') {
-      if (g.options) return [`Complete the ${g.layout} using the list of ${IL.esc(g.listOf || 'words')}, <b>A–${L(g.options.length - 1)}</b>, below.`];
+      const task = g.layout === 'diagram' ? `Label the ${g.kind || 'diagram'} below` : `Complete the ${g.layout}`;
+      if (g.options) return [`${task} using the list of ${IL.esc(g.listOf || 'words')}, <b>A–${L(g.options.length - 1)}</b>, below.`];
       return [IL.questions.gapTask(g), `Choose <b>${IL.esc(g.limit)}</b> from the passage for each answer.`];
     }
     if (g.type === 'mcq') return [`Choose the correct letter, <b>${IL.questions.letterList(Math.max(...g.items.map(i => i.options.length)))}</b>.`];
@@ -65,9 +66,12 @@
     return `<section class="group"><div class="group-head"><h3>Questions ${IL.span(g.from, g.to)}</h3>${lines}</div>${BODY[g.type](g)}</section>`;
   }
 
-  /* The passage. text(paragraph) gives the words: plain in the exam, with the answers highlighted afterwards. */
+  /* The passage. text(paragraph) gives the words: plain in the exam, with the answers highlighted afterwards.
+     An illustration, if the passage has one, follows the paragraph its "after" names. */
   function passage(p, text) {
-    const paras = p.paras.map((t, i) => `<p>${p.letters ? `<b class="pl">${L(i)}</b>` : ''}${text(t)}</p>`).join('');
+    const f = p.figure;
+    const pic = f ? `<figure class="rfig">${IL.renderGap.figure(f.src, f.caption)}<figcaption>${IL.esc(f.caption)}</figcaption></figure>` : '';
+    const paras = p.paras.map((t, i) => `<p>${p.letters ? `<b class="pl">${L(i)}</b>` : ''}${text(t)}</p>${f && f.after === i + 1 ? pic : ''}`).join('');
     return `<h3 class="rtitle">${IL.esc(p.topic)}</h3>${p.intro ? `<p class="rintro">${IL.esc(p.intro)}</p>` : ''}<div class="rtext">${paras}</div>`;
   }
 

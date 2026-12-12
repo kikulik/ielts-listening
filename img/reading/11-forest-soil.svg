@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="500" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="soil" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="1" fill="#CDB98C"/><circle cx="10" cy="11" r="1.2" fill="#CDB98C"/><circle cx="11" cy="3" r="0.7" fill="#CDB98C"/>
+    </pattern>
+    <clipPath id="lens"><circle cx="132" cy="388" r="58"/></clipPath>
+  </defs>
+  <!-- sky and soil -->
+  <rect x="60" y="12" width="600" height="193" fill="#EEF5FB"/>
+  <rect x="60" y="205" width="600" height="247" fill="#F5E7BF"/>
+  <rect x="60" y="205" width="600" height="247" fill="url(#soil)"/>
+
+  <!-- roots -->
+  <g fill="none" stroke="#8A6238" stroke-linecap="round">
+    <g stroke-width="6.5"><path d="M175 207 C170 240 130 262 96 286"/><path d="M175 207 C178 250 172 290 180 322"/><path d="M590 207 C584 240 560 262 544 284"/><path d="M590 207 C594 250 590 290 596 320"/></g>
+    <g stroke-width="5"><path d="M176 207 C200 232 232 250 262 262"/><path d="M591 207 C612 236 632 254 648 268"/></g>
+    <g stroke-width="4"><path d="M318 207 C314 228 296 244 282 254"/><path d="M318 207 C324 232 340 250 358 262"/><path d="M318 207 C318 232 316 252 320 272"/></g>
+    <g stroke-width="3"><path d="M140 252 C128 270 126 290 132 304"/><path d="M228 247 C240 262 244 276 242 290"/><path d="M178 290 C196 304 214 310 226 326"/><path d="M566 256 C560 276 566 292 572 304"/><path d="M618 244 C628 262 628 282 622 296"/></g>
+  </g>
+  <!-- the threads that join birch, fir, mushrooms and the white plant -->
+  <g fill="none" stroke="#6B4E9B" stroke-width="1.15" stroke-linecap="round">
+    <path d="M250 206 C246 222 236 236 242 248"/><path d="M250 206 C262 224 280 240 282 254"/><path d="M262 262 C270 262 276 258 282 254"/><path d="M385 206 C380 226 368 250 358 262"/><path d="M385 206 C398 232 424 236 432 208"/><path d="M456 207 C456 236 420 262 358 262"/><path d="M482 207 C492 240 480 290 430 318"/><path d="M358 262 C380 300 410 310 430 318"/><path d="M320 272 C330 310 380 330 430 318"/><path d="M320 272 C300 300 250 320 226 326"/><path d="M226 326 C260 360 330 372 400 356"/><path d="M430 318 C440 350 420 370 400 356"/><path d="M400 356 C380 400 300 420 240 410"/><path d="M180 322 C200 360 220 390 240 410"/><path d="M226 326 C230 360 236 390 240 410"/><path d="M240 410 C290 432 340 432 380 430"/><path d="M380 430 C420 428 450 420 470 410"/><path d="M470 410 C500 380 500 340 430 318"/><path d="M470 410 C440 390 420 370 400 356"/><path d="M132 304 C150 316 166 320 180 322"/><path d="M96 286 C104 296 120 302 132 304"/><path d="M96 286 C84 298 76 310 66 322"/><path d="M242 290 C250 300 236 318 226 326"/><path d="M242 290 C270 290 300 284 320 272"/><path d="M470 410 C490 424 504 434 512 446"/><path d="M300 426 C296 436 290 442 286 448"/><path d="M262 262 C256 274 248 282 242 290"/><path d="M180 322 C150 330 110 318 96 286"/><path d="M358 262 C340 268 330 270 320 272"/><path d="M282 254 C296 262 310 268 320 272"/><path d="M430 318 C460 330 490 320 508 300"/><path d="M508 300 C512 270 500 236 483 208"/><path d="M400 356 C390 330 370 290 358 262"/><path d="M240 410 C220 425 205 438 200 448"/><path d="M380 430 C384 438 388 444 392 450"/><path d="M226 326 C210 330 196 328 180 322"/>
+  </g>
+  <!-- fungi of another type round the third tree: they reach no other tree -->
+  <g fill="none" stroke="#B5651D" stroke-width="1.15" stroke-linecap="round" stroke-dasharray="4 3">
+    <path d="M544 284 C538 296 536 306 540 316"/><path d="M544 284 C552 298 560 302 572 304"/><path d="M572 304 C574 318 582 322 596 320"/>
+    <path d="M596 320 C606 318 616 308 622 296"/><path d="M622 296 C634 290 642 280 648 268"/><path d="M596 320 C598 334 606 342 616 346"/><path d="M648 268 C652 280 652 290 648 300"/>
+  </g>
+
+  <!-- enlarged root tip -->
+  <path d="M96 296 L112 334" fill="none" stroke="#1B1F2A" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="96" cy="286" r="10" fill="none" stroke="#1B1F2A" stroke-width="1.3"/>
+  <circle cx="132" cy="388" r="58" fill="#FBF5E2"/>
+  <g clip-path="url(#lens)">
+    <g fill="none" stroke="#6B4E9B" stroke-width="1.6" stroke-linecap="round">
+      <path d="M100 352 C88 348 80 340 72 338"/><path d="M100 382 C88 384 80 392 70 392"/><path d="M104 412 C94 420 90 432 82 440"/>
+      <path d="M126 428 C124 436 126 442 122 450"/><path d="M146 426 C150 436 156 440 158 448"/><path d="M162 408 C172 414 180 424 190 428"/>
+      <path d="M164 378 C176 378 184 370 194 372"/><path d="M164 350 C174 344 180 336 190 336"/>
+    </g>
+    <path d="M98 320 V398 C98 442 166 442 166 398 V320 Z" fill="#CFC3E8" stroke="#1B1F2A" stroke-width="1.6"/>
+    <g fill="none" stroke="#6B4E9B" stroke-width="0.9">
+      <path d="M102 340 q4 5 8 0 M102 356 q4 5 8 0 M102 372 q4 5 8 0 M102 388 q4 5 8 0 M103 404 q5 4 8 -2 M110 418 q6 2 7 -5 M124 426 q6 0 6 -6 M138 426 q5 -2 3 -8 M149 416 q5 -3 1 -8 M154 404 q4 5 8 0 M154 388 q4 5 8 0 M154 372 q4 5 8 0 M154 356 q4 5 8 0 M154 340 q4 5 8 0"/>
+    </g>
+    <path d="M113 320 V396 C113 424 151 424 151 396 V320 Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1.8"/>
+    <path d="M125 330 V392 M139 330 V392" fill="none" stroke="#8A6238" stroke-width="0.9"/>
+  </g>
+  <circle cx="132" cy="388" r="58" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+
+  <!-- birch -->
+  <path d="M165 205 L170 96 L181 96 L187 205 Z" fill="#F7F5EF" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M168 190 h7 M177 174 h8 M169 156 h6 M176 138 h7 M170 120 h5" stroke="#1B1F2A" stroke-width="1.6"/>
+  <path d="M92 96 C70 84 76 56 100 52 C98 30 130 16 152 28 C168 14 204 16 214 32 C240 24 268 40 262 62 C286 70 284 100 258 104 C250 122 216 126 200 114 C184 128 150 126 140 112 C120 122 94 114 92 96 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M175 112 L160 74 M176 112 L198 68 M168 94 L140 84 M187 90 L222 78" fill="none" stroke="#1B1F2A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M112 70 q8 -8 16 0 M150 48 q8 -8 16 0 M206 52 q8 -8 16 0 M232 84 q8 -8 16 0 M120 98 q8 -8 16 0" fill="none" stroke="#7FA567" stroke-width="1.3"/>
+
+  <!-- young fir -->
+  <rect x="315" y="188" width="6" height="17" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1.5"/>
+  <g fill="#A8CFA0" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M318 156 L288 192 L348 192 Z"/><path d="M318 138 L294 172 L342 172 Z"/><path d="M318 120 L300 152 L336 152 Z"/>
+  </g>
+
+  <!-- the third tree -->
+  <path d="M584 205 L586 160 L594 160 L596 205 Z" fill="#D9A58C" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M590 28 C618 60 640 120 636 172 C620 182 560 182 544 172 C540 120 562 60 590 28 Z" fill="#BFDDB0" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M572 74 q9 8 18 0 q9 8 18 0 M562 106 q14 10 28 0 q14 10 28 0 M554 140 q18 12 36 0 q18 12 36 0" fill="none" stroke="#7FA567" stroke-width="1.3"/>
+
+  <rect x="247" y="193" width="6" height="12" fill="#fff" stroke="#1B1F2A" stroke-width="1.5"/><path d="M235 194 C237 174 263 174 265 194 Z" fill="#D9A58C" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/><rect x="382" y="193" width="6" height="12" fill="#fff" stroke="#1B1F2A" stroke-width="1.5"/><path d="M370 194 C372 174 398 174 400 194 Z" fill="#D9A58C" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M432 205 V178 C432 161 447 160 448 173" fill="none" stroke="#1B1F2A" stroke-width="7" stroke-linecap="round"/><path d="M432 205 V178 C432 161 447 160 448 173" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><path d="M442 172 h12 l3 14 q-9 5 -18 0 Z" fill="#fff" stroke="#1B1F2A" stroke-width="1.4" stroke-linejoin="round"/><path d="M445 188 v-8 M451 188 v-8" stroke="#1B1F2A" stroke-width="0.9"/><path d="M429 188 l-6 -5 M435 195 l6 -5 M429 202 l-6 -5" stroke="#1B1F2A" stroke-width="1.2" stroke-linecap="round"/><path d="M456 205 V166 C456 149 471 148 472 161" fill="none" stroke="#1B1F2A" stroke-width="7" stroke-linecap="round"/><path d="M456 205 V166 C456 149 471 148 472 161" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><path d="M466 160 h12 l3 14 q-9 5 -18 0 Z" fill="#fff" stroke="#1B1F2A" stroke-width="1.4" stroke-linejoin="round"/><path d="M469 176 v-8 M475 176 v-8" stroke="#1B1F2A" stroke-width="0.9"/><path d="M453 176 l-6 -5 M459 183 l6 -5 M453 190 l-6 -5" stroke="#1B1F2A" stroke-width="1.2" stroke-linecap="round"/><path d="M482 205 V182 C482 165 497 164 498 177" fill="none" stroke="#1B1F2A" stroke-width="7" stroke-linecap="round"/><path d="M482 205 V182 C482 165 497 164 498 177" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><path d="M492 176 h12 l3 14 q-9 5 -18 0 Z" fill="#fff" stroke="#1B1F2A" stroke-width="1.4" stroke-linejoin="round"/><path d="M495 192 v-8 M501 192 v-8" stroke="#1B1F2A" stroke-width="0.9"/><path d="M479 192 l-6 -5 M485 199 l6 -5 M479 206 l-6 -5" stroke="#1B1F2A" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- ground line and frame -->
+  <path d="M60 205 H660" fill="none" stroke="#1B1F2A" stroke-width="2.2"/>
+  <rect x="60" y="12" width="600" height="440" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A">
+    <text x="372" y="140">mushroom</text>
+    <text x="330" y="40">tree not joined to the network</text>
+    <text x="150" y="478">root tip, enlarged</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M392 146 L387 178"/><path d="M528 36 L566 62"/><path d="M146 474 L134 440"/>
+  </g>
+  <g fill="#1B1F2A"><circle cx="387" cy="178" r="2.2"/><circle cx="566" cy="62" r="2.2"/><circle cx="134" cy="440" r="2.2"/></g>
+
+  <!-- numbered pointers -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M372 86 L328 132"/><path d="M522 106 L476 160"/><path d="M44 392 L106 392"/><path d="M380 464 L380 430"/>
+  </g>
+  <g fill="#1B1F2A"><circle cx="328" cy="132" r="3"/><circle cx="476" cy="160" r="3"/><circle cx="106" cy="392" r="3"/><circle cx="380" cy="430" r="3"/></g>
+  <g data-q="14"><circle cx="382" cy="76" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="382" y="76" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">14</text></g>
+  <g data-q="15"><circle cx="531" cy="95" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="531" y="95" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">15</text></g>
+  <g data-q="16"><circle cx="30" cy="392" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="30" y="392" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">16</text></g>
+  <g data-q="17"><circle cx="380" cy="478" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="380" y="478" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">17</text></g>
+</svg>

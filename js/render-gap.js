@@ -55,6 +55,9 @@
     `<div class="box-list ${cls}">${title ? `<p class="box-title">${IL.esc(title)}</p>` : ''}` +
     `${options.map((o, i) => `<p><b>${labels[i]}</b>${IL.esc(o)}</p>`).join('')}</div>`;
 
+  /* A drawing kept as a file in img/reading/: a labelled diagram, or an illustration beside a passage. */
+  const figure = (file, alt) => `<img class="map fig" src="img/reading/${encodeURIComponent(file)}" alt="${IL.esc(alt)}">`;
+
   const LAYOUT = {
     form: g => `<div class="form">${formRows(g)}</div>`,
     notes: g => `<div class="notes">${noteRows(g)}</div>`,
@@ -64,7 +67,7 @@
     short: g => paras('sentences', g),
     summary: g => paras('summary', g),
     /* Numbered pointers on a drawing; the answer boxes, with any words around them, below it. */
-    diagram: g => `${IL.map.svg(g.map, g.title, false)}<div class="notes">${noteRows(g)}</div>`
+    diagram: g => `${g.figure ? figure(g.figure, g.title || 'Diagram') : IL.map.svg(g.map, g.title, false)}<div class="notes">${noteRows(g)}</div>`
   };
 
   function render(g) {
@@ -73,5 +76,5 @@
     return `${words}${title}${(LAYOUT[g.layout] || LAYOUT.notes)(g)}`;
   }
 
-  IL.renderGap = { render, optionBox, select };
+  IL.renderGap = { render, optionBox, select, figure };
 })(window.IL);

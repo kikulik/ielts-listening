@@ -6,62 +6,60 @@
       "n": 1,
       "topic": "Aluminium: from precious metal to everyday material",
       "paras": [
-        "[[1|Aluminium is the most plentiful metal in the Earth's crust]], of which it makes up about eight per cent by weight; among all the elements only oxygen and silicon are more abundant. Yet until the nineteenth century no one had ever seen it, and for some decades afterwards it was counted among the precious metals. The reason is chemical. Aluminium combines so readily with oxygen, and holds on to it so firmly, that it is never found in nature as a pure metal, and heating with charcoal, the method by which iron and tin had been won from their ores since ancient times, has no effect on it.",
-        "Chemists suspected early in the nineteenth century that an unknown metal lay hidden in alum, a salt used since antiquity in the dyeing of cloth, and the English chemist Humphry Davy gave it a name before anyone had managed to produce it. [[2|Davy's own attempts to isolate it failed.]] The Danish scientist Hans Christian Ørsted obtained an impure sample in 1825, and two years later the German Friedrich Wöhler produced the metal as a grey powder. It was a Frenchman, Henri Sainte-Claire Deville, who in 1854 first made it in quantity, using the metal sodium to pull the aluminium out of one of its compounds. Sodium was itself expensive, however, and so was the product.",
-        "Deville's bars of aluminium were shown at the Paris Exhibition of 1855, where the public admired a silvery metal that weighed astonishingly little. [[3|The French emperor, Napoleon III, gave money for Deville's research]], and is said to have served his most important dinner guests with aluminium cutlery while the rest ate with gold. As late as 1884, when the Washington Monument was completed in the United States, a small pyramid of aluminium weighing under three kilograms was chosen for its tip. [[4|It was the largest piece of the metal that had yet been cast]], and aluminium then cost about as much as silver.",
-        "Two years later everything changed. In 1886 Charles Martin Hall, a young American working in a shed behind his family's home in Ohio, and Paul Héroult, in France, [[5|discovered the same process within weeks of each other and quite independently]]. Chemistry having proved too costly, they turned to electricity. Alumina, the oxide of aluminium, melts only at more than 2,000 degrees Celsius, but both men found that it would dissolve in another molten mineral at less than half that temperature, and that an electric current passed through the solution separated the metal from the oxygen. The discovery came at the right moment, for the dynamo had only recently made large electric currents available.",
-        "One problem remained: a cheap supply of alumina. It was solved almost at once by Karl Josef Bayer, an Austrian chemist, whose process is still in use. The raw material is bauxite, a reddish ore named after the village of Les Baux in southern France, where it was first identified. The ore is crushed and mixed under pressure with a hot solution of caustic soda, which dissolves the alumina but leaves the iron and other impurities behind as a waste known as red [[6|mud]]. Once this has been filtered out, the liquid is cooled and crystals form in it; these are washed and then roasted in [[7|kilns]] at over 1,000 degrees to give pure alumina, a dry white powder.",
-        "In a modern smelter the powder is dissolved in a bath of molten [[8|cryolite]] at about 950 degrees, held in a steel cell with a lining of carbon. The current enters through carbon blocks hanging in the bath; the oxygen combines with these, so that they are slowly eaten away, while liquid aluminium collects at the [[9|bottom]] of the cell and is drawn off at intervals. The process consumes enormous amounts of electricity, which is why smelters are built where power is cheapest, often beside hydroelectric dams in countries such as Norway, Iceland and Canada, and far from the mines.",
-        "With the two processes in place the price collapsed, and within a generation aluminium had passed from the jeweller's window to the kitchen. Its attractions were plain. It has about a third of the density of steel. And it does not rust away, because a fresh surface exposed to the air is covered within moments by a [[10|film]] of oxide, far too thin to see, which seals the metal beneath from further attack. Its weakness was softness: the pure metal bends too easily to bear heavy loads. The remedy was found in Germany in the first decade of the twentieth century by Alfred Wilm, who discovered that aluminium mixed with a little [[11|copper]] and traces of other metals, and then heated and cooled in a particular way, became as strong as mild steel. The alloy, sold as Duralumin, was used for the frames of [[12|airships]] and soon afterwards for aeroplanes, and aviation has depended on aluminium ever since.",
-        "Aluminium is now produced in greater quantity than any metal except iron. Its lightness saves fuel in cars, trains and aircraft; it carries electricity in overhead power lines; and it wraps food and holds drinks. What it costs is energy. Here, though, the metal has a final advantage. Scrap aluminium can be melted and used again without any loss of quality, and doing so takes only about five per cent of the energy needed to make new metal from ore. As a result, about three-quarters of all the aluminium ever produced is thought to be still in use, and a drinks [[13|can]] handed in for recycling may be back on a shop shelf within a couple of months."
+        "Aluminium is the most plentiful metal in the Earth's crust, of which it makes up about eight per cent; among all the elements [[9|only oxygen and silicon are more abundant]]. Yet until the nineteenth century no one had ever seen it, and for some decades afterwards it was counted among the precious metals. The reason is chemical. Aluminium holds on to oxygen so firmly that it is never found in nature as a pure metal, and heating with charcoal, by which iron had been won from its ore since ancient times, has no effect on it.",
+        "Chemists suspected early in the nineteenth century that an unknown metal lay hidden in alum, a salt long used in dyeing cloth, and the English chemist Humphry Davy [[10|gave it a name before anyone had managed to produce it]]. Davy's own attempts to isolate it failed. The Danish scientist Hans Christian Ørsted obtained an impure sample in 1825, and it was a Frenchman, Henri Sainte-Claire Deville, who in 1854 first made it in quantity, using the metal sodium to pull the aluminium out of one of its compounds. Sodium was itself expensive, and so was the product.",
+        "Deville's bars were shown at the Paris Exhibition of 1855, where the public admired a silvery metal that weighed astonishingly little. [[11|The French emperor, Napoleon III, gave money for Deville's research]], and is said to have served his most important guests with aluminium cutlery while the rest ate with gold. As late as 1884 a small pyramid of aluminium weighing under three kilograms was chosen for the tip of the Washington Monument; aluminium then cost about as much as silver.",
+        "Two years later everything changed. In 1886 Charles Martin Hall, a young American working in a shed behind his family's home in Ohio, and Paul Héroult, in France, discovered the same process within weeks of each other and quite independently. Alumina, the oxide of aluminium, melts only at more than 2,000 degrees Celsius, but both men found that it would dissolve in another molten mineral at less than half that temperature, and that an electric current passed through the solution separated the metal from the oxygen. The discovery came at the right moment, [[12|for the dynamo had only recently made large electric currents available]].",
+        "One problem remained: a cheap supply of alumina. It was solved by Karl Josef Bayer, an Austrian chemist, whose process is still in use. The raw material is bauxite, an ore named after the village of Les Baux in southern France, where it was first identified, and stained a rusty red by the [[1|iron]] in it. Crushed and then heated under pressure with a solution of caustic soda, the ore gives up its alumina, which dissolves; the minerals that colour it do not, and nor do those containing titanium. Once this residue has been filtered out, the liquid is cooled. Bayer's own discovery was that if a few [[3|crystals]] kept from an earlier batch are stirred in, the dissolved material gathers around them as a white solid. This is washed and roasted in kilns at over 1,000 degrees to drive off the [[4|water]] bound up in it, and what remains is pure alumina, a dry powder. The caustic soda is recovered and used again. The residue, known as red mud, is less easily disposed of, and much of it simply lies in vast [[2|ponds]] beside the refineries.",
+        "In a modern smelter the cell is a shallow steel shell with a thick [[8|lining]] of carbon, which protects the shell and also acts as one of the two electrodes. It holds a bath of molten cryolite, in which the alumina dissolves at about 950 degrees. The current enters through the anodes: large carbon blocks hung from above so that their lower ends dip into the liquid. There the oxygen released from the alumina attacks the carbon and escapes as [[5|carbon dioxide]]. The blocks are thus slowly eaten away, and each must be replaced after a few weeks. The aluminium, being slightly heavier than the bath, sinks and collects as a liquid layer on the floor of the cell, from which it is sucked about once a day through a [[7|siphon]] into a waiting crucible. Such a process consumes electricity on a vast scale, which is why smelters are built where power is cheapest, often beside hydroelectric dams and far from the mines. Some of the heat is kept in by the bath itself, whose surface freezes into a hard [[6|crust]]; this has to be broken whenever more alumina is fed in.",
+        "With the two processes in place the price collapsed, and within a generation aluminium had passed from the jeweller's window to the kitchen. It has about a third of the density of steel, and it does not rust away, because a fresh surface is covered within moments by a film of oxide which seals the metal beneath from further attack. Its weakness was softness. The remedy was found in Germany early in the twentieth century by Alfred Wilm, who discovered that aluminium mixed with a little copper and suitably heated became as strong as mild steel. The alloy, sold as Duralumin, was [[13|used for the frames of airships and soon afterwards for aeroplanes]].",
+        "Aluminium is now produced in greater quantity than any metal except iron. What it costs is energy. Here, though, the metal has a final advantage: scrap can be melted and used again without any loss of quality, and doing so takes only about five per cent of the energy needed to make new metal from ore. As a result, about three-quarters of all the aluminium ever produced is thought to be still in use."
       ],
       "groups": [
         {
-          "type": "tfng",
+          "type": "gap",
           "from": 1,
-          "to": 5,
+          "to": 4,
+          "layout": "flow",
+          "title": "How Bayer obtained alumina from bauxite",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The ore is broken into small pieces.",
+            "A hot alkali separates the useful part of the ore from the rest; the redness of bauxite comes from the {1} in this unwanted part.",
+            "The solid waste is taken out, and a great deal of it ends up in open {2} near the plant.",
+            "The clear solution loses heat, and {3} saved from previous production are added so that the product will come out of it.",
+            "Intense heat removes the {4} that the product still contains, and alumina is left."
+          ],
+          "answers": { "1": ["iron"], "2": ["ponds"], "3": ["crystals"], "4": ["water"] }
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 8,
+          "layout": "diagram",
+          "figure": "30-aluminium-cell.svg",
+          "title": "Section through a cell in which aluminium is made (not to scale)",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "{5} : what the oxygen has become by the time it leaves the cell",
+            "{6} : a solid cover that holds warmth in; pierced each time the cell is given more powder",
+            "{7} : the route by which the finished metal leaves, roughly every 24 hours",
+            "{8} : stands between the steel and the molten contents, and conducts electricity as well"
+          ],
+          "answers": { "5": ["carbon dioxide"], "6": ["crust", "hard crust"], "7": ["siphon"], "8": ["lining", "carbon lining", "thick lining"] }
+        },
+        {
+          "type": "tfng",
+          "from": 9,
+          "to": 13,
           "mode": "TRUE",
           "items": [
-            { "q": 1, "text": "No other metal occurs in the Earth's crust in larger amounts than aluminium.", "answer": "TRUE" },
-            { "q": 2, "text": "Davy succeeded in producing a small quantity of aluminium.", "answer": "FALSE" },
-            { "q": 3, "text": "Napoleon III hoped that aluminium could be used to equip his army.", "answer": "NOT GIVEN" },
-            {
-              "q": 4,
-              "text": "Nobody had made a bigger single object of aluminium before the one placed on the Washington Monument.",
-              "answer": "TRUE"
-            },
-            { "q": 5, "text": "Hall and Héroult developed their process by working together.", "answer": "FALSE" }
+            { "q": 9, "text": "Aluminium is the third most common element in the Earth's crust.", "answer": "TRUE" },
+            { "q": 10, "text": "The metal received its name once a sample of it had been obtained.", "answer": "FALSE" },
+            { "q": 11, "text": "Napoleon III wanted aluminium for the equipment of his soldiers.", "answer": "NOT GIVEN" },
+            { "q": 12, "text": "The method found in 1886 relied on a machine that had not long been in existence.", "answer": "TRUE" },
+            { "q": 13, "text": "Aeroplanes were the first aircraft to be built with Wilm's alloy.", "answer": "FALSE" }
           ]
-        },
-        {
-          "type": "gap",
-          "from": 6,
-          "to": 9,
-          "layout": "flow",
-          "title": "From ore to metal",
-          "limit": "ONE WORD ONLY",
-          "rows": [
-            "Bauxite is broken up and combined with heated caustic soda at high pressure.",
-            "Unwanted material, called red {6}, is removed by filtering.",
-            "As the solution loses heat, crystals appear; these are heated strongly in {7}, leaving alumina.",
-            "The alumina is dissolved in liquid {8} and an electric current is applied.",
-            "Aluminium gathers at the {9} of the cell, from which it is removed."
-          ],
-          "answers": { "6": ["mud"], "7": ["kilns"], "8": ["cryolite"], "9": ["bottom"] }
-        },
-        {
-          "type": "gap",
-          "from": 10,
-          "to": 13,
-          "layout": "sentences",
-          "limit": "ONE WORD ONLY",
-          "rows": [
-            "Aluminium resists corrosion because an invisible {10} develops on any part of it that meets the air.",
-            "The main metal that Wilm added to aluminium to make it stronger was {11}.",
-            "The first aircraft to have Wilm's alloy in their structure were {12}.",
-            "An example of an aluminium product that quickly returns to the shops after recycling is a {13} for drinks."
-          ],
-          "answers": { "10": ["film"], "11": ["copper"], "12": ["airships"], "13": ["can"] }
         }
       ]
     },
@@ -70,61 +68,90 @@
       "topic": "The cane toad in Australia",
       "letters": true,
       "paras": [
-        "In the early 1930s the sugar growers of Queensland, in north-eastern Australia, were losing a large part of their crop to beetles whose larvae live in the soil and eat the roots of the cane. The insecticides of the day were crude and costly, and the growers looked instead to biological control: the use of one living thing to keep down another. [[14|Australians had good reason to trust the method.]] In the 1920s a small moth imported from South America had cleared the prickly pear cactus from millions of hectares of farmland that it had made useless. When reports arrived that a large toad from the American tropics had reduced beetle damage in the cane fields of Puerto Rico and Hawaii, it seemed that the same could be done again.",
-        "In June 1935 about a hundred cane toads were shipped from Hawaii to a research station at Gordonvale, near Cairns. They bred readily in captivity, and within a few months some 2,400 young toads had been set free in the cane fields nearby; further releases followed along the coast. There was little testing beforehand, and an entomologist, Walter Froggatt, who warned publicly that the toad might itself become a pest, was overruled after a short delay. [[15|The toads had no effect on the beetles.]] The adult beetles spend their time high on the cane stalks, out of reach of an animal that cannot climb, while the larvae are buried in the soil. The open fields, moreover, offered the toads too little [[21|shelter]] from the sun, and they soon moved elsewhere.",
-        "What the toads did do was multiply. A female can lay up to 30,000 eggs at a time; the toads eat almost anything that will fit into their mouths; and Australia, which has no toads of its own, has few diseases or parasites adapted to them. From the Queensland coast they spread south into New South Wales and west across the tropical north, reaching Kakadu National Park in 2001 and crossing into Western Australia in 2009. Their numbers are now put at more than 200 million. More striking still, [[16|the invasion has speeded up]]. In the early decades the front advanced about ten kilometres a year; it now moves at some fifty. The biologist Rick Shine and his colleagues have shown why: the toads at the front have longer [[22|legs]] than those behind it. The fastest individuals arrive first, breed with one another, and pass the advantage on to their offspring.",
-        "[[17|The damage the toads do is caused less by what they eat than by what eats them.]] Glands on the toad's shoulders produce a powerful poison that acts on the [[23|heart]], and it is present at every stage of life, from the egg to the adult. In the toad's homeland, predators have had millions of years in which to adapt to it. Australian predators had not. As the front arrived in each new district, animals that seized a toad as they would a native frog died within minutes: the large lizards known as goannas, freshwater crocodiles, several kinds of snake and, above all, the northern quoll, a small marsupial hunter that vanished from much of the country it had occupied.",
-        "Yet the outcome has been less disastrous than was once feared, for [[18|the native animals are changing too]]. Some birds, crows among them, have learned to turn a toad onto its back and eat it from the belly, avoiding the glands. Among red-bellied black snakes in districts that the toads have long occupied, the [[24|head]] has become smaller in relation to the body, with the result that these snakes cannot swallow a toad big enough to kill them. And in parts of Queensland some predators whose numbers crashed when the toads arrived have slowly recovered: the individuals that survived were those least inclined to attack toads, and their descendants show the same caution.",
-        "[[19|Efforts to get rid of the toads have been less encouraging.]] Volunteers in northern towns collect them by the thousand in organised night hunts, but against an animal that breeds so fast the effect soon disappears. Proposals to release a disease against them have come to nothing, partly for fear of repeating the original mistake. The most promising device makes use of the toads' own behaviour. Cane toad tadpoles seek out and eat newly laid toad [[25|eggs]], which would otherwise grow into rivals, and they find them by the poison that leaks from them. A funnel trap baited with a little poison taken from adult toads can remove tens of thousands of tadpoles from a pond within days, while the tadpoles of native frogs keep away from it.",
-        "Most researchers now accept that the toad cannot be removed from Australia, and have turned to protecting the animals it threatens. [[20|The method is to teach them.]] Shine's group found that quolls fed a small piece of toad meat treated with a chemical that causes [[26|nausea]] refused to touch toads afterwards, and sausages made in this way have been dropped from the air ahead of the advancing front. In a similar scheme, small young toads, which make a goanna ill without killing it, are released shortly before the large adults arrive; lizards that have met them are far more likely to survive. It is a strange conclusion to the story: scientists setting toads free in order to limit the harm done by toads. The error of 1935 has at least left its mark on the rules, for any organism now proposed for biological control in Australia must undergo years of testing to show that it will attack its target and nothing else."
+        "In the early 1930s the sugar growers of Queensland, in north-eastern Australia, were losing a large part of their crop to beetles whose larvae live in the soil and eat the roots of the cane. The insecticides of the day were crude and costly, and the growers looked instead to biological control: the use of one living thing to keep down another. Australians had good reason to trust the method. In the 1920s [[20|a small moth imported from South America had cleared the prickly pear cactus]] from millions of hectares of farmland that it had made useless. When reports arrived that a large toad from the American tropics had reduced beetle damage in the cane fields of Puerto Rico and Hawaii, it seemed that the same could be done again.",
+        "In June 1935 about a hundred cane toads were shipped from Hawaii to a research station at Gordonvale, near Cairns. They bred readily in captivity, and within a few months some 2,400 young toads had been set free in the cane fields nearby; further releases followed along the coast. There was little testing beforehand, and an entomologist, Walter Froggatt, who warned publicly that the toad might itself become a pest, [[22|was overruled after a short delay]]. The toads had no effect on the beetles. [[14|The adult beetles spend their time high on the cane stalks, out of reach of an animal that cannot climb, while the larvae are buried in the soil]]. The open fields, moreover, offered the toads too little shelter from the sun, and they soon moved elsewhere.",
+        "What the toads did do was multiply. A female can lay up to 30,000 eggs at a time; the toads eat almost anything that will fit into their mouths; and Australia, which has no toads of its own, has few diseases or parasites adapted to them. From the Queensland coast they spread south into New South Wales and west across the tropical north, reaching Kakadu National Park in 2001 and crossing into Western Australia in 2009. Their numbers are now put at more than 200 million. More striking still, the invasion has speeded up. In the early decades the front advanced about ten kilometres a year; it now moves at some [[23|fifty]]. The biologist Rick Shine and his colleagues have shown why: the toads at the front have longer legs than those behind it. [[15|The fastest individuals arrive first, breed with one another, and pass the advantage on to their offspring]].",
+        "The damage the toads do is caused less by what they eat than by what eats them. Glands on the toad's shoulders produce a powerful poison that acts on the heart, and it is present at every stage of life, from the egg to the adult. In the toad's homeland, [[18|predators have had millions of years in which to adapt to it]]. Australian predators had not. As the front arrived in each new district, animals that seized a toad as they would a native frog died within minutes: the large lizards known as goannas, freshwater crocodiles, several kinds of snake and, above all, the northern [[25|quoll]], a small marsupial hunter that vanished from much of the country it had occupied.",
+        "Yet the outcome has been less disastrous than was once feared, for the native animals are changing too. Some birds, [[26|crows]] among them, have learned to turn a toad onto its back and eat it from the belly, avoiding the glands. Among red-bellied black snakes in districts that the toads have long occupied, the head has become smaller in relation to the body, with the result that [[16|these snakes cannot swallow a toad big enough to kill them]]. And in parts of Queensland some predators whose numbers crashed when the toads arrived have slowly recovered: the individuals that survived were those least inclined to attack toads, and their descendants show the same caution.",
+        "Efforts to get rid of the toads have been less encouraging. Volunteers in northern towns collect them by the thousand in organised night hunts, but against an animal that breeds so fast the effect soon disappears. Proposals to release a disease against them have come to nothing, [[21|partly for fear of repeating the original mistake]]. The most promising device makes use of the toads' own behaviour. Cane toad tadpoles seek out and eat newly laid toad eggs, which would otherwise grow into rivals, and they find them by the poison that leaks from them. A funnel trap baited with a little poison taken from adult toads can remove tens of thousands of [[24|tadpoles]] from a pond within days, while the tadpoles of native frogs keep away from it.",
+        "Most researchers now accept that the toad cannot be removed from Australia, and have turned to protecting the animals it threatens. The method is to teach them. Shine's group found that quolls fed a small piece of toad meat treated with a chemical that causes nausea refused to touch toads afterwards, and sausages made in this way have been dropped from the air ahead of the advancing front. In a similar scheme, small young toads, which make a goanna ill without killing it, are released shortly before the large adults arrive; lizards that have met them are far more likely to survive. It is a strange conclusion to the story: [[17|scientists setting toads free in order to limit the harm done by toads]]. The error of 1935 has at least left its mark on the rules, for any organism now proposed for biological control in Australia [[19|must undergo years of testing]] to show that it will attack its target and nothing else."
       ],
       "groups": [
         {
-          "type": "match",
-          "style": "headings",
+          "type": "mcq",
           "from": 14,
-          "to": 20,
-          "options": [
-            "The toad's value to farmers today",
-            "Deadly to the animals that hunt it",
-            "A warning that was heeded in time",
-            "Grounds for confidence in an imported remedy",
-            "Schemes for reducing numbers, and one with promise",
-            "Rapid increase and a quickening advance",
-            "Why the toad eats so many native insects",
-            "Signs that local wildlife is adjusting",
-            "A release that failed in its purpose",
-            "Giving the victims lessons in avoidance"
-          ],
+          "to": 17,
           "items": [
-            { "q": 14, "text": "Paragraph A", "answer": "iv" },
-            { "q": 15, "text": "Paragraph B", "answer": "ix" },
-            { "q": 16, "text": "Paragraph C", "answer": "vi" },
-            { "q": 17, "text": "Paragraph D", "answer": "ii" },
-            { "q": 18, "text": "Paragraph E", "answer": "viii" },
-            { "q": 19, "text": "Paragraph F", "answer": "v" },
-            { "q": 20, "text": "Paragraph G", "answer": "x" }
+            {
+              "q": 14,
+              "stem": "Why did the toads fail to protect the sugar cane?",
+              "options": [
+                "Too few of them were released to make any difference.",
+                "The pest was beyond their reach at every stage of its life.",
+                "They did not breed once they had left the research station.",
+                "They were killed by the chemicals that growers went on using."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 15,
+              "stem": "What have Rick Shine and his colleagues established about the toads that lead the invasion?",
+              "options": [
+                "They produce more young than toads in areas settled long ago.",
+                "They suffer less from parasites than the toads that follow them.",
+                "They are pushed onwards by a shortage of food.",
+                "Their speed is inherited, and grows as fast movers breed together."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 16,
+              "stem": "What has happened to red-bellied black snakes in places that the toads reached long ago?",
+              "options": [
+                "A change in their build now keeps the most dangerous toads out of their diet.",
+                "They have copied the way in which certain birds feed on toads.",
+                "They have grown wary of any animal that looks like a toad.",
+                "Their numbers collapsed and have yet to recover."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 17,
+              "stem": "The writer calls the conclusion of the story 'strange' because",
+              "options": [
+                "the scientists who caused the problem are now trusted to solve it.",
+                "the toads released today are more dangerous than those of 1935.",
+                "the animal that does the damage is being released on purpose as part of the remedy.",
+                "the rules on testing were tightened only when the toad could no longer be stopped."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 18,
+          "to": 22,
+          "items": [
+            { "q": 18, "text": "the reason why the toad's poison is less of a threat in the region where the species originated", "answer": "D" },
+            { "q": 19, "text": "a change in official procedure that the history of the toad has brought about", "answer": "G" },
+            { "q": 20, "text": "an earlier case which made the introduction of a foreign species seem safe", "answer": "A" },
+            { "q": 21, "text": "an explanation of why one way of attacking the toad has not been pursued", "answer": "F" },
+            { "q": 22, "text": "a reference to a warning that went unheeded", "answer": "B" }
           ]
         },
         {
           "type": "gap",
-          "from": 21,
+          "from": 23,
           "to": 26,
-          "layout": "notes",
-          "title": "The cane toad: key points",
-          "limit": "ONE WORD ONLY",
+          "layout": "summary",
+          "title": "Living with the cane toad",
+          "limit": "ONE WORD AND/OR A NUMBER",
           "rows": [
-            "# Arrival and spread",
-            "- brought in to deal with a pest of sugar cane, but did not stay in the fields, which lacked {21}",
-            "- animals leading the invasion now travel faster because their {22} have grown longer",
-            "# Effects on wildlife",
-            "- the toad's poison attacks a predator's {23}",
-            "- one kind of snake now has a smaller {24}, so it can only eat toads too small to be fatal",
-            "# Responses",
-            "- traps exploit the fact that young toads feed on the {25} of their own species",
-            "- quolls are given toad meat containing a substance that produces {26}"
+            "Hardly any scientist now expects the cane toad to be driven out of Australia. It is spreading faster than ever: an advance of {23} kilometres, which once took five years, is now completed in one. Collecting fully grown toads by hand achieves little, and the only device of real promise catches the animal earlier in life, attracting {24} with a substance that their elders produce. The harm to wildlife was greatest wherever the toad was new: hunters of many kinds died, and a pouched mammal, the northern {25}, disappeared from wide areas. Since then some species have adjusted without human help. Among birds, for instance, {26} have found a way of feeding on the toad that leaves its poison untouched."
           ],
-          "answers": { "21": ["shelter"], "22": ["legs"], "23": ["heart"], "24": ["head"], "25": ["eggs"], "26": ["nausea"] }
+          "answers": { "23": ["fifty", "50"], "24": ["tadpoles"], "25": ["quoll"], "26": ["crows"] }
         }
       ]
     },
@@ -133,64 +160,78 @@
       "topic": "The debate over a universal basic income",
       "intro": "Should the state pay every citizen a regular income, whether or not they work?",
       "paras": [
-        "The proposal is simple to state. The government would pay every adult a regular sum of money, enough to live on modestly, with no conditions attached: no test of income, no requirement to look for work, nothing to repay. The idea is far from new. In 1797 Thomas Paine argued in his pamphlet Agrarian Justice that every person reaching adulthood should receive a payment financed by a tax on inherited land, on the ground that the earth had originally belonged to everyone. In the twentieth century the idea found friends in unexpected places. The free-market economist Milton Friedman proposed a 'negative income tax' that would automatically top up low earnings, while the civil rights leader Martin Luther King called for a guaranteed income as the most direct way of ending poverty. An idea that appeals to both ends of the political spectrum deserves attention. It also deserves suspicion, for the two ends seldom have the same thing in mind: [[27|Friedman wanted his scheme to replace the welfare state, and King wanted his to complete it]].",
-        "The case for a basic income rests chiefly on the faults of what exists. Benefits that are paid only to the poor must be [[33|withdrawn as the recipient's earnings rise]], so that [[34|a person who takes a low-paid job may be scarcely better off for doing so]]. Such benefits also require officials to investigate the circumstances of each claimant, a process that is costly and, for the claimant, [[35|humiliating]]; and in every country [[36|a proportion of those who are entitled never apply]]. A payment that goes to everyone has none of these defects. To this old argument a new one has been added: that machines and software will shortly destroy jobs faster than they create them. [[28|Predictions of this kind have accompanied every wave of new technology for two centuries and have not yet come true]], and I would not build a policy on this one.",
-        "What would actually happen if such a payment were made? There is some evidence. Between 1974 and 1979 the Canadian province of Manitoba ran an experiment known as Mincome, under which every household in the small town of Dauphin was guaranteed a minimum income. The money ran out, the government changed, and [[37|the records lay in boxes for three decades]] until the economist Evelyn Forget examined them. It emerged that the amount of paid work done had fallen only slightly, mainly among mothers of young children and among teenagers, who stayed longer at school, and that admissions to hospital had fallen by 8.5 per cent. In Alaska, [[29|every resident has received an annual dividend from the state's oil revenues since 1982]], [[38|usually of between one and two thousand dollars]], and studies have found no fall in employment as a result. In Finland, 2,000 unemployed people chosen at random were paid 560 euros a month for two years from 2017 and were allowed to keep the money if they found work. They worked very slightly more than a comparison group, and [[39|reported less stress and greater trust in other people]].",
-        "These results dispose of the crudest objection, which is that people given money without conditions will stop working. They do not. But it is important to see how little else the experiments show. [[30|None of them tested a universal basic income.]] The Canadian and Finnish payments went only to people with low incomes or none; the Alaskan dividend goes to all but is far too small to live on. All except Alaska's were temporary, and a person who knows that the payments will stop in two years has every reason to hold on to a job that a permanent income might have tempted them to leave. And none was paid for by the people among whom it was tested. An experiment funded from outside shows the effect of receiving money; it cannot show the effect of the taxes that a national scheme would require.",
-        "That brings us to the real difficulty, which is arithmetic. A payment made to every adult is, by design, made to the many who do not need it as well as to the few who do. If it is set high enough to live on, the cost is a large fraction of everything the country produces, and tax rates would have to rise steeply to meet it. If it is set low enough to be affordable, it will support no one, and the existing benefits for disabled people, for housing and for children will have to be kept alongside it, in which case the promised simplicity is lost. Supporters have never, to my knowledge, shown a way out of this dilemma. When the Swiss were asked in a referendum in 2016 whether to introduce a basic income, [[40|more than three-quarters of those who voted said no]], and [[31|doubts about the cost were prominent in the campaign]].",
-        "It does not follow that the idea should be dismissed. The experiments suggest that much of the suspicion built into existing welfare systems is unnecessary: that poor people who are given money generally use it sensibly, and that security improves health and keeps children in school. The reasonable conclusion is [[32|to make present benefits more like a basic income]], which would mean attaching fewer conditions to them, withdrawing them more gradually as earnings rise and paying them automatically instead of on application, without extending them to people who have no need of them. This is less stirring than Paine's vision. It is also something that a government could actually afford."
+        "The proposal is simple to state. The government would pay every adult a regular sum of money, enough to live on modestly, with no conditions attached: no test of income, no requirement to look for work, nothing to repay. The idea is far from new. In 1797 Thomas Paine argued in his pamphlet Agrarian Justice that every person reaching adulthood should receive [[28|a payment financed by a tax on inherited land]], on the ground that the earth had originally belonged to everyone. In the twentieth century the idea found friends in unexpected places. The free-market economist Milton Friedman proposed a 'negative income tax' that would automatically top up low earnings, while the civil rights leader Martin Luther King called for a guaranteed income as the most direct way of ending poverty. An idea that appeals to both ends of the political spectrum deserves attention. It also deserves suspicion, for the two ends seldom have the same thing in mind: [[30|Friedman wanted his scheme to replace the welfare state]], and King wanted his to complete it.",
+        "The case for a basic income rests chiefly on the faults of what exists. Benefits that are paid only to the poor must be withdrawn as the recipient's earnings rise, so that [[32|a person who takes a low-paid job may be scarcely better off for doing so]]. Such benefits also require officials to investigate the circumstances of each claimant, a process that is costly and, for the claimant, humiliating; and in every country [[33|a proportion of those who are entitled never apply]]. A payment that goes to everyone has none of these defects. To this old argument a new one has been added: that machines and software will shortly destroy jobs faster than they create them. Predictions of this kind have accompanied every wave of new technology for two centuries and have not yet come true, and [[34|I would not build a policy on this one]].",
+        "What would actually happen if such a payment were made? There is some evidence. Between 1974 and 1979 the Canadian province of Manitoba ran an experiment known as Mincome, under which every household in the small town of Dauphin was guaranteed a minimum income. The money ran out, the government changed, and the records lay in boxes for three decades until the economist Evelyn Forget examined them. It emerged that the amount of paid work done had fallen only slightly, mainly among mothers of young children and among teenagers, who stayed longer at school, and that [[31|admissions to hospital had fallen by 8.5 per cent]]. In Alaska, every resident has received an annual dividend from the state's oil revenues since 1982, usually of between one and two thousand dollars, and [[35|studies have found no fall in employment as a result]]. In Finland, 2,000 unemployed people chosen at random were paid 560 euros a month for two years from 2017 and were allowed to keep the money if they found work. They worked very slightly more than a comparison group, and [[29|reported less stress and greater trust in other people]].",
+        "[[36|These results dispose of the crudest objection]], which is that people given money without conditions will stop working. They do not. But it is important to see how little else the experiments show. None of them tested a universal basic income. The Canadian and Finnish payments went only to people with low incomes or none; the Alaskan dividend goes to all but is far too small to live on. [[27|All except Alaska's were temporary]], and a person who knows that the payments will stop in two years has every reason to hold on to a job that a permanent income might have tempted them to leave. And none was paid for by the people among whom it was tested. An experiment funded from outside shows the effect of receiving money; it cannot show the effect of the taxes that a national scheme would require.",
+        "That brings us to the real difficulty, which is arithmetic. A payment made to every adult is, by design, made to the many who do not need it as well as to the few who do. If it is set high enough to live on, the cost is a large fraction of everything the country produces, and tax rates would have to rise steeply to meet it. If it is set low enough to be affordable, it will support no one, and the existing benefits for disabled people, for housing and for children will have to be kept alongside it, in which case the promised simplicity is lost. [[37|Supporters have never, to my knowledge, shown a way out of this dilemma]]. When the Swiss were asked in a referendum in 2016 whether to introduce a basic income, more than three-quarters of those who voted said no, and doubts about the cost were prominent in the campaign.",
+        "It does not follow that the idea should be dismissed. The experiments suggest that [[38|much of the suspicion built into existing welfare systems is unnecessary]]: that poor people who are given money generally use it sensibly, and that security improves health and keeps children in school. The reasonable conclusion is to make present benefits more like a basic income, which would mean attaching fewer conditions to them, [[39|withdrawing them more gradually as earnings rise]] and [[40|paying them automatically instead of on application]], without extending them to people who have no need of them. This is less stirring than Paine's vision. It is also something that a government could actually afford."
       ],
       "groups": [
         {
-          "type": "tfng",
+          "type": "match",
+          "style": "features",
           "from": 27,
-          "to": 32,
+          "to": 31,
+          "lead": "Look at the following statements (Questions 27–31) and the list of schemes below. Match each statement with the correct scheme, A–G.",
+          "boxTitle": "List of Schemes",
+          "options": [
+            "Paine's payment",
+            "Friedman's negative income tax",
+            "King's guaranteed income",
+            "Mincome in Manitoba",
+            "the Alaskan dividend",
+            "the Finnish trial",
+            "the Swiss proposal"
+          ],
+          "items": [
+            { "q": 27, "text": "It is the only one put into practice that was not set up for a limited period.", "answer": "E" },
+            { "q": 28, "text": "The money for it was to come from what people were left by earlier generations.", "answer": "A" },
+            { "q": 29, "text": "People who received it came to think better of those around them.", "answer": "F" },
+            { "q": 30, "text": "Its author saw it as a substitute for other public provision.", "answer": "B" },
+            { "q": 31, "text": "Less use was made of medical services while it was running.", "answer": "D" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 32,
+          "to": 33,
+          "stem": "Which TWO faults of benefits paid only to the poor does the writer mention?",
+          "options": [
+            "They give people little reason to accept poorly paid work.",
+            "They are often claimed by people who have no right to them.",
+            "They fail to reach everyone who qualifies for them.",
+            "They are set at a level too low to live on.",
+            "They cost more each year as the number of claimants grows."
+          ],
+          "answer": ["A", "C"]
+        },
+        {
+          "type": "tfng",
+          "from": 34,
+          "to": 38,
           "mode": "YES",
           "items": [
-            { "q": 27, "text": "Friedman and King had the same purpose in supporting a guaranteed income.", "answer": "NO" },
-            {
-              "q": 28,
-              "text": "Earlier forecasts that technology would leave large numbers of people without work have proved mistaken.",
-              "answer": "YES"
-            },
-            { "q": 29, "text": "Most residents of Alaska would like the annual dividend to be increased.", "answer": "NOT GIVEN" },
-            { "q": 30, "text": "The experiments carried out so far amount to a fair trial of a universal basic income.", "answer": "NO" },
-            { "q": 31, "text": "The Swiss vote would have gone differently if a smaller payment had been proposed.", "answer": "NOT GIVEN" },
-            { "q": 32, "text": "Existing benefits ought to be reformed so that they resemble a basic income in some respects.", "answer": "YES" }
+            { "q": 34, "text": "The threat that automation poses to jobs is a sound reason for introducing a basic income.", "answer": "NO" },
+            { "q": 35, "text": "The Alaskan dividend has reduced poverty in the state.", "answer": "NOT GIVEN" },
+            { "q": 36, "text": "The trials have answered those who claim that unconditional payments make people give up work.", "answer": "YES" },
+            { "q": 37, "text": "Advocates of a basic income have explained how it could be both adequate and affordable.", "answer": "NO" },
+            { "q": 38, "text": "Present welfare systems treat claimants with more distrust than is justified.", "answer": "YES" }
           ]
         },
         {
-          "type": "gap",
-          "from": 33,
-          "to": 36,
-          "layout": "summary",
-          "title": "The case against existing benefits",
-          "options": ["taxes", "shame", "gain", "skills", "wages", "help", "fraud", "pride"],
-          "rows": [
-            "Supporters of a basic income point to the weaknesses of benefits that are reserved for the poor. Such benefits are reduced when a person's {33} go up, so that someone who starts work may see almost no {34} in income. The enquiries that have to be made are expensive and a cause of {35} to those who undergo them. In addition, some people never obtain the {36} to which they have a right."
-          ],
-          "answers": { "33": "E", "34": "C", "35": "B", "36": "F" }
-        },
-        {
-          "type": "match",
-          "style": "endings",
-          "from": 37,
+          "type": "multi",
+          "from": 39,
           "to": 40,
+          "stem": "Which TWO changes to present benefits does the writer recommend?",
           "options": [
-            "led to a sharp fall in the number of people in work.",
-            "is paid to everyone but could not cover a person's living costs.",
-            "was financed by a tax on land passed from parents to children.",
-            "produced information that went unstudied for many years.",
-            "ended in a clear rejection of the proposal.",
-            "left those who took part with more confidence in others.",
-            "was abandoned because the money was being misused."
+            "paying them to everyone, whatever their income",
+            "reducing them more slowly as a person's pay goes up",
+            "raising them to a level that a person can live on",
+            "removing the need to put in a claim for them",
+            "funding them from a tax on inherited wealth"
           ],
-          "items": [
-            { "q": 37, "text": "The Mincome experiment in Manitoba", "answer": "D" },
-            { "q": 38, "text": "The Alaskan dividend", "answer": "B" },
-            { "q": 39, "text": "The Finnish trial", "answer": "F" },
-            { "q": 40, "text": "The Swiss referendum of 2016", "answer": "E" }
-          ]
+          "answer": ["B", "D"]
         }
       ]
     }

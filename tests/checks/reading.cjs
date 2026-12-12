@@ -4,6 +4,7 @@ const M = require('../../js/markup.js');
 const S = require('../../js/score.js');
 const G = require('./groups.cjs');
 const { wordCount } = require('./structure.cjs');
+const { checkFigure } = require('./figure.cjs');
 
 const RANGE = { 1: [1, 13], 2: [14, 26], 3: [27, 40] };
 const WORDS = [700, 1000], HARD_WORDS = [550, 1200], TOTAL_WORDS = [2150, 2950];
@@ -91,8 +92,33 @@ function checkOrder(g, marks, where, r) {
   }
 }
 
+/* Every answer a candidate types in this passage: none may be printed on one of its pictures. */
+const typedAnswers = part => (part.groups || []).filter(g => g.type === 'gap' && !g.options).flatMap(g => Object.values(g.answers || {}).flat());
+
+/* A labelled drawing: a numbered pointer for each question; "kind" may call it a map or a plan. */
+function checkDiagram(g, part, where, r) {
+  if (g.kind !== undefined && !['diagram', 'map', 'plan'].includes(g.kind)) r.err(`${where}: "kind" must be "diagram", "map" or "plan"`);
+  if (!g.figure) return r.err(`${where}: a reading diagram needs "figure", a drawing in img/reading/`);
+  checkFigure(g.figure, where, r, { pins: S.range(g.from, g.to), banned: g.options ? g.options : typedAnswers(part) });
+}
+
+/* An illustration inside the passage: { src, caption, after } where "after" counts paragraphs. */
+function checkIllustration(part, r) {
+  const f = part.figure, where = `passage ${part.n} figure`;
+  if (f === undefined) return;
+  if (!f || !text(f.caption) || f.caption.length > 160) return r.err(`${where}: needs "src", a "caption" of up to 160 letters, and "after"`);
+  if (!Number.isInteger(f.after) || f.after < 1 || f.after > part.paras.length) r.err(`${where}: "after" is the number of the paragraph it follows (1-${part.paras.length})`);
+  checkFigure(f.src, where, r, { banned: typedAnswers(part) });
+}
+
+function checkGapGroup(g, part, marks, where, r) {
+  G.checkGap(g, marks, where, r);
+  if (g.layout === 'diagram') checkDiagram(g, part, where, r);
+  if (g.layout === 'form') r.err(`${where}: a reading test has no form to complete`);
+}
+
 function checkGroup(g, part, marks, where, r) {
-  if (g.type === 'gap') G.checkGap(g, marks, where, r);
+  if (g.type === 'gap') checkGapGroup(g, part, marks, where, r);
   else if (g.type === 'mcq' || g.type === 'multi') G.CHECKS[g.type](g, where, r);
   else if (g.type === 'tfng') checkTfng(g, where, r);
   else if (g.type === 'match') checkMatch(g, part, marks, where, r);
@@ -125,6 +151,7 @@ function checkPassage(part, r) {
   if (words < HARD_WORDS[0] || words > HARD_WORDS[1]) r.err(`passage ${part.n}: ${words} words, far outside ${WORDS[0]}-${WORDS[1]}`);
   else if (words < WORDS[0] || words > WORDS[1]) r.warn(`passage ${part.n}: ${words} words, aim for ${WORDS[0]}-${WORDS[1]}`);
   checkGroups(part, r);
+  checkIllustration(part, r);
   return words;
 }
 

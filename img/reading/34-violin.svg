@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="510" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="cut" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#8A6F45" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <!-- FRONT VIEW -->
+  <!-- where the section is taken -->
+  <path d="M92 351 H142 M268 351 H304" fill="none" stroke="#1B1F2A" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <!-- body -->
+  <path d="M200 202 C232 202 264 216 264 250 C264 266 259 277 251 283 L259 292 C248 297 241 312 241 328 C241 344 248 357 261 362 L254 371 C268 380 279 398 279 420 C279 456 238 473 200 473 Z" fill="#D9B98A"/>
+  <path d="M200 202 C232 202 264 216 264 250 C264 266 259 277 251 283 L259 292 C248 297 241 312 241 328 C241 344 248 357 261 362 L254 371 C268 380 279 398 279 420 C279 456 238 473 200 473 Z" fill="#D9B98A" transform="translate(400 0) scale(-1 1)"/>
+  <g fill="none" stroke="#1B1F2A" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M200 202 C232 202 264 216 264 250 C264 266 259 277 251 283 L259 292 C248 297 241 312 241 328 C241 344 248 357 261 362 L254 371 C268 380 279 398 279 420 C279 456 238 473 200 473"/>
+    <path d="M200 202 C232 202 264 216 264 250 C264 266 259 277 251 283 L259 292 C248 297 241 312 241 328 C241 344 248 357 261 362 L254 371 C268 380 279 398 279 420 C279 456 238 473 200 473" transform="translate(400 0) scale(-1 1)"/>
+  </g>
+  <!-- inlaid line inside the edge -->
+  <g fill="none" stroke="#8A6F45" stroke-width="1" transform="translate(200 338) scale(0.93 0.965) translate(-200 -338)">
+    <path d="M200 202 C232 202 264 216 264 250 C264 266 259 277 251 283 L259 292 C248 297 241 312 241 328 C241 344 248 357 261 362 L254 371 C268 380 279 398 279 420 C279 456 238 473 200 473"/>
+    <path d="M200 202 C232 202 264 216 264 250 C264 266 259 277 251 283 L259 292 C248 297 241 312 241 328 C241 344 248 357 261 362 L254 371 C268 380 279 398 279 420 C279 456 238 473 200 473" transform="translate(400 0) scale(-1 1)"/>
+  </g>
+  <!-- sound holes -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="3.2" stroke-linecap="round">
+    <path d="M223 326 C233 332 221 368 231 376"/>
+    <path d="M177 326 C167 332 179 368 169 376"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="221" cy="324" r="3.2"/><circle cx="233.500" cy="378" r="4.2"/>
+    <circle cx="179" cy="324" r="3.2"/><circle cx="166.500" cy="378" r="4.2"/>
+  </g>
+  <path d="M223 351 H231 M169 351 H177" stroke="#1B1F2A" stroke-width="1.4"/>
+  <!-- chin rest -->
+  <path d="M132 428 C142 414 170 416 180 432 C186 446 176 464 160 468 C146 470 126 452 132 428 Z" fill="#5B6470" stroke="#1B1F2A" stroke-width="1.8"/>
+  <path d="M142 434 C150 426 166 428 171 438 C173 448 166 456 157 458 C148 457 139 446 142 434 Z" fill="none" stroke="#2D323C" stroke-width="1.1"/>
+  <!-- neck, pegbox and scroll -->
+  <path d="M190 104 L187 202 H213 L210 104 Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1.8"/>
+  <path d="M190 104 L189 56 C189 50 211 50 211 56 L210 104 Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="2"/>
+  <rect x="195" y="58" width="10" height="42" rx="3" fill="#8A6F45" stroke="#1B1F2A" stroke-width="1.1"/>
+  <!-- scroll, seen from the front -->
+  <path d="M192 54 C190 46 184 44 182 38 C180 28 188 22 194 24 C196 20 204 20 206 24 C212 22 220 28 218 38 C216 44 210 46 208 54 Z" fill="#D9B98A" stroke="#1B1F2A" stroke-width="2"/>
+  <path d="M194 24 C192 34 194 44 196 54 M206 24 C208 34 206 44 204 54" fill="none" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="186" cy="34" r="2.4" fill="none" stroke="#1B1F2A" stroke-width="1.1"/>
+  <circle cx="214" cy="34" r="2.4" fill="none" stroke="#1B1F2A" stroke-width="1.1"/>
+  <!-- pegs -->
+  <g stroke="#1B1F2A" stroke-width="1.6" fill="#5B6470">
+    <path d="M190 68 H172" /><ellipse cx="166" cy="68" rx="7" ry="4.5"/>
+    <path d="M190 86 H172" /><ellipse cx="166" cy="86" rx="7" ry="4.5"/>
+    <path d="M210 77 H228" /><ellipse cx="234" cy="77" rx="7" ry="4.5"/>
+    <path d="M210 95 H228" /><ellipse cx="234" cy="95" rx="7" ry="4.500"/>
+  </g>
+  <!-- fingerboard -->
+  <path d="M191 104 H209 L216 309 H184 Z" fill="#5B6470" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="190" y="100" width="20" height="5" fill="#E8E5DE" stroke="#1B1F2A" stroke-width="1.2"/>
+  <!-- tailpiece and end button -->
+  <path d="M200 473 V452" stroke="#1B1F2A" stroke-width="2.4"/>
+  <circle cx="200" cy="476" r="4.5" fill="#5B6470" stroke="#1B1F2A" stroke-width="1.5"/>
+  <path d="M185 382 C190 378 210 378 215 382 L207 456 C204 460 196 460 193 456 Z" fill="#5B6470" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- bridge -->
+  <rect x="182" y="348.500" width="36" height="5" rx="1" fill="#F5E7BF" stroke="#1B1F2A" stroke-width="1.4"/>
+  <!-- strings -->
+  <g fill="none">
+    <path d="M194 104 L187.3 309" stroke="#E8E5DE" stroke-width="1.7"/><path d="M187.3 309 L185.9 351 L191 383" stroke="#1B1F2A" stroke-width="1.7"/><path d="M194 104 L195.5 70" stroke="#1B1F2A" stroke-width="1.7"/>
+    <path d="M198 104 L195.8 309" stroke="#E8E5DE" stroke-width="1.4"/><path d="M195.8 309 L195.3 351 L197 383" stroke="#1B1F2A" stroke-width="1.4"/><path d="M198 104 L198.5 88" stroke="#1B1F2A" stroke-width="1.4"/>
+    <path d="M202 104 L204.2 309" stroke="#E8E5DE" stroke-width="1.1"/><path d="M204.2 309 L204.7 351 L203 383" stroke="#1B1F2A" stroke-width="1.1"/><path d="M202 104 L201.5 79" stroke="#1B1F2A" stroke-width="1.1"/>
+    <path d="M206 104 L212.7 309" stroke="#E8E5DE" stroke-width="0.9"/><path d="M212.7 309 L214.1 351 L209 383" stroke="#1B1F2A" stroke-width="0.9"/><path d="M206 104 L204.5 61" stroke="#1B1F2A" stroke-width="0.9"/>
+  </g>
+
+  <!-- SECTION -->
+  <!-- the two parts inside -->
+  <rect x="545" y="252" width="16" height="124" fill="#F5E7BF" stroke="#1B1F2A" stroke-width="1.8"/>
+  <path d="M439 250 H455 V288 C455 292 439 292 439 288 Z" fill="#F5E7BF" stroke="#1B1F2A" stroke-width="1.8"/>
+  <!-- ribs -->
+  <rect x="339" y="285" width="6" height="68" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1.5"/>
+  <rect x="655" y="285" width="6" height="68" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1.5"/>
+  <!-- front plate -->
+  <path id="b" d="M333 278 C380 278 420 241 500 241 C580 241 620 278 667 278 V287 C620 287 580 250 500 250 C420 250 380 287 333 287 Z" fill="#F5E7BF"/>
+  <path d="M333 278 C380 278 420 241 500 241 C580 241 620 278 667 278 V287 C620 287 580 250 500 250 C420 250 380 287 333 287 Z" fill="url(#cut)" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- the gaps the sound holes leave in the plate -->
+  <rect x="402" y="252" width="9" height="20" fill="#FFFFFF"/>
+  <rect x="589" y="252" width="9" height="20" fill="#FFFFFF"/>
+  <!-- back plate -->
+  <path d="M333 351 C380 351 420 379 500 379 C580 379 620 351 667 351 V360 C620 360 580 388 500 388 C420 388 380 360 333 360 Z" fill="#D9B98A"/>
+  <path d="M333 351 C380 351 420 379 500 379 C580 379 620 351 667 351 V360 C620 360 580 388 500 388 C420 388 380 360 333 360 Z" fill="url(#cut)" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- bridge -->
+  <path d="M430 251 L434 236 C446 233 454 226 452 216 C446 206 446 190 452 170 Q500 148 548 170 C554 190 554 206 548 216 C546 226 554 233 566 236 L570 251 L540 244.5 C534 230 520 226 500 226 C480 226 466 230 460 244.5 Z" fill="#EAD3A8" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M500 206 C492 196 486 190 492 184 C496 181 500 184 500 188 C500 184 504 181 508 184 C514 190 508 196 500 206 Z" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.4"/>
+  <ellipse cx="466" cy="200" rx="7" ry="9" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.4"/>
+  <ellipse cx="534" cy="200" rx="7" ry="9" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.4"/>
+  <!-- strings, cut across -->
+  <g fill="#1B1F2A">
+    <circle cx="466" cy="161" r="3.4"/><circle cx="489" cy="156.5" r="2.9"/><circle cx="511" cy="156.5" r="2.4"/><circle cx="534" cy="161.5" r="1.9"/>
+  </g>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A">
+    <text x="118" y="170" text-anchor="end">fingerboard</text>
+    <text x="606" y="180">bridge</text>
+    <text x="356" y="226" text-anchor="end">belly</text>
+    <text x="690" y="410" text-anchor="end">back</text>
+    <text x="500" y="494" text-anchor="middle">Section through the body at the dashed line (enlarged)</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M122 166 L192 176"/>
+    <path d="M602 177 L552 190"/>
+    <path d="M356 232 L372 273"/>
+    <path d="M660 398 L610 367"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="192" cy="176" r="2.2"/><circle cx="552" cy="190" r="2.2"/><circle cx="372" cy="273" r="2.2"/><circle cx="610" cy="367" r="2.2"/>
+  </g>
+
+  <!-- numbered pointers -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M124 36 L190 36"/>
+    <path d="M72 396 L196 410"/>
+    <path d="M392 426 L445 280"/>
+    <path d="M604 426 L554 320"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="190" cy="36" r="3"/><circle cx="196" cy="410" r="3"/><circle cx="445" cy="280" r="3"/><circle cx="554" cy="320" r="3"/>
+  </g>
+  <g data-q="27"><circle cx="110" cy="36" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="110" y="36" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">27</text></g>
+  <g data-q="28"><circle cx="58" cy="394" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="58" y="394" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">28</text></g>
+  <g data-q="29"><circle cx="387" cy="440" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="387" y="440" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">29</text></g>
+  <g data-q="30"><circle cx="609" cy="440" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="609" y="440" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">30</text></g>
+</svg>

@@ -13,12 +13,17 @@ the passages with each answer highlighted where it is found.
 - **Practice mode**: no time limit; the clock shows the time taken.
 - Question types: True / False / Not Given, Yes / No / Not Given, matching headings, matching
   information, matching features, sentence endings, note, table, flow-chart, sentence and summary
-  completion (typed, or from a box of words), short answers, multiple choice and choose two.
+  completion (typed, or from a box of words), short answers, multiple choice, choose two or
+  three, and labelling a diagram, map or plan.
+- Every test is built to its own plan and has a picture: a drawing to label, or an illustration
+  in a passage. Completion tasks are written so that no gap can be filled by matching words.
 - Marking follows the exam: typed answers are words from the passage, spelling counts, capitals
   don’t, word limits apply. The band uses the usual Academic Reading conversion.
 
-The tests are in `data/reading/NN.json`; [docs/AUTHORING-READING.md](docs/AUTHORING-READING.md)
-is the guide to writing one.
+The tests are in `data/reading/NN.json` and their pictures in `img/reading/`;
+[docs/AUTHORING-READING.md](docs/AUTHORING-READING.md) is the guide to writing one.
+`tools/variety-reading.cjs` (no two tests built alike), `tools/mechanics-reading.cjs` (no question
+answered by matching words) and `tools/figure.cjs` (a picture as PNG, to look at) go with it.
 
 ## Listening
 
@@ -81,12 +86,15 @@ functions) and `tests/check-tests.cjs` (every test, see below) first, and stops 
 | `data/reading/NN.json` | The reading tests: passages, questions, answer keys ([format](docs/AUTHORING-READING.md)) |
 | `data/catalog.json`, `data/reading-catalog.json` | The test lists (made by `tools/catalog.cjs`) |
 | `audio/NN/*.mp3` | The recordings; `audio/NN/index.json` holds their lengths |
-| `tests/check-tests.cjs`, `tests/checks/` | Checks every test, listening and reading |
+| `tests/check-tests.cjs`, `tests/checks/` | Checks every test, listening and reading, and the pictures (`checks/figure.cjs`) |
 | `tests/lint.cjs` | Code-size and duplication gate |
 | `tools/say.cjs`, `tools/speech.cjs`, `tools/audio/synth.py` | Making the recordings |
 | `tools/format-test.cjs` | Tidies a test file’s layout |
 | `tools/variety.cjs` | How predictable tests are: answers straight after “but”, the build of each part, parts two tests build alike |
-| `tools/variety-reading.cjs` | The same for reading tests: how each passage is built, and passages built like tests 1–30 or like each other |
+| `tools/variety-reading.cjs` | The same for reading tests: how each passage is built; fails on the old mould, two tests alike, or a test with no picture |
+| `tools/mechanics-reading.cjs` | Reading: fails a completion task that repeats the passage's words or takes its answers from one sentence after another |
+| `tools/figure.cjs` | Renders the pictures of reading tests (`img/reading/*.svg`) as PNG in `build/figures/` |
+| `img/reading/NN-what.svg` | Pictures of the reading tests: diagrams to label and illustrations |
 | `tools/map-preview.html` | Every map with its answer key, for checking drawings |
 | `tools/share-card.html` | Source of `img/share.png`, the link preview picture |
 
@@ -113,6 +121,8 @@ For a reading test (`node tests/check-tests.cjs r3` for one):
 - every typed answer is exactly the words marked in the passage and keeps to the word limit
 - letters, headings and True / False / Not Given answers are valid
 - the answer key scores 40/40 through the same marking code the page uses
+- every picture is a plain SVG file with nothing loaded from outside, a diagram has a numbered
+  pointer for each of its questions, and no answer is printed on a picture
 
 ## Making the recordings
 

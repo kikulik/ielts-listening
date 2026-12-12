@@ -6,57 +6,66 @@
       "n": 1,
       "topic": "The first transatlantic telegraph cable",
       "paras": [
-        "In the middle of the nineteenth century a message could cross a continent in minutes but an ocean no faster than a ship. The electric telegraph had spread along the railways of Europe and North America during the 1840s, and [[1|in 1851 a cable laid on the seabed joined England to France]]. The Atlantic was another matter. News from London reached New York in about ten days, carried by steamer, and merchants on either side traded in ignorance of prices on the other.",
-        "The man who set out to close the gap was Cyrus Field, a New York businessman who had made a fortune in the paper trade and retired from it in his thirties. [[2|Field knew nothing of electricity or of the sea]]; what he had was energy and a gift for persuading others. Surveys of the ocean floor suggested that between Ireland and Newfoundland, the nearest points of Europe and North America, the seabed formed a broad and fairly level plateau, though one lying more than three kilometres down. In 1856 Field founded the Atlantic Telegraph Company, raising most of its capital in Britain. The cable was to run for about 3,200 kilometres. Its core was a strand of seven copper wires, covered with three coats of [[11|gutta-percha]], [[3|a rubber-like gum obtained from trees in south-east Asia]] which did not perish in cold salt water. Around this were layers of tarred hemp and an armour of iron wire.",
-        "[[4|No ship then in service could carry such a load]], so the British and American navies each lent a warship, the Agamemnon and the Niagara, and the cable was divided between them. In August 1857 they set out from Valentia, in the south-west of Ireland. A few hundred kilometres out, in deep water, the cable began running out too fast; an engineer applied the [[7|brake]] on the laying machinery too sharply, and the cable snapped and sank. The following June the company tried a different plan: the ships were to meet in mid-ocean, join their two halves of cable and steam away from each other. On the way out the Agamemnon, dangerously overloaded, was nearly lost in a [[8|storm]] that lasted a week, and when laying began the cable parted three times. The directors came close to giving up. A last attempt at the end of July succeeded, and on 5 August 1858 both ends were brought ashore.",
-        "The celebrations were extravagant. Queen Victoria exchanged greetings with President James Buchanan, there were bonfires and processions, and in New York the fireworks set the roof of the City Hall alight. Few of those celebrating knew how badly the cable worked. The signals arriving were so faint that [[5|the Queen's message of ninety-eight words had taken about sixteen hours to send]]. The company's electrician, Wildman Whitehouse, a surgeon by training who had taught himself telegraphy, believed that stronger signals were the answer, and connected the line to induction coils producing about two thousand volts. The excessive [[9|voltage]] burned through insulation that had already been weakened by careless manufacture and storage, and within weeks the cable was dead. [[6|Whitehouse was dismissed.]] Some newspapers suggested that the whole affair had been a fraud and that no message had ever crossed.",
-        "The failure was, however, thoroughly investigated, and the inquiry established for the first time how a long submarine cable ought to be made, tested and operated. It vindicated William Thomson, professor of natural philosophy at Glasgow and later Lord Kelvin, who had argued from the start for a thicker copper core and for gentle currents in place of powerful ones. Thomson had also devised the instrument that made weak signals readable, the [[12|mirror galvanometer]]: a tiny magnet carrying a mirror was hung inside a coil of wire, so that the faintest current turned the mirror and moved a spot of reflected lamplight along a scale.",
-        "The American Civil War then delayed matters, and it was 1865 before Field could try again. This time a single ship would do the work. The Great Eastern, designed by Isambard Kingdom Brunel to take four thousand [[10|passengers]] to Australia without refuelling, was by far the largest vessel afloat and had been a commercial disaster. As a cable ship she was ideal, for her holds could take the entire length of a new and much heavier cable. In July 1865 she left Valentia. With about two-thirds of the distance covered, the cable broke and vanished in water nearly four kilometres deep. For days the crew dragged the seabed for it with a grappling hook; three times they caught it and raised it part of the way, and each time the lifting rope gave way.",
-        "The next year brought complete success. A new cable was laid without serious incident, and on 27 July 1866 the Great Eastern anchored off the village of Heart's Content in Newfoundland. She then returned to mid-ocean, hooked the cable lost the year before, spliced it to a fresh length and brought that ashore as well, so that the company had two working lines. Messages now passed at about eight words a minute. The charges were at first so high that the cable served mainly governments, banks and newspapers, but its effects were felt at once: the prices of goods such as [[13|cotton]] in Liverpool and New York, which had often differed widely, began to move together. Field was hailed as a hero in both countries and Thomson was knighted. The link they had made between the continents has scarcely been interrupted since."
+        "In the middle of the nineteenth century a message could cross a continent in minutes but an ocean no faster than a ship. The electric telegraph had spread along the railways of Europe and North America during the 1840s, and [[4|in 1851 a cable laid on the seabed joined England to France]]. The Atlantic was another matter. News from London reached New York in about ten days, carried by steamer, and merchants on either side traded in ignorance of prices on the other.",
+        "The man who set out to close the gap was Cyrus Field, a New York businessman who had made a fortune in the paper trade and retired from it in his thirties. Field knew nothing of electricity or of the sea; what he had was energy and a gift for persuading others. Surveys of the ocean floor suggested that between Ireland and Newfoundland the seabed formed a broad and fairly level plateau, though one lying more than three kilometres down. In 1856 Field founded the Atlantic Telegraph Company, [[5|raising most of its capital in Britain]]. The cable was to run for about 3,200 kilometres, yet it was only about a centimetre and a half across. At its centre, to carry the current, was a strand of seven copper wires. So that no electricity should escape into the sea, the strand was given three coats of [[3|gutta-percha]], a rubbery substance obtained from trees in south-east Asia which did not perish in cold salt water. What gave the cable its strength was the outermost layer, an armour of eighteen strands of [[1|iron]] wire wound round it in a spiral; and to keep these from cutting into the soft coating beneath, a wrapping of [[2|hemp]] soaked in tar lay between the two.",
+        "No ship then in service could carry such a load, so the British and American navies each lent a warship, the Agamemnon and the Niagara, and the cable was divided between them. In August 1857 they set out from Valentia, in the south-west of Ireland. A few hundred kilometres out, where the seabed falls away, the cable began running out too fast; an engineer applied the brake on the laying machinery too sharply, and the cable snapped and sank. The following June the company tried a different plan: the ships were to meet in [[10|mid-ocean]], join their two halves of cable and steam away from each other towards the opposite shores. On the way out the Agamemnon, dangerously overloaded, was nearly lost in a storm that lasted a week, and when laying began the cable parted three times. The directors came close to giving up. A last attempt at the end of July succeeded, and on 5 August 1858 both ends were brought ashore.",
+        "The celebrations were extravagant. Queen Victoria exchanged greetings with President James Buchanan, and in New York the fireworks set the roof of the City Hall alight. Few of those celebrating knew how badly the cable worked. The signals arriving were so faint that the Queen's message of ninety-eight words had taken about [[11|sixteen hours]] to send. The company's electrician, Wildman Whitehouse, a surgeon by training who had taught himself telegraphy, believed that stronger signals were the answer, and connected the line to huge [[12|induction coils]] producing about two thousand volts. This burned through insulation that had already been weakened by careless manufacture and storage, and within weeks the cable was dead. [[6|Whitehouse was dismissed.]]",
+        "The failure was, however, thoroughly investigated, and the inquiry established for the first time how a long submarine cable ought to be made, tested and operated. It vindicated William Thomson, professor of natural philosophy at Glasgow and later Lord Kelvin, who had argued from the start that the [[9|copper core]] was too thin, and that gentle currents from ordinary batteries would serve better than powerful ones. Thomson had also devised the instrument that made weak signals readable, the mirror galvanometer: a tiny magnet carrying a mirror was hung inside a coil of wire, so that the faintest current turned the mirror and moved a spot of reflected lamplight along a scale.",
+        "The American Civil War then delayed matters, and it was 1865 before Field could try again. This time a single ship would do the work. The Great Eastern, designed by Isambard Kingdom Brunel to take four thousand passengers to Australia without refuelling, was by far the largest vessel afloat and [[7|had been a commercial disaster]]. As a cable ship she was ideal, for her holds could take the entire length of a new and much heavier cable. In July 1865 she left Valentia. With about two-thirds of the distance covered, the cable broke and vanished in water nearly four kilometres deep. For days the crew dragged the seabed for it with a [[13|grappling hook]]; three times they caught it and raised it part of the way, and each time the lifting rope gave way.",
+        "The next year brought complete success. A new cable was laid without serious incident, and on 27 July 1866 the Great Eastern anchored off the village of Heart's Content in Newfoundland. She then returned to mid-ocean, hooked the cable lost the year before, spliced it to a fresh length and brought that ashore as well, so that the company had two working lines. Messages now passed at about eight words a minute. [[8|The charges were at first so high that the cable served mainly governments, banks and newspapers]], but its effects were felt at once: the prices of goods such as cotton in Liverpool and New York, which had often differed widely, began to move together. The link they had made between the continents has scarcely been interrupted since."
       ],
       "groups": [
         {
-          "type": "tfng",
+          "type": "gap",
           "from": 1,
-          "to": 6,
+          "to": 3,
+          "layout": "diagram",
+          "figure": "14-cable.svg",
+          "title": "The cable of 1858 (enlarged below the ship that lays it)",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "{1} : the metal of the wires that take the strain of the cable's weight",
+            "{2} : a fibre that protects the layer inside it from the wires outside",
+            "{3} : the name of the tree product that stops the signal leaking into the water"
+          ],
+          "answers": { "1": ["iron"], "2": ["hemp"], "3": ["gutta-percha", "guttapercha"] }
+        },
+        {
+          "type": "tfng",
+          "from": 4,
+          "to": 8,
           "mode": "TRUE",
           "items": [
-            { "q": 1, "text": "An underwater telegraph cable was already in use before the Atlantic project began.", "answer": "TRUE" },
-            { "q": 2, "text": "Field's professional background was in telegraph engineering.", "answer": "FALSE" },
-            { "q": 3, "text": "Gutta-percha had been used to insulate the cable between England and France.", "answer": "NOT GIVEN" },
-            { "q": 4, "text": "In 1857 the whole of the cable was carried by one vessel.", "answer": "FALSE" },
-            { "q": 5, "text": "It took many hours to transmit the Queen's message to the President.", "answer": "TRUE" },
-            { "q": 6, "text": "Whitehouse eventually accepted that he had been responsible for the cable's failure.", "answer": "NOT GIVEN" }
+            { "q": 4, "text": "A telegraph line under the sea was in existence before the Atlantic project began.", "answer": "TRUE" },
+            { "q": 5, "text": "The greater part of the company's funds was provided by investors in the United States.", "answer": "FALSE" },
+            { "q": 6, "text": "Whitehouse eventually accepted that he had been responsible for the cable's failure.", "answer": "NOT GIVEN" },
+            { "q": 7, "text": "Before she was used for cable, the Great Eastern had earned good profits for her owners.", "answer": "FALSE" },
+            { "q": 8, "text": "When the 1866 cable opened, sending a message cost more than most private people could afford.", "answer": "TRUE" }
           ]
         },
         {
           "type": "gap",
-          "from": 7,
-          "to": 10,
-          "layout": "flow",
-          "title": "The attempts to lay the cable",
-          "limit": "ONE WORD ONLY",
-          "rows": [
-            "1857: two ships leave Ireland; the cable is lost when a {7} is used too suddenly",
-            "June 1858: laying starts from the middle of the ocean; before it begins, one vessel is almost sunk by a {8}",
-            "August 1858: the line is completed, but is soon ruined when too high a {9} destroys its insulation",
-            "1865: the whole cable is carried by one ship, originally built to transport {10}; the cable breaks and cannot be recovered",
-            "1866: a new cable reaches Newfoundland, and the lost one is raised and finished"
-          ],
-          "answers": { "7": ["brake"], "8": ["storm"], "9": ["voltage"], "10": ["passengers"] }
-        },
-        {
-          "type": "gap",
-          "from": 11,
+          "from": 9,
           "to": 13,
-          "layout": "short",
-          "limit": "NO MORE THAN TWO WORDS",
+          "layout": "flow",
+          "title": "Ten years of attempts",
+          "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
           "rows": [
-            "What substance from Asian trees was used to cover the copper wires? {11}",
-            "What was the name of the device that Thomson invented for reading very weak signals? {12}",
-            "Which product is given as an example of goods whose prices on the two sides of the Atlantic came closer together? {13}"
+            "1856–7: the cable is manufactured; a Glasgow professor's objection that its {9} ought to be bigger has no effect",
+            "1857: two warships leave Ireland, and the cable is lost not far from land",
+            "June 1858: under a revised method the two halves are joined before any is laid, so that the work begins in {10} and finishes at the coasts",
+            "August 1858: the line is complete, but a royal greeting of fewer than a hundred words keeps the operators busy for {11}",
+            "The electrician's remedy, {12} of great power, ruins a cable that was already in poor condition, and he loses his post",
+            "1865: one huge ship carries everything; when the cable is lost, a {13} let down from the deck finds it on three occasions, but it cannot be hauled to the surface",
+            "1866: a new cable is landed, the lost one is recovered and completed, and two lines are in service"
           ],
-          "answers": { "11": ["gutta-percha", "gutta percha"], "12": ["mirror galvanometer"], "13": ["cotton"] }
+          "answers": {
+            "9": ["copper core", "core"],
+            "10": ["mid-ocean", "mid ocean", "midocean"],
+            "11": ["sixteen hours", "16 hours"],
+            "12": ["induction coils", "coils"],
+            "13": ["grappling hook", "hook"]
+          }
         }
       ]
     },
@@ -66,73 +75,68 @@
       "letters": true,
       "paras": [
         "A plant cannot run away. Rooted to one spot, it is surrounded by animals that would eat it. Yet the land remains green. [[14|In most natural habitats only a small fraction of the leaves produced each year is actually eaten]], and the reason is not that herbivores lack appetite. It is that plants, for all their stillness, are very far from defenceless, and botanists have gradually come to see their defences as more varied, more economical and more active than anyone once supposed.",
-        "[[15|The most obvious protection is mechanical.]] Thorns and spines keep off large browsing animals, and on a smaller scale many leaves are covered in fine hairs that hinder insects from walking or feeding; those of the stinging nettle are hollow, brittle needles which break off in the skin and inject an irritant fluid. Other barriers are invisible. Grasses take up [[21|silica]], the main ingredient of sand, from the soil and deposit it in their leaves, where it wears down the teeth of grazing animals and the jaws of insects alike. Some plants add a sticky obstacle to the hard ones. When a leaf of milkweed is bitten, a white [[22|latex]] wells out of the wound under pressure and quickly sets, gluing up the mouthparts of the insect responsible.",
-        "Far more varied than these are the chemical weapons. Plants manufacture tens of thousands of compounds that play no part in their own growth and serve mainly to poison, repel or starve their enemies. Nicotine, which the tobacco plant makes in its [[23|roots]] and sends up to its leaves, is a nerve poison deadly to most insects. Some poisons are stored as two harmless ingredients kept apart within the leaf, which meet only when the tissue is crushed: cassava and bitter almonds release cyanide in this way, and cabbages and mustard the hot oils that people have learned to enjoy. Indeed, a great many of the spices, stimulants and medicines used by human beings began as plant defences. [[16|No poison, however, defeats every enemy.]] The caterpillar of the monarch butterfly feeds on nothing but milkweed: it cuts through the veins of a leaf to drain off the latex before eating, and stores the plant's poisons in its own body as a protection against birds. For such specialists the defence has become a signal that says 'food'.",
-        "Defence has a price. The energy and materials that go into poisons are no longer available for growth or seed, and so [[17|many plants keep their defences at a low level until they are needed]]. Wild tobacco, studied in the deserts of the western United States by the biologist Ian Baldwin, raises the nicotine in its leaves several times over in the days after an attack. A response of this kind requires the plant to tell an enemy from an accident, and it can. A leaf cut with scissors reacts weakly; one chewed by a caterpillar reacts strongly, because the plant detects particular substances in the insect's [[24|saliva]]. It may not even need to be touched. In 2014 Heidi Appel and Rex Cocroft, at the University of Missouri, played recordings of the vibrations made by a feeding caterpillar to plants of thale cress and found that these later produced more defensive chemicals when attacked than plants that had been left in silence or played the sound of wind.",
-        "[[18|A plant under attack can also summon help.]] In 1990 Ted Turlings and his colleagues in the United States reported that maize seedlings being eaten by caterpillars gave off a blend of scents which undamaged seedlings did not, and that small parasitic wasps, which lay their eggs inside caterpillars, flew towards it. Other plants keep permanent guards. In the 1960s Daniel Janzen showed that certain acacia trees of Mexico and Central America house colonies of ants in their swollen, hollow thorns and feed them with nectar and with small nutritious growths on the tips of their leaves. The ants swarm out to bite and sting any animal that touches the tree. When Janzen removed the ants, the trees were stripped by insects and overgrown by neighbouring plants, and few survived.",
-        "The most disputed discovery concerns communication between plants themselves. In 1983 Baldwin and Jack Schultz reported that poplar and maple seedlings sharing the air of a chamber with damaged seedlings raised the level of defensive compounds in their own, untouched leaves. The newspapers wrote of 'talking trees', and [[19|many biologists were scornful]]: the experiments were small, and it was hard to see what a plant would gain by warning its competitors. Over the following decades, however, the effect was confirmed in the open air. Richard Karban found that sagebrush bushes growing beside neighbours whose leaves he had clipped suffered less insect damage in the following season than those beside unclipped ones. The interpretation accepted today removes the paradox. The airborne signal is probably addressed by a plant to its own more distant branches, which a scent reaches faster than sap, and neighbours merely overhear it.",
-        "[[20|This knowledge is beginning to change farming.]] Many crops are poorly defended, because in breeding them for size and taste farmers have unintentionally removed the bitterness that protected their wild ancestors, and the usual substitute has been chemical spraying. In East Africa, researchers led by Zeyaur Khan in Kenya have developed an alternative known as 'push-pull' for maize, whose stems are destroyed by the caterpillars of boring moths. A plant called desmodium is sown between the rows of maize; its smell drives the moths away. Around the edge of the field goes a border of Napier grass, [[25|which the moths prefer to maize as a place to lay their eggs]] but on which few of their caterpillars survive. Desmodium has a further merit: [[26|its roots suppress striga, a parasitic weed]] that devastates African cereal crops. The method needs no pesticide and has been taken up on many thousands of small farms. It works by rearranging signals that plants were already sending."
+        "The most obvious protection is mechanical. [[24|Thorns and spines keep off large browsing animals]], and on a smaller scale many leaves are covered in fine hairs that hinder insects from walking or feeding; those of the stinging nettle are hollow, brittle needles which break off in the skin and inject an irritant fluid. Other barriers are invisible. [[25|Grasses take up silica, the main ingredient of sand, from the soil and deposit it in their leaves, where it wears down the teeth of grazing animals and the jaws of insects alike.]] When a leaf of milkweed is bitten, a white latex wells out of the wound under pressure and quickly sets, gluing up the mouthparts of the insect responsible.",
+        "[[15|Far more varied than these are the chemical weapons.]] Plants manufacture tens of thousands of compounds that play no part in their own growth and serve mainly to poison, repel or starve their enemies. Nicotine, which the tobacco plant makes in its roots and sends up to its leaves, is a nerve poison deadly to most insects. Some poisons are stored as two harmless ingredients kept apart within the leaf, which meet only when the tissue is crushed: cassava and bitter almonds release cyanide in this way, and cabbages and mustard the hot oils that people have learned to enjoy. No poison, however, defeats every enemy. The caterpillar of the monarch butterfly feeds on nothing but milkweed: it cuts through the veins of a leaf to drain off the latex before eating, and [[26|stores the plant's poisons in its own body as a protection against birds]]. For such specialists the defence has become a signal that says 'food'.",
+        "Defence has a price. The energy and materials that go into poisons are no longer available for growth or seed, and so [[16|many plants keep their defences at a low level until they are needed]]. Wild tobacco, studied in the deserts of the western United States by the biologist Ian Baldwin, raises the nicotine in its leaves several times over in the days after an attack. A response of this kind requires the plant to tell an enemy from an accident, and it can. A leaf cut with scissors reacts weakly; one chewed by a caterpillar reacts strongly, because the plant detects particular substances in the insect's saliva. It may not even need to be touched. In 2014 Heidi Appel and Rex Cocroft [[22|played recordings of the vibrations made by a feeding caterpillar]] to plants of thale cress and found that these later produced more defensive chemicals when attacked than plants that had been left in silence or played the sound of wind.",
+        "[[17|A plant under attack can also summon help.]] In 1990 Ted Turlings reported that maize seedlings being eaten by caterpillars [[23|gave off a blend of scents which undamaged seedlings did not]], and that small parasitic wasps, which lay their eggs inside caterpillars, flew towards it. Other plants keep permanent guards. In the 1960s Daniel Janzen showed that certain acacia trees of Central America house colonies of ants in their swollen, hollow thorns and feed them with nectar and with small nutritious growths on the tips of their leaves. The ants swarm out to bite and sting any animal that touches the tree. [[21|When Janzen removed the ants, the trees were stripped by insects]] and overgrown by neighbouring plants, and few survived.",
+        "The most disputed discovery concerns communication between plants themselves. In 1983 Baldwin and Jack Schultz reported that poplar and maple seedlings sharing the air of a chamber with damaged seedlings raised the level of defensive compounds in their own, untouched leaves. The newspapers wrote of 'talking trees', and [[18|many biologists were scornful]]: the experiments were small, and it was hard to see what a plant would gain by warning its competitors. Over the following decades, however, [[20|the effect was confirmed in the open air]]. Richard Karban found that sagebrush bushes growing beside neighbours whose leaves he had clipped suffered less insect damage in the following season than those beside unclipped ones. The interpretation accepted today removes the paradox. The airborne signal is probably addressed by a plant to its own more distant branches, which a scent reaches faster than sap, and neighbours merely overhear it.",
+        "[[19|This knowledge is beginning to change farming.]] Many crops are poorly defended, because in breeding them for size and taste farmers have unintentionally removed the bitterness that protected their wild ancestors, and the usual substitute has been chemical spraying. In East Africa, researchers led by Zeyaur Khan in Kenya have developed an alternative known as 'push-pull' for maize, whose stems are destroyed by the caterpillars of boring moths. A plant called desmodium is sown between the rows of maize; its smell drives the moths away. Around the edge of the field goes a border of Napier grass, which the moths prefer to maize as a place to lay their eggs but on which few of their caterpillars survive. Desmodium has a further merit: its roots suppress striga, a parasitic weed that devastates African cereal crops. The method needs no pesticide and has been taken up on many thousands of small farms. It works by rearranging signals that plants were already sending."
       ],
       "groups": [
         {
           "type": "match",
           "style": "headings",
           "from": 14,
-          "to": 20,
+          "to": 19,
           "options": [
-            "Defences that are switched on only when required",
-            "Plant products that have become part of the human diet",
-            "An idea that was mocked and later accepted",
-            "Barriers that pierce, wear down or trap",
-            "How plants compete with their neighbours for light",
-            "Evidence that organisms unable to move are not helpless",
-            "Putting plant signals to work in the protection of crops",
-            "Allies recruited from the animal world",
-            "The harm done to wildlife by pesticides",
-            "Poisons, and the enemies that have got round them"
+            "The human taste for plant poisons",
+            "Protection supplied by other creatures",
+            "A report that was laughed at before it was borne out",
+            "Proof that plants set out to warn their competitors",
+            "The reason so much vegetation goes uneaten",
+            "Defences held back until an attacker is identified",
+            "What breeding has done to the flavour of crops",
+            "A chemical armoury and an enemy it fails to stop",
+            "Turning plants' own messages to the grower's advantage"
           ],
           "items": [
-            { "q": 14, "text": "Paragraph A", "answer": "vi" },
-            { "q": 15, "text": "Paragraph B", "answer": "iv" },
-            { "q": 16, "text": "Paragraph C", "answer": "x" },
-            { "q": 17, "text": "Paragraph D", "answer": "i" },
-            { "q": 18, "text": "Paragraph E", "answer": "viii" },
-            { "q": 19, "text": "Paragraph F", "answer": "iii" },
-            { "q": 20, "text": "Paragraph G", "answer": "vii" }
+            { "q": 14, "text": "Paragraph A", "answer": "v" },
+            { "q": 15, "text": "Paragraph C", "answer": "viii" },
+            { "q": 16, "text": "Paragraph D", "answer": "vi" },
+            { "q": 17, "text": "Paragraph E", "answer": "ii" },
+            { "q": 18, "text": "Paragraph F", "answer": "iii" },
+            { "q": 19, "text": "Paragraph G", "answer": "ix" }
           ]
         },
         {
-          "type": "gap",
-          "from": 21,
-          "to": 24,
-          "layout": "notes",
-          "title": "Some plant defences",
-          "limit": "ONE WORD ONLY",
-          "rows": [
-            "# Physical",
-            "- grasses: the leaves contain {21}, which damages teeth and jaws",
-            "- milkweed: {22} flows from a damaged leaf and hardens around an insect's mouth",
-            "# Chemical",
-            "- tobacco: nicotine is produced in the {23} of the plant and then moved elsewhere",
-            "- some poisons form only when two substances mix after the plant is crushed",
-            "# Defences produced on demand",
-            "- a plant recognises a caterpillar by chemicals in its {24}"
-          ],
-          "answers": { "21": ["silica"], "22": ["latex"], "23": ["roots"], "24": ["saliva"] }
+          "type": "match",
+          "style": "features",
+          "from": 20,
+          "to": 23,
+          "lead": "Look at the following findings (Questions 20–23) and the list of researchers below. Match each finding with the correct researcher or researchers, A–F.",
+          "boxTitle": "List of Researchers",
+          "options": ["Ian Baldwin", "Heidi Appel and Rex Cocroft", "Ted Turlings", "Daniel Janzen", "Richard Karban", "Zeyaur Khan"],
+          "items": [
+            { "q": 20, "text": "obtained out of doors a result that supported a claim first made from work in an enclosed space", "answer": "E" },
+            { "q": 21, "text": "demonstrated how much one kind of plant depends on its insect defenders by taking them away", "answer": "D" },
+            { "q": 22, "text": "found that a noise connected with feeding is enough to strengthen a plant's later response", "answer": "B" },
+            { "q": 23, "text": "detected an odour, released only by plants being eaten, that draws the natural enemies of the eater", "answer": "C" }
+          ]
         },
         {
           "type": "multi",
-          "from": 25,
+          "from": 24,
           "to": 26,
-          "stem": "Which TWO of the following statements are true of the 'push-pull' method described in Paragraph G?",
+          "stem": "Which THREE of the following statements about physical and chemical defences are true according to the passage?",
           "options": [
-            "The crop has been bred to give off a smell that repels moths.",
-            "Moths are drawn to a plant growing at the margin of the field.",
-            "It was devised chiefly for large commercial farms.",
-            "One of the plants used also controls a weed that attacks cereals.",
-            "Farmers who use it still need to spray, though less often."
+            "Thorns and spines are of most use against the bigger plant-eaters.",
+            "The hairs on a nettle leaf are solid, and do their harm by scratching.",
+            "A mineral drawn from the ground makes grass leaves wear away the mouths that feed on them.",
+            "Nicotine is manufactured in the part of the tobacco plant where insects feed.",
+            "The cyanide of cassava lies ready-made in the undamaged leaf.",
+            "The monarch caterpillar turns the poisons of its food plant to its own defence."
           ],
-          "answer": ["B", "D"]
+          "answer": ["A", "C", "F"]
         }
       ]
     },
@@ -141,72 +145,104 @@
       "topic": "The trouble with standardised testing",
       "intro": "Tests taken by every pupil under the same conditions promise fairness and clear information. Why do they so often disappoint?",
       "paras": [
-        "The idea of setting every candidate the same questions under the same conditions is very old. For about thirteen hundred years, until 1905, China chose its officials by written examinations that were open, in principle, to almost any man regardless of his birth. In 1845, at the urging of the American reformer Horace Mann, the city of Boston replaced the oral questioning of pupils with a common written paper; Mann argued that [[34|only identical questions would allow one school to be compared fairly with another]]. [[27|The motive in both cases was to put evidence in the place of favour]]: an examiner's opinion of a candidate may be coloured by accent, manners or family, and a written paper has none of these.",
-        "The modern test took shape early in the twentieth century. In Paris in 1905 the psychologist Alfred Binet, asked by the French authorities to find a way of identifying children who needed extra help at school, devised a series of graded tasks. [[36|Binet insisted that the result described a child's present performance, not a fixed quantity of intelligence]], and that it could be improved by teaching. When the United States entered the First World War in 1917, its army tested more than a million and a half recruits, using a recently invented format in which the candidate chooses among printed answers. [[28|Multiple choice was adopted because clerks with a stencil could mark thousands of papers a day, not because anyone thought it the best way to find out what a person understood.]] One of the army's psychologists, Carl Brigham, went on to design the Scholastic Aptitude Test, first sat by American university applicants in 1926.",
-        "[[29|For most of the century such tests were used chiefly to sort individuals.]] The trouble that now attaches to them began when they were also used to judge institutions. The clearest case is the American law known as No Child Left Behind, which took effect in 2002. It required every state to test all pupils in reading and mathematics each year from the third grade to the eighth, to publish the results school by school, and to impose penalties, ending in the replacement of staff or closure, on schools that failed to improve. Every pupil in the country was to reach the standard called 'proficient' by 2014.",
-        "What followed had been predicted a quarter of a century earlier. In 1976 the American social scientist Donald Campbell proposed what is now called Campbell's law: [[33|the more a numerical measure is used to make decisions about people, the more it will be tampered with, and the more it will distort the activity it was meant to observe]]. Schools did what the law rewarded. Surveys of school districts found that [[30|many had taken hours from science, history, art and music]] in order to give them to the two tested subjects. And in some places the pressure produced plain fraud. An official inquiry in the city of Atlanta reported in 2011 that 178 teachers and head teachers in 44 schools had taken part in correcting pupils' answer sheets. It is tempting to blame weak individuals, but [[31|when dishonesty appears on such a scale, the cause must be sought in the rules under which people worked]].",
-        "The less visible damage is to the meaning of the scores themselves. Daniel Koretz of Harvard University has shown repeatedly that [[35|gains on a test on which much depends are often far smaller, or missing altogether, when the same pupils are given a different test of the same subject on which nothing depends]]. The pupils have learned the test, not the mathematics. Rising scores of this kind tell the public that schools are improving when they may only be getting better at being measured.",
-        "None of this means that the critics are right in everything. It is often said that tests measure nothing but family income, and it is true that average scores rise steadily with parents' wealth. But so do most other measures used to judge the young, and tests have at least the merit of finding ability where nobody was looking for it. When a large school district in Florida began testing every pupil in the second grade for its programme for gifted children, instead of waiting for teachers and parents to put names forward, the number of poor and minority children admitted rose sharply. Several selective American universities that stopped requiring test scores during the pandemic of 2020 have since restored them, among them [[32|the Massachusetts Institute of Technology, which said that without scores it found it harder to identify able applicants]] from schools with few resources.",
-        "The fault, then, lies less in the tests than in the stakes hung on them. A test is like a thermometer: [[38|it gives a reading]], and it is useful so long as nobody is rewarded for the number it shows. [[37|Attach salaries, jobs and the survival of schools to the reading]], and people will find ways of warming the thermometer without curing the patient. There is a well-tried alternative. Since 1969 a national survey in the United States has [[39|examined only a sample of pupils]] and because no school or teacher is named in its results, [[40|no one has anything to gain by cheating]]. Such a survey shows whether a system is getting better or worse; what it cannot do is rank every school.",
-        "A sensible policy would therefore separate two tasks that No Child Left Behind fused. To learn how the system as a whole is doing, test samples, with nothing at stake. To judge a particular school, send experienced visitors to look at teaching, pupils' work and results together, treating the scores as questions to be asked, not as verdicts. Mann's instinct was sound: common questions are fairer than private impressions. The mistake was to suppose that a number, once it carried rewards and punishments, would go on meaning what it had meant before."
+        "The idea of setting every candidate the same questions under the same conditions is very old. For about thirteen hundred years, until 1905, China chose its officials by written examinations that were open, in principle, to almost any man regardless of his birth. In 1845, at the urging of the American reformer Horace Mann, the city of Boston replaced the oral questioning of pupils with a common written paper; Mann argued that only identical questions would allow one school to be compared fairly with another. [[32|The motive in both cases was to put evidence in the place of favour]]: an examiner's opinion of a candidate may be coloured by accent, manners or family, and a written paper has none of these.",
+        "The modern test took shape early in the twentieth century. In Paris in 1905 the psychologist Alfred Binet, asked by the French authorities to find a way of identifying children who needed extra help at school, devised a series of graded tasks. [[36|Binet insisted that the result described a child's present performance, not a fixed quantity of intelligence]], and that it could be improved by teaching. When the United States entered the First World War in 1917, its army tested more than a million and a half recruits, using a recently invented format in which the candidate chooses among printed answers. Multiple choice was adopted because [[29|clerks]] with a stencil could mark thousands of papers a day, not because any of the army's psychologists thought it the best way to find out what a person understood.",
+        "For most of the century such tests were used chiefly to sort individuals. [[33|The trouble that now attaches to them began when they were also used to judge institutions.]] The clearest case is the American law known as No Child Left Behind, which took effect in 2002. It required every state to test all pupils in reading and mathematics each year from the third grade to the eighth, to publish the results school by school, and to impose penalties, ending in the replacement of staff or closure, on schools that failed to improve.",
+        "What followed had been predicted a quarter of a century earlier. In 1976 the American social scientist Donald Campbell proposed what is now called Campbell's law: the more a numerical measure is used to make decisions about people, the more it will be tampered with, and the more it will distort the activity it was meant to observe. Schools did what the law rewarded. Surveys of school districts found that [[37|many had taken hours from science, history, art and music]] in order to give them to the two tested subjects. And in some places the pressure produced plain fraud. An official inquiry in Atlanta reported in 2011 that 178 teachers and head teachers in 44 schools had taken part in correcting pupils' [[27|answer sheets]]. It is tempting to blame weak individuals, but [[38|when dishonesty appears on such a scale, the cause must be sought in the rules under which people worked]].",
+        "The less visible damage is to the meaning of the scores themselves. Daniel Koretz of Harvard University has shown repeatedly that gains on a test on which much depends are often far smaller, or missing altogether, when the same pupils are given a different test of the same subject on which nothing depends. [[34|The pupils have learned the test, not the mathematics.]] Rising scores of this kind tell the [[28|public]] that schools are improving when they may only be getting better at being measured.",
+        "None of this means that the critics are right in everything. It is often said that tests measure nothing but family income, and it is true that average scores rise steadily with parents' wealth. [[39|But so do most other measures used to judge the young]], and tests have at least the merit of finding ability where nobody was looking for it. When a large school district in Florida began testing every pupil in the second grade for its programme for [[30|gifted children]], instead of waiting for teachers and parents to put names forward, the number of poor and minority children admitted rose sharply. Several selective American universities that stopped requiring test scores during the pandemic of 2020 have since restored them, among them the Massachusetts Institute of Technology, which said that without scores it found it harder to identify able applicants from schools with few resources.",
+        "The fault, then, lies less in the tests than in the stakes hung on them. A test is like a thermometer: it gives a reading, and [[35|it is useful so long as nobody is rewarded for the number it shows]]. Attach salaries, jobs and the survival of schools to the reading, and people will find ways of warming the thermometer without curing the patient. There is a well-tried alternative. Since 1969 a national survey in the United States has examined only a sample of pupils and because no school or teacher is named in its results, no one has anything to gain by cheating. Such a survey shows whether a system is getting better or worse; what it cannot do is rank every school.",
+        "A sensible policy would therefore separate two tasks that No Child Left Behind fused. To learn how the system as a whole is doing, test samples, with nothing at stake. To judge a particular school, send [[31|experienced visitors]] to look at teaching, pupils' work and results together, treating the scores as questions to be asked, not as verdicts. [[40|Mann's instinct was sound]]: common questions are fairer than private impressions. The mistake was to suppose that a number, once it carried rewards and punishments, would go on meaning what it had meant before."
       ],
       "groups": [
         {
-          "type": "tfng",
+          "type": "gap",
           "from": 27,
-          "to": 32,
-          "mode": "YES",
+          "to": 31,
+          "layout": "summary",
+          "title": "The writer's case",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "The writer's verdict is that a test can be trusted only while nothing is won or lost by the score. Where a school's future hangs on its results, staff bend to the pressure: in one American city they went so far as to change what children had entered on their {27}. Even honest gains are suspect, since they often shrink on an unfamiliar paper, and the {28} is thus led to believe in progress that may not exist. Convenience, moreover, has shaped these tests from the beginning: answers were first printed for candidates to choose from simply so that {29} could get through enormous numbers of scripts.",
+            "Yet testing can also uncover talent. A district in Florida that examined a whole year group, and no longer relied on the recommendations of adults, found many more poor pupils for its classes for {30}. The course the writer recommends is to watch the system as a whole anonymously, and to leave the judging of any single school to {31}."
+          ],
+          "answers": { "27": ["answer sheets"], "28": ["public"], "29": ["clerks"], "30": ["gifted children"], "31": ["experienced visitors", "visitors"] }
+        },
+        {
+          "type": "mcq",
+          "from": 32,
+          "to": 35,
           "items": [
-            { "q": 27, "text": "Early forms of standardised testing were intended to reduce the influence of personal bias.", "answer": "YES" },
-            {
-              "q": 28,
-              "text": "The multiple-choice format was chosen because it gave a truer picture of candidates' understanding than other formats.",
-              "answer": "NO"
-            },
-            { "q": 29, "text": "Throughout the twentieth century, the main purpose of standardised tests was to assess schools.", "answer": "NO" },
-            {
-              "q": 30,
-              "text": "Districts with many poor families cut more time from untested subjects than wealthier districts did.",
-              "answer": "NOT GIVEN"
-            },
-            {
-              "q": 31,
-              "text": "The cheating in Atlanta is better explained by the conditions imposed on teachers than by their character.",
-              "answer": "YES"
-            },
             {
               "q": 32,
-              "text": "The universities that brought back test requirements received fewer applications as a result.",
-              "answer": "NOT GIVEN"
+              "stem": "According to the first paragraph, what did the Chinese examinations and the Boston paper of 1845 have in common?",
+              "options": [
+                "Each could be taken by candidates of any social class.",
+                "Each was meant to prevent personal preference from deciding the outcome.",
+                "Each took the place of an earlier system of spoken questions.",
+                "Each was introduced so that institutions could be compared."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 33,
+              "stem": "The writer says that the present difficulties with standardised tests arose when",
+              "options": [
+                "the format of choosing among printed answers was adopted.",
+                "pupils began to be examined in every year of their schooling.",
+                "testing was restricted to reading and mathematics.",
+                "results became a means of assessing schools as well as pupils."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 34,
+              "stem": "What does Koretz's research indicate about improved results on tests that carry heavy consequences?",
+              "options": [
+                "They may show familiarity with one test more than command of the subject.",
+                "They are usually the product of dishonest marking by teachers.",
+                "They last only for as long as the consequences remain in force.",
+                "They are greater in mathematics than in other subjects."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 35,
+              "stem": "The writer compares a test to a thermometer in order to suggest that",
+              "options": [
+                "a single figure can never describe something as complex as a school.",
+                "measuring a problem is of little value unless a remedy is available.",
+                "an instrument stays reliable only if no one has a reason to influence what it shows.",
+                "pupils should be tested as routinely as a patient's temperature is taken."
+              ],
+              "answer": "C"
             }
           ]
         },
         {
-          "type": "match",
-          "style": "features",
-          "from": 33,
-          "to": 36,
-          "lead": "Look at the following statements (Questions 33–36) and the list of people below. Match each statement with the correct person, A–E.",
-          "boxTitle": "List of People",
-          "options": ["Horace Mann", "Alfred Binet", "Carl Brigham", "Donald Campbell", "Daniel Koretz"],
-          "items": [
-            { "q": 33, "text": "foresaw that a figure on which decisions are based would become less trustworthy", "answer": "D" },
-            { "q": 34, "text": "wanted a more even-handed way of judging schools against each other", "answer": "A" },
-            { "q": 35, "text": "found that apparent progress shrinks when pupils sit an unfamiliar paper", "answer": "E" },
-            { "q": 36, "text": "cautioned that a score should not be treated as a permanent measure of ability", "answer": "B" }
-          ]
-        },
-        {
-          "type": "gap",
-          "from": 37,
+          "type": "tfng",
+          "from": 36,
           "to": 40,
-          "layout": "summary",
-          "title": "The writer's diagnosis and proposal",
-          "options": ["information", "curriculum", "consequences", "incentive", "proportion", "funding", "observers", "subjects"],
-          "rows": [
-            "The writer concludes that the real problem is not testing itself but the serious {37} that results have for schools and their staff. A test is compared to a medical instrument, which provides {38} about a condition but does nothing to improve it. The alternative that the writer favours is a survey in which only a {39} of pupils take part. Since individual schools are not identified, such a survey gives nobody any {40} to act dishonestly."
-          ],
-          "answers": { "37": "C", "38": "A", "39": "E", "40": "D" }
+          "mode": "YES",
+          "items": [
+            { "q": 36, "text": "Binet believed that his tasks measured an ability which stays the same throughout a child's life.", "answer": "NO" },
+            {
+              "q": 37,
+              "text": "School districts serving poor families cut more time from untested subjects than wealthier districts did.",
+              "answer": "NOT GIVEN"
+            },
+            {
+              "q": 38,
+              "text": "The extent of the cheating in Atlanta points to a fault in the system more than in the people involved.",
+              "answer": "YES"
+            },
+            {
+              "q": 39,
+              "text": "Ways of assessing young people other than tests are also connected with how rich their families are.",
+              "answer": "YES"
+            },
+            { "q": 40, "text": "Horace Mann was mistaken in preferring shared questions to an examiner's personal judgement.", "answer": "NO" }
+          ]
         }
       ]
     }

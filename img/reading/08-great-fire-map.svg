@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="500" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="burnt" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#B9785C" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- open country round the city -->
+  <rect x="0" y="0" width="720" height="500" fill="#F5E7BF"/>
+
+  <!-- the fields north of the wall -->
+  <path d="M402 114 L398 72 L436 54 L498 58 L512 96 L500 132 L470 124 L430 118 Z" fill="#D5EBC0" stroke="#1B1F2A" stroke-width="1" stroke-linejoin="round"/>
+  <g fill="none" stroke="#6E9A52" stroke-width="1.2" stroke-linecap="round">
+    <path d="M414 84 l3 -6 l3 6 M440 70 l3 -6 l3 6 M476 72 l3 -6 l3 6 M492 98 l3 -6 l3 6 M424 106 l3 -6 l3 6 M480 114 l3 -6 l3 6 M446 100 l3 -6 l3 6"/>
+  </g>
+
+  <!-- the city inside its wall -->
+  <path d="M614 364 L614 340 L620 300 L598 240 L560 188 L522 150 L470 134 L430 128 L385 122 L362 120 L348 104 L318 104 L308 122 L300 150 L262 156 L250 196 L246 250 L240 290 L230 330 L228 364 Z" fill="#E8E5DE"/>
+
+  <!-- what the fire destroyed -->
+  <path d="M580 360 L580 340 L574 312 L556 286 L528 262 L508 232 L486 200 L462 170 L440 146 L424 133 L385 127 L330 129 L308 147 L262 151 L236 146 L205 158 L180 190 L160 240 L142 300 L128 352 L128 370 Z" fill="#E3B49D"/>
+  <path d="M580 360 L580 340 L574 312 L556 286 L528 262 L508 232 L486 200 L462 170 L440 146 L424 133 L385 127 L330 129 L308 147 L262 151 L236 146 L205 158 L180 190 L160 240 L142 300 L128 352 L128 370 Z" fill="url(#burnt)" stroke="#1B1F2A" stroke-width="1.2" stroke-dasharray="5 3" stroke-linejoin="round"/>
+
+  <!-- main streets -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M582 333 C520 327 400 323 330 324 S250 327 234 331"/>
+    <path d="M480 338 L484 300 L500 232 L522 150 L545 0"/>
+    <path d="M322 250 L400 240 L500 232 L598 240 L720 232"/>
+    <path d="M430 296 L484 300 L588 320"/>
+    <path d="M280 252 L246 262 L212 270 L120 292 L0 306"/>
+    <path d="M330 240 L250 196 L215 180 L100 152 L0 142"/>
+    <path d="M318 238 L304 150 L296 0"/>
+    <path d="M432 238 L430 128"/>
+    <path d="M322 262 L420 280 L484 300"/>
+    <path d="M370 244 L362 120"/>
+  </g>
+
+  <!-- the small river west of the wall -->
+  <path d="M262 0 C250 70 228 110 216 160 S206 250 212 300 S216 340 215 362" fill="none" stroke="#1B1F2A" stroke-width="6.4"/>
+  <path d="M262 0 C250 70 228 110 216 160 S206 250 212 300 S216 340 215 362" fill="none" stroke="#C4E0F4" stroke-width="4"/>
+
+  <!-- houses at the southern end of the bridge -->
+  <path d="M436 380 L528 380 L534 426 L508 452 L470 458 L444 436 Z" fill="#E8E5DE" stroke="#1B1F2A" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M480 385 L474 500" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+  <path d="M446 418 L532 412 M452 440 L520 436" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+
+  <!-- the Thames -->
+  <path d="M0 374 L10 372 C120 352 220 338 330 336 S560 340 710 356 L720 357 L720 409 L710 408 C560 392 440 386 340 386 C230 388 120 400 10 420 L0 422 Z" fill="#C4E0F4" stroke="#1B1F2A" stroke-width="1.6"/>
+
+  <!-- city wall and its gates -->
+  <path d="M614 347 L614 340 L620 300 L598 240 L560 188 L522 150 L470 134 L430 128 L385 122 L362 120 L348 104 L318 104 L308 122 L300 150 L262 156 L250 196 L246 250 L240 290 L230 330 L228 341" fill="none" stroke="#1B1F2A" stroke-width="3.2" stroke-linejoin="round"/>
+  <g fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.5">
+    <rect x="594" y="236" width="8" height="8"/>
+    <rect x="518" y="146" width="8" height="8"/>
+    <rect x="426" y="124" width="8" height="8"/>
+    <rect x="358" y="116" width="8" height="8"/>
+    <rect x="298" y="146" width="8" height="8"/>
+    <rect x="246" y="192" width="8" height="8"/>
+    <rect x="241" y="258" width="8" height="8"/>
+  </g>
+
+  <!-- the bridge, with its houses and the gap in them -->
+  <g stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M469 346 H491 M469 354 H491 M469 362 H491 M469 370 H491 M469 378 H491" fill="none" stroke-width="2.4"/>
+    <rect x="474" y="334" width="12" height="58" fill="#D9B98A" stroke-width="1.5"/>
+    <rect x="476" y="336" width="8" height="5" fill="#D9A58C"/>
+    <rect x="476" y="355" width="8" height="5" fill="#D9A58C"/>
+    <rect x="476" y="362" width="8" height="5" fill="#D9A58C"/>
+    <rect x="476" y="369" width="8" height="5" fill="#D9A58C"/>
+    <rect x="476" y="376" width="8" height="5" fill="#D9A58C"/>
+    <rect x="476" y="383" width="8" height="5" fill="#D9A58C"/>
+  </g>
+
+  <!-- the cathedral -->
+  <path d="M280 246 h14 v-9 h10 v9 h18 v9 h-18 v9 h-10 v-9 h-14 Z" fill="#1B1F2A"/>
+
+  <!-- the fortress -->
+  <rect x="590" y="316" width="20" height="20" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.8"/>
+  <rect x="596" y="322" width="8" height="8" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.2"/>
+  <g fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.4">
+    <circle cx="590" cy="316" r="3"/><circle cx="610" cy="316" r="3"/><circle cx="590" cy="336" r="3"/><circle cx="610" cy="336" r="3"/>
+  </g>
+
+  <!-- the lane where the fire began -->
+  <path d="M497 302 L497 328" fill="none" stroke="#1B1F2A" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M508 307 l1.9 4.6 l5 0.4 l-3.8 3.3 l1.2 4.9 l-4.3 -2.6 l-4.3 2.6 l1.2 -4.9 l-3.8 -3.3 l5 -0.4 Z" fill="#C0392B" stroke="#1B1F2A" stroke-width="1"/>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">
+    <text x="278" y="285">St Paul's Cathedral</text>
+  </g>
+  <g font-size="14" fill="#1B1F2A">
+    <text x="330" y="367" text-anchor="middle" font-style="italic" letter-spacing="2">River Thames</text>
+    <text x="496" y="370">London Bridge</text>
+    <text x="634" y="318">Tower of</text>
+    <text x="634" y="335">London</text>
+    <text x="44" y="397" transform="rotate(-9 44 397)">to Whitehall</text>
+    <text x="662" y="86" text-anchor="middle">wind</text>
+    <text x="40" y="26" text-anchor="middle" font-weight="700">N</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M631 322 L612 325"/>
+    <path d="M40 396 L20 399"/>
+    <path d="M696 96 H630" stroke-width="2"/>
+    <path d="M40 66 V34" stroke-width="2"/>
+  </g>
+  <g fill="#1B1F2A">
+    <path d="M16 399.6 l9 -5 l1.2 7.6 Z"/>
+    <path d="M622 96 l12 -6 v12 Z"/>
+    <path d="M40 30 l-5.5 11 h11 Z"/>
+  </g>
+
+  <!-- key -->
+  <rect x="12" y="430" width="204" height="62" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1"/>
+  <rect x="22" y="437" width="26" height="12" fill="#E3B49D"/>
+  <rect x="22" y="437" width="26" height="12" fill="url(#burnt)" stroke="#1B1F2A" stroke-width="1" stroke-dasharray="5 3"/>
+  <path d="M22 462 H48" fill="none" stroke="#1B1F2A" stroke-width="3.2"/>
+  <path d="M35 474 l1.9 4.6 l5 0.4 l-3.8 3.3 l1.2 4.9 l-4.3 -2.6 l-4.3 2.6 l1.2 -4.9 l-3.8 -3.3 l5 -0.4 Z" fill="#C0392B" stroke="#1B1F2A" stroke-width="1"/>
+  <g font-size="14" fill="#1B1F2A">
+    <text x="58" y="448">destroyed by the fire</text>
+    <text x="58" y="467">city wall and gates</text>
+    <text x="58" y="486">where the fire began</text>
+  </g>
+
+  <!-- numbered pointers -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M462 42 L462 90"/>
+    <path d="M658 265 L498 308"/>
+    <path d="M598 448 L508 426"/>
+    <path d="M144 72 L239 89"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="462" cy="90" r="3"/><circle cx="498" cy="308" r="3"/><circle cx="508" cy="426" r="3"/><circle cx="239" cy="89" r="3"/>
+  </g>
+  <g data-q="1"><circle cx="462" cy="28" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="462" y="28" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">1</text></g>
+  <g data-q="2"><circle cx="672" cy="262" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="672" y="262" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">2</text></g>
+  <g data-q="3"><circle cx="612" cy="452" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="612" y="452" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">3</text></g>
+  <g data-q="4"><circle cx="130" cy="70" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="130" y="70" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">4</text></g>
+
+  <rect x="0.8" y="0.8" width="718.4" height="498.4" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+</svg>

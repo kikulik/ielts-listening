@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="520" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="rock" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <line x1="0" y1="6" x2="12" y2="6" stroke="#A9705A" stroke-width="1.1"/>
+    </pattern>
+    <clipPath id="tower">
+      <path d="M297 420 C316 360 323 300 323 160 C323 150 318 146 312 142 L312 136 L408 136 L408 142 C402 146 397 150 397 160 C397 300 404 372 423 450 L398 450 L398 442 L372 442 L372 434 L345 434 L345 426 L320 426 L320 420 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- sky and sea -->
+  <rect x="120" y="40" width="480" height="465" fill="#EEF5FB"/>
+  <rect x="120" y="452" width="480" height="53" fill="#C4E0F4"/>
+  <path d="M120 452 q10 -5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#1B1F2A" stroke-width="1.2"/>
+
+  <!-- the reef -->
+  <path d="M120 478 L168 458 L212 432 L250 414 L297 420 L320 420 L320 426 L345 426 L345 434 L372 434 L372 442 L398 442 L398 450 L423 450 L452 457 L500 472 L556 490 L600 497 L600 505 L120 505 Z" fill="#D9A58C"/>
+  <path d="M120 478 L168 458 L212 432 L250 414 L297 420 L320 420 L320 426 L345 426 L345 434 L372 434 L372 442 L398 442 L398 450 L423 450 L452 457 L500 472 L556 490 L600 497 L600 505 L120 505 Z" fill="url(#rock)"/>
+  <path d="M120 478 L168 458 L212 432 L250 414 L297 420 M423 450 L452 457 L500 472 L556 490 L600 497" fill="none" stroke="#1B1F2A" stroke-width="2"/>
+
+  <!-- gallery rail, behind the lantern -->
+  <path d="M315 136 V117 M405 136 V117 M313 118 H407 M315 127 H405" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+
+  <!-- the tower in section: inner stone, outer stone, courses -->
+  <g clip-path="url(#tower)">
+    <rect x="280" y="130" width="160" height="330" fill="#F4F1E9"/>
+    <path d="M297 420 C316 360 323 300 323 160 C323 150 318 146 312 142 L312 136" fill="none" stroke="#A4ABB8" stroke-width="15"/>
+    <path d="M423 450 C404 372 397 300 397 160 C397 150 402 146 408 142 L408 136" fill="none" stroke="#A4ABB8" stroke-width="15"/>
+    <path d="M280 145 H440 M280 154 H440 M280 163 H440 M280 172 H440 M280 181 H440 M280 190 H440 M280 199 H440 M280 208 H440 M280 217 H440 M280 226 H440 M280 235 H440 M280 244 H440 M280 253 H440 M280 262 H440 M280 271 H440 M280 280 H440 M280 289 H440 M280 298 H440 M280 307 H440 M280 316 H440 M280 325 H440 M280 334 H440 M280 343 H440 M280 352 H440 M280 361 H440 M280 370 H440 M280 379 H440 M280 388 H440 M280 397 H440 M280 406 H440 M280 415 H440 M280 424 H440 M280 433 H440 M280 442 H440" fill="none" stroke="#8C877A" stroke-width="0.7"/>
+    <path d="M340 352 V361 M366 352 V361 M392 352 V361 M327 361 V370 M353 361 V370 M379 361 V370 M340 370 V379 M366 370 V379 M392 370 V379 M327 379 V388 M353 379 V388 M379 379 V388 M405 379 V388 M340 388 V397 M366 388 V397 M392 388 V397 M327 397 V406 M353 397 V406 M379 397 V406 M405 397 V406 M314 406 V415 M340 406 V415 M366 406 V415 M392 406 V415 M327 415 V424 M353 415 V424 M379 415 V424 M405 415 V424 M366 424 V433 M392 424 V433 M379 433 V442 M405 433 V442" fill="none" stroke="#8C877A" stroke-width="0.7"/>
+    <!-- way in and the well up to the first room -->
+    <rect x="300" y="330" width="68" height="18" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.3"/>
+    <rect x="352" y="315" width="16" height="32.3" fill="#FFFFFF"/>
+    <path d="M352 330 V316 M368 330 V316" fill="none" stroke="#1B1F2A" stroke-width="1.3"/>
+  </g>
+
+  <!-- four rooms, each under a shallow dome -->
+  <g fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M336 184 V154 Q360 140 384 154 V184 Z"/>
+    <path d="M336 228 V198 Q360 184 384 198 V228 Z"/>
+    <path d="M336 272 V242 Q360 228 384 242 V272 Z"/>
+    <path d="M336 316 V286 Q360 272 384 286 V316 Z"/>
+  </g>
+  <rect x="353" y="313" width="14" height="6" fill="#FFFFFF"/>
+  <!-- casks in the two lower rooms -->
+  <g fill="#D9B98A" stroke="#1B1F2A" stroke-width="1">
+    <ellipse cx="344" cy="263" rx="6" ry="8"/><ellipse cx="359" cy="263" rx="6" ry="8"/><ellipse cx="374" cy="263" rx="6" ry="8"/>
+    <ellipse cx="343" cy="306" rx="5.5" ry="8"/><ellipse cx="376" cy="306" rx="5.5" ry="8"/>
+  </g>
+  <path d="M338 260 H350 M353 260 H365 M368 260 H380 M338 266 H350 M353 266 H365 M368 266 H380 M337.5 303 H348.5 M370.5 303 H381.5 M337.5 309 H348.5 M370.5 309 H381.5" fill="none" stroke="#1B1F2A" stroke-width="0.8"/>
+
+  <!-- iron set in the wall at each level -->
+  <g fill="#1B1F2A">
+    <circle cx="329.5" cy="155" r="2.7"/><circle cx="390.5" cy="155" r="2.7"/>
+    <circle cx="329.5" cy="199" r="2.7"/><circle cx="390.5" cy="199" r="2.7"/>
+    <circle cx="329" cy="243" r="2.7"/><circle cx="391" cy="243" r="2.7"/>
+    <circle cx="328.5" cy="287" r="2.7"/><circle cx="391.5" cy="287" r="2.7"/>
+  </g>
+
+  <!-- outline of the tower -->
+  <path d="M297 420 C316 360 323 300 323 160 C323 150 318 146 312 142 L312 136 L408 136 L408 142 C402 146 397 150 397 160 C397 300 404 372 423 450 L398 450 L398 442 L372 442 L372 434 L345 434 L345 426 L320 426 L320 420 Z" fill="none" stroke="#1B1F2A" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- ladder to the door -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.4">
+    <path d="M290 419 L308 346 M297 420 L314 349"/>
+    <path d="M292.5 409 L299.5 410 M295 399 L302 400.5 M297.5 389 L304.5 390.5 M300 379 L307 380.5 M302.5 369 L309.3 370.5 M305 359 L311.7 360.5" stroke-width="1.1"/>
+  </g>
+
+  <!-- lantern: glazing, lights, roof -->
+  <rect x="334" y="128" width="52" height="8" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.6"/>
+  <rect x="338" y="94" width="44" height="34" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.6"/>
+  <path d="M349 94 V128 M371 94 V128 M338 111 H346 M374 111 H382" fill="none" stroke="#1B1F2A" stroke-width="0.9"/>
+  <path d="M360 94 V106" fill="none" stroke="#1B1F2A" stroke-width="1"/>
+  <ellipse cx="360" cy="112" rx="9" ry="2.6" fill="#D9B98A" stroke="#1B1F2A" stroke-width="1"/>
+  <path d="M353 111 V105 M357 113 V107 M363 113 V107 M367 111 V105" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+  <g fill="#E8A33A"><circle cx="353" cy="103" r="1.5"/><circle cx="357" cy="105" r="1.5"/><circle cx="363" cy="105" r="1.5"/><circle cx="367" cy="103" r="1.5"/></g>
+  <path d="M332 94 Q336 72 360 66 Q384 72 388 94 Z" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M360 66 V52" fill="none" stroke="#1B1F2A" stroke-width="1.6"/>
+  <circle cx="360" cy="50" r="3.4" fill="#C9CED6" stroke="#1B1F2A" stroke-width="1.4"/>
+
+  <!-- frame of the section -->
+  <rect x="120" y="40" width="480" height="465" fill="none" stroke="#1B1F2A" stroke-width="1.5"/>
+
+  <!-- labels already given -->
+  <g font-size="14" fill="#1B1F2A">
+    <text x="244" y="105" text-anchor="end">lantern</text>
+    <text x="244" y="281" text-anchor="end">store rooms</text>
+    <text x="244" y="357" text-anchor="end">entrance</text>
+    <text x="512" y="441">reef</text>
+  </g>
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M250 101 L341 117"/>
+    <path d="M250 275 L341 252 M250 278 L340 296"/>
+    <path d="M250 352 L322 340"/>
+    <path d="M508 441 L478 470"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="341" cy="117" r="2.2"/><circle cx="341" cy="252" r="2.2"/><circle cx="340" cy="296" r="2.2"/>
+    <circle cx="322" cy="340" r="2.2"/><circle cx="478" cy="470" r="2.2"/>
+  </g>
+
+  <!-- numbered pointers -->
+  <g fill="none" stroke="#1B1F2A" stroke-width="1.2">
+    <path d="M646 112 L405 146"/>
+    <path d="M74 208 L362 208"/>
+    <path d="M646 262 L392 286.5"/>
+    <path d="M646 380 L370 392"/>
+  </g>
+  <g fill="#1B1F2A">
+    <circle cx="405" cy="146" r="3"/><circle cx="362" cy="208" r="3"/><circle cx="392" cy="286.5" r="3"/><circle cx="370" cy="392" r="3"/>
+  </g>
+  <g data-q="1"><circle cx="660" cy="110" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="660" y="110" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">1</text></g>
+  <g data-q="2"><circle cx="60" cy="208" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="60" y="208" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">2</text></g>
+  <g data-q="3"><circle cx="660" cy="261" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="660" y="261" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">3</text></g>
+  <g data-q="4"><circle cx="660" cy="380" r="14" fill="#fff" stroke="#1B1F2A" stroke-width="2.2"/><text x="660" y="380" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">4</text></g>
+</svg>
