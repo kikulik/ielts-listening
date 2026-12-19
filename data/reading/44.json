@@ -1,0 +1,231 @@
+{
+  "id": 44,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The bicycle: from hobby horse to safety machine",
+      "paras": [
+        "The bicycle looks an obvious machine, yet it took most of a century to reach its final form. The story begins in 1817 in the German city of Mannheim, where Karl von Drais, a forestry official, showed the public what he called a 'running machine'. Two wheels, one behind the other, were joined by a wooden [[1|beam]] on which the rider sat astride, pushing against the ground with each foot in turn. Because the front wheel could be turned by a handle, the rider could steer and so keep his balance, and Drais was soon covering the ground at two or three times walking pace.",
+        "Copies were quickly made in Paris and in London, where the machine was nicknamed the hobby horse and became a brief fashion among wealthy young men. The machines were heavy and costly, and the roads of the time were so rough that riders took to the [[2|pavements]] instead, where they alarmed people on foot. One city after another, Mannheim among them, forbade the practice, and within a few years the hobby horse had almost disappeared.",
+        "The next step was taken in Paris in the 1860s, when pedals were fixed to the hub of the front wheel. The credit is usually divided between Pierre Michaux, a maker of carriage parts whose firm turned the idea into an industry, and Pierre Lallement, a young mechanic who carried it to the United States and patented it there in 1866. The 'velocipede' could be ridden with both feet off the ground, but not in comfort. Its wooden wheels were bound not with rubber, which came later, but with [[3|iron]], like those of a cart, so that the rider felt every stone in the road; in England it was known as the 'boneshaker'.",
+        "It had a more serious limitation. Because the pedals turned the wheel directly, each turn of them carried the machine forward by exactly one turn of the wheel, and [[7|a rider who wanted more speed could only pedal faster]]. The makers' answer was to enlarge the front wheel until its size was limited only by the length of the rider's leg, while the back wheel shrank to a small support. In Coventry, James Starley made such wheels both large and light around 1870 by replacing thick wooden [[4|spokes]] with thin wire ones held in tension. The result, running on tyres of solid rubber, was the fast high-wheeler, later nicknamed the 'penny-farthing' after two British coins of very different size.",
+        "It was also alarming to ride. The rider sat almost directly above the front axle, and [[8|if the big wheel met a stone or a rut he was likely to be thrown forward over the handlebars]] and to land on his head, an accident known as 'taking a header'. Cycling in the 1870s was therefore a sport for athletic young men. [[9|Those unwilling to take the risk, among them most women in the long skirts of the period, made do with the tricycle, which was heavier and slower]].",
+        "A machine that kept the speed without the danger came in 1885 from Starley's nephew, John Kemp Starley. His Rover had two wheels of nearly equal size and a [[5|chain]] to carry the power from the pedals to the back wheel. Because the chain ran on two toothed wheels of unequal size, one turn of the pedals could carry the rider as far on a small wheel as on a very large one. [[10|The rider sat low between the wheels, with the ground in easy reach of his feet]]. Such machines were sold as 'safety' bicycles, and the high-wheeler was soon out of fashion.",
+        "One discomfort remained, since small wheels passed on more of the roughness of the road. The remedy came from John Boyd Dunlop, a Scottish [[6|vet]] working in Belfast, who wanted his young son to have a smoother ride on his tricycle and made for it a tyre consisting of a rubber tube filled with air, which he patented in 1888. [[11|The idea was not in fact new, for another Scot, the engineer Robert Thomson, had patented an air-filled tyre for carriages in the 1840s]], but it had been forgotten. Once racing cyclists found that the new tyres won races, the solid tyre was finished.",
+        "By about 1890 the bicycle had reached essentially the form it has today, and as factories learned to produce it in quantity its price fell. The boom that followed, on both sides of the Atlantic, gave ordinary people for the first time a means of going where and when they liked. The effect on women was much remarked on. A safety could hardly be ridden in the heavy skirts then in fashion, and cycling helped to make simpler, looser clothing acceptable. [[12|The American campaigner Susan B. Anthony declared in 1896 that the bicycle had done more to emancipate women than anything else in the world]].",
+        "Cyclists changed the roads as well: finding them in a wretched state, [[13|their organisations in Britain and the United States campaigned for smooth, well-kept surfaces years before the first motorists arrived to enjoy them]]. Nor was this the motor car's only debt: several of the firms that built early cars, Rover among them, began as cycle makers. Aviation owes something too: Wilbur and Orville Wright ran a bicycle shop in Dayton, Ohio, and the propellers of the aeroplane they flew in 1903 were turned by chains, as the back wheel of a bicycle is."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "notes",
+          "title": "The development of the bicycle",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The 'running machine' (Karl von Drais, 1817)",
+            "- its user perched on a {1} that linked the front and back wheels",
+            "- riders took it onto {2}, a habit that many towns soon prohibited",
+            "# The velocipede (Paris, 1860s)",
+            "- driven by pedals on the front wheel",
+            "- called the 'boneshaker': the rims of its wheels were covered with {3}",
+            "# The high-wheeler (1870s)",
+            "- James Starley of Coventry: a big wheel weighed little because its {4} were metal instead of wood",
+            "- fast but dangerous to ride",
+            "# The 'safety' bicycle",
+            "- the Rover (1885): a {5} took the rider's effort to the rear wheel",
+            "- John Boyd Dunlop, the Belfast {6} who introduced the pneumatic tyre (1888)"
+          ],
+          "answers": { "1": ["beam"], "2": ["pavements"], "3": ["iron"], "4": ["spokes"], "5": ["chain"], "6": ["vet"] }
+        },
+        {
+          "type": "tfng",
+          "from": 7,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 7, "text": "On a velocipede, the only way to travel more quickly was to turn the pedals at a higher rate.", "answer": "TRUE" },
+            { "q": 8, "text": "Riders of high-wheelers were most often thrown off when travelling downhill.", "answer": "NOT GIVEN" },
+            { "q": 9, "text": "Tricycles were chosen by people who wanted to go faster than a high-wheeler would take them.", "answer": "FALSE" },
+            { "q": 10, "text": "Someone seated on the Rover was able to touch the ground.", "answer": "TRUE" },
+            { "q": 11, "text": "Dunlop was not the first person to think of a tyre containing air.", "answer": "TRUE" },
+            { "q": 12, "text": "Susan B. Anthony regularly rode a bicycle herself.", "answer": "NOT GIVEN" },
+            { "q": 13, "text": "Cyclists gave their support to a campaign for better roads which motorists had begun.", "answer": "FALSE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A vault for the world's seeds",
+      "letters": true,
+      "paras": [
+        "On the Arctic island of Spitsbergen, far to the north of the Norwegian mainland, a narrow concrete entrance juts out of a snow-covered mountainside. Behind it a tunnel runs more than a hundred metres into the rock and ends in three chambers lined with shelves. This is the Svalbard Global Seed Vault, which opened in February 2008 and was built and paid for by Norway. The seeds inside are kept at eighteen degrees Celsius below zero, a temperature at which most will stay alive for decades and some for centuries. [[16|Should the cooling machinery ever fail, the permanently frozen ground around the chambers would keep them frozen for a long time]]. The site is 130 metres above [[19|sea level]], so that it would stay dry even if the polar ice caps were to melt.",
+        "The vault is not a gene bank in the usual sense, for no plant breeder can ask it for seeds. What it holds are duplicates of samples already stored in collections elsewhere, and it has often been compared to the safe-deposit boxes of a bank. Norway owns the building, but the contents of every box still belong to the institution that sent it. Each box arrives [[20|sealed]], and nobody else may open it or take it out again. No charge is made for storage. The shelves now hold well over a million samples from almost every country. Nor was the idea wholly new: from 1984 [[25|the Nordic Gene Bank had kept copies of its own collection in a disused coal mine]] a short distance away.",
+        "The need for such a back-up is real. There are more than 1,700 gene banks in the world. Some have been lost to war, as in Iraq and Afghanistan, and others to floods and fires, [[18|yet the everyday dangers are duller: a shortage of money, or a freezer that breaks down, can destroy a collection just as surely]]. What is lost may be irreplaceable. In the course of the twentieth century farmers everywhere gave up countless local varieties in favour of a few modern ones that yield more, and fields planted with a single variety are easy prey for disease. [[15|In the 1840s the Irish poor lived largely on one kind of potato; when blight arrived it ruined the crop in successive years, and about a million people died]]. The gene that would protect a future crop from a new disease or a hotter climate may survive only in some obscure old variety.",
+        "A pioneer in recognising the value of such seed was the Russian botanist Nikolai Vavilov, who in the 1920s and 1930s led expeditions to five continents and assembled in Leningrad what was then the largest seed collection in the world. Its history is a grim one. Vavilov fell out of favour with Stalin's government, was arrested in 1940 and died in [[21|prison]] in 1943. By then Leningrad was under a siege that would last almost 900 days and in which hundreds of thousands of its people starved. [[26|Several of the scientists guarding the collection died of hunger, surrounded by sacks of rice, maize and other seeds that they refused to eat]].",
+        "Svalbard's own first test arose from another war. ICARDA, an international centre for research on the farming of dry regions, had its headquarters near Aleppo in Syria, together with a gene bank rich in wheat, barley, lentils and chickpeas collected across the [[22|Fertile Crescent]], the region where farming began. Before the fighting cut the gene bank off, copies of most of its collection had been sent to Spitsbergen. In 2015 ICARDA asked for some of its boxes back: the first withdrawal the vault had known. [[23|The seeds were sown at new stations in Lebanon and Morocco]], and from the plants that grew, the centre gradually rebuilt its collection. Since 2017 it has been returning fresh seed to the mountain.",
+        "The vault itself has not been free of trouble. [[14|In the autumn of 2016, after a spell of unusually warm and wet weather, meltwater ran into the entrance tunnel and froze there]]. It came nowhere near the chambers, and no seed was harmed, but the incident embarrassed the designers, who had assumed that the frozen ground would keep the entrance watertight without human help. Norway has since rebuilt the tunnel to make it waterproof and moved heat-producing equipment out of it. The episode was a reminder that the Arctic is warming faster than the rest of the planet.",
+        "Nor can a frozen vault do everything. Svalbard is concerned with the seeds of crops; [[24|wild plants are the business of other collections, such as Kew's Millennium Seed Bank in the south of England]]. [[17|Some species, among them cocoa, mango and avocado, have seeds that die if they are dried and frozen]], and have to be kept in other ways, usually as living trees. Even well-kept seed slowly loses its power to germinate, so that every sample must sooner or later be sown and harvested afresh. And some critics argue that diversity is best kept alive in farmers' fields, where crops go on adapting to new pests and weather, while seed in a freezer stays as it was. Its defenders reply that the vault was never meant to replace any of this: it is an insurance policy, bought in the hope that it will never be needed."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "reuse": true,
+          "items": [
+            { "q": 14, "text": "an account of an event which led to the building being altered", "answer": "F" },
+            { "q": 15, "text": "an example from history of the danger of relying on a single variety", "answer": "C" },
+            { "q": 16, "text": "an explanation of what would keep the seeds cold if equipment stopped working", "answer": "A" },
+            { "q": 17, "text": "a reference to crops whose seeds cannot survive the vault's conditions", "answer": "G" },
+            { "q": 18, "text": "a contrast between dramatic and ordinary threats to seed collections", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 22,
+          "layout": "sentences",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "The vault's height in relation to {19} would keep it safe from flooding even if the ice at the poles disappeared.",
+            "Staff on Spitsbergen never handle the seeds themselves, since every box is {20} when it is delivered.",
+            "Having lost the support of the Soviet authorities, Vavilov spent his final years in {21}.",
+            "ICARDA's gene bank specialised in crops gathered from what is known as the {22}, where agriculture originated."
+          ],
+          "answers": { "19": ["sea level"], "20": ["sealed"], "21": ["prison"], "22": ["Fertile Crescent"] }
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 23,
+          "to": 26,
+          "lead": "Look at the following statements (Questions 23–26) and the list of seed collections below. Match each statement with the correct collection, A–E.",
+          "boxTitle": "List of Seed Collections",
+          "options": [
+            "the Svalbard Global Seed Vault",
+            "the Nordic Gene Bank",
+            "the Vavilov collection in Leningrad",
+            "the ICARDA gene bank",
+            "the Millennium Seed Bank"
+          ],
+          "items": [
+            { "q": 23, "text": "It was created again in two other countries after its original home could no longer be reached.", "answer": "D" },
+            { "q": 24, "text": "Its main concern is plants that are not grown by farmers.", "answer": "E" },
+            { "q": 25, "text": "It stored material in a place first dug for another purpose.", "answer": "B" },
+            { "q": 26, "text": "People responsible for it chose to die rather than make use of it.", "answer": "C" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Are we getting cleverer?",
+      "paras": [
+        "Every generation suspects that the next is less capable than itself: more easily distracted and less well read. [[36|One of the best-documented findings in psychology points firmly the other way]]. In the 1980s James Flynn, a political scientist at the University of Otago in New Zealand, showed that scores on intelligence tests had been climbing for most of the twentieth century in every country for which adequate records existed, at an average of about three points a decade.",
+        "The trend had gone unnoticed for a simple reason. An IQ is not a fixed measurement like height: it states where a person stands in relation to everybody else, and the average is defined as 100. Every so often the publishers of a test try it out on a fresh sample of the population and [[27|reset the scoring so that the average comes out at 100 once more]], which quietly cancels any gains made in the meantime. Flynn looked instead at groups who had been given [[28|an old version of a test as well as the current one]]. They regularly did better on the older, and the further apart the two were in date, the greater the difference.",
+        "The gains are far from even. On vocabulary, general knowledge and arithmetic, [[29|the very things that schools set out to teach]], they have been modest. By far the largest have been recorded on tests such as Raven's Progressive Matrices, in which the candidate must find the rule behind a series of abstract patterns. [[30|Such tests use no words]], and they were designed to measure reasoning power independently of anything a person happens to have learned.",
+        "Taken at face value, the figures lead to an absurdity, as Flynn was the first to say. If each decade is worth three points, the average person of 1900, measured against today's norms, would score 70 at most, a level at which someone today might be thought to need special help. Yet the people of that time ran farms, businesses and governments perfectly well. [[32|Our great-grandparents cannot have been so dull]]. Either the tests are worthless, which is hard to believe when [[31|they predict so well how people will fare at school and at work]], or what has changed is something narrower than intelligence itself.",
+        "Flynn's own answer was that modern life has taught us to put on what he called 'scientific spectacles'. Asked what a dog and a rabbit have in common, a person today replies at once that both are mammals. Someone in 1900, Flynn suggested, would more probably have said that a dog is used to hunt rabbits: [[37|a sensible answer for anyone who lives by the land, but one that earns no marks]].",
+        "Support comes from interviews which the Russian psychologist Alexander Luria conducted in the early 1930s with unschooled peasants in Central Asia. Told that there are no camels in Germany and that a certain city is in Germany, and asked whether that city has camels, many would not draw the conclusion: they had never been there, they said. [[33|These were not stupid people. They simply saw no point in reasoning about things they had not experienced]]; a century of classrooms and offices has made such reasoning second nature to the rest of us.",
+        "Other explanations have been proposed. Better food, it is argued, built better brains, just as it added centimetres to average height; children spend far longer at school; [[34|families have become smaller, so that each child receives more adult attention]]; and work and leisure alike make heavier demands on the mind. None of these can be dismissed, and good food surely mattered among the poor early in the century. But [[38|I doubt whether it can account for the gains that continued in rich countries after 1950, when few children went hungry]], and it does nothing to explain why reasoning about patterns should have improved so much more than vocabulary. Flynn's account explains precisely that, which is why I find it the most convincing on offer.",
+        "One explanation can be ruled out altogether. [[35|The rise has been far too rapid to be the work of genes]], which do not alter noticeably in three or four generations. Nor did the rise continue. From about the mid-1990s it halted in several countries that keep good records, and in Norway and Denmark, where nearly all young men have long been tested for military service, scores began to fall.",
+        "Some commentators were quick to blame changes in the make-up of the population. A Norwegian study published in 2018 by Bernt Bratsberg and Ole Rogeberg disposed of that idea. Comparing brothers, they found the decline inside families: younger brothers were, on average, scoring lower than older ones. [[39|Since brothers share the same parents, the cause must lie in the conditions in which they grew up and not in heredity]]. What those conditions are, whether changes in schools or in the way the young spend their time, nobody yet knows.",
+        "So are we getting cleverer? The question, I think, is badly put. The gains were real in the sense that people did become better at the tasks the tests set, and those tasks matter in a world that runs on categories, rules and hypotheses. But [[40|they were gains in a habit of mind and not in raw brainpower]], acquired from our surroundings and liable to be lost when those surroundings change. What a century of rising scores reveals is not that our ancestors were fools, but how thoroughly the life a society leads shapes the minds of its members."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 31,
+          "layout": "summary",
+          "title": "How the rise in scores came to light",
+          "options": ["translation", "editions", "attendance", "education", "revision", "repetition", "language", "sections", "achievement"],
+          "rows": [
+            "For most of the twentieth century nobody realised that performance on IQ tests was improving. The trend was hidden because tests undergo regular {27}, after which the mean is 100 again. Flynn exposed it by studying people who had sat two {28} of the same test, one of them out of date, and who found the earlier one easier.",
+            "The improvement was uneven. It was slight in the fields that are the business of formal {29}, and greatest on tests which consist of abstract designs and in which no {30} is used. Whatever the figures meant, the tests could not simply be dismissed, given how reliably they forecast {31} in the classroom and in employment."
+          ],
+          "answers": { "27": "E", "28": "B", "29": "D", "30": "G", "31": "I" }
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 35,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "People living in 1900 were far less intelligent than people are now.", "answer": "NO" },
+            { "q": 33, "text": "The way the peasants responded to Luria's question was not a sign of low intelligence.", "answer": "YES" },
+            { "q": 34, "text": "The fall in family size has done more to raise scores than extra years at school.", "answer": "NOT GIVEN" },
+            { "q": 35, "text": "Genetic change may have made a small contribution to the rise in scores.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 36,
+          "to": 40,
+          "items": [
+            {
+              "q": 36,
+              "stem": "What point does the writer make in the first paragraph?",
+              "options": [
+                "A common belief about the young is contradicted by solid evidence.",
+                "Older people have always had good reason to worry about the young.",
+                "Psychologists were slow to accept what Flynn had found.",
+                "Reliable records of test results exist for very few countries."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 37,
+              "stem": "The writer refers to the question about a dog and a rabbit in order to show that",
+              "options": [
+                "people in the past knew more about animals than we do.",
+                "the tests of the early twentieth century were badly designed.",
+                "a practical way of thinking is not rewarded by the tests.",
+                "people in 1900 were unable to compare one thing with another."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 38,
+              "stem": "What does the writer say about better food as an explanation of the rise?",
+              "options": [
+                "It explains why some kinds of test showed greater gains than others.",
+                "It has been disproved by what is known about changes in height.",
+                "It was probably of no importance at any period.",
+                "It is unlikely to account for rises among children who were already well fed."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 39,
+              "stem": "What did the Norwegian study of 2018 show about the fall in scores?",
+              "options": [
+                "It was confined to families with several sons.",
+                "It was produced by people's surroundings and not by their genes.",
+                "It resulted from changes in the make-up of the population.",
+                "It was caused by the way young people now use their free time."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 40,
+              "stem": "Which of the following best expresses the writer's overall view?",
+              "options": [
+                "Intelligence tests measure nothing of real importance.",
+                "Human intelligence rose for a century and is now in permanent decline.",
+                "The rise in scores reflects a learnt style of thinking, not greater mental capacity.",
+                "The rise in scores is best explained by improvements in diet and schooling together."
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

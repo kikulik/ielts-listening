@@ -1,0 +1,201 @@
+{
+  "id": 45,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Pompeii: the city under the ash",
+      "paras": [
+        "For most catastrophes of the ancient world there are ruins but no witnesses. Pompeii, a Roman town on the Bay of Naples, is the exception. When Mount Vesuvius erupted in AD 79, a seventeen-year-old named Pliny was staying at Misenum, on the far side of the bay. More than twenty-five years later, by then a lawyer admired for his speeches, he described what he had seen in two [[1|letters]] to the historian Tacitus, and nothing else written by an eyewitness survives. His uncle, who commanded the Roman fleet there, had taken ships across the water in the hope of rescuing people from the shore, and died the next morning at Stabiae, a few kilometres from Pompeii.",
+        "Even the date is less certain than it once appeared. The surviving copies of Pliny's text were made by hand many centuries later, and the reading generally preferred gives 24 August. Archaeologists, however, kept finding things that belong to a later season: pomegranates and other autumn fruit, and heavy clothing on some of the dead. Then, in 2018, a few words were noticed on the wall of a house under redecoration, written not in paint but in [[2|charcoal]], which does not last long on plaster. They included a date in mid-October, and many specialists now place the eruption in the autumn.",
+        "The town that disappeared was a prosperous one of something over ten thousand people, but it was not in good repair. Seventeen years earlier a severe earthquake had struck the district, and [[6|the damage had still not been put right]]: when the eruption came, builders were at work on temples, public baths and private houses alike. Minor tremors in the preceding days caused little alarm, for the region was used to them, and the mountain, its slopes covered in vineyards, was not regarded as a threat.",
+        "The eruption began around midday. A column of ash and pumice rose many kilometres into the sky, in a shape that Pliny likened to a pine tree, and the wind carried it over Pompeii. For hour after hour the light stones rained down, piling up until [[3|roofs]] gave way beneath them, even where the walls stood firm. [[7|It is believed that most of the inhabitants used these hours to get away.]] By the following morning the column was collapsing, and surges of hot gas and ash raced down the mountainside, killing everybody still in the town. The remains of more than a thousand victims have been found so far.",
+        "Pompeii was not rebuilt. Several metres of volcanic debris covered it, crops were planted on top, and in time its exact position was forgotten. In the 1590s labourers digging a [[4|canal]] for the architect Domenico Fontana cut straight through the buried streets. [[8|They came upon painted walls and inscribed stones]], yet nobody thought the matter worth pursuing, and a century and a half passed before anyone dug there again.",
+        "Excavation began in 1748 under the Bourbon king of Naples, whose men had already spent ten years tunnelling into Herculaneum, further along the bay, where the sinking of a well had led diggers to a buried theatre. Their purpose was not knowledge. [[9|The king wanted statues, jewellery and paintings for his palace]], so pictures were cut out of the walls, and rooms that yielded nothing were often filled in again. The diggers did not even know which town they were in. For fifteen years they supposed it to be [[5|Stabiae]], until in 1763 an inscription was unearthed that named the people of Pompeii.",
+        "A different spirit arrived with Giuseppe Fiorelli, who took charge in the 1860s. He divided the town into districts and blocks and gave every doorway a number, so that a find could at last be recorded with an exact address; [[10|his system is still in use]]. He had his men dig downwards from the top of a building instead of burrowing in from the street, which had brought many upper walls down. His best-known idea concerned the dead. Ash had hardened around the victims before their bodies decayed, leaving hollows, and in 1863 Fiorelli began filling these with liquid plaster, which set into figures showing the folds of clothing and sometimes the expression on a face.",
+        "What such methods revealed was not a city of treasures but one of ordinary lives. Walls along the main streets carry painted notices asking passers-by to vote for candidates in local elections, and beside them thousands of scratched messages: greetings, insults, declarations of love and records of money owed. More than thirty bakeries have been identified, and in the oven of one the day's loaves were found, blackened but whole. Over a hundred bars opened directly onto the pavement, with large jars set into their counters [[11|from which food and drink were served]].",
+        "Having survived the volcano, Pompeii has met other enemies. Wartime bombs wrecked several houses and part of the museum in 1943. Rain soaks into walls long open to the sky, weeds loosen the masonry, and millions of visitors a year wear away the paving. In 2010, after days of heavy rain, a building known as the House of the Gladiators fell down, and the outcry that followed led to a large programme of conservation, [[12|paid for in part by the European Union]]. About a third of the town has still not been dug. [[13|This is deliberate]]: what remains underground is safe there, and can wait for archaeologists with better methods than today's."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 5,
+          "layout": "notes",
+          "title": "Pompeii: destruction and rediscovery",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The eruption",
+            "- the one surviving description by a witness is in a pair of {1} sent to the historian Tacitus more than 25 years afterwards",
+            "- an autumn date is now favoured over 24 August: one clue is a date scribbled with {2}, which came to light in 2018",
+            "- pumice fell on the town for many hours, and in the end {3} broke under the load",
+            "# The lost city found again",
+            "- 1590s: the ruins were disturbed, but not investigated, by men who were making a {4}",
+            "- 1748: royal excavators started work, believing until 1763 that the place was {5}"
+          ],
+          "answers": { "1": ["letters"], "2": ["charcoal"], "3": ["roofs"], "4": ["canal"], "5": ["Stabiae"] }
+        },
+        {
+          "type": "tfng",
+          "from": 6,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 6, "text": "Repairs made necessary by an earlier earthquake were still unfinished in AD 79.", "answer": "TRUE" },
+            { "q": 7, "text": "The majority of Pompeii's inhabitants are thought to have died in the eruption.", "answer": "FALSE" },
+            { "q": 8, "text": "The men digging for Fontana saw signs that buildings lay under the ground.", "answer": "TRUE" },
+            { "q": 9, "text": "The king of Naples went to watch the excavations at Pompeii for himself.", "answer": "NOT GIVEN" },
+            { "q": 10, "text": "Fiorelli's method of numbering has since been replaced by another.", "answer": "FALSE" },
+            { "q": 11, "text": "Most customers of the bars were people who had no kitchen at home.", "answer": "NOT GIVEN" },
+            { "q": 12, "text": "The conservation programme begun after 2010 was funded by Italy alone.", "answer": "FALSE" },
+            { "q": 13, "text": "Part of Pompeii has been left buried on purpose.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "When locusts swarm",
+      "letters": true,
+      "paras": [
+        "For most of its life the desert locust is an insect that nobody would look at twice. It is a large grasshopper, thinly scattered across the dry lands that stretch from West Africa through Arabia to north-west India, and in these quiet periods it keeps strictly to itself. Green or sand-coloured according to its surroundings, [[18|it hides among the plants it feeds on, moves about mainly after dark and avoids others of its kind]]. A traveller could cross its territory for days without noticing a single one.",
+        "Rain changes everything. After a wet spell in the desert, plants spring up and eggs laid in the damp sand hatch in great numbers; then, as the vegetation withers again, the growing population is squeezed onto the few patches that remain. Crowded together, the insects turn into something else. They become restless and seek one another's company. The wingless young, called hoppers, turn black and yellow and march over the ground in [[22|bands]] many thousands strong; once adult, pink at first and later bright yellow, they take to the air in swarms. So unlike are the two forms that [[15|entomologists long classified them as separate species]]. Only in 1921 did Boris Uvarov, working on a related locust, recognise that they were two phases of a single insect.",
+        "What sets off the change puzzled researchers for decades, and the answer proved to be largely a matter of touch. In experiments at Oxford, solitary locusts were stroked with a fine paintbrush on one part of the body after another. Touching the antennae or the abdomen achieved nothing, but a few hours of attention to the [[23|hind legs]], which are constantly jostled in a crowd, produced an insect that behaved like a member of a swarm. In 2009 the chemistry was traced as well. In the first hours of crowding the quantity of serotonin, a substance that carries signals between nerve cells, rises steeply in part of the locust's nervous system, and insects given drugs that block it stayed solitary however much they were jostled.",
+        "The result is one of the most destructive forces in nature. A single square kilometre of swarm contains between 40 and 80 million locusts, and a swarm may cover hundreds of square kilometres. [[20|Each insect eats roughly its own weight in fresh vegetation every day]]. That is only about two grams, but the United Nations calculates that one square kilometre of locusts consumes as much food in a day as 35,000 people. Swarms fly by day and do not choose their route: they go where the wind takes them, and can cover more than a hundred kilometres between dawn and dusk. In 1988 [[21|swarms were carried from West Africa right across the Atlantic to the Caribbean]].",
+        "The latest great upsurge shows how a plague is born. In 2018 [[17|two cyclones in succession]], a rare event, brought heavy rain to the [[24|Empty Quarter]], the sea of sand in the south of the Arabian peninsula, and plants appeared where there are normally none. Three generations of locusts bred there unobserved, each about twenty times as numerous as the last, before swarms spilled into Yemen and Iran and crossed the sea to the Horn of Africa. By early 2020 Kenya was facing its worst invasion for seventy years, and farmers who had never seen a swarm watched their fields stripped in a few hours.",
+        "Watching for the next such event is the task of a small office in Rome, the locust information service of the United Nations Food and Agriculture Organization. Its forecasters cannot see locusts from space, but they can see what locusts need: [[25|satellite images]] reveal where rain has fallen and where bare ground is turning green. Survey teams in the countries concerned then drive out to look, and what they find is [[19|entered on a handheld device that transmits it at once, by satellite]], to their national headquarters and to Rome. Every month the office publishes a bulletin stating where the insects are and where they are expected to go next. The aim is to find the hoppers and destroy them before they can fly.",
+        "Destroying them still means, in most cases, spraying chemical insecticide from vehicles or aircraft. The chemicals act within hours, but they also kill bees and other useful insects, and they can be harmful to the people and livestock of the areas treated. An alternative exists: a product made from the spores of a [[26|fungus]] that attacks locusts and grasshoppers and leaves other creatures unharmed. [[14|Its drawback is that it works slowly, taking a week or more to kill]], so it is best suited to hoppers that are still far from any crops.",
+        "Why, with all this knowledge, do plagues still happen? Partly because of the land itself. The breeding grounds are vast and empty, some of them days of driving from the nearest road, and several lie in countries at war: in parts of Yemen and Somalia survey teams cannot work safely at all. Partly, too, because of the way prevention is paid for. Governments and donors give generously while swarms are in the news; [[16|once the swarms are gone, budgets are cut]], vehicles rust and trained staff drift away, so that when the rains return there are too few people watching. The locust has not changed in thousands of years. It is human attention that comes and goes."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "items": [
+            { "q": 14, "text": "a comparison of how quickly two methods of control take effect", "answer": "G" },
+            { "q": 15, "text": "a reference to a mistake that scientists once made in classifying the insect", "answer": "B" },
+            { "q": 16, "text": "an explanation of why spending on locust control does not stay at the same level", "answer": "H" },
+            { "q": 17, "text": "an account of unusual weather that set off a recent plague", "answer": "E" },
+            { "q": 18, "text": "a description of how the locust behaves when its numbers are low", "answer": "A" },
+            { "q": 19, "text": "details of how observations made on the ground are passed on", "answer": "F" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 20,
+          "to": 21,
+          "stem": "Which TWO of the following statements about swarms of desert locusts are made by the writer?",
+          "options": [
+            "They are capable of crossing an ocean.",
+            "They do most of their travelling at night.",
+            "One square kilometre of swarm holds about 35,000 insects.",
+            "In a day, a single locust gets through an amount of food about as heavy as itself.",
+            "They head for places where crops are growing."
+          ],
+          "answer": ["A", "D"]
+        },
+        {
+          "type": "gap",
+          "from": 22,
+          "to": 26,
+          "layout": "sentences",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Before they are able to fly, crowded locusts form {22}, which cross the desert floor on foot.",
+            "Experiments with a paintbrush showed that it is contact with a locust's {23} that makes it start to seek company.",
+            "The swarms that reached Kenya in 2020 came originally from a sandy region of Arabia called the {24}.",
+            "Although locusts themselves cannot be seen from space, forecasters use {25} to discover where fresh plant growth is likely to attract them.",
+            "Locusts and grasshoppers are the only creatures harmed by one {26}, whose spores are used to make a slow-acting pesticide."
+          ],
+          "answers": { "22": ["bands"], "23": ["hind legs", "legs"], "24": ["Empty Quarter"], "25": ["satellite images", "images"], "26": ["fungus"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The Mozart effect",
+      "paras": [
+        "[[27|Few scientific papers a single page long can have travelled as far]] as the one that appeared in the journal Nature in October 1993. Frances Rauscher, Gordon Shaw and Katherine Ky had given [[28|36 college students]] tasks of spatial reasoning, such as working out what a sheet of paper that has been folded and cut will look like when it is opened out. Before each set of tasks the students spent ten minutes in one of three ways: hearing a Mozart sonata for two pianos, hearing instructions intended to relax them, or sitting in silence. Their scores were highest after the Mozart.",
+        "What the paper did not say matters as much as what it did. The advantage was modest, eight or nine points when converted to the scale used for IQ, and it had gone within about a quarter of an hour. It was measured on one kind of task only. The volunteers were adults, and nothing was claimed about children or about intelligence in general. [[29|The authors, in short, went no further than their figures allowed]], and if anyone is to be blamed for what followed it is not they. They had reported a small and short-lived curiosity, of the kind that other laboratories are invited to confirm or to correct.",
+        "That is not how the news was received. Newspapers were soon announcing that Mozart makes people cleverer. The author Don Campbell registered the words 'the Mozart effect' as a trademark and [[30|sold books and recordings under that name]], some of them intended for babies. In 1998 Zell Miller, the governor of the American state of Georgia, asked its legislature for money to send every newborn child home with a recording of classical music. No infant had ever been tested. It has become customary to laugh at the governor, but [[31|this seems to me unfair]]: he had only believed what every newspaper reader had been told.",
+        "Meanwhile the finding itself was proving hard to pin down. Several laboratories repeated the experiment and found no difference at all between Mozart and silence. In 1999 the psychologist Christopher Chabris combined the results of sixteen studies and concluded that any benefit amounted to about one and a half IQ points, [[33|a difference no one would notice outside a laboratory]]. Rauscher replied that her critics had not always used the kind of task on which the effect depends. The objection is fair as far as it goes, but [[32|a defence that makes the effect narrower each time it is restated does nothing for the claim that made it famous]].",
+        "A more damaging line of research asked not whether the effect existed but what produced it. Glenn Schellenberg and his colleagues in Canada compared the sonata with a recording of a short story, and found that the two worked equally well: people did better after [[34|whichever they liked more]]. In a further experiment the sonata, which is quick and cheerful, was set against a slow and [[35|mournful]] piece by another composer. Only the Mozart helped, and even that advantage vanished once the listeners' mood and alertness were taken into account. The simplest reading is that anything which leaves a person feeling lively and pleased sharpens performance for a few minutes.",
+        "The fullest verdict came in 2010 from the University of Vienna. Researchers there analysed nearly forty studies, involving some three thousand people, and found little sign of any benefit peculiar to Mozart. They also noticed that [[36|laboratories connected with the original authors had tended to report larger effects than anyone else]]. I take the matter to be closed, in so far as questions in psychology ever are.",
+        "None of this means that music does nothing for the mind. Learning to play is a different thing from listening. In an experiment published in 2004, Schellenberg arranged for groups of six-year-olds to receive [[37|a school year of weekly lessons]] in keyboard or singing, while others were taught drama or had no extra classes. At the end, the IQ of the musical children had risen by slightly more than that of the rest. The gain was only a few points, and I would not build an education policy on it. But [[38|it had been earned by months of practice, and that is precisely why it is believable]].",
+        "Why, then, did the weaker claim conquer the world while the stronger is scarcely known? The answer, I think, has little to do with music. The legend was helped by the authority of a famous journal and a famous composer, and it reached parents anxious to give their children every advantage. Above all, however, [[39|it offered improvement without effort]]: no practice, no teacher, only a recording left playing in the nursery. A study of the newspaper coverage shows the story changing as it spread, with college students giving way to children and then to babies; the further the claim moved from the evidence, the better it suited those who repeated it.",
+        "It would be wrong to treat the episode as a scandal. Nobody was harmed by hearing a sonata, and the researchers committed no fraud. [[40|Its interest lies in what it reveals about the road from the laboratory to the living room]]: a narrow result, honestly reported, hardens into a general truth as soon as it promises a shortcut, and the corrections never travel as far as the first headline. Mozart's music remains worth hearing, for reasons that were good enough before 1993."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "For such a short paper, the 1993 article reached a remarkably wide audience.", "answer": "YES" },
+            { "q": 28, "text": "The students who took part in the experiment had some training in music.", "answer": "NOT GIVEN" },
+            { "q": 29, "text": "The three researchers drew conclusions that their results did not justify.", "answer": "NO" },
+            { "q": 30, "text": "Campbell's books and recordings were bought in very large numbers.", "answer": "NOT GIVEN" },
+            { "q": 31, "text": "Governor Miller has been treated more harshly than he deserves.", "answer": "YES" },
+            { "q": 32, "text": "Rauscher's reply to her critics was an effective defence of the popular claim about Mozart.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 37,
+          "layout": "summary",
+          "title": "Testing the Mozart effect",
+          "options": ["ability", "bias", "competition", "expense", "significance", "sorrow", "taste", "tuition", "youth"],
+          "rows": [
+            "When the experiment of 1993 was repeated elsewhere it often failed, and a pooling of sixteen studies in 1999 found a gain too slight to be of any practical {33}. Canadian research then offered another explanation. Scores rose as much after a spoken story as after the sonata, the better result going to whichever suited the listener's {34}; and when the sonata was replaced by music expressing {35}, no improvement was seen at all.",
+            "The largest review, carried out in Vienna, raised the possibility of {36}, since the strongest results had come from teams with links to the first researchers. In a separate experiment, a rise in children's IQ was recorded after a school year of {37} in playing or singing."
+          ],
+          "answers": { "33": "E", "34": "G", "35": "F", "36": "B", "37": "H" }
+        },
+        {
+          "type": "mcq",
+          "from": 38,
+          "to": 40,
+          "items": [
+            {
+              "q": 38,
+              "stem": "What does the writer say about the result of Schellenberg's experiment of 2004?",
+              "options": [
+                "It shows that singing does more for the mind than playing the keyboard.",
+                "It suggests that drama is as useful to children as music.",
+                "It is large enough to justify a change in what schools teach.",
+                "It is convincing because the improvement had to be worked for."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 39,
+              "stem": "In the writer's view, the main reason why the Mozart effect came to be so widely believed is that",
+              "options": [
+                "it appeared to bring a benefit for which no work was needed.",
+                "parents wanted their children to grow up enjoying classical music.",
+                "newspapers presented it from the start as a discovery about babies.",
+                "it had first been reported in a highly respected journal."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 40,
+              "stem": "What is the writer's overall purpose in this passage?",
+              "options": [
+                "to expose the dishonesty of the people who carried out the 1993 study",
+                "to argue that research into music and the mind has been wasted effort",
+                "to show how a modest scientific finding grew into a popular belief",
+                "to recommend that every child should be taught to play an instrument"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

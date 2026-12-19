@@ -1,0 +1,233 @@
+{
+  "id": 48,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The frozen-water trade",
+      "paras": [
+        "For most of history, cold could not be bought. In northern countries the owners of large houses filled their cellars with winter ice from their own ponds, but in the tropics most people had never set eyes on it. In 1805 Frederic Tudor, a young man from Boston, decided that this was an opportunity. The ponds of New England froze thick every winter, and their ice cost nothing but the labour of cutting it. Carried to the hot ports of the Caribbean, he reasoned, it would fetch a high price.",
+        "Hardly anyone agreed. Unable to find a shipowner willing to carry frozen water, Tudor bought a vessel of his own, and when it sailed for the island of Martinique in 1806 a Boston [[1|newspaper]] reported the departure with open amusement, hoping that the venture would not prove 'a slippery speculation'. The voyage itself was not the difficulty, for plenty of ice was left when the ship arrived three weeks later. But the island had no building in which it could be kept, and within weeks the cargo had turned to water. Tudor lost heavily.",
+        "The following years were no kinder. War and a government ban on foreign trade kept American ships in harbour, his debts grew, and he was more than once confined in a debtors' [[2|prison]]. The first lesson he drew from his failures was that ice had to be sold from a store, not from the deck of a ship, and in Havana he put up a well-insulated ice house; others followed in the ports of the American south.",
+        "The second lesson concerned packing. Hay, wood shavings and rice husks were all tried, but nothing kept the ice as long as [[3|sawdust]]. It had a further merit. The timber mills of New England produced it in vast quantities, regarded it as rubbish and were content to see it carted away for next to nothing. Freight was cheap as well, since many vessels left Boston with their holds half empty.",
+        "A product that nobody has ever used is not easily sold, and Tudor set about creating the demand himself. He began by letting [[4|bartenders]] have ice without charge, calculating that customers who had once tasted a chilled drink would not go back to a warm one. He showed how ice cream was made. Doctors, too, were soon asking for ice to cool patients with fever. Within a few years of an ice house opening, a luxury had become a necessity.",
+        "The remaining obstacle was the harvest itself. Men with axes and saws worked slowly and produced lumps of every shape. In the 1820s Nathaniel Wyeth, who managed Tudor's supply, devised a cutter with iron teeth that a horse pulled across the frozen pond, scoring its surface into a [[5|grid]]; the blocks were then split off with bars and floated along a channel to the shore. [[8|The saving in labour brought the cost of a ton of ice down to a third of what it had been]]. Just as important, blocks of one size could be stacked as tightly as bricks, with scarcely any [[6|air]] between them, and a solid mass melts far more slowly than a loose heap.",
+        "With cheap and regular blocks Tudor could attempt the voyage that made his name. In 1833 a ship left Boston for Calcutta with 180 tons of ice in its hold. The passage lasted four months and took the vessel across the [[7|equator]] twice. More than half of the cargo was nevertheless still frozen when it was unloaded. The city's British residents were so pleased that they paid for an ice house themselves. For the next two decades India was the most profitable of all Tudor's markets, and [[9|he was able at last to pay off what he owed]].",
+        "Others had by then entered the business. [[10|In the 1840s one of his competitors began shipping ice from Wenham Lake in Massachusetts to London]], where a block of it stood in a shop window in the Strand and its clarity made it fashionable. The Americans did not keep the market long, for Norway lay far closer, and by the end of the century Norwegian ice was meeting most of Britain's needs. At Walden Pond, meanwhile, the writer Henry David Thoreau watched a hundred men cutting ice, and [[11|noted that the water of his pond would soon be drunk in Charleston and Calcutta]].",
+        "The trade's greatest effects were at home. By the 1870s railway wagons cooled with ice were carrying fresh meat from Chicago to the cities of the east, and fruit and fish followed. Brewers used ice to go on making beer through the summer. In city homes a wooden 'icebox', refilled by a delivery man, kept milk and butter fresh.",
+        "The trade reached its height in the last decades of the nineteenth century, and its fall was rapid. As cities grew, the rivers and lakes near them became polluted, and [[12|natural ice came to be seen as a danger to health]]. Mild winters, in which the ponds barely froze, produced 'ice famines' and sudden rises in price. Factories making ice by machine, at first an expensive curiosity, could promise a clean product in every season, and by the First World War they had overtaken the ponds and rivers. The domestic refrigerator, which spread from the 1920s, completed the change. [[13|Tudor, who died a rich man in 1864, saw none of it]]."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 7,
+          "layout": "notes",
+          "title": "Frederic Tudor and the ice trade",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Early failures",
+            "- 1806: a cargo for Martinique, laughed at in print by a local {1}",
+            "- the ice was lost, as there was nowhere on the island to store it",
+            "- Tudor's unpaid bills later led to periods in {2}",
+            "# What he learnt",
+            "- a store was needed at every port he sold in",
+            "- {3} protected the ice best and was a material the timber mills threw away",
+            "- people had to be taught to want ice: {4} were given it for nothing at first",
+            "# The harvest (Wyeth, 1820s)",
+            "- a horse-drawn cutter first drew a {5} of lines over the ice",
+            "- blocks of one size, packed closely, trapped almost no {6}, so the load lasted longer",
+            "# Calcutta, 1833",
+            "- a four-month voyage in which the ship crossed the {7} two times"
+          ],
+          "answers": { "1": ["newspaper"], "2": ["prison"], "3": ["sawdust"], "4": ["bartenders"], "5": ["grid"], "6": ["air"], "7": ["equator"] }
+        },
+        {
+          "type": "tfng",
+          "from": 8,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 8, "text": "Wyeth's invention greatly reduced what it cost to harvest ice.", "answer": "TRUE" },
+            { "q": 9, "text": "Even after his success in India, Tudor remained unable to clear his debts.", "answer": "FALSE" },
+            { "q": 10, "text": "The Wenham Lake ice sold in London in the 1840s was supplied by Tudor.", "answer": "FALSE" },
+            { "q": 11, "text": "Thoreau disapproved of the cutting of ice at Walden Pond.", "answer": "NOT GIVEN" },
+            { "q": 12, "text": "Fears about health contributed to the decline of the trade in natural ice.", "answer": "TRUE" },
+            { "q": 13, "text": "Tudor's business went on trading in ice after his death.", "answer": "NOT GIVEN" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "What killed the dinosaurs?",
+      "letters": true,
+      "paras": [
+        "Sixty-six million years ago the record kept by the rocks changes abruptly. Below a certain level they contain the bones of dinosaurs and the shells of ammonites; above it they contain neither. About three quarters of all species had vanished, among them every dinosaur except the line that we now call birds. For more than a century geologists knew that this had happened but not why. [[17|By the 1970s the explanations on offer included a slow cooling of the climate, a fall in sea level, epidemics of disease and even mammals with a taste for dinosaur eggs, and there was no way of testing any of them]].",
+        "The first hard evidence came from a gorge near the Italian town of Gubbio. There the geologist Walter Alvarez was studying beds of limestone, and between the last bed from the age of the dinosaurs and the first of the next age he found a layer of [[24|clay]] about a centimetre thick. [[21|He wanted to know how many years that centimetre represented]]. His father, the physicist Luis Alvarez, proposed a way of finding out. The metal iridium, scarce in the Earth's crust, arrives at a slow and steady rate in dust from space, so the quantity in the layer would show how long it had taken to build up. As a clock, the result made no sense: the layer held about thirty times as much iridium as the limestone on either side. In 1980 the Alvarezes and two colleagues concluded that the metal had arrived all at once, in an asteroid some ten kilometres across.",
+        "Many geologists, trained to explain the past by slow processes, were not persuaded, and they had an obvious objection. A collision on that scale must have left a crater well over a hundred kilometres wide, and none of the right age was known. Supporters replied that most of the planet is covered by ocean, and that [[15|much of the sea floor of that time has since been drawn back into the Earth's interior, taking any scar with it]]. The search went on, guided by what the layer itself contained: grains of quartz marked with fine lines that only a violent shock can produce, and tiny beads of glass formed from molten rock. A research student, Alan Hildebrand, observed that this debris lay thickest around the Caribbean. The impact, he argued, could not have been far away.",
+        "The crater had, in fact, already been found. [[19|In 1978 Glen Penfield, a geophysicist working for Mexico's state oil company, was examining a magnetic survey of the sea bed off the Yucatán peninsula]] when he noticed a huge and regular arc. An older map of variations in gravity showed a matching arc on land; together they made a circle about 180 kilometres across, centred near the village of Chicxulub. Penfield suspected an impact and said so at a conference in 1981, but [[23|his employer would not allow him to release its data]], and the claim attracted almost no notice. [[22|Nine years passed before a newspaper reporter who had written about the talk mentioned it to Hildebrand]]. Hildebrand and Penfield then traced samples of rock drilled from the structure decades earlier, found in them the marks of violent shock, and published their conclusions in 1991.",
+        "With the crater identified, the sequence of events could be reconstructed. [[18|The energy released far exceeded that of all the nuclear weapons ever built]]. Giant waves swept across the Gulf of Mexico, and red-hot debris falling back through the atmosphere is thought to have set forests alight. The lasting damage, however, was done by what stayed in the air. The asteroid had struck rock rich in [[25|sulphur]], which was turned to vapour and formed a haze high above the ground; together with soot and powdered rock, this shut out most of the sunlight for months and possibly for years. Plants on land and the algae of the oceans stopped growing, and the animals that fed on them starved in turn.",
+        "Not everyone accepts this account. In India, at about the same period, a long series of eruptions poured out the lavas known as the Deccan Traps, together with enough gas to alter the climate. Gerta Keller of Princeton University has argued for decades that these eruptions were the real killer; [[20|she maintains that the asteroid fell some 300,000 years before the extinctions and so cannot account for them]]. [[16|In 2010 a panel of 41 specialists reviewed the evidence and came down firmly on the side of the impact]]. More recent studies suggest that the strongest volcanic warming had come and gone before the dinosaurs disappeared, though it may have left living things under strain when the asteroid arrived.",
+        "Why some creatures lived when the dinosaurs died is the question that remains. [[14|Size is part of the answer: on land, almost nothing heavier than a large dog came through]]. A small animal needs little food and can hide in a burrow while fire passes overhead. Diet is the other part. Creatures that depended on fresh leaves had nothing to eat once growth stopped, whereas insects and worms that live on dead and decaying matter were supplied for years, and so were the small mammals that hunted them. The birds that survived may have been ground-dwellers able to live on [[26|seeds]], which lie in the soil long after the plants that made them have gone. From such survivors came every mammal and bird alive today."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "items": [
+            { "q": 14, "text": "a suggestion that an animal's size affected its chances of survival", "answer": "G" },
+            { "q": 15, "text": "a reason why the mark left by a collision might no longer exist", "answer": "C" },
+            { "q": 16, "text": "a reference to a formal judgement reached by a large group of experts", "answer": "F" },
+            { "q": 17, "text": "a list of theories that there was no means of checking", "answer": "A" },
+            { "q": 18, "text": "a comparison between the force of the collision and that of weapons", "answer": "E" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 19,
+          "to": 23,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 19–23) and the list of scientists below. Match each statement with the correct scientist, A–D.",
+          "boxTitle": "List of Scientists",
+          "options": ["Walter Alvarez", "Glen Penfield", "Alan Hildebrand", "Gerta Keller"],
+          "items": [
+            { "q": 19, "text": "This scientist found a vital piece of evidence while employed in the fuel industry.", "answer": "B" },
+            { "q": 20, "text": "This scientist believes that the collision happened too early to explain the extinction.", "answer": "D" },
+            { "q": 21, "text": "This scientist set out to learn how much time a thin deposit had taken to form.", "answer": "A" },
+            { "q": 22, "text": "This scientist learnt of another person's findings from a member of the press.", "answer": "C" },
+            { "q": 23, "text": "This scientist was refused permission to make all the relevant evidence public.", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 24,
+          "to": 26,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The puzzle at Gubbio began with a thin band of {24} that separated rocks of two different ages.",
+            "The darkness was made worse by the large amount of {25} in the ground that the asteroid hit.",
+            "Some birds are thought to have survived the dark period by feeding on {26}."
+          ],
+          "answers": { "24": ["clay"], "25": ["sulphur", "sulfur"], "26": ["seeds"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Whose city? Jane Jacobs and Robert Moses",
+      "paras": [
+        "Two names serve planners as shorthand for two opposed ideas of their task. A scheme called 'Moses' is vast, imposed from above and indifferent to whoever stands in its way; an objection called 'Jacobs' speaks for the street as its residents know it. Robert Moses and Jane Jacobs clashed in New York in the 1960s, and ever since she has been thought the clear winner. [[27|That judgement deserves to be reopened]], because the cities of today are failing in ways that it does not explain.",
+        "Moses was never elected to anything; the one time he stood for office, he was heavily defeated. Yet from the 1920s to the 1960s he held as many as twelve appointed posts at once, and mayors and governors found that they could not overrule him. The titles alone do not explain this. [[28|The bridges he built charged tolls, the tolls went to public bodies that he chaired, and with that income he could borrow and build without asking any voter's leave]]. What he built with it still shapes New York: bridges, expressways, beaches, parks and public housing.",
+        "The cost was borne by those in the way: his schemes are reckoned to have displaced several hundred thousand New Yorkers, many of them poor. The Cross-Bronx Expressway is the standard example: residents of one district in its path proposed a slightly different route that would have spared well over a thousand homes, and Moses refused to consider it. [[29|He made no secret of his method]]. In a crowded metropolis, he said, 'you have to hack your way with a meat axe'.",
+        "Jacobs could hardly have been more unlike him. A journalist with no university degree and no training in planning, she lived in Greenwich Village. In 1961 she published 'The Death and Life of Great American Cities', an attack on the planning of the day whose method was the reverse of the profession's. [[36|Planners began from a theory of what a city ought to be]], with living, working and shopping each sorted into its own zone, and rebuilt accordingly. Jacobs began from what she could see from her front door, and [[30|asked why some streets were lively and safe while others, built new at great expense, were empty and feared]].",
+        "Her answer was that a district thrives on exactly [[37|the mingling that planners were trying to abolish]]. It needs homes, shops and workplaces side by side, so that people are about at every hour; short blocks; old buildings among the new, because [[38|only they offer rents low enough for a young business]]; and a dense population. Where these are present, order largely keeps itself: [[39|shopkeepers and neighbours provide what she called 'eyes upon the street']]. Nor did Jacobs only write: she helped to lead the campaign that defeated the Lower Manhattan Expressway, a road that would have flattened much of what is now SoHo.",
+        "For a generation the argument seemed to be over. Robert Caro's biography 'The Power Broker', published in 1974, showed Moses as a wrecker of the city he had set out to serve, and that is how most educated New Yorkers have thought of him since. Public hearings and neighbourhood boards were set up so that no official could repeat what he had done. [[31|The verdict was deserved, as far as it went. What it left out was any account of what the city would have been without him]].",
+        "That gap has since been filled. Around 2007 a group of scholars, among them the historian Kenneth Jackson, argued that Moses had equipped New York to survive. Detroit and St Louis have lost more than half of their population since 1950; New York, after a grim period in the 1970s, recovered, and on this view what Moses built is part of the reason. There is force in this. [[32|But it proves less than its authors suppose. That the bridges were needed does not show that the meat axe was]], and the route rejected in the Bronx is a reminder that much of the suffering purchased nothing at all.",
+        "Jacobs has critics too. The neighbourhoods she saved are now among the most expensive in the United States. The economist Edward Glaeser, who admires her, argues that this is no accident: where little may be built and demand keeps rising, prices must rise too, and [[40|the mixed population she prized is driven out]]. Worse, her talk of 'character' and 'community' now comes most readily from comfortable homeowners who want no new housing near them. It would be unjust to hold Jacobs responsible for that. [[33|But the procedures set up in her name, which let those already in a place delay whatever might change it, have left many prosperous cities unable to house the people who wish to live in them]].",
+        "It would be easy to conclude that the truth lies halfway between the two, but they were good at different things. Moses understood that some of what a city needs, a bridge or a main road for instance, is too large to arise street by street and will always inconvenience somebody. Jacobs understood that those who live in a place know things about it that no map shows. New York has largely lost the first of these capacities: [[34|a subway line under Second Avenue, proposed in the 1920s, opened its first short stretch only in 2017]]. [[35|A city in that condition is failing as surely as one that will not listen]]. What is wanted is the power to build large things, in the hands of people with the humility to hear the street first."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about the dispute between Moses and Jacobs in the first paragraph?",
+              "options": [
+                "Planners who use the two names have little idea what they stood for.",
+                "It is of historical interest only, since cities have changed so much.",
+                "Moses has generally been regarded as having got the better of it.",
+                "The accepted judgement on it ought to be looked at again."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 28,
+              "stem": "What does the writer identify as the real basis of Moses's power?",
+              "options": [
+                "the number of official positions he held at the same time",
+                "money that he could use without the consent of the electorate",
+                "the popularity he had won as a candidate for office",
+                "the backing of the governors who had appointed him"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 29,
+              "stem": "What does the writer say about Moses in the third paragraph?",
+              "options": [
+                "He altered the line of one road after local people objected.",
+                "He expected the poor to gain most from his roads.",
+                "He openly acknowledged the harshness of his approach.",
+                "He had no accurate idea of how many people he was moving."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 30,
+              "stem": "In the fourth paragraph, what question is Jacobs said to have set out to answer?",
+              "options": [
+                "why some streets worked well while expensive new ones did not",
+                "how the different activities of a city could best be divided into zones",
+                "how a writer without training could change the work of planners",
+                "why Greenwich Village had been left alone by those rebuilding New York"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 31,
+              "stem": "What is the writer's opinion of the view of Moses that prevailed after 1974?",
+              "options": [
+                "It was shared by few people outside the planning profession.",
+                "It was justified, but it failed to consider one question.",
+                "It was unfair to a man who had meant to serve his city.",
+                "It had little practical effect on how decisions were made."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 35,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 32,
+              "text": "The scholars who re-examined the career of Moses have shown that his ruthless methods were necessary.",
+              "answer": "NO"
+            },
+            { "q": 33, "text": "The planning rules inspired by Jacobs have helped thriving cities to provide enough housing.", "answer": "NO" },
+            { "q": 34, "text": "The rest of the Second Avenue subway is unlikely ever to be completed.", "answer": "NOT GIVEN" },
+            {
+              "q": 35,
+              "text": "A city that cannot carry out large projects is in as much trouble as one that ignores its residents.",
+              "answer": "YES"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "summary",
+          "title": "Jane Jacobs and her ideas",
+          "options": ["ambition", "exclusion", "doctrine", "beauty", "watchfulness", "separation", "cheapness", "enforcement", "variety"],
+          "rows": [
+            "Jacobs's book began from what she saw around her and not from any general {36} about how a city should be arranged. She found that the {37} of activities which planners wished to end was exactly what kept a district alive. Old buildings were important to her because their {38} gave new enterprises a place to start, and safety, she argued, came from the {39} of those who lived and traded in a street.",
+            "Her critics reply that in the districts she defended the long-term result has been the {40} of all but the rich."
+          ],
+          "answers": { "36": "C", "37": "I", "38": "G", "39": "E", "40": "B" }
+        }
+      ]
+    }
+  ]
+}

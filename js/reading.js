@@ -63,7 +63,8 @@
 
   function group(g, p) {
     const lines = instruction(g, p).map(l => `<p>${l}</p>`).join('');
-    return `<section class="group"><div class="group-head"><h3>Questions ${IL.span(g.from, g.to)}</h3>${lines}</div>${BODY[g.type](g)}</section>`;
+    const head = g.from === g.to ? `Question ${g.from}` : `Questions ${IL.span(g.from, g.to)}`;
+    return `<section class="group"><div class="group-head"><h3>${head}</h3>${lines}</div>${BODY[g.type](g)}</section>`;
   }
 
   /* The passage. text(paragraph) gives the words: plain in the exam, with the answers highlighted afterwards.

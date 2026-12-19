@@ -1,0 +1,251 @@
+{
+  "id": 42,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Porcelain: the secret Europe struggled to copy",
+      "paras": [
+        "When Portuguese ships began to bring Chinese porcelain to Europe in the sixteenth century, nothing made in the West could compare with it. The best that European potters could offer was earthenware, which was thick and easily chipped, and which had to be covered with an opaque [[1|glaze]] to hide the coarse clay underneath. Porcelain was white all the way through. It could be made thin enough for light to pass through, and it did not crack when boiling water was poured into it. Its name comes from the Italian word for the cowrie, a sea shell with the same hard, glossy surface.",
+        "In the seventeenth century the Dutch took over the trade and shipped porcelain to Europe by the million. Princes filled whole rooms with it, and it came to be called 'white gold'. How it was made remained a mystery. In fact the recipe, perfected over centuries at Jingdezhen in south-eastern China, called for two ingredients. One was kaolin, a white clay that keeps its [[2|shape]] in the fire. The other was a rock known as china stone, which melts into a kind of natural glass and binds the clay together. Neither is of any use without a kiln that can reach about 1,300 degrees Celsius, far above the heat required for earthenware.",
+        "The first Europeans to come close were the craftsmen of Francesco de' Medici, Grand Duke of Tuscany, who produced a small number of blue-and-white vessels in Florence in the 1570s. They had guessed that porcelain was related to [[3|glass]], and so mixed white clay with the powdered ingredients of the glass-maker. The result, known as soft-paste porcelain, looked convincing, but it proved difficult and costly to fire, and the venture faded after the duke's death in 1587. French factories took up the same idea a century later with greater commercial success, although their wares scratched easily and could not bear sudden heat.",
+        "The true secret was found in Saxony, and by an unlikely route. Its ruler, Augustus the Strong, was one of the most passionate collectors of his age, and described his own appetite for porcelain as [[8|a sickness]]. In 1717 he handed the King of Prussia six hundred of his [[4|soldiers]] in exchange for 151 pieces from China. Such a passion called for a great deal of money, and in 1701 chance had delivered to him a nineteen-year-old apothecary's apprentice, Johann Friedrich Böttger, who had fled from Berlin after boasting that he could turn base metal into gold. Augustus locked him up and ordered him to prove it.",
+        "Years passed without an ounce of gold. Böttger was rescued from this hopeless task by Ehrenfried Walther von Tschirnhaus, a scientist at the Saxon court who had long been trying to make porcelain by melting minerals under large burning [[5|lenses]], and who was now put in charge of the prisoner. Under his direction Böttger turned from gold to clay, testing one mixture after another in furnaces built for the purpose. By 1707 the two men had made a hard red [[6|stoneware]], and in January 1708 a white, translucent body came out of the kiln at last. [[9|Tschirnhaus died later that year]], and how the credit should be divided between them is still disputed.",
+        "In 1710 Augustus founded a royal factory, not in his capital, Dresden, but some distance down the River Elbe in the Albrechtsburg, a [[7|castle]] standing on a rock above the town of Meissen. The place was chosen for security, not convenience. The recipe was treated as a state secret, and the few men who understood the process were each told only a part of it and sworn to silence. Böttger, though he was made head of the works, [[10|remained under guard until 1714]], and died five years later at the age of thirty-seven.",
+        "The precautions soon failed. Skilled workers could be tempted with money, and [[11|within a decade two of them had carried what they knew to Vienna]], where a rival factory was soon selling true porcelain. To set its goods apart from those of its competitors, Meissen began in the 1720s to paint a pair of crossed swords, taken from the Saxon coat of arms, on the base of its wares. The mark, still in use, is one of the oldest trademarks in existence.",
+        "By then the mystery was being dispelled from another direction. François Xavier d'Entrecolles, a French Jesuit missionary who knew Jingdezhen well, sent home two long letters, in 1712 and 1722, [[12|setting out what he had seen in the workshops]] and learned from potters who belonged to his congregation. The letters, which named the two raw materials and described the kilns, were printed and widely read, and they told experimenters throughout Europe what to look for.",
+        "One of their readers was William Cookworthy, a chemist in the English port of Plymouth. English factories at the time made only soft-paste porcelain, [[13|some of it containing the ash of burnt animal bones]]. Guided by the Jesuit's account, Cookworthy searched the south-west of England for the right materials, found both kaolin and china stone in Cornwall, and in 1768 opened the first English factory to make true porcelain. It did not prosper. The lasting English contribution came at the end of the eighteenth century at the Staffordshire works of Josiah Spode, where bone ash was added to Cookworthy's Cornish ingredients. The resulting 'bone china' was white, translucent and exceptionally strong, and it became the standard product of the British industry."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 7,
+          "layout": "notes",
+          "title": "The search for porcelain",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Chinese porcelain in Europe",
+            "- far finer than European earthenware, whose poor material was hidden under a {1}",
+            "- imported first by the Portuguese, then in huge quantities by the Dutch; known as 'white gold'",
+            "- true recipe: china stone plus kaolin, a clay which does not lose its {2} when heated",
+            "# Early European efforts",
+            "- Medici craftsmen in Florence (1570s) assumed that porcelain had much in common with {3}",
+            "- French 'soft-paste' wares sold better but were easily damaged",
+            "# Success in Saxony",
+            "- Augustus the Strong: a collector who once paid for pieces from China with {4}, not cash",
+            "- Böttger: a young prisoner, at first expected to produce gold",
+            "- Tschirnhaus: his earlier experiments on minerals had relied on giant {5}",
+            "- 1707: their first success, a type of {6} that was red; white porcelain followed in 1708",
+            "- 1710: for the sake of secrecy, the royal factory was housed inside a {7} at Meissen"
+          ],
+          "answers": { "1": ["glaze"], "2": ["shape"], "3": ["glass"], "4": ["soldiers"], "5": ["lenses"], "6": ["stoneware"], "7": ["castle"] }
+        },
+        {
+          "type": "tfng",
+          "from": 8,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 8, "text": "Augustus the Strong thought of his love of porcelain as a kind of illness.", "answer": "TRUE" },
+            { "q": 9, "text": "Tschirnhaus lived to see the opening of the royal factory.", "answer": "FALSE" },
+            { "q": 10, "text": "Böttger tried to escape during his years of captivity.", "answer": "NOT GIVEN" },
+            { "q": 11, "text": "A factory in Vienna succeeded with the help of information from former Meissen employees.", "answer": "TRUE" },
+            { "q": 12, "text": "D'Entrecolles wrote his letters at the request of French porcelain manufacturers.", "answer": "NOT GIVEN" },
+            { "q": 13, "text": "Josiah Spode was the first English manufacturer to put bone ash into porcelain.", "answer": "FALSE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The foxes that became tame",
+      "letters": true,
+      "paras": [
+        "Charles Darwin noticed something odd about the animals that live with us. Dogs, pigs, cattle and rabbits were domesticated at different times and for different purposes, yet they share features that their wild relatives lack. Drooping ears, patches of white in the coat, curled tails and shortened muzzles are among them. No farmer can have set out to give a pig a curly tail or a cow a white forehead, since neither is of any use. [[14|Why, then, should the same features turn up again and again?]] For almost a century nobody could say.",
+        "In the 1950s a Russian geneticist, Dmitri Belyaev, proposed an answer. Early farmers, he reasoned, could not have cared about ears or coats. They would have kept and bred the animals that were easiest to handle, and if tameness was all they wanted, then the other features must somehow have come along with it. The way to find out was to domesticate a wild species from the beginning and watch what happened. [[15|It was a risky plan.]] Under the influence of Trofim Lysenko, genetics had been officially condemned in the Soviet Union, and Belyaev had already lost one post on account of his views. He set up his project far from Moscow, at a new institute in Novosibirsk in Siberia, and described it as research into the [[21|physiology]] of animals bred for their fur.",
+        "The species he chose was the silver fox, a dark-coated form of the red fox and a relative of the dog, which was being raised on Soviet fur farms and which generally feared or attacked its keepers. The experiment began in 1959, with a young graduate, Lyudmila Trut, in charge of the daily work, and [[16|its rule was simple]]. From the age of one month each cub was tested: an experimenter would reach slowly towards it with a gloved hand and record whether it snapped, shrank away or came forward. Only the calmest animals, a small minority of each generation, were allowed to become parents; size, colour and everything else were disregarded. Nobody tried to teach the foxes anything, and their dealings with people were kept short, so that whatever changed could be put down to inheritance and not to [[22|experience]].",
+        "[[17|The results came faster than Belyaev had dared to hope.]] In the fourth generation a few cubs wagged their tails when a person approached; soon afterwards some were whimpering for attention and licking their keepers' hands, and by the end of the century most of the population behaved in this way. What nobody had asked for was a change in the animals' bodies. White patches appeared in the dark fur, typically as a star on the forehead. Some foxes had ears that stayed folded long after cubhood, others a tail that curled over the back, and later generations had a shorter, broader [[23|snout]]. Even the strictly annual breeding season began to lengthen.",
+        "Why should a fox chosen for calmness acquire a white star? [[18|Part of the answer lies in body chemistry.]] The tame foxes had far lower levels of stress hormones in the blood than ordinary farm foxes, and Belyaev suspected that selecting for behaviour had disturbed the hormonal systems which regulate an animal's development. In 2014 three scientists offered a more precise suggestion. In every vertebrate embryo, a group of [[24|cells]] known as the neural crest migrates through the body to form, among other things, the pigment of the skin, much of the face and part of the adrenal glands, which govern the response to stress. Choosing calm animals, they argued, means choosing those in which this group is slightly reduced, so that paler coats and smaller jaws follow automatically. The idea is attractive, though it has yet to be confirmed.",
+        "[[19|Not everyone accepts the standard account of the experiment.]] In 2019 the biologist Kathryn Lord and her colleagues pointed out that Belyaev's foxes were not truly wild. They were descended, the critics showed, from animals first farmed on Prince Edward Island in Canada in the late nineteenth century, [[25|so their ancestors had been living in cages, and had been bred selectively, for many generations before 1959]]; white markings, they added, had been recorded in Canadian farm foxes long before the experiment. The critics also examined the list of features said to accompany domestication and found that [[26|they appear far less consistently from one species to the next than is usually claimed]]. They accept that the Russian foxes grew steadily tamer, but they doubt that there is a single 'syndrome' to be explained.",
+        "By then the project had survived a more practical threat. Belyaev died in 1985, and Trut took over the experiment. In the 1990s, after the collapse of the Soviet Union, [[20|the institute's funds dried up and the number of foxes had to be cut drastically]]; Trut appealed to scientists abroad, and some tame animals were sold as pets. The work was saved, and it has since found a new purpose. Alongside the tame foxes, the institute had bred a second line chosen for aggression, and in 2018 the fox genome was read in full, allowing the two lines to be compared gene by gene. More than sixty years after it began, the experiment is still producing results."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "Quick results, some of them unplanned",
+            "The origins of fur farming in Canada",
+            "A resemblance that seemed to have no cause",
+            "Doubts about what the experiment proves",
+            "How the animals were tested and selected",
+            "A scientist dismissed for his beliefs",
+            "Two attempts to explain why appearance follows temperament",
+            "Hard times survived and a new line of inquiry",
+            "A bold proposal in a hostile climate"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iii" },
+            { "q": 15, "text": "Paragraph B", "answer": "ix" },
+            { "q": 16, "text": "Paragraph C", "answer": "v" },
+            { "q": 17, "text": "Paragraph D", "answer": "i" },
+            { "q": 18, "text": "Paragraph E", "answer": "vii" },
+            { "q": 19, "text": "Paragraph F", "answer": "iv" },
+            { "q": 20, "text": "Paragraph G", "answer": "viii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "layout": "notes",
+          "title": "Belyaev's fox experiment",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Setting up",
+            "- officially presented as a study of the {21} of fur animals, since genetics was out of favour",
+            "# Method",
+            "- cubs graded on their response to a human hand; only the tamest bred",
+            "- little human contact, so that {22} could be ruled out as the cause of any change",
+            "# What changed",
+            "- behaviour: tail-wagging within four generations",
+            "- appearance: white marks, drooping ears and, later on, a {23} that was shorter and wider",
+            "# A 2014 explanation",
+            "- tame animals may have slightly fewer of the {24} that spread through the embryo and shape glands, colouring and face"
+          ],
+          "answers": { "21": ["physiology"], "22": ["experience"], "23": ["snout"], "24": ["cells"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO objections raised by Kathryn Lord and her colleagues are reported in the passage?",
+          "options": [
+            "The foxes were calm only because they had grown used to their keepers.",
+            "The animals with which the experiment started were not genuinely wild.",
+            "Too few foxes were allowed to breed for the results to be trusted.",
+            "The features said to go with domestication vary more between species than is claimed.",
+            "The foxes did not become tame as rapidly as was claimed."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Does language shape thought?",
+      "paras": [
+        "The belief that people who speak differently must think differently is an old one, but in the twentieth century it became attached to two Americans: the linguist Edward Sapir and his student Benjamin Lee Whorf. Whorf, a fire-insurance inspector who studied languages in his spare time, argued that the grammar of our mother tongue lays down the lines along which we analyse the world. The idea has been hailed as a revolution and dismissed as nonsense. [[27|Both verdicts, I shall argue, are mistaken.]]",
+        "Whorf's most famous evidence concerned the Hopi of Arizona. Their language, he reported, had no words or grammatical forms referring to time, and he concluded that its speakers did not picture time as Europeans do. Most of his information came from a single speaker living in New York, and a detailed study of Hopi published by Ekkehart Malotki in 1983 recorded words for days, months and seasons. [[28|The deeper fault, though, lay in the reasoning. Whorf never examined how any Hopi actually thought]]; he deduced it from the grammar, and then offered the grammar as proof.",
+        "A similar carelessness marks the best-known illustration of the theory, the belief that the Eskimo languages have hundreds of words for snow. The anthropologist Franz Boas had mentioned four in 1911; Whorf raised the figure, and later writers raised it again without troubling to check. The linguist Geoffrey Pullum, who called the whole affair a hoax, added an objection which seems to me decisive. Even a long list would prove nothing: [[29|printers have many names for typefaces, and nobody supposes that their minds are unusual]].",
+        "By the 1970s most linguists had turned against Whorf altogether. Brent Berlin and Paul Kay had shown in 1969 that colour vocabularies follow a common pattern: a language with only three colour words will have words for black, white and red. The strong form of the theory, according to which whatever cannot be said cannot be thought, was abandoned, and rightly: if it were true, no one could ever feel that words had failed them. [[30|Unfortunately the weaker claim, that language influences thought, was thrown out with it]], and for a generation hardly anyone thought it worth testing.",
+        "The revival came from experiments that measured thinking directly. Russian has no single word for blue: speakers must choose between a term for lighter shades and one for darker. In 2007 Jonathan Winawer and his colleagues asked Russian and English speakers which of two blue squares matched a third. [[37|The Russians were quicker]] when the two shades fell on opposite sides of their verbal boundary than when both lay on the same side; English speakers showed no such difference. [[31|Tellingly, the advantage vanished when the Russians had to repeat a string of numbers to themselves]], which suggests that words were at work in what looked like pure perception. The effect is genuine, but it amounts to a fraction of a second, and [[32|nobody should conclude that Russians see a different sky]].",
+        "Space provides a more striking case. The Kuuk Thaayorre, an Aboriginal people of northern Australia studied by Lera Boroditsky and Alice Gaby, do not describe positions with words like left and right. Everything is located by the points of the compass, so that a cup stands to the south-east of a plate, and a speaker who loses track of north can hardly speak at all. They do not lose track: [[38|even indoors they can point north at once]], which few Europeans can do. Asked to lay out pictures of a man at different ages, [[33|they arranged them from east to west]], whichever way they were facing. Life in open country may explain part of this skill, but it is the language that demands it of every child.",
+        "Number is the case most often overstated. The Pirahã of the Brazilian Amazon have no words for exact numbers, and in 2004 Peter Gordon reported that they could not reliably copy a row of more than three objects; without number words, it seemed, there could be no exact numbers in the mind. A team led by Michael Frank repeated the tests in 2008 and found something subtler. While the objects stayed in view, [[39|the Pirahã matched them almost without error]]. They went wrong chiefly when the row was hidden and [[40|its size had to be carried in the head]]. [[34|Number words, then, are a tool for remembering quantities, an invention like writing]], and not the source of the idea of quantity.",
+        "The linguist Roman Jakobson put the matter best when he remarked that languages differ in what they must convey, not in what they may. [[35|Anything can be said in any language, at greater or lesser length.]] But each language obliges its speakers to mention certain things whenever they speak: in English, when an action took place; in German, whether a neighbour is a man or a woman; in Kuuk Thaayorre, where north lies. A demand repeated thousands of times a day becomes a habit of attention, and it would be strange if such habits left no trace.",
+        "Language, then, is neither a prison for thought nor merely its clothing. It is a set of habits which nudge attention and help us to remember, and whose effects can be measured. Most of those found so far are small, and [[36|journalists who announce that our language decides what we are able to see are repeating Whorf's mistake]]. The question worth asking is no longer whether language shapes thought, but where, and by how much."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What is the writer's purpose in the first paragraph?",
+              "options": [
+                "to show that Whorf lacked the training needed to study language",
+                "to explain how Sapir's name came to be linked with Whorf's",
+                "to indicate that neither the admirers nor the opponents of an idea are right",
+                "to trace a modern theory back to its earliest origins"
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "According to the writer, what was the most serious weakness in Whorf's work on Hopi?",
+              "options": [
+                "He based conclusions about thinking on nothing more than the language itself.",
+                "He collected his material from only one member of the community.",
+                "He was unaware of how many expressions of time the language contained.",
+                "He assumed that all Europeans picture time in the same way."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "The writer refers to printers in order to make the point that",
+              "options": [
+                "writers on language often fail to verify what they repeat.",
+                "the number of Eskimo words for snow was greatly overstated.",
+                "Pullum's objection applies only to technical subjects.",
+                "a rich vocabulary in one field reveals an occupation, not a different kind of mind."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "What does the writer say about the period that followed Berlin and Kay's study?",
+              "options": [
+                "Linguists came to believe that every language has the same number of colour words.",
+                "A reasonable idea was rejected together with an unreasonable one.",
+                "The strong form of the theory survived because it could not be tested.",
+                "New evidence showed that people can think only what they can say."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 31,
+              "stem": "What does the writer find significant about the part of the Russian experiment that involved numbers?",
+              "options": [
+                "It showed that Russian speakers are better at remembering figures.",
+                "It proved that telling colours apart is purely a matter of perception.",
+                "It indicated that language was contributing to the Russians' performance.",
+                "It revealed that English speakers were affected in the same way."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 32,
+              "text": "The Russian experiment indicates that speakers of different languages see colours in fundamentally different ways.",
+              "answer": "NO"
+            },
+            { "q": 33, "text": "Boroditsky and Gaby expected the pictures to be laid out from east to west.", "answer": "NOT GIVEN" },
+            {
+              "q": 34,
+              "text": "Number words should be seen as a device created by people, not as the origin of numerical thinking.",
+              "answer": "YES"
+            },
+            { "q": 35, "text": "There are ideas that can be put into words in some languages but not in others.", "answer": "NO" },
+            { "q": 36, "text": "Some reports in the media claim too much for the power of language.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "Three modern experiments",
+          "options": ["imagination", "speed", "confidence", "memory", "direction", "vision", "accuracy", "distance"],
+          "rows": [
+            "In a test using coloured squares, Russian speakers gained in {37} whenever the two shades had different names in their language, which was not true of English speakers. The Kuuk Thaayorre, who locate everything by the compass, have a sense of {38} that few Europeans can equal, and it even decides how they set out pictures of a person's life.",
+            "Among the Pirahã, whose language has no number words, {39} in matching objects was very high as long as the objects could be seen. Mistakes became common only when the objects were covered up and the task therefore depended on {40}."
+          ],
+          "answers": { "37": "B", "38": "E", "39": "G", "40": "D" }
+        }
+      ]
+    }
+  ]
+}

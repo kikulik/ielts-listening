@@ -1,0 +1,233 @@
+{
+  "id": 43,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The coelacanth: a fish back from the dead",
+      "paras": [
+        "Among the fossil fishes that nineteenth-century geologists chipped out of ancient rocks was a group with oddly fleshy fins, which they named coelacanths. The oldest were about 400 million years old, and the trail appeared to end some 66 million years ago, at roughly the time when the dinosaurs disappeared. As nobody had ever reported a living one, [[1|zoologists took it for granted that the whole group had died out]]. Just before Christmas in 1938, a single fish proved them wrong.",
+        "Marjorie Courtenay-Latimer was the curator of the small museum at East London, a port in South Africa. [[2|She had let the crews of the local trawlers know that she wished to see anything out of the ordinary that came up in their nets]], and on 22 December she was called to the docks to look over the catch of Captain Hendrik Goosen. On the deck lay a heap of sharks and rays, and [[3|from beneath them a blue fin was sticking out]]. She uncovered a creature about one and a half metres long, pale blue with silvery flecks, whose fins stood out from its body on stalks like stumpy limbs.",
+        "Getting the fish to the museum meant [[4|arguing with a taxi driver who had no wish to carry it]]; keeping it was harder, for in the midsummer heat neither the town mortuary nor a cold store would take it in. Courtenay-Latimer sent a rough sketch to J. L. B. Smith, a lecturer in chemistry who had made himself an authority on South African fishes. [[5|The drawing at once put him in mind of the fossil coelacanths.]] By then Courtenay-Latimer had sent the fish to a [[7|taxidermist]], who mounted the skin and threw away the decaying internal organs. When Smith arrived in February 1939, a glance was enough to confirm his guess. He named the fish Latimeria chalumnae, after its finder and the Chalumna River, near which it had been netted.",
+        "What Smith wanted now was a second fish with its organs intact. He had leaflets printed in English, French and Portuguese, [[6|promising a reward of £100]], and arranged for them to be handed out along the coast of East Africa. For years nothing came of them. Then, in December 1952, fourteen years after the first catch, Eric Hunt, a trader who sailed his schooner among the Comoro Islands, north-west of Madagascar, cabled that a fisherman there had caught one. Smith, afraid that it would rot before he could arrive by sea, appealed to the Prime Minister of South Africa, who lent him a military [[8|aircraft]] to fetch it. The islanders had long known the fish, and thought its oily flesh hardly worth eating.",
+        "Dissection showed why the fossils had aroused such interest. The paired fins are carried on fleshy stalks with bones inside them, and it was from fishes of this kind that the first four-legged land animals arose. Where most fishes have a backbone of separate bones, the coelacanth has a tough, hollow [[9|tube]] filled with oily fluid. Its name, given to one of the fossils in the 1830s, means 'hollow spine', although it referred to the hollow rays of the fossil's tail fin. A joint running across the skull lets the front of the head tilt upwards as the jaws open.",
+        "How the fish reproduced took longer to settle. Females had been caught carrying eggs the size of oranges, and many biologists assumed that these were laid and left to hatch. Then, in [[10|1975]], a female that had lain for years in a museum in New York was cut open and found to contain five well-grown young. The coelacanth, it turned out, gives birth to live offspring.",
+        "Nobody had yet watched a healthy coelacanth, for fish hauled up from the depths soon died. In 1987 the German biologist Hans Fricke went down in a small submersible off the Comoros and became the first to film them in their own surroundings, some 200 metres below the surface. Smith, who had nicknamed the animal 'Old Fourlegs', had pictured it walking over the seabed. Fricke saw nothing of the kind: the fish hung in the water and drifted with the current. Later dives showed that they spend the day crowded together in [[11|caves]] in the islands' steep volcanic slopes and emerge after dark to feed. As the white marks on each individual form a pattern of their own, the fish could be counted, and off the largest island there proved to be only a few hundred.",
+        "For decades the Comoros were assumed to be the coelacanth's only home, and the first fish a stray carried south by the current. Then, in 1997, an American marine biologist, Mark Erdmann, was spending his [[12|honeymoon]] in Indonesia when he and his wife noticed one being wheeled on a cart through the fish market at Manado, on the island of Sulawesi, about 10,000 kilometres east of the Comoros. He photographed it but did not buy it. The following year a local fisherman brought him another, still alive. It was [[13|brown]], not blue, and genetic tests later showed it to be a separate species.",
+        "The coelacanth is often called a living fossil, though the label misleads, since neither living species is identical with any known from the rocks. What is certain is that it is rare. It grows slowly and breeds late, and although nobody sets out to catch it, fish continue to die on lines and in nets meant for other species. The African species is now classed as critically endangered."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Before 1938, some scientists suspected that coelacanths might still be alive.", "answer": "FALSE" },
+            { "q": 2, "text": "Courtenay-Latimer had asked fishermen to show her unusual things that they caught.", "answer": "TRUE" },
+            { "q": 3, "text": "The strange fish was lying on top of the rest of Goosen's catch.", "answer": "FALSE" },
+            { "q": 4, "text": "The taxi driver charged Courtenay-Latimer extra for transporting the fish.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "It was a picture that first suggested to Smith what kind of fish had been found.", "answer": "TRUE" },
+            { "q": 6, "text": "The fisherman who caught the second coelacanth was given the £100 that Smith had offered.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 13,
+          "layout": "notes",
+          "title": "The coelacanth: what was learned, and how",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# The first specimen, 1938",
+            "- the inside of the fish was lost: only its skin was kept, prepared by a {7}",
+            "# The second specimen, 1952",
+            "- found in the Comoro Islands, where people did not think it good to eat",
+            "- Smith was able to fetch it in time only by means of a borrowed {8}",
+            "# The body",
+            "- no backbone of the usual kind: a {9} with liquid inside does the same job",
+            "# Breeding and behaviour",
+            "- in {10} a museum specimen proved that females do not lay their eggs",
+            "- Fricke's film: the fish do not walk on the bottom as Smith expected",
+            "- the fish gather in {11} until night falls",
+            "# A second species",
+            "- first seen in a market in Indonesia by a scientist who was on his {12}",
+            "- can be told from the African fish because it is {13}"
+          ],
+          "answers": { "7": ["taxidermist"], "8": ["aircraft"], "9": ["tube"], "10": ["1975"], "11": ["caves"], "12": ["honeymoon"], "13": ["brown"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The hole in the sky",
+      "letters": true,
+      "paras": [
+        "In the 1920s a refrigerator could be a dangerous thing to own. The gases then used for cooling were poisonous or inflammable, and leaks had caused a number of deaths. Thomas Midgley, a researcher working for General Motors, was asked to find something safer, and by 1930 he had produced a family of compounds of chlorine, fluorine and carbon that seemed ideal. [[15|Before an audience of fellow chemists, Midgley breathed in a lungful of the vapour and gently blew out a candle with it]]: the gas would neither poison nor burn. The chlorofluorocarbons, or CFCs, were also cheap, and they reacted with almost nothing. Within forty years they were cooling refrigerators and air conditioners and driving the contents out of spray cans.",
+        "That these gases were going somewhere became clear through the work of the British scientist James Lovelock. He had invented a detector able to pick out the faintest trace of certain chemicals, and in the early 1970s he took it on a research ship sailing from Britain to Antarctica. CFCs were present in every sample of air he collected on the way. [[21|Lovelock saw in this no cause for alarm]]: the quantities were minute and the gases inert. It was an American chemist, Sherwood Rowland, who on hearing of the measurements [[19|asked what would finally become of a gas that nothing on the ground could destroy]].",
+        "With Mario Molina, a young Mexican colleague, Rowland worked out the answer, which they published in 1974. Nothing in the lower atmosphere breaks CFCs down, so they drift slowly upwards into the stratosphere. There lies most of the world's ozone, a form of oxygen that serves as a shield against the Sun's ultraviolet radiation. At that height the same radiation is strong enough to tear a CFC molecule apart, setting free atoms of [[23|chlorine]]. Each of these can break up a molecule of ozone and emerge from the reaction unchanged, ready to attack another: it is a [[24|catalyst]], and a single atom may destroy many thousands of ozone molecules. If production went on rising, the two men warned, the layer would be seriously thinned, and more ultraviolet light would reach the ground, bringing more skin cancer with it.",
+        "The manufacturers were not persuaded. The theory, they pointed out, rested on calculation; nobody had measured any loss of ozone, and a large industry should not be closed down on the strength of a hypothesis. Rowland gave up much of his time over the following years to [[22|putting the case before politicians, journalists and anyone else who would listen]]. The public moved first: [[17|in the United States sales of aerosol sprays fell sharply well before the government banned CFCs as propellants in 1978]]. Other uses continued, however, and by the early 1980s revised calculations suggested that the eventual loss of ozone would be smaller than first feared, and the subject slipped from the headlines.",
+        "It returned in 1985. Since 1957 British scientists had measured the ozone above the research station at Halley Bay, and Joe Farman, of the British Antarctic Survey, noticed that the figures for October, the southern spring, were falling year after year. [[18|He at first suspected that his ageing instrument was at fault]], and it was several years before he was confident enough to publish. In May 1985 he and two colleagues reported that springtime ozone above the station was about a third lower than it had been in the 1960s. An American satellite had been recording the same collapse, but [[14|its computers had been programmed to treat any reading so low as a probable error, and the figures had been set aside]]. The loss was far greater than Molina and Rowland had predicted, and it was confined to one season and one remote corner of the globe.",
+        "The explanation came largely from Susan Solomon, an American chemist who, at the age of thirty, led an expedition to Antarctica in 1986. She had suggested that the key lay in the extreme cold. During the polar winter a belt of strong winds seals off the air above the continent, which, in months of darkness, grows cold enough for thin [[25|clouds]] to form in a region normally far too dry for them. On the ice particles in them, reactions take place that cannot happen in the open air, turning the stable compounds in which most chlorine is locked up into a form that sunlight splits with ease. When the Sun reappears in spring, the chlorine is released and the ozone is destroyed within weeks. [[20|Solomon's measurements, and those made from an aircraft flown into the hole a year later, bore her out]]: where active chlorine was most abundant, the ozone had gone.",
+        "Governments did not wait for the final proof. In September 1987, in Montreal, they agreed to cut the production of CFCs by half, and later amendments turned the cut into a complete ban. The Montreal Protocol has since been ratified by every member of the United Nations, and in 1995 Molina and Rowland shared a Nobel Prize. The gases already released linger in the air for [[26|decades]], however, and [[16|the hole is not expected to close for good until the second half of this century]]. Nor is that the end of the story: the compounds that eventually took the place of CFCs do no harm to ozone but are powerful greenhouse gases, and in 2016 the treaty was extended to limit them as well."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 17,
+          "items": [
+            { "q": 14, "text": "the reason why some correct measurements were at first treated as mistakes", "answer": "E" },
+            { "q": 15, "text": "an account of a demonstration intended to show that a substance was harmless", "answer": "A" },
+            { "q": 16, "text": "a forecast of when a problem is likely to be over", "answer": "G" },
+            { "q": 17, "text": "evidence that ordinary people changed their habits before they were obliged to", "answer": "D" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 18,
+          "to": 22,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 18–22) and the list of scientists below. Match each statement with the correct scientist, A–D.",
+          "boxTitle": "List of Scientists",
+          "options": ["James Lovelock", "Sherwood Rowland", "Joe Farman", "Susan Solomon"],
+          "items": [
+            { "q": 18, "text": "This scientist doubted for a time whether a measuring device was working properly.", "answer": "C" },
+            { "q": 19, "text": "This scientist wanted to know where a long-lasting substance would eventually end up.", "answer": "B" },
+            {
+              "q": 20,
+              "text": "This scientist's account of why the damage was concentrated in one region was confirmed by observation.",
+              "answer": "D"
+            },
+            { "q": 21, "text": "This scientist found a substance to be widespread but did not regard the fact as a danger.", "answer": "A" },
+            { "q": 22, "text": "This scientist devoted a great deal of effort to convincing people outside science.", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 23,
+          "to": 26,
+          "layout": "summary",
+          "title": "How CFCs destroy ozone",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "According to the theory published in 1974, CFCs survive long enough to rise into the stratosphere, where radiation from the Sun breaks them up and they give off {23}. This is not used up when it attacks ozone. It therefore acts as a {24}, so that a very small quantity can do a great deal of harm.",
+            "The far heavier losses above Antarctica have a further cause. In winter the air there is cut off and becomes so cold that {25} appear, although the stratosphere is usually too dry for them, and what happens in these prepares the way for rapid destruction when the Sun comes back. The making of CFCs has been banned, but those already in the atmosphere will take {26} to disappear, and the hole has not yet closed."
+          ],
+          "answers": { "23": ["chlorine"], "24": ["catalyst"], "25": ["clouds"], "26": ["decades"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Why did the Neanderthals disappear?",
+      "paras": [
+        "For hundreds of thousands of years the Neanderthals had Europe and western Asia largely to themselves. Heavily built, with brains at least as large as ours, they made stone tools, controlled fire and lived through several ice ages. Then, about 40,000 years ago, they vanish from the archaeological record, only a few thousand years after modern humans began to spread across Europe from Africa. The coincidence long seemed to explain itself: a slow-witted people had been pushed aside by a cleverer one. [[37|Hardly any specialist would now put it so simply]], and the explanations offered instead are worth weighing one by one.",
+        "The first matter to settle is one of timing. Radiocarbon dating is close to its limit at such an age, since a trace of later contamination can make a bone seem thousands of years younger than it is. In 2014 Thomas Higham, of the University of Oxford, and a large team published new dates for material from forty sites between Spain and Russia, obtained by methods that strip such contamination out. [[28|Several finds that had been taken as proof of late survival turned out to be older than had been thought.]] The Neanderthals, Higham concluded, were gone from Europe by about 40,000 years ago, and [[32|for between roughly 2,600 and 5,400 years before that they had shared the continent with the newcomers]]. Whatever happened was no sudden conquest.",
+        "The most familiar explanation is competition. Paul Mellars, of the University of Cambridge, compared the archaeological sites of south-western France from just before and just after the newcomers arrived: their number, their extent, and the quantities of stone tools and animal bones they contained. He concluded in 2011 that [[31|modern humans had outnumbered the Neanderthals of the region by about ten to one]]. Numbers of that order, he argued, together with better hunting weapons, would have won the incomers the best territory. There is little sign of fighting in the record, and [[38|none is needed]]: a slightly lower rate of survival, kept up over many generations, would be enough.",
+        "Clive Finlayson, who has excavated for many years in Gibraltar, will have none of this. The period, he points out, was one of extraordinary instability, in which conditions could swing from mild to bitterly cold [[33|within a single human lifetime]]. The Neanderthals' heavy bodies suited them to ambushing prey at close quarters among trees; [[27|as cold, dry phases turned woodland into open plain, that way of hunting ceased to work]], whereas the lighter-built newcomers happened to be fitted for the new conditions. On this view the Neanderthals were already dwindling before they met anyone. Gibraltar, Finlayson believes, was among their last refuges, occupied until perhaps 28,000 years ago, though the newer dating methods have not borne out so late a figure.",
+        "A third possibility is that the Neanderthals never entirely disappeared. In 1998 the skeleton of a child was found in Portugal, and the archaeologist João Zilhão saw in its mixture of features proof that the two populations had interbred, and that [[29|the Neanderthals had been absorbed rather than wiped out]]. Many of his colleagues were unconvinced. Then, in 2010, a team led by Svante Pääbo published a draft of the Neanderthal genome, and it emerged that everyone whose ancestors lived outside Africa carries a small percentage of Neanderthal DNA. [[34|Zilhão had been right about the mixing.]] [[39|Whether absorption explains the disappearance is another matter: a people may leave a few of its genes behind and vanish all the same.]]",
+        "The fourth explanation requires no outside cause at all. Genetic evidence indicates that the Neanderthals were never numerous: probably a few tens of thousands at most, scattered in small bands from the Atlantic to Siberia. [[35|The genome of one woman from a Siberian cave shows that her parents were as closely related as half-brother and half-sister.]] In 2019 a team led by Krist Vaesen used computer models to follow such populations over thousands of years. Inbreeding, the difficulty of finding a mate when groups are far apart, and chance variation in births and deaths [[30|proved capable of bringing about extinction within 10,000 years, with neither a rival nor a change of climate to help]].",
+        "Other suggestions have been made. The newcomers may have carried diseases from the tropics against which the Neanderthals had no defence, an idea that is reasonable enough but, since such infections leave no mark on bone, [[36|almost impossible to test]]. A vast volcanic eruption near what is now Naples, about 40,000 years ago, has also been blamed, yet the Neanderthals had come through long periods of bitter cold before.",
+        "The search for a single cause is, I think, mistaken. These accounts are usually presented as rivals, but they fit together rather well. A population that was small and thinly spread was always at risk; an unstable climate squeezed it further; and into its shrinking territory came a more numerous people who hunted the same animals, sheltered in the same caves and took in some of the survivors. [[40|The Neanderthals might have recovered from any one of these pressures, as they had recovered from earlier cold spells. They did not recover from all of them at once.]] What has changed most is the question itself: we no longer ask what was wrong with the Neanderthals, but what combination of circumstances could bring so durable a people to an end."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "features",
+          "from": 27,
+          "to": 32,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 27–32) and the list of researchers below. Match each statement with the correct researcher, A–E.",
+          "boxTitle": "List of Researchers",
+          "options": ["Thomas Higham", "Paul Mellars", "Clive Finlayson", "João Zilhão", "Krist Vaesen"],
+          "items": [
+            {
+              "q": 27,
+              "text": "The Neanderthals' way of obtaining food was unsuited to the kind of country that took the place of forest.",
+              "answer": "C"
+            },
+            { "q": 28, "text": "Some Neanderthal remains are not as recent as they were once believed to be.", "answer": "A" },
+            { "q": 29, "text": "The Neanderthals were taken into another population and were not destroyed by it.", "answer": "D" },
+            { "q": 30, "text": "A population like that of the Neanderthals could have died out without any pressure from outside.", "answer": "E" },
+            { "q": 31, "text": "In one part of Europe the newcomers were far more numerous than the people already living there.", "answer": "B" },
+            { "q": 32, "text": "Neanderthals and modern humans lived in Europe at the same time for several thousand years.", "answer": "A" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 33,
+          "to": 36,
+          "options": [
+            "has been undermined by improved methods of dating.",
+            "indicated that members of the same family had had a child together.",
+            "could change completely in the course of one person's life.",
+            "led most specialists to give up the idea of competition.",
+            "showed that a disputed reading of earlier evidence had been correct.",
+            "is very difficult to check against physical remains."
+          ],
+          "items": [
+            { "q": 33, "text": "The climate of the period in which the Neanderthals disappeared", "answer": "C" },
+            { "q": 34, "text": "The draft genome published in 2010", "answer": "E" },
+            { "q": 35, "text": "The DNA of a woman found in Siberia", "answer": "B" },
+            { "q": 36, "text": "The suggestion that new diseases were responsible", "answer": "F" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 37,
+          "to": 40,
+          "items": [
+            {
+              "q": 37,
+              "stem": "What does the writer say in the first paragraph about the idea that the Neanderthals gave way to more intelligent people?",
+              "options": [
+                "It rested on the mistaken belief that their brains were small.",
+                "Experts no longer accept it in the plain form it once took.",
+                "It overlooks the fact that the two peoples never met.",
+                "It was put forward because nothing was known about when they died out."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 38,
+              "stem": "What point does the writer make about fighting between Neanderthals and modern humans?",
+              "options": [
+                "Traces of it will probably be found as more sites are excavated.",
+                "It is likely to have occurred where numbers were most unequal.",
+                "The Neanderthals could have been displaced without it.",
+                "Mellars regarded it as the chief cause of their decline."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 39,
+              "stem": "What is the writer's opinion of absorption as an explanation?",
+              "options": [
+                "The genetic evidence for it is too weak to be relied on.",
+                "It must have been the main reason why the Neanderthals vanished.",
+                "It was proposed only after the genome had been published.",
+                "There was some mixing, but that may not explain why they vanished."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 40,
+              "stem": "Which of the following best expresses the writer's overall view?",
+              "options": [
+                "Several pressures acting together put an end to a population that could have survived each one alone.",
+                "The arrival of modern humans is the only explanation that the evidence supports.",
+                "The question cannot be answered until many more genomes have been studied.",
+                "The Neanderthals should be thought of as having merged with us, not as having died out."
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

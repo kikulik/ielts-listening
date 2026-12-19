@@ -1,0 +1,234 @@
+{
+  "id": 50,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Coffee: from forest shrub to coffee house",
+      "paras": [
+        "Most of the world's coffee comes from a single species, Coffea arabica, which still grows wild as a shrub in the highland forests of south-west Ethiopia. What is roasted and ground is not, strictly speaking, a bean at all but a seed: two of them normally lie side by side inside each small red fruit, which growers call a [[1|cherry]]. Nor did the caffeine for which the plant is prized develop for the benefit of human beings. It is a chemical defence, poisonous to many of the [[2|insects]] that would otherwise feed on the leaves.",
+        "Nobody knows when people first discovered what the plant could do. The story usually told is that of Kaldi, an Ethiopian goatherd who noticed that his animals became unusually lively after eating the fruit of a certain bush. In its familiar form, the tale has him carrying some of the fruit to a nearby monastery, whose [[3|monks]] found that a drink made from it kept them awake during evening prayers. It is a charming story, but it first appeared in writing in Rome in the seventeenth century, long after coffee had become an everyday drink, and historians treat it as a legend.",
+        "The earliest reliable evidence comes from the other side of the Red Sea. By the middle of the fifteenth century, Sufi religious communities in Yemen were drinking coffee to stay alert during their night-time devotions. The Arabic name they gave it, qahwa, was not a new word, for according to early Arab dictionary-makers it had once been applied to [[4|wine]]. From the religious houses the habit spread to the population at large, and the beans were shipped from the port of Mocha, a name that coffee drinkers still use.",
+        "In the early sixteenth century coffee houses appeared in Mecca and Cairo, and by the 1550s they had reached Constantinople, the Ottoman capital. They offered a new kind of public space, where men of different ranks sat together to play chess, to listen to storytellers and, above all, to talk. It was the talk that troubled those in power. In 1511 the governor of Mecca, convinced that such places bred gossip and dissent, closed them down and had the drink itself declared intoxicating, and therefore forbidden. The prohibition did not last: it was soon overruled by the [[5|sultan]] in Cairo, to whom the governor answered.",
+        "For a long time Yemen was the world's only exporter, and it meant to remain so. [[8|Taking a living plant out of the country was forbidden]], and the beans sold to foreign merchants are said to have been dipped in boiling water first, so that none could ever be made to sprout. The monopoly was broken all the same. The Dutch succeeded in obtaining plants, and by about 1700 they were raising coffee on the island of Java. In 1714 the city of Amsterdam presented a young tree from its botanical garden to Louis XIV of France, who had it kept in a [[6|greenhouse]] in Paris.",
+        "It was from Paris, by his own account, that a French officer named Gabriel de Clieu obtained the seedling which he carried across the Atlantic to the Caribbean island of Martinique in the 1720s. Writing many years afterwards, he described a voyage on which drinking [[7|water]] ran so short that it had to be rationed, and claimed to have shared his own small allowance with the plant. [[9|His was not the first coffee tree in the Americas, since the Dutch were already growing the crop in their colony of Surinam]], but it flourished, and cultivation spread through the French Caribbean. In 1727 coffee reached Brazil, which in the nineteenth century became the largest producer in the world, a position it still holds.",
+        "Europeans, meanwhile, had learned to drink coffee as well as to grow it. Venetian merchants, who traded with the Ottoman Empire, were importing it by the early seventeenth century. England's first coffee house opened in Oxford in about 1650, and London's followed two years later, when [[10|Pasqua Rosée, the servant of an English merchant who had traded at the Ottoman port of Smyrna, set up business in the commercial heart of the city]]. Within a few decades the capital had several hundred coffee houses.",
+        "What these establishments sold was not only coffee. [[11|For a penny, a customer received a cup and, with it, the right to read the newspapers lying on the tables]] and to join in the conversation, whatever his position in society; hence their nickname, the 'penny universities'. Some became places of business. At Edward Lloyd's coffee house, near the Thames, ships' captains, shipowners and merchants gathered to exchange news and to find people willing to insure a vessel or its cargo, and out of these meetings grew Lloyd's of London, the insurance market that still bears his name.",
+        "Such freedom of discussion did not please everyone. Charles II suspected the coffee houses of spreading false reports and encouraging criticism of his government, and at the end of 1675 he issued a proclamation ordering them to close. [[12|The outcry was so great that the order was withdrawn]] before it was due to take effect. It was not a king, in the end, but a rival drink that brought the age of the English coffee house to a close. During the eighteenth century, [[13|tea, imported in ever greater quantities by the East India Company and easier to prepare at home]], took coffee's place in the nation's affections."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 7,
+          "layout": "notes",
+          "title": "The early history of coffee",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The plant",
+            "- a shrub of Ethiopia's upland forests; each fruit (known as a {1}) holds a pair of seeds",
+            "- caffeine: the plant's natural protection against {2}",
+            "# The first drinkers",
+            "- legend: Kaldi the goatherd takes some fruit to a religious house, where {3} use it to stay awake",
+            "- 15th-century Yemen: drunk by Sufis; its Arabic name had previously meant {4}",
+            "- 1511: coffee houses in Mecca shut, a decision soon reversed by the {5}",
+            "# Beyond Arabia",
+            "- 1714: a tree from Amsterdam, a gift to Louis XIV, is housed in a {6}",
+            "- 1720s: de Clieu's voyage to Martinique, on which he goes short of {7} to keep a seedling alive"
+          ],
+          "answers": { "1": ["cherry"], "2": ["insects"], "3": ["monks"], "4": ["wine"], "5": ["sultan"], "6": ["greenhouse"], "7": ["water"] }
+        },
+        {
+          "type": "tfng",
+          "from": 8,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 8, "text": "Yemen tried to stop coffee from being cultivated in other countries.", "answer": "TRUE" },
+            { "q": 9, "text": "The seedling carried by de Clieu was the first coffee plant to be grown in the Americas.", "answer": "FALSE" },
+            { "q": 10, "text": "Pasqua Rosée went on to open several more coffee houses in London.", "answer": "NOT GIVEN" },
+            { "q": 11, "text": "Customers in London's coffee houses had to pay extra if they wished to read the newspapers.", "answer": "FALSE" },
+            { "q": 12, "text": "Charles II abandoned his attempt to shut the coffee houses because of public protest.", "answer": "TRUE" },
+            { "q": 13, "text": "By the eighteenth century, tea was cheaper than coffee in Britain.", "answer": "NOT GIVEN" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Cracking Linear B",
+      "paras": [
+        "In the spring of 1900 the English archaeologist Arthur Evans began to dig at Knossos, on the island of Crete, and within weeks his workmen were bringing him small tablets of clay scratched with rows of unfamiliar signs. [[14|The tablets had never been meant to last.]] Clay that has merely been dried in the sun turns back to mud when it gets wet, and these had survived only because the fire that destroyed the Bronze Age palace on the site had baked them hard.",
+        "Evans called the two main varieties of the writing Linear A and Linear B, and it was the second, by far the commoner at Knossos, that was to become famous. He named the people who had used it Minoans, after a legendary king of Crete, and [[15|he was convinced that their language, whatever it might be, had nothing to do with Greek]]. He was also in no hurry to share his finds. [[16|When he died in 1941, only a small fraction of the tablets had appeared in print]], and other scholars had had very little to work on.",
+        "Those who tried to read the script faced an unusual problem. The scholars who read Egyptian hieroglyphs in the 1820s had the Rosetta Stone, on which one text is carved in both Egyptian and Greek. For Linear B there was no such bilingual inscription: script and language were equally unknown. A little could be deduced all the same. With nearly ninety different signs, the script had far too many for an alphabet, in which a sign stands for a single sound, and [[17|far too few for a system like Chinese, in which a sign stands for a whole word]]. It was evidently a syllabary, each sign representing a syllable such as 'ka' or 'to'.",
+        "The first real advance was made by Alice Kober, an American classicist. Throughout the 1940s, when paper was hard to come by, she noted the uses of every sign on index cards, well over a hundred thousand of them, which she cut by hand from any scrap she could find. [[18|On principle, she refused to speculate about which language she was dealing with.]] What her cards revealed was its structure. Certain words turned up repeatedly with the same beginning but different [[19|endings]], just as a Latin noun changes from one case to another: the language of the tablets was an inflected one. Kober died in 1950, with the puzzle unsolved.",
+        "By then more evidence had come out of the ground. In 1939 the archaeologist Carl Blegen, excavating at Pylos in south-west Greece, had come upon hundreds of tablets in the same script. The discovery sat awkwardly with Evans's view of the past, since tablets in Linear B had now turned up not only on his island but also on the [[20|mainland]]; the outbreak of war, however, meant that they were not published until 1951.",
+        "The man who solved the puzzle was not a professional scholar. Michael Ventris had been fascinated by the tablets since 1936, when, as a schoolboy of fourteen, he heard the elderly Evans speak about them in London. He had an extraordinary gift for languages but never studied them at a university: after flying as a navigator in the wartime air force, he qualified as an [[21|architect]]. In his spare time he took up the work where Kober had left it, drawing up grids in which signs that seemed to share a consonant stood in one row and those sharing a vowel in one column. He had long supposed that the language would prove to be related to [[22|Etruscan]], the poorly understood tongue of early Italy.",
+        "The breakthrough came in 1952. Ventris noticed that certain words occurred again and again on the tablets from Knossos but never on those from Pylos, and guessed that they were the names of Cretan [[23|towns]]. Fitting the sounds of Knossos itself, and of its harbour Amnisos, to the signs gave him values to enter in his grid. When he applied these values to other words, he found to his astonishment that Greek was coming out: an early and unfamiliar Greek, but Greek none the less. That July he announced the result on BBC [[24|radio]], before a line about it had appeared in any learned journal.",
+        "Among the listeners was John Chadwick, a Cambridge specialist in early Greek, who offered his help, and the two men published their case together in 1953. Many scholars were sceptical. The doubts were largely silenced that same year by a tablet which Blegen had recently dug up at Pylos and which Ventris had never seen. When Blegen applied the new values to it, the signs spelled out the Greek word for a tripod beside a small drawing of a three-legged [[25|cauldron]], and went on to list jars with four handles, with three and with none, each beside a picture showing the right number.",
+        "What the tablets say would disappoint a romantic. They contain no poetry, no history, not even a letter: they are the [[26|accounts]] of palace officials, who noted on them flocks of sheep, quantities of wool and oil, and chariots with and without wheels. Yet they proved that Greek was being written centuries earlier than anyone had supposed. Ventris did not live to see where his discovery would lead: he died in a car accident in 1956, aged thirty-four. Linear A, the older of the two linear scripts, has still not been deciphered."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 14,
+          "to": 18,
+          "mode": "TRUE",
+          "items": [
+            {
+              "q": 14,
+              "text": "The tablets found at Knossos had been deliberately hardened by their makers so that they would last.",
+              "answer": "FALSE"
+            },
+            { "q": 15, "text": "Evans was sure that the language of the tablets was unrelated to Greek.", "answer": "TRUE" },
+            { "q": 16, "text": "Evans was slow to publish the tablets because he hoped to be the first to read them.", "answer": "NOT GIVEN" },
+            { "q": 17, "text": "The number of signs in Linear B indicated that each one stood for a complete word.", "answer": "FALSE" },
+            { "q": 18, "text": "Kober declined to put forward a theory about the identity of the language.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 26,
+          "layout": "notes",
+          "title": "How Linear B was read",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Preparing the ground",
+            "- Alice Kober (1940s): her index cards proved that a single word could take a variety of {19}",
+            "- tablets dug up at Pylos in 1939: proof that the script was also known on the {20}",
+            "# Michael Ventris",
+            "- never a professional scholar; peacetime occupation: {21}",
+            "- for years took the language of the tablets to be a relative of {22}",
+            "- 1952, the key idea: words peculiar to Knossos might name {23} on the island",
+            "- his result reached the public by {24} before it reached print",
+            "# Proof and results",
+            "- 1953: on a tablet new to Ventris, the word 'tripod' stood next to a sketch of a {25} standing on three feet",
+            "- content: nothing literary, only the {26} drawn up by palace staff"
+          ],
+          "answers": {
+            "19": ["endings"],
+            "20": ["mainland"],
+            "21": ["architect"],
+            "22": ["Etruscan"],
+            "23": ["towns"],
+            "24": ["radio"],
+            "25": ["cauldron"],
+            "26": ["accounts"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "How reliable are fingerprints?",
+      "paras": [
+        "For most of the twentieth century, no form of evidence enjoyed greater trust than the fingerprint. An examiner who told a court that a mark found at a crime scene had been made by the accused, and by no one else on earth, was seldom challenged. When genetic profiling arrived in the 1980s it was promptly named 'DNA fingerprinting', [[27|as if the older technique were the standard by which certainty itself was measured]]. That reputation, I shall argue, was never properly earned.",
+        "In a book published in 1892, the English scientist Francis Galton calculated that the chance of two fingerprints being identical was about one in 64 billion. Scotland Yard set up its fingerprint bureau in 1901, and within about a decade courts in Britain, and then in the United States, were convicting on the word of fingerprint examiners. [[28|What the judges did not ask for, then or for generations afterwards, was any measurement of how often those examiners were right.]] Examiners, for their part, testified that a match was a certainty, and their professional bodies discouraged any talk of probabilities.",
+        "Defenders of the technique point out that no two fingers have ever been found to share the same pattern of ridges. [[29|That may well be true, but it is beside the point.]] Galton's figure concerned the complete, clear prints that the police take from a suspect. The marks left at the scene of a crime are a different matter: a fragment of a single finger, smudged, distorted or lying on top of another mark. Whether such a fragment agrees with a suspect's print closely enough to rule out everyone else is not something a formula can decide. A person has to judge, and there is no universally agreed rule for how much agreement is enough.",
+        "How badly such judgements can go wrong became clear in 2004. After the bombing of commuter trains in Madrid, the Spanish police sent the FBI a mark found on a bag of detonators. A computer search produced a list of similar prints, and an FBI examiner concluded that the mark had been left by one of the people on it: Brandon Mayfield, an American lawyer. A second examiner verified the match and a senior colleague agreed. When the Spanish police replied that they were not convinced, the FBI stood by its conclusion, and Mayfield spent two weeks in custody before the true source was identified and the FBI apologised. None of the examiners was a novice. [[30|But each of those who checked the match knew what the first had already decided, and that, to my mind, is why their agreement was worth so little.]]",
+        "Two years later, the psychologist Itiel Dror made use of the affair in an experiment. He arranged for five experienced examiners to be given, in the course of their normal work, a pair of prints which each had personally declared a match some years before. What they were told was that these were the prints from the Mayfield case, by then notorious as a false match. [[31|Four of the five now reached a decision different from the one they had originally given.]] Nothing about the prints had changed, only what the examiners expected to see.",
+        "A study of five people proves little by itself, but weightier evidence followed. In 2009 a committee of the US National Academy of Sciences stated in a report that [[32|claims of a zero error rate were not scientifically plausible]], and called for the research that ought to have been done a century earlier. Two years later, a study sponsored by the FBI itself supplied some of it: 169 examiners each compared about a hundred pairs of prints. Shown prints from two different people, they declared a match about once in a thousand times. [[33|The opposite mistake, failing to recognise two prints that did come from the same finger, was far more common.]] And [[34|no two examiners made a false match on the same pair]].",
+        "[[35|Those critics who would have fingerprints kept out of the courtroom altogether are, in my view, mistaken]]: a false match once in a thousand comparisons is a record that few kinds of evidence could equal. [[36|But one in a thousand is not zero.]] Police forces carry out comparisons in enormous numbers, so even a small rate of error must mean that innocent people are, from time to time, linked to crimes.",
+        "The remedies are not complicated. Examiners can be shielded from facts about a case that they have no need to know. The colleague who checks a match can be kept in ignorance of the conclusion already reached. And results can be reported with an honest statement of how often such conclusions prove wrong. [[37|A number of laboratories have already adopted the first two measures.]] [[38|What surprises me is that it took a scandal to bring this about]], when medical researchers have been guarding against the expectations of the observer for generations.",
+        "The third measure has met more resistance. [[39|DNA evidence has always been presented to juries as a probability, and nobody thinks it weak for that reason.]] Yet many examiners fear that jurors, long used to certainty, will discount a conclusion that comes with a margin of error. [[40|I see no good reason to believe that they will.]]",
+        "Fingerprints, then, should keep their place in court, but as what they are: the judgement of a trained expert, usually right and occasionally wrong, at a rate that can now be measured, and not as a fact beyond dispute."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "The writer refers to the term 'DNA fingerprinting' in order to show",
+              "options": [
+                "how much authority fingerprint evidence had acquired.",
+                "that genetic profiling has taken the place of fingerprints.",
+                "that the two techniques depend on the same principle.",
+                "why fingerprint examiners were rarely questioned in court."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 28,
+              "stem": "What does the writer say about the courts that first accepted fingerprint evidence?",
+              "options": [
+                "They insisted that examiners should speak in terms of probabilities.",
+                "They were persuaded more quickly in the United States than in Britain.",
+                "They did not require proof of how accurate the examiners were.",
+                "They checked Galton's figure before they relied on it."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 29,
+              "stem": "In the third paragraph, what is the writer's view of the claim that no two fingerprints are alike?",
+              "options": [
+                "It has been shown to be false.",
+                "It has no bearing on the real difficulty.",
+                "It holds only for prints that are incomplete.",
+                "It was first put forward by Galton."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 30,
+              "stem": "How does the writer explain the fact that several experts confirmed the mistaken match in the Mayfield case?",
+              "options": [
+                "They lacked experience of work of this kind.",
+                "They placed too much trust in the computer's list.",
+                "They had been urged by the Spanish police to act quickly.",
+                "They were aware of what a colleague had concluded."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 31,
+          "to": 34,
+          "options": [
+            "left the final decision to a computer.",
+            "judged the same evidence differently on a second occasion.",
+            "wanted fingerprint evidence to be kept out of court.",
+            "rejected the idea that a forensic method could be free of error.",
+            "made one kind of mistake far more often than the other.",
+            "each went wrong over a different pair of prints."
+          ],
+          "items": [
+            { "q": 31, "text": "Most of the examiners who took part in Dror's experiment", "answer": "B" },
+            { "q": 32, "text": "The authors of the report published in 2009", "answer": "D" },
+            { "q": 33, "text": "The 169 examiners tested in the study of 2011", "answer": "E" },
+            { "q": 34, "text": "The examiners who declared a false match in that study", "answer": "F" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 35,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 35, "text": "It is wrong to argue that fingerprint evidence should not be used in trials.", "answer": "YES" },
+            { "q": 36, "text": "A false-match rate of one in a thousand is too low to have serious consequences.", "answer": "NO" },
+            { "q": 37, "text": "The first laboratories to adopt the new safeguards were in the United States.", "answer": "NOT GIVEN" },
+            {
+              "q": 38,
+              "text": "It is surprising that fingerprint examiners did not guard against the influence of expectation much earlier.",
+              "answer": "YES"
+            },
+            { "q": 39, "text": "Jurors find DNA evidence harder to understand than fingerprint evidence.", "answer": "NOT GIVEN" },
+            {
+              "q": 40,
+              "text": "Examiners are right to think that juries will give less weight to a finding presented with its uncertainty.",
+              "answer": "NO"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

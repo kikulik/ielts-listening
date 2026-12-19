@@ -7,8 +7,8 @@ never copy or closely paraphrase a Cambridge, IDP or British Council passage or 
 
 ```bash
 node tests/check-tests.cjs r7       # check reading test 07; fix every ERROR, and the warnings too
-node tools/mechanics-reading.cjs 7   # no task repeats the passage or walks through it in order
-node tools/variety-reading.cjs      # no two tests built alike, a picture in every test
+node tools/mechanics-reading.cjs 7   # no task repeats the passage; from test 41, the exam's figures
+node tools/variety-reading.cjs      # 1-40: no two built alike, a picture each; 41 on: the exam's frame
 node tools/figure.cjs 7             # the test's pictures as PNG in build/figures/, to look at
 node tools/format-test.cjs r7       # tidy the file layout
 node tools/catalog.cjs              # after adding a test or changing a title
@@ -40,8 +40,9 @@ need careful reading, 3 hard ones.
 The first thirty tests once shared one mould, and the learner answered from it: Passage 1 the
 history of an invention with True / False / Not Given first; Passage 2 a lettered passage that
 opened with headings or “which paragraph”; Passage 3 a debate with multiple choice and Yes / No /
-Not Given. The real tests (Cambridge IELTS 16–21) are not so regular. **Every test is built to its
-own plan**, and the plan overrides the “Usual tasks” column above.
+Not Given. The learner asked for more variety than that, so in **tests 1–40 every test is built to
+its own plan**, and the plan overrides the “Usual tasks” column above. (The exam itself is regular;
+tests 41 on follow it: see “From test 41”.)
 
 - **The whole range of tasks** over any few tests: True / False / Not Given, Yes / No / Not Given,
   multiple choice, choose TWO and choose THREE, matching headings, matching information, matching
@@ -62,9 +63,79 @@ own plan**, and the plan overrides the “Usual tasks” column above.
   others an illustration inside a passage (see “Pictures”).
 - `node tools/variety-reading.cjs` prints how each passage is built and fails if a passage is
   built like the old mould, if two tests build the same passage the same way, if a test opens
-  with the same task as the one before it, or if a test has no picture.
+  with the same task as the one before it, or if a test has no picture. (Tests 1–40.)
+
+## From test 41: the exam's own frame
+
+Tests 1–40 are more varied than the exam, and their answers harder to find. On 2026-12-19 the 24
+tests of Cambridge IELTS 16–21 were measured with the code of these tools, and tests 41 on are
+built to what was found. Where this section disagrees with “Variety”, “Mechanics” or “Pictures”,
+this section holds for tests 41 on. Everything else stands: original passages at the same level,
+true facts, paraphrase, one answer only.
+
+**The passages**
+
+- 800–930 words each, about 870 (the tools fail a passage under 750 or over 960, and a test
+  outside 2,440–2,760). 7–11 paragraphs, so shorter ones than in tests 1–40.
+- Passage 1 is not lettered; Passage 2 is lettered in three tests of four; Passage 3 seldom.
+- No picture, unless the plan has a diagram to label (one real test in twenty-four has one).
+
+**The tasks**, and how many real tests have each:
+
+| Task | Tests | Where, and how big |
+|---|---|---|
+| True / False / Not Given | 92% | Passage 1, beside the notes; 5–8 statements |
+| Multiple choice | 83% | Passage 3; 3–5 questions |
+| Note completion | 75% | Passage 1; 5–8 gaps |
+| Yes / No / Not Given | 75% | Passage 3; 4–6 statements |
+| Which paragraph | 71% | Passage 2; 3–6; in nearly half, a letter is the answer twice |
+| Summary with a box | 62% | Passage 3; 4–6 gaps, 3–5 words to spare |
+| Summary completion | 58% | Passage 2; 3–6 gaps |
+| Matching features | 46% | 4–6 statements for a list of 3–5; a letter used again in three of four |
+| Choose TWO | 46% | Passage 2, often two such tasks; always two of five |
+| Sentence completion | 33% | Passage 2; 3–5 |
+| Matching headings | 17% | 6–7 paragraphs, one or two headings to spare |
+| Sentence endings | 17% | Passage 3; 3–5 sentences, two endings to spare |
+| Table | 12% | Passage 1 |
+| Diagram, flow-chart, short answers | 4% each | Passage 1 |
+
+- **Passage 1** is notes (or a table) with True / False / Not Given, and nothing else, in nine
+  tests of ten: two tasks of 5–8 questions, either one first.
+- **Passage 2**: “which paragraph” (or headings), a summary or sentences, and matching features or
+  two choose-TWO tasks.
+- **Passage 3**: multiple choice, a summary with a box (or sentence endings) and Yes / No / Not
+  Given, in any order.
+- Five to eight kinds of task in a test, usually seven, in eight or nine tasks. Builds repeat from
+  test to test as they do in the exam; `variety-reading.cjs` refuses only two tests alike in all
+  three passages.
+- **ONE WORD ONLY** in five completion tasks of six, and 97% of typed answers are one word. A
+  test may keep one limit throughout.
+
+**The mechanics**
+
+- **Notes, summaries (typed or with a box) and flow-charts take their answers in the order of the
+  passage**, as sentences, short answers, True / False and multiple choice do. A table is read row
+  by row and a diagram by position, so those two may differ.
+- **A question keeps a word or two of the passage to find the place by.** A real completion task
+  shares about 17% of its words with the sentences that hold its answers: a name, a date, the
+  thing spoken of. Everything round the gap is still said differently, and the word beside the gap
+  is not the word beside the answer. `mechanics-reading.cjs` fails a task over 40% and a test
+  whose completion tasks keep under 10%.
+- **Answers a few sentences apart.** A task of 6–8 gaps covers a third to two thirds of the
+  passage. Two answers may lie in neighbouring sentences, but not two in three of them.
+- **The two tasks of Passage 1 share the passage**: each covers a good half and they overlap, or
+  one has the first half and the other the second.
+- A True / False task covers a third to a half of the passage, more when it has seven or eight
+  statements. No two statements are answered by the same sentence.
+- **NOT GIVEN is the answer three times in ten**: once in 4, once or twice in 5, twice in 6–7,
+  two or three times in 8.
+- A second candidate near each gap, strict NOT GIVEN, every wrong option about something the
+  passage mentions: as in “Mechanics” below and in “What makes IELTS reading hard”.
 
 ## Mechanics: no question answered by matching words
+
+(Tests 1–40. For tests 41 on the figures of “From test 41” replace the limits given here.)
+
 
 The learner’s complaint about the first version of these tests: *the answers come step by step and
 the sentences are easy to complete*. Each gap sat in a copy of the passage’s sentence (“an early
@@ -109,6 +180,7 @@ shares a rare word with the passage should be the wrong one about as often as th
 
 ## Pictures
 
+Every test from 1 to 40 has a picture; from test 41 only a test whose plan has a diagram.
 Pictures are SVG files in `img/reading/`, named `NN-what.svg` (test number first). Two uses:
 
 **A diagram, map or plan to label** (`"layout": "diagram"`, see below): for a passage that
@@ -302,5 +374,6 @@ passage has one marker for each of its question numbers, each on the proof of on
 3. No question repeats the passage’s wording around its answer.
 4. The facts in the passages are true.
 5. No question, label or caption gives away the answer to another question.
-6. The test has a picture, and you have looked at it (`node tools/figure.cjs N`).
+6. The test has a picture (tests 1–40, and any test with a diagram), and you have looked at it
+   (`node tools/figure.cjs N`).
 7. `node tools/format-test.cjs rN`.

@@ -5,13 +5,22 @@
    (docs/AUTHORING-READING.md, "Variety"). This prints how each passage of the tests named is
    built, and fails if one is built like the old mould or like another test, if a test opens with
    the same task as the one before it, or has no picture or fewer than six kinds of task.
+   Tests 41 on follow the exam's own frame instead (Cambridge IELTS 16–21, measured; "From test
+   41" in the guide), which does repeat itself: they fail if they leave its lengths, its number
+   of tasks or its kinds of task, or if two of them are built alike in all three passages.
      node tools/variety-reading.cjs            all tests
      node tools/variety-reading.cjs 31-40      a range */
 const fs = require('fs');
 const path = require('path');
+const M = require('../js/markup.js');
+const { wordCount } = require('../tests/checks/structure.cjs');
 
 const DIR = path.join(__dirname, '..', 'data', 'reading');
 const MIN_KINDS = 6;
+const EXAM_FROM = 41;
+/* The exam's frame: words in a passage and in a test, kinds of task in a test, tasks in Passage 1. */
+const EXAM = { passage: [750, 960], test: [2440, 2760], kinds: [5, 8], first: [2, 3] };
+const within = (n, [lo, hi]) => n >= lo && n <= hi;
 const pad = n => String(n).padStart(2, '0');
 const LIMIT = {
   'ONE WORD ONLY': '1W', 'ONE WORD AND/OR A NUMBER': '1W#', 'NO MORE THAN TWO WORDS': '2W',
@@ -39,6 +48,20 @@ function named(arg) {
 }
 
 const hasPicture = t => t.parts.some(p => p.figure || p.groups.some(g => g.layout === 'diagram'));
+
+/* A test in the exam's frame: its measures, and no earlier such test built the same throughout. */
+function examFaults(t, earlier) {
+  const out = [], words = t.parts.map(p => p.paras.reduce((n, x) => n + wordCount(M.plain(x)), 0));
+  const total = words.reduce((a, b) => a + b, 0), kinds = new Set(t.parts.flatMap(p => p.groups).map(kind)).size;
+  const build = x => x.parts.map(key).join(' / ');
+  words.forEach((n, i) => { if (!within(n, EXAM.passage)) out.push(`test ${t.id} passage ${i + 1}: ${n} words (the exam ${EXAM.passage.join('-')}, usually about 870)`); });
+  if (!within(total, EXAM.test)) out.push(`test ${t.id}: ${total} words in all (the exam ${EXAM.test.join('-')})`);
+  if (!within(kinds, EXAM.kinds)) out.push(`test ${t.id}: ${kinds} kinds of task (the exam ${EXAM.kinds.join('-')})`);
+  if (!within(t.parts[0].groups.length, EXAM.first)) out.push(`test ${t.id} passage 1: ${t.parts[0].groups.length} tasks (the exam two, sometimes three)`);
+  const twin = earlier.find(x => build(x) === build(t));
+  if (twin) out.push(`test ${t.id}: all three passages built as in test ${twin.id}`);
+  return out;
+}
 
 /* What is wrong with one test: `seen` maps a passage's build to the first test that uses it. */
 function faultsOf(t, prev, seen) {
@@ -68,14 +91,15 @@ function main() {
     console.log(`Reading ${t.id}${hasPicture(t) ? '' : '   (no picture)'}`);
     for (const p of t.parts) console.log(`  P${p.n}  ${p.topic}\n      ${detail(p)}${p.figure ? ' + illustration' : ''}`);
     for (const g of t.parts.flatMap(p => p.groups)) count[kind(g)] = (count[kind(g)] || 0) + 1;
-    faults.push(...faultsOf(t, ids.includes(t.id - 1) ? load(t.id - 1) : null, seen));
+    if (t.id >= EXAM_FROM) faults.push(...examFaults(t, ids.filter(n => n >= EXAM_FROM && n < t.id).map(load)));
+    else faults.push(...faultsOf(t, ids.includes(t.id - 1) ? load(t.id - 1) : null, seen));
   }
   console.log(`\nTasks in these ${tests.length} tests: ${Object.entries(count).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ')}`);
   if (faults.length) {
     console.log(`\n${faults.map(f => `REPEAT  ${f}`).join('\n')}`);
     process.exit(1);
   }
-  console.log('\nNo passage built like the old mould, no two alike, and a picture in every test.');
+  console.log('\nTests 1-40: no passage built like the old mould, no two alike, a picture in every test. Tests 41 on: within the exam\'s frame.');
 }
 
 main();

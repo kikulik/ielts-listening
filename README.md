@@ -15,15 +15,20 @@ the passages with each answer highlighted where it is found.
   information, matching features, sentence endings, note, table, flow-chart, sentence and summary
   completion (typed, or from a box of words), short answers, multiple choice, choose two or
   three, and labelling a diagram, map or plan.
-- Every test is built to its own plan and has a picture: a drawing to label, or an illustration
-  in a passage. Completion tasks are written so that no gap can be filled by matching words.
+- Tests 1–40 are each built to their own plan and have a picture: a drawing to label, or an
+  illustration in a passage. Completion tasks are written so that no gap can be filled by
+  matching words.
+- Tests 41–50 are built like the exam itself, as measured on Cambridge IELTS 16–21: shorter
+  passages, Passage 1 mostly notes with True / False / Not Given, mostly ONE WORD ONLY, and notes
+  and summaries whose answers come in the order of the passage.
 - Marking follows the exam: typed answers are words from the passage, spelling counts, capitals
   don’t, word limits apply. The band uses the usual Academic Reading conversion.
 
 The tests are in `data/reading/NN.json` and their pictures in `img/reading/`;
 [docs/AUTHORING-READING.md](docs/AUTHORING-READING.md) is the guide to writing one.
-`tools/variety-reading.cjs` (no two tests built alike), `tools/mechanics-reading.cjs` (no question
-answered by matching words) and `tools/figure.cjs` (a picture as PNG, to look at) go with it.
+`tools/variety-reading.cjs` (no two tests built alike; from test 41, the exam's frame),
+`tools/mechanics-reading.cjs` (no question answered by matching words; from test 41, the exam's
+figures) and `tools/figure.cjs` (a picture as PNG, to look at) go with it.
 
 ## Listening
 
@@ -91,8 +96,8 @@ functions) and `tests/check-tests.cjs` (every test, see below) first, and stops 
 | `tools/say.cjs`, `tools/speech.cjs`, `tools/audio/synth.py` | Making the recordings |
 | `tools/format-test.cjs` | Tidies a test file’s layout |
 | `tools/variety.cjs` | How predictable tests are: answers straight after “but”, the build of each part, parts two tests build alike |
-| `tools/variety-reading.cjs` | The same for reading tests: how each passage is built; fails on the old mould, two tests alike, or a test with no picture |
-| `tools/mechanics-reading.cjs` | Reading: fails a completion task that repeats the passage's words or takes its answers from one sentence after another |
+| `tools/variety-reading.cjs` | The same for reading tests: how each passage is built; fails on the old mould, two tests alike, or a test with no picture; from test 41, on leaving the exam's frame |
+| `tools/mechanics-reading.cjs` | Reading: fails a completion task that repeats the passage's words or takes its answers from one sentence after another; from test 41, one that strays from the exam's figures |
 | `tools/figure.cjs` | Renders the pictures of reading tests (`img/reading/*.svg`) as PNG in `build/figures/` |
 | `img/reading/NN-what.svg` | Pictures of the reading tests: diagrams to label and illustrations |
 | `tools/map-preview.html` | Every map with its answer key, for checking drawings |

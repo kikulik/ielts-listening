@@ -1,0 +1,207 @@
+{
+  "id": 49,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The Hubble Space Telescope",
+      "paras": [
+        "For as long as astronomers have used telescopes, they have had to look through the Earth's atmosphere, and it is a poor window. Its shifting currents of warm and cool air smear the light of every star, and it absorbs most ultraviolet and much infrared radiation before either can reach the ground. In 1946, [[1|more than a decade before the first satellite was put into orbit]], the American astrophysicist Lyman Spitzer set out in a report what a telescope stationed above the air would gain: sharper images than any observatory on a mountain could produce, and a view of light that never arrives at the surface at all.",
+        "The argument took three decades to win. NASA's plan was for a telescope with a main mirror three metres across, and in 1974 a committee of the United States Congress struck it from the budget altogether. Astronomers responded with a campaign of letters and visits to politicians, and in 1977 the money was granted, though at a price. [[2|The mirror was reduced to 2.4 metres]], which made the instrument cheaper to build and to launch, and the European Space Agency was brought in as a partner: it supplied the solar panels and one of the cameras, and [[3|European astronomers were guaranteed at least 15 per cent of the observing time]] in return.",
+        "The telescope, named after the astronomer Edwin Hubble, took far longer to build than planned. [[4|A launch intended for 1983 had already been postponed several times]] as the bill rose, and in 1986, with the telescope all but ready, there was suddenly nothing to carry it: the loss of the shuttle Challenger that January kept the whole fleet on the ground for more than two and a half years. [[5|The finished telescope waited in a clean room]], an expensive form of storage, until April 1990, when the shuttle Discovery released it into orbit some 600 kilometres above the Earth. Expectations were immense.",
+        "They were not met. Within weeks it was plain that the pictures were blurred. An inquiry soon established why. The main mirror, although polished to an extraordinary smoothness, had been given very slightly the wrong curve: towards its rim it was too flat by about a fiftieth of the width of a [[7|human hair]]. The fault was traced to an instrument used at the factory to check the shape of the glass, in which a single [[8|lens]] had been fixed 1.3 millimetres out of position. Two simpler instruments had in fact indicated that something was wrong, but their readings were set aside.",
+        "For NASA the discovery was a humiliation. A telescope that had cost well over a billion dollars could not be focused, and comedians made it a regular target. Yet it was far from useless: computer processing recovered part of the lost sharpness, and [[6|valuable work was done on brighter objects]] while the faint ones that the instrument had been built to study stayed out of reach.",
+        "What saved it was the precision of the mistake. Because the error in the curve was known exactly, optics could be designed to cancel it; the remedy was in effect the one an optician offers a short-sighted patient: [[9|spectacles]]. A replacement camera was built with the correction inside it, and for the other instruments engineers devised a set of small mirrors, some no larger than a coin. In December 1993 seven astronauts flew to the telescope aboard the shuttle Endeavour and, in five spacewalks on successive days, fitted both. The next images were as sharp as the designers had promised.",
+        "That repair was possible because Hubble, unlike almost every other spacecraft, had been designed to be visited. Astronauts returned four more times, the last in 2009, fitting more sensitive cameras and replacing worn parts: batteries, solar panels and above all the gyroscopes by which the telescope holds steady on a target. When the fourth of its six [[10|gyroscopes]] failed in 1999, observing stopped altogether for several weeks until a crew arrived.",
+        "The science has repaid the trouble. Before Hubble, estimates of the age of the universe ranged from ten to twenty billion years; its measurements helped to narrow the figure to about 13.8 billion. In 1995 the director of the institute that operates the telescope, Robert Williams, went against the advice of colleagues and pointed it for ten days at a small patch of sky that appeared almost empty, holding only a few faint stars. The resulting picture, the Hubble Deep Field, showed some 3,000 [[11|galaxies]], many of them seen as they were when the universe was young.",
+        "Other results were less expected. In 1994 Hubble recorded the dark scars left on Jupiter as the fragments of a [[12|comet]] struck the planet one after another, and later in the decade its observations of supernovae, exploding stars in remote galaxies, contributed to the discovery that the expansion of the universe is not slowing but speeding up. Nor is the benefit confined to those who are awarded its time. After a period in which the astronomers who proposed an observation have it to themselves, the data pass into an [[13|archive]] open to all, and many of the thousands of scientific papers based on Hubble were written by people who never pointed the telescope at anything.",
+        "No further visit is possible, since the shuttles were retired in 2011. But Hubble was built to be mended, and that is why it has gone on observing for more than three decades after it was written off as a failure."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Spitzer's report was written in response to the launch of the first satellite.", "answer": "FALSE" },
+            { "q": 2, "text": "The telescope for which money was granted in 1977 was smaller than the one NASA had first planned.", "answer": "TRUE" },
+            {
+              "q": 3,
+              "text": "European astronomers have been given more observing time than the minimum their agency was promised.",
+              "answer": "NOT GIVEN"
+            },
+            { "q": 4, "text": "The launch had been put off more than once before the Challenger accident.", "answer": "TRUE" },
+            { "q": 5, "text": "The telescope suffered some damage during the time it spent in storage.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "The telescope produced nothing of scientific value until it was repaired.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 9,
+          "layout": "flow",
+          "title": "The fault in the mirror",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "1990: the first pictures are out of focus. An inquiry finds that the outer part of the mirror is too flat, by one fiftieth of the thickness of a {7}.",
+            "The mistake goes back to the factory: inside a device for testing the mirror's curve, one {8} was not where it should have been.",
+            "As the error is known exactly, engineers can make a new camera and tiny mirrors, which will do for the telescope what {9} do for someone whose eyesight is weak.",
+            "1993: astronauts install the new parts, and the pictures become sharp."
+          ],
+          "answers": { "7": ["human hair", "hair"], "8": ["lens", "single lens"], "9": ["spectacles"] }
+        },
+        {
+          "type": "gap",
+          "from": 10,
+          "to": 13,
+          "layout": "notes",
+          "title": "Hubble after the repair",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Keeping the telescope working",
+            "- five visits by astronauts in all, the last in 2009",
+            "- 1999: no observing possible for some weeks, too few of the {10} being in working order",
+            "# What it has shown",
+            "- the universe: about 13.8 billion years old",
+            "- Deep Field picture (1995): a region that looked nearly blank proved to hold about 3,000 {11}",
+            "- 1994: the marks left on Jupiter by pieces of a {12}",
+            "- the universe is growing at an increasing rate",
+            "# Sharing the results",
+            "- data kept at first for the astronomers who asked for them, then stored in an {13} that anyone may consult"
+          ],
+          "answers": { "10": ["gyroscopes"], "11": ["galaxies"], "12": ["comet"], "13": ["archive"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Why the sea is getting louder",
+      "letters": true,
+      "paras": [
+        "Jacques Cousteau called his famous account of diving 'The Silent World', but the sea is nothing of the kind. Waves break, rain drums on the surface, ice cracks, and animals from shrimps to whales click, grunt and sing. [[17|Light]] fades within a couple of hundred metres of the surface, leaving most of the ocean permanently dark, whereas [[15|sound travels through water more than four times as fast as it does through air]], and very much further: the deep calls of the largest whales can carry for hundreds of kilometres. For many marine animals hearing is therefore the principal sense, the means by which they find food, avoid enemies and choose a mate.",
+        "Into this world of sound human beings have poured more and more noise. Underwater microphones off the coast of California showed that the low-frequency background roughly doubled in each decade from the 1960s to the end of the century, an increase that matches the growth of the world's merchant fleet. At cruising speed little of a ship's noise comes from its engines; most is made by the [[18|propeller]]. Where its blades cut fastest through the water, the pressure falls so low that bubbles of vapour form, and these collapse an instant later with a crack. Multiplied by tens of thousands of vessels, the result is a continuous rumble that falls in the very band of frequencies that the great whales use.",
+        "Other sources are far louder, if less constant. Ships surveying for oil and gas tow arrays of air guns, which release blasts of compressed air every ten seconds or so, often for weeks on end; the [[19|echoes]] returning from the rock beneath the seabed tell geologists where deposits may lie. Then there is the sonar with which warships hunt submarines. In March 2000, during a naval exercise in the Bahamas, more than a dozen beaked whales came ashore within a day and a half, and several died. [[16|The United States Navy later accepted that its sonar was the most likely cause.]] After a similar stranding in the Canary Islands in 2002, examination of the dead whales revealed bubbles and bleeding of the kind found in human [[20|divers]] who have come up too fast.",
+        "Such deaths are rare. The everyday harm is less dramatic and far more widespread: noise drowns out the sounds that animals need to hear. Whales respond much as people do in a crowded room. North Atlantic right whales call louder when the background rises, and recordings show that their calls have risen in [[21|pitch]] since the 1950s, as if to climb above the rumble of the ships. Other species simply fall silent and wait. Neither tactic gives back what has been lost, which is [[22|distance]]. A call that could once be heard across hundreds of kilometres of open sea now fades into the din long before it has travelled so far.",
+        "That noise does lasting harm to whales is difficult to prove, since nobody can switch off the world's shipping to see what follows. In September 2001, however, something close to that happened. After the attacks of 11 September, shipping in the Bay of Fundy, in eastern Canada, fell sharply for several days, and the water grew markedly quieter. A team led by Rosalind Rolland [[23|happened to be working there, collecting the floating dung of right whales in order to follow the animals' health and breeding]]. When the samples were analysed, those from the quiet days were found to contain [[24|lower levels of the hormones associated with stress]] than samples taken at the same season in the four years that followed. The results, which did not appear until 2012, were the first sign that the noise of ships keeps whales under constant strain.",
+        "Whales are merely the best studied of the sufferers. The young of coral-reef fish, which spend their first weeks adrift in the open sea, find a reef to settle on by listening for its crackle and hum; experiments suggest that the noise of passing boats can leave them unable to do so. Even creatures with no ears in the ordinary sense are affected. [[14|Squid and cuttlefish exposed to loud, low sounds have suffered damage to the organs with which they keep their balance]], and in one Australian study the firing of an air gun killed zooplankton, the minute drifting animals on which much of the life of the sea depends, more than a kilometre away.",
+        "The encouraging feature of the problem is how readily it could be eased. Because a propeller forms far more bubbles at high speed, even a modest reduction in speed makes a ship much quieter, and [[25|it burns less fuel besides]]. In trials organised by the port of Vancouver since 2017, most of the large vessels asked to slow down in waters where killer whales feed have done so, and the sound reaching the whales has fallen measurably. Propellers and hulls can also be built to run more quietly, and guidelines to that effect were adopted internationally in 2014, though nothing obliges a shipowner to follow them. Where wind farms are built at sea, the hammering of their foundations into the seabed can be muffled by a curtain of bubbles rising from a pipe laid round the site. And noise has one merit that other pollutants lack. Oil, plastic and chemicals linger for years or centuries; [[26|sound is gone the moment its source falls silent]]."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 16,
+          "items": [
+            { "q": 14, "text": "examples of harm that noise does to animals other than whales", "answer": "F" },
+            { "q": 15, "text": "a comparison of how fast sound moves through two different substances", "answer": "A" },
+            { "q": 16, "text": "an acknowledgement by an organisation that it was probably to blame for some deaths", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 17,
+          "to": 22,
+          "layout": "summary",
+          "title": "Noise in the ocean",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Marine animals depend on hearing because {17} does not reach far below the surface. In recent decades the sea has grown much noisier, chiefly because of merchant ships: a ship's {18}, rather than its engines, is the main source of the sound.",
+            "Surveys for fuel are louder still: geologists study the rock under the sea from the {19} produced when powerful blasts are sent down. Naval sonar has been connected with strandings, and some of the dead whales had injuries resembling those of {20} who rise too quickly.",
+            "The commonest effect of noise, however, is that calls are drowned out. Certain whales now call more loudly and at a higher {21}, but the {22} over which they can be heard has still been lost."
+          ],
+          "answers": { "17": ["light"], "18": ["propeller"], "19": ["echoes"], "20": ["divers"], "21": ["pitch"], "22": ["distance"] }
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO of the following statements are true of the research led by Rosalind Rolland?",
+          "options": [
+            "The samples it used had not been collected in order to study noise.",
+            "It was planned as a test of how whales would react to a fall in shipping.",
+            "It compared the whales of the Bay of Fundy with those of another region.",
+            "It found lower levels of certain substances at a time when the sea was quieter.",
+            "Its findings were made public within months of the events concerned."
+          ],
+          "answer": ["A", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements about reducing underwater noise are made in the passage?",
+          "options": [
+            "Too few ships took part in the Vancouver trials for any effect to be measured.",
+            "A ship that travels more slowly uses less fuel.",
+            "Since 2014 shipbuilders have been required to use quieter designs.",
+            "Curtains of bubbles are used to protect whales from the sound of passing ships.",
+            "Underwater noise disappears as soon as whatever produces it stops."
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Does class size matter?",
+      "letters": true,
+      "paras": [
+        "Few beliefs about education are held as firmly as the belief that children learn more in small classes. [[30|Parents take it for granted, teachers' unions campaign for it]], fee-paying schools advertise it, and politicians of every party have promised reductions. Yet whether pupils really learn more as a result, and whether the gain is worth what it costs, has been disputed by researchers for half a century, and the dispute is not over.",
+        "The strongest evidence in favour comes from Tennessee. Between 1985 and 1989 the state paid for an experiment known as Project STAR, in which [[28|more than 11,000 children in their first years at school were placed, purely by chance, in one of three kinds of class]]: a small one of about 15, a regular one of about 22, or a regular one in which the teacher was joined by a full-time assistant. Teachers were allotted in the same way. By the end of the first year the children in the small classes were measurably ahead in reading and mathematics, and they stayed ahead as long as the experiment ran. The advantage was greatest for pupils from poor families and from ethnic minorities. [[31|The assistants, by contrast, made no detectable difference.]]",
+        "For years the experiment was criticised for not having been run perfectly: some children had been moved from one kind of class to another, and others had left their schools altogether. In 1999 the economist Alan Krueger went through the data again with these faults in mind and concluded that the original result stood. He went on to show that [[33|the pupils from the small classes, by then teenagers, were more likely than the rest to sit the examinations required for entry to university]]. An effect still visible long after the children had gone back to ordinary classes could hardly be put down to chance.",
+        "Encouraged by Tennessee, other American states set out to repeat the result, none more boldly than California. From 1996 it offered its schools a [[37|bonus]] for every child in the first four years of schooling who was taught in a class of no more than 20, when the average was close to 30. Parents were delighted, and within three years nearly every district had joined. Yet the gains recorded by the official evaluation were slight, and the reason is instructive. What Tennessee had tried out on eleven thousand pupils, California imposed on well over a million at a stroke. Tens of thousands of additional teachers had to be found almost at once, and many of those hired had neither experience nor full [[38|qualifications]]. The damage was not evenly shared. Schools in the poorest districts suffered most, since their ablest staff were now free to take posts in the [[39|suburbs]]. Nor were there rooms enough, and children were taught in libraries and in [[40|huts]] put up on the playground.",
+        "None of this surprised Eric Hanushek, the Stanford economist who is the best known of the sceptics. Having collected several hundred estimates of the effect of class size from earlier studies, he reported that most showed no reliable effect of any kind. He adds that [[35|the number of pupils per teacher in American schools fell by about a third between 1960 and the mid-1990s, while the scores of seventeen-year-olds in national tests scarcely moved]]; what counts, in his view, is the quality of the teacher. Krueger has replied that [[36|Hanushek's tally treated every estimate separately, so that a handful of studies which happened to yield many estimates dominated the total]]; count each study once, and the balance tips towards small classes. What neither can deny is that [[29|Japan, South Korea and Singapore have for decades combined some of the largest classes in the developed world with some of its best results]].",
+        "A more measured verdict comes from John Hattie, a researcher from New Zealand who has pooled the findings of more than 800 reviews of research in order to rank the influences on what pupils achieve. Smaller classes appear on his list with a positive but modest effect, well below that of the feedback pupils receive on their work. The reason he gives is that [[32|teachers handed 20 pupils in place of 30 mostly go on teaching exactly as before]]. Peter Blatchford, who followed more than 10,000 children through English primary schools, looked more closely at what happens inside the classroom. His observers found that [[34|in smaller classes children received more individual attention and spent more of each lesson at work]], and that the gains in attainment which accompanied this were clearest in the first year of school and among those who had started furthest behind.",
+        "Against any gain must be set the bill. To cut a class from 30 to 20 is to reduce it by a third, but [[27|the same children then need half as many teachers again, and half as many classrooms again]]; hardly any other reform in education costs so much. My own reading of the evidence is that both camps are partly right. Small classes do help, chiefly in the earliest years and chiefly for children who start with the fewest advantages, but only where capable teachers can be found for the extra rooms and only where those teachers use the opportunity to teach differently. A general reduction for pupils of every age seems to me one of the least efficient ways of spending an education budget. A targeted one, for the youngest children in the poorest schools, may be among the best."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 27,
+          "to": 31,
+          "reuse": true,
+          "items": [
+            { "q": 27, "text": "a calculation showing that a cut in class size calls for a proportionately larger increase in staff", "answer": "G" },
+            { "q": 28, "text": "a description of how the children taking part in a study were divided into groups", "answer": "B" },
+            { "q": 29, "text": "a reference to school systems that do well although their classes are large", "answer": "E" },
+            { "q": 30, "text": "a mention of people who regard the advantage of small classes as beyond question", "answer": "A" },
+            { "q": 31, "text": "a finding about the effect of having a second adult in the classroom", "answer": "B" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 32,
+          "to": 36,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 32–36) and the list of researchers below. Match each statement with the correct researcher, A–D.",
+          "boxTitle": "List of Researchers",
+          "options": ["Alan Krueger", "Eric Hanushek", "John Hattie", "Peter Blatchford"],
+          "items": [
+            { "q": 32, "text": "Teachers generally fail to change their methods when they are given fewer pupils.", "answer": "C" },
+            { "q": 33, "text": "Being taught in a small class early in life can influence what pupils do years afterwards.", "answer": "A" },
+            { "q": 34, "text": "Pupils in smaller classes spend a greater share of lesson time working.", "answer": "D" },
+            { "q": 35, "text": "A long-term fall in class sizes was not matched by better results.", "answer": "B" },
+            { "q": 36, "text": "The method used to add up the results of earlier research was misleading.", "answer": "A" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "California's programme to reduce class sizes",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "From 1996 a {37} was paid by California for every child placed in a class of 20 or fewer. The scheme was popular but did little for results. It created an immediate demand for teachers, and large numbers were hired who had never taught before and who lacked the proper {38} as well.",
+            "Able staff in the poorest districts left for jobs in the {39}. A shortage of rooms meant that some children were taught in school libraries and others in specially erected {40}."
+          ],
+          "answers": { "37": ["bonus"], "38": ["qualifications"], "39": ["suburbs"], "40": ["huts"] }
+        }
+      ]
+    }
+  ]
+}

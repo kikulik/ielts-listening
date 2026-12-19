@@ -1,0 +1,230 @@
+{
+  "id": 47,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Gregor Mendel and his peas",
+      "paras": [
+        "Gregor Mendel, whose experiments with garden peas founded the science of heredity, was born in 1822 into a farming family in Austrian Silesia, in what is now the Czech Republic. [[1|As a boy he helped his father to graft fruit trees in the family orchard]], and he did well at school, though his parents could barely afford to keep him there. In 1843 he entered the Augustinian monastery of St Thomas in Brünn, the present-day Brno. By his own later account, [[2|what decided his choice of vocation was his circumstances]]: the monastery would free him from the constant struggle to earn a living and leave him able to study.",
+        "The abbot, Cyrill Napp, expected his monks to be scholars and teachers as well as priests, and the house had a garden set aside for experiments. Mendel was sent to teach in a secondary school, but to hold such a post permanently he needed a certificate, and in 1850 he failed the examination for it. Napp's response was to send him to the University of Vienna, where from 1851 to 1853 [[3|he studied physics, at first under Christian Doppler]], together with mathematics and botany. [[4|A second attempt at the examination, in 1856, went no better than the first]], and he remained a temporary teacher until 1868.",
+        "What he brought back from Vienna was a way of working. Plant breeders had been crossing varieties for generations and knew that the offspring of hybrids were a mixed lot, but [[5|they had described what they saw without counting it]]. Mendel approached the question as a physicist would. He would follow a few simple characters through several generations and in large numbers, and look for the rule behind the figures.",
+        "The garden pea suited his purpose: many varieties were on sale, and [[6|the flower is so constructed that it normally fertilises itself, so that pollen from other plants seldom interferes]]. Before making a single cross, Mendel spent two years growing 34 varieties to make sure that each bred true, and kept 22 of them. From these he chose seven characters that occurred in two sharply different forms with nothing in between, among them seeds that were round or wrinkled and stems that were tall or short. Then, between 1856 and 1863, he crossed them by hand, removing the pollen-bearing parts of each bud before they were ripe and then dusting the flower with pollen from a plant of the other kind. In all he is thought to have raised some 28,000 plants.",
+        "The first results were clear-cut. When a plant grown from round seed was crossed with one grown from wrinkled seed, every seed produced was round; [[7|the wrinkled form seemed to have vanished]]. Yet when these hybrid seeds were sown and the plants left to fertilise themselves, it came back. Of 7,324 seeds in the next generation, 5,474 were round and 1,850 wrinkled, very nearly three to one, and the other six characters behaved in the same way. Mendel called the form that showed itself in the hybrid 'dominant' and the one that lay hidden '[[8|recessive]]', terms still in use.",
+        "His explanation was simple. Each plant, he reasoned, carries a pair of 'elements' for every character, one received from each parent, and hands on only one of the pair to each of its offspring; which one is a matter of [[9|chance]]. The elements do not blend, as most naturalists then supposed that inherited qualities did, like two colours of paint. A hidden one survives unaltered and may show itself again in a later generation.",
+        "Mendel described this work at two meetings of the natural history society of Brünn in 1865, and it was printed in the society's journal the following year. He had forty copies made to send to other scientists, but hardly anyone replied. One who did was Carl Nägeli, a professor of botany in Munich, who was not convinced and encouraged him to test his ideas on [[10|hawkweed]], a plant on which Nägeli was an authority. Mendel had already seen something like his pea ratios in beans, but hawkweed, as botanists learned long afterwards, usually sets seed without being fertilised at all, and the tidy pattern refused to appear.",
+        "In 1868 Mendel was elected abbot, and the business of the monastery left him little time for the garden. His last years were embittered by a quarrel with the government in Vienna, which in 1874 imposed a new tax on monasteries; Mendel thought it [[11|unlawful]] and refused until the end of his life to pay. When he died in 1884 the scientific world knew almost nothing of his peas.",
+        "Recognition came sixteen years later. In 1900 three botanists working separately, Hugo de Vries, Carl Correns and Erich von Tschermak, reached similar results in their own experiments and discovered that a monk had been there before them. In Britain the biologist William Bateson became Mendel's champion: he arranged for the paper to be translated into English, and it was he who named the new science '[[12|genetics]]', although the word 'gene' was coined a few years afterwards by a Danish botanist. Not all the attention has been flattering. In 1936 the statistician R. A. Fisher pointed out that Mendel's counts agreed with his theory more closely than the laws of chance should allow, and wondered whether some [[13|assistant]] who knew what was expected had tidied the figures. Fisher never doubted that the conclusions were right, and few have done so since."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Mendel had some practical experience of cultivating plants before he became a monk.", "answer": "TRUE" },
+            { "q": 2, "text": "Mendel said that he had entered the monastery because of the strength of his religious faith.", "answer": "FALSE" },
+            { "q": 3, "text": "Doppler regarded Mendel as one of the most able students he had taught.", "answer": "NOT GIVEN" },
+            { "q": 4, "text": "Mendel obtained his teaching certificate when he took the examination again.", "answer": "FALSE" },
+            {
+              "q": 5,
+              "text": "Earlier plant breeders had generally failed to keep numerical records of what their crosses produced.",
+              "answer": "TRUE"
+            },
+            { "q": 6, "text": "It is unusual for a pea flower to be fertilised by pollen from a different plant.", "answer": "TRUE" },
+            { "q": 7, "text": "The disappearance of the wrinkled form in the first generation was what Mendel had expected.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "table",
+          "title": "Mendel's work and what became of it",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Date", "What happened", "Further details"],
+            [
+              "1856–63",
+              "thousands of pea plants crossed and recorded",
+              "- his name for a form that is present in a hybrid without being visible: {8}\n- a parent gives each offspring one element of a pair; which one depends on {9}"
+            ],
+            [
+              "1865–66",
+              "findings presented and then printed",
+              "few replies; a professor in Munich encouraged trials with another plant, {10}, which gave no clear pattern"
+            ],
+            ["1868–84", "Mendel in charge of the monastery", "for years withheld a tax from the government in Vienna, in the belief that it was {11}"],
+            ["from 1900", "his laws found again and made known", "Bateson, his champion in Britain, was responsible for calling the field {12}"],
+            ["1936", "Fisher's study of the data", "the counts fitted the theory suspiciously well: perhaps altered by an {13}"]
+          ],
+          "answers": { "8": ["recessive"], "9": ["chance"], "10": ["hawkweed"], "11": ["unlawful"], "12": ["genetics"], "13": ["assistant"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The mystery of the European eel",
+      "letters": true,
+      "paras": [
+        "For more than two thousand years the eel was a puzzle to everyone who thought about it. Other fish could be seen to spawn, but no one had ever found an eel carrying eggs, or come across its young. [[18|Aristotle noted that eels would appear in ponds which had been completely dry until rain refilled them]], and, finding nothing inside the fish that resembled eggs, he concluded that they had no parents at all but arose from the mud. For centuries nothing better replaced this theory.",
+        "In 1777 the Italian anatomist Carlo Mondini identified the ovaries of the eel, proving that females, at least, existed. The male was harder to pin down. In 1876 a young medical student from Vienna, Sigmund Freud, was sent by his professor to the marine laboratory at Trieste to check a recent claim that a small organ seen in some eels was the testis. [[21|He dissected about 400 specimens and could not say for certain one way or the other.]] The fame he later won as the founder of psychoanalysis had nothing to do with fish. The difficulty is now understood: [[16|an eel's reproductive organs do not develop fully until it has left the rivers where it is caught]].",
+        "Meanwhile the young eel had been hiding in plain sight. In 1856 a naturalist had described a small sea creature, transparent and shaped like a willow leaf, and classified it as a species in its own right. In the 1890s the Italian zoologist Giovanni Battista Grassi, working in Sicily, [[22|kept some of these creatures in a tank and watched them shrink and turn into young eels]]. The 'species' was a larva. Since his specimens came from the waters off Sicily, [[20|Grassi took it for granted that eels bred in the depths of the Mediterranean]].",
+        "He was wrong, as the Danish biologist Johannes Schmidt was to show. In 1904 Schmidt, aboard a research ship west of the Faroe Islands, netted one of the leaf-shaped larvae in the open Atlantic, far from the Mediterranean. Where had it come from? He spent the best part of two decades finding out. [[19|Without a suitable vessel of his own for part of that time, he persuaded Danish shipping companies to have their crews tow fine nets on their ordinary voyages.]] Larvae turned up right across the ocean, and a pattern emerged: [[23|the further west they were caught, the shorter they were]]. The very smallest, a few millimetres long and evidently newly hatched, came from the Sargasso Sea in the western Atlantic. In the early 1920s Schmidt announced that this, some 5,000 kilometres from Europe's rivers, was where every European eel begins its life.",
+        "The life history pieced together since then is one of the strangest among fishes. The larvae cannot swim such a distance; they are carried towards Europe by ocean [[24|currents]], a passage that lasts a year or more. Near land they change into slender, colourless 'glass eels', which ride the tides into estuaries and then, darkening as they go, push on up the rivers. In fresh water the animal becomes a '[[25|yellow]]' eel and settles down to feed and grow for anything from five to twenty years or longer. Then it changes again. Its belly turns silver, its eyes enlarge to suit the dim light of the deep ocean, and its gut wastes away, for it will never eat again. On a dark autumn night it sets off downstream for the Sargasso.",
+        "Yet Schmidt's case rested entirely on the larvae. No one had caught an adult eel in the Sargasso Sea, or found an egg, and no one has to this day. What has changed is the ability to follow individual fish. From 2006 onwards scientists fitted hundreds of silver eels leaving European coasts with electronic tags which record depth and temperature and later send their data by satellite. The tags revealed that [[14|the eels swim in cold water far below the surface by day and rise several hundred metres at night]], but the furthest that any was followed was to the region of the Azores, with more than 2,000 kilometres still to go. So another team began there instead: eels tagged in the Azores were tracked onwards, and in 2022 it was reported that some had reached the Sargasso Sea. It was the first direct evidence that Schmidt had been right, a century after he made his claim.",
+        "The discovery comes as the eel itself is disappearing. Since about 1980 the number of young eels arriving on Europe's coasts has fallen by more than 90 per cent, and the species is officially classed as critically endangered. Many causes have been proposed: dams which bar the way upstream, and the [[26|turbines]] of hydroelectric stations, which kill silver eels on their way down; heavy fishing; pollution; and a parasitic worm, brought from Asia in the 1980s, which damages the organ that an eel uses to control its depth. [[17|How much of the blame each deserves, nobody can say.]] Nor can farming ease the pressure, for [[15|no one has yet managed to breed eels in captivity on a commercial scale: every farmed eel began life as a glass eel netted in the wild]], and the high prices paid for these in East Asia keep smugglers in business. It would be a bitter irony if the eel were to vanish just as its oldest secret was at last being given up."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 17,
+          "reuse": true,
+          "items": [
+            { "q": 14, "text": "a finding about the depths at which eels travel at different times", "answer": "F" },
+            { "q": 15, "text": "the reason why rearing eels on farms does nothing to spare the wild population", "answer": "G" },
+            { "q": 16, "text": "an explanation of why the eel's reproductive organs were so hard to find", "answer": "B" },
+            { "q": 17, "text": "an admission that the relative importance of several threats is unknown", "answer": "G" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 18,
+          "to": 23,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 18–23) and the list of people below. Match each statement with the correct person, A–D.",
+          "boxTitle": "List of People",
+          "options": ["Aristotle", "Sigmund Freud", "Giovanni Battista Grassi", "Johannes Schmidt"],
+          "items": [
+            { "q": 18, "text": "He pointed to the arrival of eels in places that had recently held no water.", "answer": "A" },
+            { "q": 19, "text": "He obtained the help of people whose normal business was not research.", "answer": "D" },
+            { "q": 20, "text": "He wrongly assumed that eels reproduced in the sea beside which he was working.", "answer": "C" },
+            { "q": 21, "text": "He examined a large number of eels without being able to settle the question he had been set.", "answer": "B" },
+            { "q": 22, "text": "He saw for himself that what had been taken for one kind of animal became another.", "answer": "C" },
+            { "q": 23, "text": "He used the length of the animals he collected as a clue to where they had come from.", "answer": "D" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 24,
+          "to": 26,
+          "layout": "summary",
+          "title": "From the ocean to the river and back",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Eel larvae are too weak to swim across the Atlantic, and it is {24} that bring them to Europe, a journey of a year at least. Once it has left salt water behind, the fish spends a long period feeding at what is called the {25} stage.",
+            "When at last the time comes to return, its body is transformed for life in deep water and it heads back down the river. Some get no further on their way to the sea: they die in the {26} of the power plants that lie in their path."
+          ],
+          "answers": { "24": ["currents"], "25": ["yellow"], "26": ["turbines"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Can money buy happiness?",
+      "paras": [
+        "That money cannot buy happiness is one of the few proverbs to have been tested by economists, and for many years it appeared to have passed the test. In 1974 Richard Easterlin examined surveys in which people in various countries had been asked how happy they were, and found something odd. Within a country, the rich were on average happier than the poor. Yet [[27|when a whole country grew richer, as the United States had done since the Second World War, the average level of happiness that its people reported scarcely moved]]. The finding became known as the Easterlin paradox.",
+        "Two explanations were soon put forward. The first was that people measure their income not by what it will buy but against the incomes of those around them, so that a rise which everyone shares leaves no one feeling better off. The second was that people get used to what they have: the delight of a higher salary soon fades, a process that psychologists call the 'hedonic treadmill'. A much-quoted study of 1978 seemed to settle the matter. People who had won large sums in a lottery turned out to be no happier than their neighbours. [[28|That study has carried far more weight than it can bear.]] It involved just 22 winners, and much larger studies since then, notably in Sweden, have found that winners remain more satisfied with their lives for many years.",
+        "For more than three decades, nevertheless, the paradox was widely accepted, and some concluded from it that governments should give less priority to economic growth. Then, in 2008, the economists Betsey Stevenson and Justin Wolfers returned to the question with far more data than Easterlin had possessed. They found that the people of rich countries were on average more satisfied than those of poor ones, and that as a country's income grew its people's satisfaction generally grew too, with no sign of a level at which the effect ran out. What had hidden this, they argued, was the form of the relationship: [[29|happiness rises in step with percentage increases in income, not with absolute ones]]. An extra thousand dollars a year transforms the life of a family that has two thousand; a family with a hundred thousand hardly notices it.",
+        "A second complication is that 'happiness' has more than one meaning. [[30|What people think of their lives when they stop to consider them]] is one thing; [[31|the feelings they actually experience from day to day]] are another. In 2010 the psychologist Daniel Kahneman and the economist Angus Deaton separated the two in some 450,000 responses to a daily survey of Americans, which asked, among other things, whether the person had laughed a good deal the day before, or been worried or sad. The first measure rose steadily with income, however high. The second also improved as income grew, but only up to about $75,000 a year, after which more money made no difference.",
+        "This finding did not go unchallenged. In 2021 Matthew Killingsworth published the results of a different kind of survey, in which a smartphone application interrupted more than 33,000 working adults at random moments of the day and asked how they felt at that instant, [[32|so that nothing depended on what they could recall afterwards]]. In his data, feelings went on improving with income well beyond $75,000, and [[33|there was no point at which the line levelled off]].",
+        "What happened next deserves to be better known. Instead of defending their positions in rival papers, Kahneman and Killingsworth agreed to re-analyse the smartphone data together, with a third scholar as referee, [[36|a practice which I wish were far more common in the social sciences]]. Their joint paper of 2023 concluded that each had been partly right. [[34|Among the least happy fifth of people]], feelings improved with income up to about $100,000 and then stopped; for everyone else they continued to rise, and for the happiest of all they rose faster. The earlier survey, they decided, [[35|had been good at registering unhappiness but poor at telling the contented from the delighted]].",
+        "How money is used matters as well as how much there is. In experiments, volunteers handed a small sum and told to spend it on somebody else have ended the day in better spirits than those told to spend it on themselves. [[37|Other studies suggest that paying for experiences brings more lasting satisfaction than buying objects]], and that money spent on escaping tedious chores, which is in effect the purchase of time, is money well spent. These findings are appealing, but the effects are small, and [[38|it would be a mistake to treat them as a recipe]].",
+        "Where does this leave the proverb? In my view it is false, but not nearly as false as the headlines that greet each new study suggest. [[40|Money matters more than the paradox implied.]] But the arithmetic of percentages is unforgiving. Each doubling of income buys the same step up, whether from $20,000 to $40,000 or from $200,000 to $400,000, and the step is a modest one: income accounts for only a small part of the differences in happiness between one person and another. [[39|This seems to me the strongest argument there is for directing help to those who have least]], since the same sum does so much more for them. What the research shows most reliably is that poverty makes people miserable: money is better at relieving misery than at creating joy."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 29,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What did Easterlin's examination of the surveys in 1974 reveal?",
+              "options": [
+                "The rich in a given country were no happier than the poor.",
+                "Americans had become less happy since the Second World War.",
+                "A nation's growing wealth was not accompanied by any real increase in its people's happiness.",
+                "People in different countries had understood the survey questions in different ways."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "What does the writer say about the 1978 study of lottery winners?",
+              "options": [
+                "It has been more influential than its evidence justifies.",
+                "It was the origin of the expression 'hedonic treadmill'.",
+                "It found that winning had made people less happy than they were before.",
+                "Its conclusions were confirmed by later research in Sweden."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "Stevenson and Wolfers explained the earlier failure to find a link between national income and happiness by saying that",
+              "options": [
+                "the surveys available to Easterlin had been badly designed.",
+                "satisfaction ceases to rise once a country reaches a certain income.",
+                "governments had ceased to treat economic growth as a priority.",
+                "the size of a rise in income has to be judged in relation to what people already have."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 30,
+          "to": 35,
+          "layout": "summary",
+          "title": "Two kinds of happiness",
+          "options": ["routine", "minority", "judgement", "pattern", "memory", "suffering", "mood", "majority", "limit", "ambition"],
+          "rows": [
+            "Kahneman and Deaton showed that 'happiness' can mean two things. One is a person's overall {30} of how life is going, and this went on improving with income at every level. The other is a person's {31} on an ordinary day, which in their survey was no better among the very well paid than among those earning $75,000.",
+            "Killingsworth's study differed in that it did not rely on {32}: people were questioned while the day was still in progress. He could find no {33} to the benefits of a higher income. When the two men examined his figures together, they found that feelings cease to improve only for a {34} of the population, and that the survey behind the earlier result had been good at detecting {35} and little else."
+          ],
+          "answers": { "30": "C", "31": "G", "32": "E", "33": "I", "34": "B", "35": "F" }
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 39,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 36,
+              "text": "Joint work between scholars who disagree is already as common in the social sciences as it needs to be.",
+              "answer": "NO"
+            },
+            { "q": 37, "text": "Spending on experiences does more for a person's happiness than spending on other people.", "answer": "NOT GIVEN" },
+            { "q": 38, "text": "The research into ways of spending provides a dependable formula for becoming happier.", "answer": "NO" },
+            { "q": 39, "text": "The evidence gives good grounds for policies aimed at people on the lowest incomes.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 40,
+          "to": 40,
+          "items": [
+            {
+              "q": 40,
+              "stem": "What is the writer's main purpose in the passage?",
+              "options": [
+                "to show that Easterlin's paradox rested on a misreading of the surveys",
+                "to argue that income affects happiness more than was once believed, though the effect is a modest one",
+                "to explain why researchers cannot agree on how happiness should be measured",
+                "to recommend the kinds of spending that bring the most satisfaction"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

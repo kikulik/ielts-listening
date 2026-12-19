@@ -1,6 +1,6 @@
 # IELTS Listening and Reading Practice
 
-Fifty IELTS Listening practice tests with recordings, and thirty Academic Reading tests, made for one
+Fifty IELTS Listening practice tests with recordings, and fifty Academic Reading tests, made for one
 learner preparing for the exam. Both must be like the Cambridge IELTS tests. README.md describes
 the files and commands; docs/AUTHORING.md is the guide to writing listening tests and the speech
 rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
@@ -19,9 +19,14 @@ rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
   own plan over the whole range of tasks (docs/AUTHORING-READING.md, "Variety",
   `tools/variety-reading.cjs`), and no completion task may repeat the passage or walk through it
   ("Mechanics", `tools/mechanics-reading.cjs`).
-- Every test has a picture in `img/reading/NN-what.svg`: a diagram, map or plan to label, or an
-  illustration in a passage ("Pictures"). A drawing is looked at before it is kept:
+- Every test from 1 to 40 has a picture in `img/reading/NN-what.svg`: a diagram, map or plan to
+  label, or an illustration in a passage ("Pictures"). A drawing is looked at before it is kept:
   `node tools/figure.cjs N` writes it as PNG to `build/figures/`.
+- **Tests 41 on are built like the exam itself**, as measured on Cambridge IELTS 16–21
+  (docs/AUTHORING-READING.md, "From test 41"): passages of about 870 words, Passage 1 mostly notes
+  with True / False / Not Given, mostly ONE WORD ONLY, notes and summaries in passage order,
+  questions that keep a word or two of the passage, no picture unless there is a diagram. The
+  same two tools check them against those figures. Tests 1–40 stay more varied than the exam.
 
 ## Variety (listening)
 

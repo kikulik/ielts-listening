@@ -1,0 +1,221 @@
+{
+  "id": 46,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Land from the sea: the Dutch polders",
+      "paras": [
+        "About a quarter of the Netherlands lies below the level of the sea. That people live and farm there at all is the result of a thousand years of labour, summed up in the old saying that God made the world but the Dutch made Holland. The typical product of that labour is the polder: a piece of low ground enclosed by banks, inside which the height of the water is decided not by nature but by those who manage it.",
+        "The first settlers on this marshy coast, more than two thousand years ago, [[6|made no attempt to keep the sea out]]. They heaped up mounds of clay and dung and built their farms on top. The Roman writer Pliny, who saw people living in this way further along the coast in the first century AD, compared them to sailors when the tide was in and to the shipwrecked when it had gone out. Only from about AD 1000 did communities begin to raise long banks of earth, or dykes, which protected the fields as well as the houses.",
+        "Dry land brought a difficulty of its own. Much of the country behind the coast was peat bog, and farmers who drained it to grow grain found that peat, once dry, shrinks and rots away. [[7|The surface of their fields sank steadily]], until many lay lower than the rivers that were meant to carry the water off. Since one neglected stretch of dyke endangered a whole district, regional water boards were set up from the thirteenth century to [[8|inspect the defences and share out the cost of repairs]]. The boards, whose members are elected and which still raise their own taxes, are among the oldest institutions of government in the country.",
+        "Land that had sunk could no longer be drained by gravity; its water had to be lifted. From the early fifteenth century this was done by windmills. The sails drove a scoop wheel, an upright wooden wheel whose [[5|paddles]] swept the water up a slope to the higher level. In the earliest mills the whole body had to be hauled round on its post whenever the wind changed. Later and larger ones were built as fixed towers, on which only the [[3|cap]], carrying the sails, was turned. Even so, no such wheel could raise water by more than about a metre and a half.",
+        "That limit mattered when attention turned from marshes to lakes. North of Amsterdam lay the Beemster, a lake whose bed was more than three metres below sea level. Between 1609 and 1612 it was pumped dry. The money came not from the state but largely from [[10|Amsterdam merchants]], who expected rich farmland in return. One of the builders of the mills was Jan Leeghwater, a millwright turned engineer. A bank was thrown up round the whole lake, and outside it was dug a ring [[2|canal]] to receive the water. Since no single mill could lift water from the bottom to the top, more than forty were set in rows, each passing it to the next, a step higher. [[9|In 1610, with the work almost done, the sea broke through the dykes on the coast and the lake filled again]]; the bank was raised, and the pumping resumed.",
+        "The new land was shared out among those who had paid for it and laid out with a regularity never seen before: straight roads and square fields, separated by [[4|ditches]] into which rain and seepage drain to this day. In Leeghwater's time the mills lifted this water to the canal, and from there it reached the sea through a [[1|sluice]], which was opened as the tide fell and shut before it rose again. The pattern of 1612 survives almost unaltered, and the Beemster is now a World Heritage Site.",
+        "Wind had its limits, however. The Haarlemmermeer, a far larger lake south-west of Amsterdam, swallowed so much of the land around it that it was nicknamed the Waterwolf. Leeghwater himself had proposed emptying it with windmills, but nothing was done until the nineteenth century, when three pumping stations driven by [[11|steam engines]] finished the task in 1852. Schiphol, the country's main airport, now stands on the old lake bed.",
+        "The boldest scheme was aimed at the sea itself. In 1891 the engineer Cornelis Lely proposed to close off the Zuiderzee, a shallow bay in the heart of the country, and to make polders inside it. Governments hesitated over the expense until a storm flooded the country round the bay in 1916 and wartime shortages of food showed the value of new farmland. A dam thirty-two kilometres long was completed in 1932. Behind it the salt water, fed by rivers, slowly turned into a [[12|freshwater lake]], and the largest of the polders made within it now form a province of their own, Flevoland.",
+        "The sea had not finished. One night in the winter of 1953 a storm in the North Sea broke the dykes of the south-west and drowned more than 1,800 people. The response was the [[13|Delta Works]], a chain of dams and barriers across the river mouths. Since then thinking has changed. After the great rivers came close to overflowing in the 1990s, engineers began moving dykes back and lowering the ground beside them, so that floodwater has somewhere harmless to go. After centuries of taking land from the water, the Dutch have begun to give a little of it back."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 5,
+          "layout": "diagram",
+          "figure": "46-polder.svg",
+          "title": "How a polder was kept dry in the age of windmills (section, not to scale)",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "{1} : lets the water out, but only while the level outside is dropping",
+            "{2} : takes in what the mill has raised from the land below",
+            "{3} : the one part of a later mill that is moved to face the wind",
+            "{4} : rainwater gathers here before it is pumped away",
+            "{5} : push the water uphill as they go round"
+          ],
+          "answers": { "1": ["sluice"], "2": ["canal"], "3": ["cap"], "4": ["ditches", "ditch"], "5": ["paddles"] }
+        },
+        {
+          "type": "tfng",
+          "from": 6,
+          "to": 9,
+          "mode": "TRUE",
+          "items": [
+            { "q": 6, "text": "The earliest inhabitants of the coast put up barriers to hold back the tide.", "answer": "FALSE" },
+            { "q": 7, "text": "Turning peat bog into farmland caused the level of the ground to fall.", "answer": "TRUE" },
+            { "q": 8, "text": "Water boards had the power to fine farmers who neglected their section of a dyke.", "answer": "NOT GIVEN" },
+            { "q": 9, "text": "The draining of the Beemster went ahead without a serious setback.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 10,
+          "to": 13,
+          "layout": "short",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Who provided most of the funds for emptying the Beemster? {10}",
+            "What drove the pumping stations that finally cleared the Haarlemmermeer? {11}",
+            "What did the water enclosed behind the dam gradually become? {12}",
+            "What name was given to the chain of sea defences begun after the 1953 disaster? {13}"
+          ],
+          "answers": {
+            "10": ["Amsterdam merchants", "merchants"],
+            "11": ["steam engines", "steam engine", "steam"],
+            "12": ["freshwater lake", "lake"],
+            "13": ["Delta Works"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The conquest of pain",
+      "letters": true,
+      "paras": [
+        "For most of history [[14|a surgeon was judged by one quality above all others: speed]]. In the 1840s the most admired operator in London, Robert Liston, could take off a leg in under three minutes. The patient on the table was awake and held down by strong assistants; the wine or opium given beforehand clouded the mind a little and blunted the agony hardly at all; and every extra minute added to the danger of death from shock. In such conditions the knife could deal only with the limbs and the surface of the body. Operations inside the chest or the abdomen, which demand slow and delicate work, were out of the question, and many of the sick preferred to die of their disease.",
+        "The remedy was pointed out long before it was used. In 1800 Humphry Davy, a young chemist in Bristol, published an account of his experiments in breathing nitrous oxide. The gas, he noticed, took away the pain of a wisdom tooth, and he remarked that it might 'probably be used with advantage' in surgical operations in which no great quantity of blood was lost. [[15|No surgeon tried it]]. For the next four decades nitrous oxide, nicknamed laughing gas, and the vapour of ether were known chiefly as amusements. Travelling showmen charged the public to watch volunteers stagger about a stage under their influence, and medical students held parties, known as ether frolics, for the same purpose.",
+        "It was at such gatherings that the idea was born again, twice. Crawford Long, a country doctor in Georgia, observed that friends who had breathed ether fell about and bruised themselves without feeling it. In March 1842 he gave ether to a young man and cut a tumour from his neck. But Long went quietly on with his practice and [[16|published no account of the case for seven years]]. Horace Wells, a dentist in Connecticut, went to a laughing-gas show in December 1844 and watched a volunteer injure his leg without noticing. The next day Wells breathed the gas himself while a colleague drew one of his teeth. Early in 1845 he tried to prove his discovery before a class of medical students in Boston, but the gas was taken away too soon, the patient cried out, and Wells was jeered from the room.",
+        "His former partner, William Morton, who had helped to arrange that unhappy occasion, turned to ether instead. On 16 October 1846 he was given his chance at the Massachusetts General Hospital. The senior surgeon, John Collins Warren, was to remove a tumour from the neck of a young man; Morton, kept back until the last moment by work on his glass [[21|inhaler]], arrived just as Warren was about to begin without him. The patient breathed the vapour for a few minutes, lay still, and remained so while the surgeon worked. Warren then turned to the doctors on the benches. 'Gentlemen,' he is reported to have said, '[[17|this is no humbug]].'",
+        "[[18|What followed did the discoverers little credit]]. Morton, hoping to make his fortune, at first refused to say what his vapour was: he coloured it, scented it, named it Letheon and took out a [[22|patent]]. The hospital's surgeons would not go on using a secret preparation, and he was obliged to admit that it was ordinary ether, which anyone could buy. He then spent years petitioning the American Congress for a reward, and died poor. Nor was he the only man to claim the honour. Charles Jackson, a chemist who had advised him, insisted that the idea was his own; Wells pressed his case until his death in 1848; and the friends of Long joined the argument later. The dispute was never settled.",
+        "The discovery travelled faster than the dispute. News of it crossed the Atlantic by steamship, and in December 1846 Liston himself amputated a leg under ether in London. Ether, however, was unpleasant to breathe and irritated the [[23|lungs]], and in Edinburgh James Young Simpson, a professor of midwifery, looked for something better. In November 1847 he and two assistants tried chloroform at his dining table, and were soon lying senseless beneath it. Simpson at once began giving it to women in childbirth, and met opposition: some doctors held that such pain was natural and useful, and some [[24|clergymen]] that it had been ordained in the Bible. [[19|The matter was decided less by argument than by example]]. In 1853 Queen Victoria was given chloroform by Dr John Snow at the birth of her eighth child, after which few cared to object.",
+        "Chloroform, though, was not the harmless blessing it seemed. Within three months of Simpson's first trial a girl of fifteen died under it while having a [[25|toenail]] removed, and such sudden deaths continued. [[20|The answer lay in measurement]]. Snow, one of the first specialists in the subject, showed that safety depended on the [[26|dose]], and designed inhalers that delivered vapour of a known strength in place of the folded handkerchief most doctors used. Later generations added safer agents and, from 1884, when cocaine was first used to numb the eye, drugs that deadened one part of the body while the patient stayed awake. Surgery itself was transformed. No longer racing the clock, surgeons could spend an hour over what had once taken minutes, and could at last venture inside the body."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "An early suggestion that led nowhere",
+            "A secret that the hospital would not accept",
+            "Risks reduced and a craft transformed",
+            "Why the quickest surgeon was the best",
+            "A trial that persuaded the profession",
+            "Why older painkillers were abandoned",
+            "A second substance and the resistance it met",
+            "Two fresh starts that went unrecognised",
+            "An undignified contest for profit and credit"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iv" },
+            { "q": 15, "text": "Paragraph B", "answer": "i" },
+            { "q": 16, "text": "Paragraph C", "answer": "viii" },
+            { "q": 17, "text": "Paragraph D", "answer": "v" },
+            { "q": 18, "text": "Paragraph E", "answer": "ix" },
+            { "q": 19, "text": "Paragraph F", "answer": "vii" },
+            { "q": 20, "text": "Paragraph G", "answer": "iii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "layout": "summary",
+          "title": "Ether, chloroform and their problems",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Morton came close to missing the operation of October 1846, since the {21} he meant to use was not ready until the last moment. Hoping to make a fortune, he afterwards disguised his vapour and protected it with a {22}, but was soon forced to reveal what it was.",
+            "In Edinburgh, Simpson gave up ether, which was unpleasant to inhale and hard on the {23}, in favour of chloroform. When he gave it to women in labour, some doctors objected, and so, on religious grounds, did some {24}.",
+            "Chloroform proved to have dangers of its own: a girl who died under it was undergoing nothing more serious than the removal of a {25}. Snow showed that safety lay in the size of the {26}, and built apparatus to control it."
+          ],
+          "answers": { "21": ["inhaler"], "22": ["patent"], "23": ["lungs"], "24": ["clergymen"], "25": ["toenail"], "26": ["dose"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Do learning styles exist?",
+      "paras": [
+        "Ask a group of adults how they learn best and most will answer without hesitation. One is a 'visual learner' who needs to see a diagram; another has to hear a thing explained; a third claims to grasp nothing until he has tried it with his own hands. The belief behind such answers, known as the theory of learning styles, is that every person has a preferred way of learning, and that teaching succeeds when it is matched to that preference and fails when it is not. Few ideas in education are more widely held. [[27|The belief contains two claims, however, and only the first of them is true]].",
+        "The notion comes in many forms. The best known, devised in New Zealand by Neil Fleming, uses a short questionnaire to sort learners into those who prefer pictures, speech, the written word or physical activity. But there are dozens of others: a British review led by Frank Coffield in 2004 counted seventy-one separate schemes. [[28|Such abundance ought to arouse suspicion, for if learners really fell into natural types, those who study them would hardly have found seventy-one ways of dividing them]]. Yet in surveys carried out in several countries, about nine in ten teachers have agreed that pupils learn better when taught in their preferred style.",
+        "What would it take to show that they are right? It is not enough to demonstrate that people who call themselves visual learners remember a lesson given in pictures, because everybody may remember such a lesson better. The theory predicts something more precise: [[29|that the method which is best for one kind of learner is not the best for another]]. A sound experiment must therefore first classify its subjects, then divide each class at random between two methods of teaching, and finally give everyone the same test. Only if the visual learners do better with pictures while the listeners do better with speech has the theory passed.",
+        "In 2008 four American [[31|psychologists]] led by Harold Pashler searched the published research for experiments of this kind. They found remarkably few, and of those few several had produced results directly opposed to the theory. [[30|Their conclusion was that there was no adequate basis in evidence for making the assessment of learning styles part of ordinary schooling]]. They did not claim that the idea had been disproved, only that after decades of enthusiasm it remained unproved, which for a practice costing schools time and money is a serious enough charge.",
+        "Later work has strengthened the charge. In an experiment reported in 2015 by Beth Rogowsky and two colleagues, adults were first tested to discover whether they preferred to take in words by ear or by eye, and were then assigned at random to an audiobook or to an electronic text of the same passages. Their [[32|comprehension]] was measured at once and again two weeks later. Preference made no difference: people did no better when the form they were given was the one they favoured. Nor do learners act on their supposed styles. When several hundred students of [[33|anatomy]] at an American university were followed through a course, most did not study in the manner their questionnaire results recommended, and the minority who did earned no higher marks.",
+        "Why, then, does the belief survive? Partly because its first claim is correct. People do have preferences, and state them sincerely. They also differ in [[34|ability]]: one is quicker at remembering shapes, another has a better ear, and such differences are real. But neither a liking nor a gift is a style in the sense the theory requires. [[36|The idea is, besides, a comforting one]]. It tells every child that he or she is clever in some particular way, and tells parents that a child who struggles has merely not been taught in the right manner. Nor should commerce be overlooked: there is a thriving trade in questionnaires for sorting pupils and in courses for training their teachers.",
+        "It might be said that a mistaken belief which pleases everyone does little harm. That is too generous. A label, once given, tends to become an [[35|excuse]]: the child who has been told that she is not a 'reading person' has a reason to avoid books, and the teacher who believes it has a reason to let her. There is also the cost in effort. [[37|A teacher who prepares every lesson in three versions has less time for the things that are known to work]], such as regular practice and prompt correction.",
+        "None of this means that the form of a lesson is unimportant. It matters a great deal, but [[38|what should decide it is the subject, not the pupil]]. Geography is best learned with a map and pronunciation by ear, whoever is being taught. There is good evidence, too, that words accompanied by pictures are remembered better than words alone, and that this holds whatever style a learner professes. [[39|Variety in teaching is therefore to be welcomed]]; the mistake is to hand it out according to type.",
+        "The fair verdict, then, is a divided one. Preferences exist, and it is worth a teacher's while to know them, since a pupil who enjoys a lesson may attend to it for longer. What the evidence does not show is that teaching to a preference improves what is learned. [[40|Until such evidence appears, schools would do better to spend their time and money elsewhere]]."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say in the first paragraph about the belief in learning styles?",
+              "options": [
+                "It is commoner among adults than among children.",
+                "It has begun to lose its hold on education.",
+                "It is right in one respect and wrong in another.",
+                "It leaves most people unsure how they themselves learn."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "The writer refers to the number of schemes counted by Coffield in order to suggest that",
+              "options": [
+                "the categories may not correspond to anything real.",
+                "teachers have been given too many methods to choose from.",
+                "the subject has been researched with great thoroughness.",
+                "Fleming's questionnaire is the most dependable of them."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "According to the writer, an experiment would support the theory only if it showed that",
+              "options": [
+                "people who say they are visual learners recalled a lesson given in pictures.",
+                "each kind of learner did best under a different method.",
+                "learners did better when they were free to choose their method.",
+                "learners of every kind gained from a lesson given in pictures."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 30,
+              "stem": "What did Pashler and his colleagues conclude?",
+              "options": [
+                "The theory had been shown to be false.",
+                "No experiment of the right kind had yet been attempted.",
+                "Schools were spending more than they could afford on assessment.",
+                "The evidence was too weak to justify the use of the theory in schools."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "summary",
+          "title": "The case against matching",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The review of 2008 was the work of a team of {31}, who searched everything published on the subject. In a later experiment, adults whose preference had been established were handed the same material as either a recording or an electronic text, and their {32} was checked at once and a fortnight later; getting the form they favoured brought them no advantage.",
+            "A study of university students taking {33} showed, moreover, that most ignored the way of working that their questionnaire results pointed to. The writer accepts that learners differ, both in what they like and in {34}, but denies that either amounts to a style, and warns that a child who has been told what type she is may treat the label as an {35}."
+          ],
+          "answers": { "31": ["psychologists"], "32": ["comprehension"], "33": ["anatomy"], "34": ["ability"], "35": ["excuse"] }
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 36, "text": "Part of the theory's appeal lies in the reassurance it offers.", "answer": "YES" },
+            { "q": 37, "text": "Most teachers prepare their lessons in more than one version.", "answer": "NOT GIVEN" },
+            { "q": 38, "text": "How a lesson is presented should depend chiefly on who is in the class.", "answer": "NO" },
+            { "q": 39, "text": "It is good for teaching to take a range of different forms.", "answer": "YES" },
+            { "q": 40, "text": "Schools should go on buying learning-styles materials until the research is complete.", "answer": "NO" }
+          ]
+        }
+      ]
+    }
+  ]
+}

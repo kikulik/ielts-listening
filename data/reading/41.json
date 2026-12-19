@@ -1,0 +1,234 @@
+{
+  "id": 41,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The story of paper",
+      "paras": [
+        "Paper is among the most easily overlooked of materials, so cheap that most of us throw it away without a thought. Its name comes from papyrus, the Egyptian reed whose stems were sliced into strips, laid across one another and pressed into sheets, [[1|but paper proper is a different thing]]. It consists of plant fibres which have been beaten in water until they separate, then lifted out in a thin layer and left to dry as a matted sheet.",
+        "Chinese tradition gives the credit for the invention to Cai Lun, an official at the court of the Han emperors. Scribes at that time wrote on [[2|strips of bamboo, which were heavy, or on silk, which was costly]], and in AD 105 Cai Lun reported to the emperor a way of making sheets from tree bark, hemp, rags and old fishing nets. Yet [[3|archaeologists working in China have since dug up scraps of paper at least two centuries older than his report]]. He is now thought to have improved an existing craft rather than created one.",
+        "From China the craft passed to Korea and, by the seventh century, to Japan. Its journey westwards is traditionally linked to a battle of 751 in Central Asia, where an army of the Abbasid caliphate defeated a Chinese force. According to a story first recorded long afterwards, papermakers among the Chinese prisoners were taken to Samarkand and put to work. Historians are sceptical, because [[4|paper had been travelling along the trade routes of Central Asia for hundreds of years before the battle]]. What is certain is that Samarkand became famous for its paper, and that by the 790s it was being made in Baghdad as well.",
+        "The papermakers of the Islamic world lacked the plants on which their East Asian counterparts had come to rely, such as the paper mulberry. They turned instead to [[5|linen rags and old rope]], and coated the finished sheets with starch so that ink would not spread on them. The result was far cheaper than parchment, which is made from animal skin, and it changed both government and scholarship.",
+        "It was through Muslim Spain, where paper was being produced at Xàtiva by the twelfth century, that the craft entered Europe. It was not trusted at first: in 1231 [[6|the emperor Frederick II forbade its use for official documents in his southern Italian kingdom]], fearing that it would not last as parchment did. Opinion changed with the paper made from the later thirteenth century at Fabriano, in central Italy. There the river was harnessed to drive rows of heavy wooden [[8|hammers]], which pounded rags into pulp far more quickly than men with mallets could. The sheets were dipped not in starch but in [[9|gelatine]], boiled from scraps of animal hide, which gave a harder surface, well suited to the quill pens of European scribes. Each mill also began to mark its sheets with a faint design, the watermark.",
+        "Paper's real triumph came with printing. When Johannes Gutenberg set up his press at Mainz in the 1450s, a large Bible on parchment required the skins of more than a hundred animals, and [[7|most copies of his own Bible were printed on paper instead]]. Within fifty years the presses of Europe had turned out millions of books. But rags were still the only raw material, and there were never enough of them. Their collection became a trade in itself, and in the eighteenth century, when the shortage grew acute, several governments forbade the [[10|export]] of rags altogether.",
+        "The search for a substitute was already under way. In 1719 the French scientist René de Réaumur pointed out that [[11|wasps]], unlike bees with their wax, build nests of wood which they chew into something very like paper, and he suggested that papermakers might learn from them. He never put the idea to the test. Half a century later a German clergyman, Jacob Christian Schäffer, made sample sheets from moss, sawdust and cabbage stalks, but papermakers went on using rags.",
+        "Meanwhile the way paper was made had hardly changed in five hundred years: a workman dipped a wire mould into a vat of pulp and lifted out a single sheet. In 1798 Nicolas-Louis Robert, who was employed at a mill near Paris, built a machine in which the pulp flowed onto an endless [[12|belt]] of woven wire and came off as one continuous length. The design was taken to England, where two London stationers, Henry and Sealy Fourdrinier, paid for it to be perfected. The cost ruined the brothers, and Robert gained almost nothing, but paper machines of this kind still bear the Fourdrinier name.",
+        "The problem of raw material was solved in the 1840s by Friedrich Gottlob Keller, a weaver from Saxony, who found that a block of wood pressed against a wet grindstone was torn into fibres fit for papermaking. With the chemical methods of pulping that followed, his discovery made paper cheaper than it had ever been, and the mass-circulation newspaper was among the results. There was a price to pay, however. Much of the new paper was acidic, and such paper turns [[13|yellow]] and brittle within decades, whereas rag paper made five centuries ago is often still strong and white. Libraries now hold millions of volumes that are slowly crumbling, and only towards the end of the twentieth century did many publishers go over to acid-free paper."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "Papyrus sheets were produced by the same process as paper.", "answer": "FALSE" },
+            { "q": 2, "text": "In Cai Lun's day, more writing was done on bamboo than on silk.", "answer": "NOT GIVEN" },
+            { "q": 3, "text": "Paper existed in China well before Cai Lun described his method.", "answer": "TRUE" },
+            { "q": 4, "text": "Paper first reached Central Asia as a result of the battle of 751.", "answer": "FALSE" },
+            { "q": 5, "text": "The raw materials of Islamic papermakers had already served another purpose.", "answer": "TRUE" },
+            { "q": 6, "text": "Other European rulers followed Frederick II in restricting the use of paper.", "answer": "NOT GIVEN" },
+            { "q": 7, "text": "Most of the Bibles that Gutenberg printed were on paper.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "notes",
+          "title": "Paper in Europe: from workshop to factory",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Fabriano, Italy (from the late 13th century)",
+            "- rags pulped by large {8} that the river set in motion",
+            "- a new coating, {9}, made the sheets better for writing with quills",
+            "- every mill put its own watermark on its sheets",
+            "# The age of printing",
+            "- demand rose steeply after the 1450s, but rags remained scarce",
+            "- 18th century: some states made the {10} of this raw material illegal",
+            "# Looking for other fibres",
+            "- 1719: Réaumur's proposal was prompted by the way {11} construct their homes",
+            "- about 50 years later: Schäffer tried out other raw materials, without practical result",
+            "# Machines and wood",
+            "- 1798: in Robert's invention, a moving {12} made of wire replaced the hand-held mould",
+            "- 1840s: Keller reduced wood to fibres by grinding it",
+            "- the paper that resulted: cheap, but soon fragile, and its colour changes to {13}"
+          ],
+          "answers": { "8": ["hammers"], "9": ["gelatine", "gelatin"], "10": ["export"], "11": ["wasps"], "12": ["belt"], "13": ["yellow"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Reading the past in tree rings",
+      "intro": "How the yearly growth of trees became a tool for dating the past",
+      "letters": true,
+      "paras": [
+        "The stump of a felled tree has a story to tell anyone prepared to count. Where the seasons are distinct, a tree adds a new layer of wood beneath its bark each year: [[16|pale, open-textured wood during the rapid growth of spring, then a narrower band of darker, denser wood as summer ends]]. The line where one year's dark band meets the pale wood of the next is what we see as a ring. In a good year the layer is thick; in a year of drought or cold it is thin. A trunk is thus both a calendar and a diary of the weather.",
+        "The first person to read such diaries systematically was Andrew Ellicott Douglass, an astronomer who arrived in Arizona in 1894. Douglass wanted to know whether the cycle of sunspots affected the weather on Earth, and for that he needed weather records longer than any that existed. He turned to the pines around Flagstaff. What he noticed was that the trees agreed with one another. [[18|Having lived through the same wet and dry years, they all carried the same sequence of wide and narrow rings]], as distinctive as a signature. A piece of wood of unknown age could therefore be dated by finding where its pattern fitted, a procedure known as cross-dating.",
+        "Archaeologists soon saw the possibilities. The American Southwest is scattered with the ruins of large villages whose age nobody knew. From living trees and the timbers of old buildings, Douglass assembled a sequence reaching back to the thirteenth century. From the beams of the ruins he built another, nearly six hundred years long, but it was 'floating': he could say how many years separated two ruins, yet not when either had been built. The link came in 1929 at Show Low, Arizona: [[17|a charred log whose inner rings matched the floating sequence and whose outer rings matched the dated one]]. Dozens of ruins could now be dated to the year. In 1937 Douglass founded the first laboratory devoted to tree rings, although [[14|the solar rhythm he had set out to find was never convincingly shown in the wood]].",
+        "Longer records required older trees, and Douglass's colleague Edmund Schulman spent years searching for them. He found them in the 1950s in the White Mountains of California: bristlecone pines, some of which had been growing for more than 4,600 years. Surprisingly, the oldest stood not in sheltered hollows but on bare [[19|slopes]] where the soil was poor and rain seldom fell. Growing extremely slowly, such trees lay down wood so dense and so full of [[20|resin]] that neither insects nor rot can easily attack it. In the cold, dry mountain air a fallen trunk may lie for thousands of years without decaying, and by matching such wood against living trees researchers have carried the bristlecone record back more than eight thousand years.",
+        "The bristlecones soon settled a question in another science. Radiocarbon dating, developed by Willard Libby in the late 1940s, estimates the age of anything that was once alive from the radioactive carbon remaining in it, and it rested on the assumption that the amount of such carbon in the [[21|atmosphere]] had never varied. Bristlecone wood offered a test, since the true age of every ring was known. The radiocarbon ages turned out to be too young, by several centuries in the oldest samples, and curves drawn from tree rings are now used to correct them. Today the longest unbroken record comes not from pines but from [[22|oaks]] preserved in the bogs and river gravels of central Europe, and covers some ten thousand years.",
+        "Samples are taken with a hollow drill called an increment borer, [[15|which removes a core of wood no thicker than a pencil and does the tree no lasting harm]]. Timber felled long ago can be dated too. A Viking warship recovered from Roskilde fjord in Denmark proved to have been built of [[23|oak that had grown near Dublin]] and was cut in about 1042. Painters in northern Europe once worked on oak panels, and a picture cannot be older than the tree that supplied its panel: a portrait supposedly by an artist who died before that tree was felled must be a later work.",
+        "Rings record more than dates. [[24|Scars left in the wood by forest fires show how often the woods burned before modern fire-fighting began.]] Rings damaged by frost in the middle of the growing season mark the cold summers that followed great volcanic eruptions. And where growth depends on rainfall, ring widths can be turned into estimates of river flow for centuries before anyone measured it. When the waters of the Colorado River were shared out among American states in 1922, the calculation rested on about two decades of measurements. Tree rings later showed that those years had been among the wettest in several centuries, and that the states had been promised more water than the river usually carries.",
+        "The method has its limits. [[25|Many tropical trees grow all year round and form no clear annual rings.]] [[26|A sample with fewer than fifty rings or so seldom has a pattern distinctive enough to be matched.]] Even a suitable tree may fail to add a ring in a very bad year, or add two when its growth is interrupted and resumes. Within these limits, however, no other method can date a piece of wood from the distant past to a single calendar year."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "reuse": true,
+          "items": [
+            { "q": 14, "text": "a statement that a piece of research failed in its original aim", "answer": "C" },
+            { "q": 15, "text": "a description of how wood can be collected without damage to its source", "answer": "F" },
+            { "q": 16, "text": "an account of how the wood formed early in a growing season differs from the wood formed late in it", "answer": "A" },
+            { "q": 17, "text": "a reference to a single object that connected two separate records", "answer": "C" },
+            { "q": 18, "text": "an explanation of why the trees of one area have a pattern in common", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 22,
+          "layout": "summary",
+          "title": "Ancient pines and the correction of radiocarbon dates",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Edmund Schulman's search for very old trees ended in California in the 1950s. The oldest bristlecone pines were found on open {19} with poor soil, not in protected places, and their timber resists decay because it is hard and contains a great deal of {20}.",
+            "Wood from these trees then exposed a fault in radiocarbon dating, which had taken it for granted that the {21} always held the same quantity of radioactive carbon. The longest record of all, however, was obtained from another kind of tree: ancient {22} long buried in Europe."
+          ],
+          "answers": { "19": ["slopes"], "20": ["resin"], "21": ["atmosphere"], "22": ["oaks"] }
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO of the following are tree rings said to have revealed?",
+          "options": [
+            "where the timber of a particular ship came from",
+            "which artist painted a particular portrait",
+            "how frequently forests used to burn",
+            "what caused certain volcanic eruptions",
+            "that the Colorado River was unusually low in the early twentieth century"
+          ],
+          "answer": ["A", "C"]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following limitations of tree-ring dating does the writer mention?",
+          "options": [
+            "Timber that has been burnt cannot be dated.",
+            "Some kinds of tree do not lay down a recognisable ring each year.",
+            "Wood from very slow-growing trees is unsuitable for it.",
+            "A piece of wood may contain too short a sequence to be identified.",
+            "It cannot be applied to wood more than a few thousand years old."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The paradox of choice",
+      "intro": "Does having more to choose from leave us worse off?",
+      "paras": [
+        "For most of the twentieth century, economists and psychologists shared one assumption: choice is good, and more of it is better. The reasoning seemed beyond dispute. Someone offered thirty kinds of breakfast cereal is free to look at only three of them, [[27|so the other twenty-seven can do no harm]], and they may well include something that suits that person better. Shops were stocked on this principle, and a large supermarket today carries tens of thousands of products. The suggestion that abundance itself might be a burden would have struck most people as perverse.",
+        "Then, in 2000, the psychologists Sheena Iyengar and Mark Lepper published one of the most famous experiments in their field. In an upmarket food shop in California they set up a table at which customers could taste jam. At some times twenty-four varieties were on display, at others only six. The larger display drew the bigger crowd: about 60 per cent of passing shoppers stopped at it, against 40 per cent at the smaller one. But of those who stopped to taste from the selection of six, nearly a third went on to buy a jar, whereas of those faced with twenty-four only about three in a hundred did. [[28|Variety, it appeared, attracted people and then defeated them.]]",
+        "The psychologist Barry Schwartz built a general theory on such findings in a book published in 2004. Every additional option, he argued, adds to the labour of deciding, raises our expectations of the result, and leaves us with the thought of the attractive things we turned down. Borrowing a term coined by the social scientist Herbert Simon, he distinguished two kinds of chooser. 'Satisficers' look until they find something good enough, and stop. 'Maximisers' want the best, and so must examine everything. A later study of students looking for jobs found that [[29|the maximisers obtained better-paid posts than the satisficers and yet were less content with them]].",
+        "Evidence from weightier decisions seemed to bear him out. In a study published in 2004, Iyengar and two colleagues examined the retirement savings plans that hundreds of American employers offered to some 800,000 staff. The plans differed in the number of investment funds on offer, from two to almost sixty. [[30|The more funds there were, the smaller the share of employees who joined the plan at all]], even though many employers add money of their own to whatever their staff put in. Within a few years the 'paradox of choice' had passed into everyday speech, and businesses were being told that they would sell more if they offered less.",
+        "Then the evidence began to point the other way. [[31|Researchers who tried the jam experiment again]], with jam and with other goods, frequently found nothing of the kind. In 2010 Benjamin Scheibehenne and two colleagues brought together the results of fifty experiments on the question. [[32|Averaged over all of them, the effect of offering more options was close to zero.]] In some studies a larger range had reduced buying or satisfaction; in others it had increased them. [[33|The results differed from one another far more than chance could explain.]]",
+        "It would be wrong, in my view, to read this as a refutation. An average of nothing is just what one would expect if abundance helps in some circumstances and hinders in others, and the useful question is therefore not whether too much choice does harm but when. A second analysis, published in 2015 by Alexander Chernev and his colleagues, set out to answer it. Four conditions, they found, make overload likely: [[34|the options are complicated or hard to compare]]; the task itself is difficult, as when little time is allowed; [[35|the chooser does not know in advance what he or she wants]]; and the aim is to have the matter settled with as little effort as possible, not to enjoy looking.",
+        "Seen in this light, the famous studies fall into place. A shopper who already knows which jam she likes is not troubled by twenty-three others. An employee asked to pick among dozens of investment funds, which few people can tell apart, is in exactly the position in which overload is to be expected. [[36|Knowledge makes the difference]]: the shelf that bewilders a beginner is a pleasure to an enthusiast.",
+        "The popular version of the theory, then, claimed too much. [[37|The advice so freely given to businesses went well beyond anything the evidence supported.]] It also ignored half of the original finding, for it was the large display, after all, that brought more shoppers to the table. [[38|A shop that halves its range may make choosing easier for those who come in, but it gives fewer people a reason to come.]]",
+        "None of this means that Schwartz was wrong to worry. [[39|The effect he described is real; it is simply conditional.]] And the conditions that produce it are, unfortunately, those of some of life's most serious decisions, about pensions or medical insurance, where the options are technical and most of us are beginners. [[40|The remedy in such cases is not to take options away but to make them manageable]]: to sort them into a few clear groups, to offer a sensible default to those who would rather not decide, and to let anyone who wishes look further. The trouble has never been the freedom to choose. It is being left alone with it."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What does the writer say about the traditional view of choice in the first paragraph?",
+              "options": [
+                "Economists accepted it, but psychologists had their doubts.",
+                "It took for granted that options a person did not want could be disregarded.",
+                "It grew out of studies of what supermarket customers bought.",
+                "Most people found it contrary to common sense."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "What did Iyengar and Lepper find when twenty-four jams were on display?",
+              "options": [
+                "Fewer shoppers came to the table than when there were six.",
+                "Most of those who tasted the jams went on to buy one.",
+                "Those who stopped were as likely to buy a jar as those offered six.",
+                "More people were drawn to the table, but far fewer of them made a purchase."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "What is said about 'maximisers' in the third paragraph?",
+              "options": [
+                "They can do better than other people and still feel worse about the result.",
+                "They stop looking as soon as they find something acceptable.",
+                "They end up in less well-paid work than satisficers do.",
+                "Schwartz first identified them while studying students who were looking for work."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "The writer refers to the study of retirement plans in order to show that",
+              "options": [
+                "employers were offering their staff too few ways of saving.",
+                "people given many funds to choose from saved larger sums.",
+                "having many options may lead people to do nothing, even when they lose by it.",
+                "decisions about money are made with more care than decisions about food."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 36,
+          "layout": "summary",
+          "title": "Second thoughts about choice overload",
+          "options": ["accuracy", "complexity", "confidence", "disagreement", "expense", "expertise", "impact", "novelty", "repetition", "uncertainty"],
+          "rows": [
+            "Other researchers' {31} of the jam study often produced a different outcome. A review of fifty experiments in 2010 concluded that, taken together, a wider range had almost no {32} on what people did, although there was wide {33} between one experiment and another.",
+            "A later analysis explained why. People are likely to be overwhelmed when {34} is a feature of the things on offer, when the decision is a demanding one, when there is {35} in the chooser's mind about what would suit him or her, and when the chooser hopes to avoid effort. The writer adds that what best protects a person against too much choice is {36}."
+          ],
+          "answers": { "31": "I", "32": "G", "33": "D", "34": "B", "35": "J", "36": "F" }
+        },
+        {
+          "type": "tfng",
+          "from": 37,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 37, "text": "Businesses that were told to offer fewer products were being given sound advice.", "answer": "NO" },
+            { "q": 38, "text": "Cutting its range by half makes a shop less attractive to potential customers.", "answer": "YES" },
+            { "q": 39, "text": "Schwartz has since agreed that too much choice causes difficulty only in some situations.", "answer": "NOT GIVEN" },
+            {
+              "q": 40,
+              "text": "People facing a technical decision are helped more by well-arranged options than by a smaller number of them.",
+              "answer": "YES"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
