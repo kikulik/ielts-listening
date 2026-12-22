@@ -32,13 +32,16 @@ figures) and `tools/figure.cjs` (a picture as PNG, to look at) go with it.
 
 ## Listening
 
-Fifty full IELTS Listening practice tests in the real exam format: four parts, 40 questions,
-about 30–33 minutes each. Tests 31–50 are each built to a different plan (who is speaking, where,
-which tasks, which word limits), so they cannot be answered from habits learned on tests 1–30.
+Sixty full IELTS Listening practice tests in the real exam format: four parts, 40 questions,
+30–38 minutes each (tests 51–60: 26–30, like the exam's own recordings). Tests 31–50 are each
+built to a different plan (who is speaking, where, which tasks, which word limits), so they
+cannot be answered from habits learned on tests 1–30.
 Tests 41–50 are about 10% harder than 31–40: longer sentences and more academic language, at the
-same speed. The recording plays once, with the narrator’s instructions, 30 seconds
-to read before each section (45 before Part 4), 30 seconds to check after each part, and 2 or 10
-minutes to check everything at the end. Afterwards you get the band score, marks by part and by
+same speed. Tests 51–60 are built like the exam itself, as measured on Cambridge IELTS 16–21:
+shorter parts, Part 1 all gap-filling, Part 4 ten one-word notes, and plain answer words. The
+recording plays once, with the narrator’s instructions, 30 seconds to read before each section
+(45 before Part 4), 30 seconds to check after each part, and 2 or 10 minutes to check everything
+at the end. Afterwards you get the band score, marks by part and by
 question type, every answer against the key, and the transcript with each answer highlighted.
 
 - **Exam mode**: like the real test, no pausing.
@@ -95,7 +98,8 @@ functions) and `tests/check-tests.cjs` (every test, see below) first, and stops 
 | `tests/lint.cjs` | Code-size and duplication gate |
 | `tools/say.cjs`, `tools/speech.cjs`, `tools/audio/synth.py` | Making the recordings |
 | `tools/format-test.cjs` | Tidies a test file’s layout |
-| `tools/variety.cjs` | How predictable tests are: answers straight after “but”, the build of each part, parts two tests build alike |
+| `tools/variety.cjs` | How predictable tests are: answers straight after “but”, the build of each part, parts two tests build alike; from test 51, each test's measures beside the exam's, failing on leaving its frame or on answers, names and right letters repeated from test to test |
+| `tools/exam-listening.cjs` | The exam's frame for listening tests 51 on (lengths, tasks, answer words, note rows) and what a batch of tests repeats, used by `tools/variety.cjs` |
 | `tools/variety-reading.cjs` | The same for reading tests: how each passage is built; fails on the old mould, two tests alike, or a test with no picture; from test 41, on leaving the exam's frame |
 | `tools/mechanics-reading.cjs` | Reading: fails a completion task that repeats the passage's words or takes its answers from one sentence after another; from test 41, one that strays from the exam's figures |
 | `tools/figure.cjs` | Renders the pictures of reading tests (`img/reading/*.svg`) as PNG in `build/figures/` |

@@ -1,0 +1,388 @@
+{
+  "id": 54,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Planning a street party",
+      "context": "two neighbours discussing plans for a street party",
+      "speakers": { "G": { "name": "Graham", "g": "m", "accent": "gb" }, "H": { "name": "Helen", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["G", "Morning, Helen. Have you got ten minutes to talk about the street party?"],
+            ["H", "Of course, Graham, come in. Where do you want to start?"],
+            ["G", "With the date, I think. At the meeting last month we said the 7th of June."],
+            ["H", "We did, but that's the day of the school fair, so half the street will be there."],
+            ["G", "Oh, I didn't know that. What about the Saturday after, which is the [[1|14th]]?"],
+            ["H", "That's much better, because everyone's still around then. The Clarks don't go on holiday until the 21st."],
+            ["G", "Good, I'll write that in. The next thing is closing the road to traffic, and I've no idea how that works."],
+            ["H", "You fill in a form for the council, and they need it six weeks before the day."],
+            ["G", "Do I have to go to the town hall to get one?"],
+            ["H", "You used to, a few years ago. The form's on the council's [[2|website]] now, so you can print one out at home."],
+            ["G", "That's handy, because I've just bought a new printer."],
+            ["H", "And it doesn't cost anything, which is nice."],
+            ["G", "Even better. Then there are the tables, and I think we'll need eight or nine. I thought I'd ask the school."],
+            ["H", "They charge for theirs these days, I'm afraid. The [[3|church]] lends them out for nothing, so I'll ask about them on Sunday."],
+            ["G", "Thanks, Helen. What about chairs?"],
+            ["H", "People can bring out their own, and nobody minds doing that."],
+            ["G", "True. And the road has to be completely empty, of course."],
+            ["H", "Yes, so we'll have to ask everyone to move their [[4|cars]] the evening before. There's plenty of room round the corner in Elm Lane."],
+            ["G", "I'll knock on a few doors. The thing that worries me is the weather, because we can't all squeeze into one house."],
+            ["H", "No, we certainly can't. Have you got any ideas?"],
+            ["G", "Well, I've got a big [[5|tent]] that we take camping. If it's wet, we could put it up on the grass and keep all the food in there."],
+            ["H", "Good idea, and people can stand under umbrellas if they have to."],
+            ["G", "Right. And how do we tell everybody, when I haven't got all the phone numbers?"],
+            ["H", "You can leave that to me. I'll make a [[6|leaflet]] on my computer and push one through every door in the street."],
+            ["G", "Perfect. Could you put my number on it, in case people have questions?"],
+            ["H", "Yes, of course I will."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["H", "So, what about the food? Shall we work out who's bringing what?"],
+            ["G", "Yes, let's. I'll look after the barbecue, so I'll buy the burgers, and I thought I'd do some [[7|lamb]] as well. I won't bother with sausages, because they always burn when I cook them."],
+            ["H", "Lovely, and I'll make a couple of my lemon cakes."],
+            ["G", "They're my favourite. And can we do something to make the street look a bit special?"],
+            ["H", "I've thought about that. I'll get the children together on the Friday, and we'll make some [[8|flags]] out of old sheets. Then we can hang them between the lamp posts."],
+            ["G", "They'll enjoy that. Have you spoken to Dora at number 12 yet?"],
+            ["H", "I have. She offered a salad, but three people are doing those already. So I've asked for some of her home-made [[9|biscuits]] instead, which are wonderful."],
+            ["G", "Oh, I know, she gave us a box of them at Christmas. Is she still happy to lend us her plates?"],
+            ["H", "Yes, all fifty of them. And did you know that Mr Shaw at number 2 was once in a band?"],
+            ["G", "I think he told me about it. Wasn't he a drummer?"],
+            ["H", "He was, years ago, and then he sold his drums. He plays the [[10|guitar]] these days, and he's happy to play for an hour or so in the afternoon."],
+            ["G", "Wonderful, so that's the music done as well."],
+            ["H", "It is. Shall we meet again next week, when you've filled in the form?"],
+            ["G", "Yes, come round to us on Wednesday evening."],
+            ["H", "I'll be there. See you on Wednesday, Graham."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "notes",
+          "title": "Street party: plans",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# Arrangements",
+            "- Date: Saturday {1} June",
+            "- Road closure form: print it from the council's {2}",
+            "- Tables: borrow from the {3}",
+            "- Chairs: people bring their own",
+            "- Neighbours to move their {4} the evening before",
+            "- If it rains: food goes in Graham's {5}",
+            "# Telling people",
+            "- Helen will make a {6} for every house"
+          ],
+          "answers": { "1": ["14th", "14"], "2": ["website"], "3": ["church"], "4": ["cars"], "5": ["tent"], "6": ["leaflet"] }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "table",
+          "title": "Who is doing what",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Neighbour", "Food", "Other help"],
+            ["Graham", "burgers and {7}", "cooking on the barbecue"],
+            ["Helen", "lemon cakes", "making {8} with the children"],
+            ["Dora (number 12)", "home-made {9}", "lending plates"],
+            ["Mr Shaw (number 2)", "", "playing the {10}"]
+          ],
+          "answers": { "7": ["lamb"], "8": ["flags"], "9": ["biscuits"], "10": ["guitar"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Growing vegetables on a balcony",
+      "context": "a podcast giving advice on growing vegetables on a balcony",
+      "speakers": { "B": { "name": "Ben", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["B", "Hi, and welcome back to The Small Garden, the podcast for people who love plants but don't have much space. I'm Ben Carter, and this week I'm answering the question I get asked most often: can you really grow vegetables on a balcony?"],
+            ["B", "I've been doing it for six years, four floors up. People think I started in order to cut my food bills, and I have to tell you it has never saved me a cent. No kind neighbour handed me a tray of baby plants, either. The truth is that I grew up on a farm, and after two years in a city apartment [[11|I badly missed getting my hands dirty]]."],
+            ["B", "So, before you buy anything at all, there's one job to do. Listeners often write to me worried about weight, and it's true that wet soil is heavy, but a modern balcony will easily carry a few pots. Very few buildings have a rule against plants, either. What you need to do first is [[12|spend a day watching where the sunshine falls, and for how long]]. With six hours of direct sun, you can grow almost anything."],
+            ["B", "Next, you need something to grow in, and I use bags made of thick fabric. They're not the cheapest choice, since a plastic pot costs about half as much. People also like being able to fold them flat and put them away for the winter, though mine stay out all year. For me, the big advantage is that [[13|extra water runs straight out through the sides]], so the roots never sit in a pool and go bad."],
+            ["B", "And what should you plant first? I'd love to say tomatoes, because nothing tastes better than one you've grown yourself, but they need a big pot, lots of sun and water every day. Carrots are easier, although you wait three months to find out if anything has happened down there. My advice is to [[14|begin with salad leaves]]. They don't mind a little shade, and you can start picking after about five weeks."],
+            ["B", "I should tell you about my own first summer, when I lost nearly every plant. I'd given each one plenty of room, so the pots weren't too full. I'd also paid for good potting soil and hadn't just dug up some earth from the park. My mistake was kindness. [[15|I gave them a drink every morning and again every evening]], and the roots simply died. These days I push a finger into the soil first."],
+            ["B", "One last point before the break is wind, which is a real problem on a high balcony. You could put up a bamboo screen, and I had one for a year, but it shook so loudly at night that I took it down. Standing your pots against the wall helps a little, although they get less light there. The best answer, I think, is [[16|to choose vegetables that never grow more than knee high]]."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["B", "Welcome back. Let's talk about equipment, because garden stores will happily sell you things you don't need. Take the little meter that tells you how wet the soil is. Your finger does the same job for nothing. And an old kitchen spoon and fork will do everything a set of small tools can do. What I would pay for is [[17|a watering can with a long, thin spout]], so you can reach the pots at the back. If your pots are large, [[18|a stand on wheels for each one is worth the money too]], because you can roll them into the sun. As for those plastic greenhouses with a zip, mine ended up in my neighbour's yard after the first storm."],
+            ["B", "Finally, a word about the things that have surprised me. I expected to eat more vegetables, and I certainly do, so that was no surprise at all. I'd hoped the flowers would bring bees, and sadly, four floors up, I've hardly seen one. A listener told me she sleeps better since she started gardening, and I can't honestly say the same. What I never expected was that [[19|people in my building I hadn't spoken to in two years would start calling across]] to ask what I was growing. The other thing is the heat. In July the leaves shade my glass door, and [[20|the living room stays several degrees cooler]]."],
+            ["B", "That's all for this week. Next time, I'll explain how to keep your plants alive while you're away from home. Until then, thanks for listening, and happy growing."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 16,
+          "items": [
+            {
+              "q": 11,
+              "stem": "Why did the speaker start growing vegetables?",
+              "options": ["He wanted to spend less on food.", "He missed working with plants and soil.", "A neighbour gave him some plants."],
+              "answer": "B"
+            },
+            {
+              "q": 12,
+              "stem": "Before buying anything, listeners should first find out",
+              "options": ["how much weight the balcony can take.", "whether the building allows plants.", "how much sunlight the balcony gets."],
+              "answer": "C"
+            },
+            {
+              "q": 13,
+              "stem": "What does the speaker like most about fabric growing bags?",
+              "options": ["Water passes through them easily.", "They cost less than pots.", "They can be stored in winter."],
+              "answer": "A"
+            },
+            { "q": 14, "stem": "The speaker advises beginners to start with", "options": ["tomatoes.", "carrots.", "salad leaves."], "answer": "C" },
+            {
+              "q": 15,
+              "stem": "What mistake did the speaker make in his first summer?",
+              "options": ["He gave the plants too much water.", "He put too many plants in each pot.", "He used soil from outside."],
+              "answer": "A"
+            },
+            {
+              "q": 16,
+              "stem": "On a windy balcony, the speaker thinks it is best to",
+              "options": ["put up a screen.", "grow plants that stay short.", "stand pots against the wall."],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 17,
+          "to": 18,
+          "stem": "Which TWO pieces of equipment does the speaker recommend buying?",
+          "options": [
+            "a meter to test the soil",
+            "a set of hand tools",
+            "a watering can with a narrow spout",
+            "a plant stand with wheels",
+            "a small plastic greenhouse"
+          ],
+          "answer": ["C", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 19,
+          "to": 20,
+          "stem": "Which TWO results of his balcony garden surprised the speaker?",
+          "options": ["getting to know his neighbours", "having a cooler apartment", "seeing more bees", "sleeping better", "eating more vegetables"],
+          "answer": ["A", "B"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "An experiment on plants in offices",
+      "context": "two psychology students planning an experiment on plants in offices and concentration",
+      "speakers": { "Z": { "name": "Zoe", "g": "f", "accent": "gb" }, "L": { "name": "Liam", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["L", "Hi, Zoe, have you got time to go through the plan for our experiment?"],
+            ["Z", "Yes, let's do it straight away, because we have to hand it in on Monday."],
+            ["L", "I'm glad we chose plants in offices, by the way. Was it Dr Hall's article that gave you the idea?"],
+            ["Z", "No, I only saw that afterwards. [[21|It came from my summer job, really, when the company took all the plants out of our office to save money]]. People complained for weeks that they couldn't think properly."],
+            ["L", "Oh, I'd assumed you'd seen that television programme about green buildings."],
+            ["Z", "No, I missed that one. Anyway, have you had a look at the earlier studies?"],
+            ["L", "I have, and they're a bit confusing. [[22|One found that people worked faster with plants in the room, and then another found no difference at all]]."],
+            ["Z", "Yes, I noticed that they don't all point the same way."],
+            ["L", "And it isn't that they're out of date, because most were done in the last ten years."],
+            ["Z", "They tested hundreds of people as well, so size isn't the problem either. So, which plants do we use? My flatmate has some lovely orchids that we could borrow."],
+            ["L", "I'd keep away from flowers, because if people do better, it might just be the colour or the smell."],
+            ["Z", "Good point, so just green leaves, then. Could they be plastic ones, which are cheap and never need watering?"],
+            ["L", "It's tempting, but people can usually tell, and every earlier study used living plants."],
+            ["Z", "OK, [[23|real ones, with nothing on them except leaves]]. The garden centre hires them out by the week."],
+            ["L", "Fine, and how do we measure concentration? I thought of a memory test with lists of numbers."],
+            ["Z", "That tests memory more than attention, doesn't it? [[24|What about a page of text full of spelling mistakes, where we count how many each person finds]] in ten minutes?"],
+            ["L", "That's good, and it's quick to mark. I did wonder about giving them a puzzle against the clock."],
+            ["Z", "Some people do puzzles every day, though, so it wouldn't be fair."],
+            ["L", "True, so we'll go with the text."],
+            ["Z", "And where do we run it? I know the psychology lab is free on Fridays."],
+            ["L", "It's got no windows, though, and it doesn't feel like an office at all."],
+            ["Z", "No, you're right, so what about a study room in the library?"],
+            ["L", "People walk past all day, and they'd look in. Listen, [[25|there's an empty office in the main building, next to Finance]]. It has desks and computers, and they've said we can have it for two weeks."],
+            ["Z", "Perfect, a real office is exactly what we want."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["Z", "Right, let's write down the steps. First of all, we need forty volunteers."],
+            ["L", "That's a lot, and we can't pay them, can we?"],
+            ["Z", "Not in cash, no, although the department will pay for food. I'd thought of a coffee, but a free [[26|lunch]] will bring in far more people."],
+            ["L", "It would certainly bring me in."],
+            ["Z", "Good, and then we have to split them into two groups, perhaps by surname?"],
+            ["L", "No, it has to be random. We could just toss a [[27|coin]] for each person as they sign up. Heads, they get the plants, and tails, they don't."],
+            ["Z", "That's simple, and I like it."],
+            ["L", "Then there's the problem of what we tell them. If they know it's about plants, they'll behave differently."],
+            ["Z", "So we say we're testing something else in the room, like the lighting, maybe?"],
+            ["L", "Hmm, then they'd keep looking up at the lamps. What about the [[28|furniture]]? We tell them it's all new, and we ask how comfortable it was at the end."],
+            ["Z", "Yes, that's believable, and nobody will think twice about it."],
+            ["L", "And what about the session itself? The first group has plants in the room, but where do we put them? On the desk?"],
+            ["Z", "They'd get in the way while people are working, and on the floor nobody would notice them. Let's stand four on the [[29|shelf]], at eye level, so they're in view the whole time."],
+            ["L", "OK, and the second group has the same room with the plants taken out."],
+            ["Z", "Yes, and each person works alone for ten minutes before we collect the papers."],
+            ["L", "One more thing is that we have to tell them the truth about the plants afterwards."],
+            ["Z", "Yes, although not as they leave. They'd tell their friends, and some of those friends won't have done it yet."],
+            ["L", "Good thinking, so we wait until the last session is over."],
+            ["Z", "And then we send everyone an [[30|email]] that explains what we were really looking for."],
+            ["L", "Great, I'll type all this up tonight and send it to you."],
+            ["Z", "Thanks, Liam, and I'll ring the garden centre about the plants. Shall we meet on Friday to check everything?"],
+            ["L", "Friday's fine, so I'll see you then."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 25,
+          "items": [
+            {
+              "q": 21,
+              "stem": "Where did Zoe get the idea for the experiment?",
+              "options": ["from a programme on television", "from an article by Dr Hall", "from something that happened at work"],
+              "answer": "C"
+            },
+            {
+              "q": 22,
+              "stem": "The students agree that earlier studies of plants in offices",
+              "options": ["produced results that do not match.", "tested too few people.", "were carried out too long ago."],
+              "answer": "A"
+            },
+            {
+              "q": 23,
+              "stem": "Which plants do the students decide to use?",
+              "options": ["ones that have flowers", "living ones that have only leaves", "ones made of plastic"],
+              "answer": "B"
+            },
+            {
+              "q": 24,
+              "stem": "The students will measure concentration by",
+              "options": ["timing people while they do a puzzle.", "testing how well people remember numbers.", "counting the errors people find in a text."],
+              "answer": "C"
+            },
+            {
+              "q": 25,
+              "stem": "Where will the experiment take place?",
+              "options": ["in a study room in the library", "in an office that nobody is using", "in the psychology laboratory"],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "layout": "flow",
+          "title": "Steps of the experiment",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Offer a free {26} to attract 40 volunteers",
+            "Use a {27} to put each volunteer in a group",
+            "Tell volunteers that the study is testing new {28}",
+            "Group 1 does the task with plants on the {29}; Group 2 has none",
+            "Each volunteer works alone for ten minutes",
+            "After the last session, explain the real aim by {30}"
+          ],
+          "answers": { "26": ["lunch"], "27": ["coin"], "28": ["furniture"], "29": ["shelf"], "30": ["email", "e-mail"] }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The history of the lift",
+      "context": "part of a lecture on the history of the lift",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. Today we're looking at a machine that most of us use every day without a second thought: the lift, or, as Americans call it, the elevator. The basic idea is very old, as you'll see, and one small invention turned it into something that changed our cities."],
+            ["L", "Let's start a long way back. People have used ropes and wheels to raise heavy loads for well over 2,000 years, with the power coming from human muscle, from animals or from running water. The best-known example is the Colosseum in Rome. Wild animals were kept in rooms underneath it, and when they were needed, teams of men worked lifts by hand to bring the cages up. The animals then came out into the arena through doors in the [[31|floor]], so that they seemed to the crowd to appear from nowhere."],
+            ["L", "The idea did not disappear after the Romans. In the Middle Ages, some monasteries in Greece were built on top of high rocks, partly for safety, and for centuries there were no steps up to them. Food and visitors alike were pulled up the cliff in a [[32|basket]] on the end of a long rope. It worked, although nobody would have called it comfortable."],
+            ["L", "Let's move on to the nineteenth century, when the steam engine arrived. Steam hoists were soon lifting [[33|coal]] out of mines and moving heavy goods between the floors of factories. People, however, mostly kept off them, and with good reason. The platform hung from a single rope, and if that broke, everything on it fell to the bottom. Accidents of this kind were common, and nobody had an answer."],
+            ["L", "The answer came from an American mechanic whose name is still seen in lifts all over the world: Otis. In the early 1850s, Otis was working in a factory that made [[34|beds]], and he had to move some heavy machines to an upper floor. Because he did not trust the hoist, he designed a safety brake. If the rope failed, a strong spring locked the platform against the rails at each side."],
+            ["L", "Otis started his own company, and at first he sold very little. So in 1854 he arranged a show at a large exhibition in New York. He stood on a platform high above the crowd and told his assistant to take an axe and [[35|cut]] the rope. The platform dropped a few centimetres and stopped. Three years later, in 1857, the first passenger lift opened in a New York department store. It was driven by steam, and by today's standards it was very slow."],
+            ["L", "So what happened next? Steam lifts needed a boiler and somebody to look after it. But in the 1880s, engineers in Germany, and then in the United States, began to drive lifts with an electric [[36|motor]], which was smaller, cleaner and a good deal faster."],
+            ["L", "The lift alone did not create the tall building, of course. Walls of [[37|brick]] had to be extremely thick at the bottom to carry ten floors, which left little room inside. Builders in Chicago solved this in the 1880s with a frame of steel that carried the weight, and the frame and the lift together made the skyscraper possible."],
+            ["L", "Lifts also changed the way people thought about height. Originally, the rooms at the top of a building had the lowest [[38|rent]], because nobody wanted to climb five floors with their shopping. Once a lift was fitted, people discovered that the top floor had more light, cleaner air and less noise from the street, and in time it became the most expensive part of the building."],
+            ["L", "What about the experience of the passenger? For decades, every lift had an attendant, usually dressed in a smart [[39|uniform]], who started and stopped it with a handle and called out the floors. Lifts with buttons for passengers to press existed from about 1900, yet people did not trust a lift with nobody to work it, and it was only in the 1950s that attendants began to disappear."],
+            ["L", "Designers then had to make people feel comfortable in a small closed box. Mirrors gave passengers something to look at and made the space seem bigger, and in many buildings gentle [[40|music]] was played to help nervous passengers relax. It is often said that both made the ride feel shorter, too."],
+            ["L", "So the lift is a good example of a wider point that we'll return to next week. A new machine only succeeds when people are ready to trust it, and that can take much longer than the engineering."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "The history of the lift",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Early lifting machines",
+            "- power came from people, animals or water",
+            "- Colosseum: animals entered the arena by doors in the {31}",
+            "- monasteries on cliffs: supplies and people went up in a {32}",
+            "# The nineteenth century",
+            "- steam hoists brought {33} up from underground",
+            "- few passengers: the rope might break",
+            "- Otis: a mechanic at a company that produced {34}",
+            "- his safety brake held the platform if the rope failed",
+            "- 1854: he proved it worked by having the rope {35} in public",
+            "- 1857: first passenger lift, in a New York department store",
+            "# Lifts and tall buildings",
+            "- 1880s: lifts powered by an electric {36} were quicker and cleaner",
+            "- before steel frames, {37} walls had to be very thick at the base",
+            "- rooms at the top: at first had the lowest {38}, later the highest",
+            "# Passengers",
+            "- an attendant wearing a {39} worked the controls",
+            "- automatic lifts: not trusted at first; replaced attendants from the 1950s",
+            "- mirrors made the lift seem larger",
+            "- {40} was used to help nervous passengers relax"
+          ],
+          "answers": {
+            "31": ["floor"],
+            "32": ["basket"],
+            "33": ["coal"],
+            "34": ["beds"],
+            "35": ["cut"],
+            "36": ["motor"],
+            "37": ["brick"],
+            "38": ["rent"],
+            "39": ["uniform"],
+            "40": ["music"]
+          }
+        }
+      ]
+    }
+  ]
+}

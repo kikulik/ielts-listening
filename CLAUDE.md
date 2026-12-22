@@ -1,6 +1,6 @@
 # IELTS Listening and Reading Practice
 
-Fifty IELTS Listening practice tests with recordings, and fifty Academic Reading tests, made for one
+Sixty IELTS Listening practice tests with recordings, and fifty Academic Reading tests, made for one
 learner preparing for the exam. Both must be like the Cambridge IELTS tests. README.md describes
 the files and commands; docs/AUTHORING.md is the guide to writing listening tests and the speech
 rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
@@ -30,12 +30,21 @@ rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
 
 ## Variety (listening)
 
-- Tests 1–30 share one mould and the learner knows it. From test 31 on, every test is built to a
+- Tests 1–30 share one mould and the learner knows it. Tests 31–50 are each built to a
   different plan: settings, speakers, tasks, word limits, and how each answer is reached
   (docs/AUTHORING.md, "Variety"). `node tools/variety.cjs N`: at most 30% of typed answers straight
   after a correction word, and no part built like the old tests.
-- Tests 41 on are about 10% harder than 31–40 (docs/AUTHORING.md, "From test 41"): longer
+- Tests 41–50 are about 10% harder than 31–40 (docs/AUTHORING.md, "From test 41"): longer
   sentences, more academic language, closer distractors. Never by speaking faster.
+- **Tests 51 on are built like the exam itself**, as measured on Cambridge IELTS 16–21
+  (docs/AUTHORING.md, "From test 51"): about 2,770 words a test, Part 1 only notes, a form or a
+  table, Part 4 ten gaps of notes with ONE WORD ONLY, Parts 2 and 3 three-option multiple choice,
+  choose two, matching and now and then a map or a flow-chart, plain one-word answers, about one
+  typed answer in five after a correction word. `node tools/variety.cjs N` checks them against
+  those figures (`tools/exam-listening.cjs`). Tests 1–50 stay as they are.
+- Tests written as a batch are read side by side before they are kept: writers working apart reuse
+  the same answers ("Thursday", "library"), names and right letters. `node tools/variety.cjs 51-60`
+  marks those with `REPEAT`.
 - Reading tests keep the difficulty of 1–10; the learner found it right.
 
 ## Rules for the recordings (always)

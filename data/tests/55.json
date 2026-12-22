@@ -1,0 +1,380 @@
+{
+  "id": 55,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Finding a maths tutor",
+      "context": "a man phoning an agency to find a maths tutor for his daughter",
+      "speakers": { "A": { "name": "Adviser", "g": "f", "accent": "gb" }, "B": { "name": "Mr Pearce", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 4,
+          "lines": [
+            ["A", "Good morning, Oakfield Tutors, Jenny speaking. How can I help you?"],
+            ["B", "Oh, hello. I'm looking for a maths tutor for my daughter, and I saw your advert in the local paper."],
+            ["A", "Oh, good. I'm sure we can find someone for her. Can I take a few details first?"],
+            ["B", "Yes, of course. My name's Martin Pearce, and my daughter's called Ellie."],
+            ["A", "Thank you, Mr Pearce. And how old is Ellie?"],
+            ["B", "She's fifteen, so she's got some important exams next summer. That's why her mother and I are a bit worried."],
+            ["A", "I understand. Is she finding all of the maths difficult, or just one part of it?"],
+            ["B", "Just one part, really. She's good at geometry, because she likes anything with shapes in it. It's [[1|algebra]] that she can't do, and when she sees a page of it she just gives up."],
+            ["A", "Don't worry, that's very common, and our tutors see it every week. Has she had a tutor before?"],
+            ["B", "No, never, so this is all new to us."],
+            ["A", "That's fine. So when is Ellie free? Most of our lessons are after school, at about five o'clock."],
+            ["B", "Five would suit us. I thought of Tuesday at first, but she's got netball then. [[2|Monday]] is the only day when she has nothing on."],
+            ["A", "Monday at five, then. And would you like the tutor to come to your house?"],
+            ["B", "Yes, please, because I think she'd work better at home."],
+            ["A", "Then I'll need your address."],
+            ["B", "It's 27 [[3|Wyndale]] Road."],
+            ["A", "Could you spell that for me?"],
+            ["B", "Yes, it's W-Y-N-D-A-L-E."],
+            ["A", "Thank you. Is that anywhere near the football ground?"],
+            ["B", "Yes, it's just behind it, and we can hear the crowd from our kitchen."],
+            ["A", "Oh, I know where you are, and several of our tutors are based on that side of town. Right, the cost. Our tutors set their own fees, and they charge between £25 and £40 an hour."],
+            ["B", "I see. Well, £40 an hour is too much for us, I'm afraid. We could go up to [[4|£32]] for the right person."],
+            ["A", "That still leaves you plenty of choice."],
+            ["B", "Oh, good. So who have you got?"],
+            ["A", "Let me just look at the list of tutors who are free on Mondays."]
+          ]
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "lines": [
+            ["A", "Right, there are three people who could do that day, and the first is Colin Frost."],
+            ["B", "Is he a teacher?"],
+            ["A", "No, he isn't. He was an [[5|engineer]] for thirty years, and he took up tutoring when he retired."],
+            ["B", "Oh, that's interesting, so he's used maths in a real job."],
+            ["A", "Exactly, and students like that. He begins every lesson with a short [[6|quiz]] on the work from the week before, which only takes five minutes."],
+            ["B", "That sounds sensible. Does he drive?"],
+            ["A", "No, he goes everywhere by bike, so he only takes students in his own part of town. Wyndale Road would be fine, though."],
+            ["B", "Good, and who's next?"],
+            ["A", "Rachel Cole, who's in her final year at the university. She's young, so teenagers find her easy to talk to."],
+            ["B", "And would she come to the house?"],
+            ["A", "I'm afraid not, because she hasn't got a car. Instead, she does all her teaching in the [[7|library]] in town, where there's a quiet room upstairs."],
+            ["B", "Well, Ellie could get the bus there, I suppose."],
+            ["A", "Yes, it stops right outside. And parents like Rachel for another reason. She writes a [[8|summary]] for them every month, so you always know how things are going."],
+            ["B", "That's useful. And the third one?"],
+            ["A", "That's Rosa Webb, who teaches part-time at the college. Rosa tries to make maths less dry, so she takes most of her examples from [[9|sport]], things like race times and league tables."],
+            ["B", "Ellie would love that, because she never stops talking about her netball team."],
+            ["A", "Well, there you are. Rosa's also very patient, and she's especially good with people who are [[10|nervous]] about maths."],
+            ["B", "That's Ellie exactly. She's lost a lot of confidence this year, so I think Rosa sounds right for us. What does she charge?"],
+            ["A", "£30 an hour, so that's within your limit. Shall I ask her to ring you?"],
+            ["B", "Yes, please, any evening after six."],
+            ["A", "I'll do that today. Thanks for calling, Mr Pearce."],
+            ["B", "Thank you. Goodbye."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "layout": "form",
+          "title": "TUTOR REQUEST FORM",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "Parent: Martin Pearce",
+            "Daughter: Ellie, aged 15",
+            "Weakest area of maths: {1}",
+            "Best day for lessons: {2}",
+            "Address: 27 {3} Road",
+            "Can pay up to: £{4} an hour"
+          ],
+          "answers": { "1": ["algebra"], "2": ["Monday"], "3": ["Wyndale"], "4": ["32", "thirty-two"] }
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 10,
+          "layout": "table",
+          "title": "Tutors available",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Tutor", "Background", "Lessons", "Other points"],
+            ["Colin Frost", "was an {5} for 30 years", "start with a short {6}", "travels by bike"],
+            ["Rachel Cole", "university student in her final year", "only in the town {7}", "writes a monthly {8} for parents"],
+            ["Rosa Webb", "teaches part-time at a college", "examples are taken from {9}", "very good with {10} students"]
+          ],
+          "answers": { "5": ["engineer"], "6": ["quiz"], "7": ["library"], "8": ["summary"], "9": ["sport", "sports"], "10": ["nervous"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "An apprenticeship open day at a boatyard",
+      "context": "the training manager of a boat-building company talking to visitors at an apprenticeship open day",
+      "speakers": { "T": { "name": "Tom", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["T", "Good morning, everyone, and welcome to Redcliff Boats. My name's Tom Barrow and I'm the training manager here. That means I look after our apprentices from their first day to their last. Before you walk round the yard, I'd like to tell you a little about the places you're going to see."],
+            ["T", "We'll begin upstairs in the design office, where every new boat starts life. Visitors usually expect to find the latest technology up there. They're a bit disappointed, because our computers are rather old and are due to be replaced. What the designers really depend on is their own heads. [[11|They spend most of the day working out weights and angles, so if figures frighten you, it isn't the place for you]]."],
+            ["T", "Next to it is the moulding shop, where the body of each boat is formed from fibreglass. It isn't the most exciting part of the yard, I have to say. Whichever trade you choose in the end, though, [[12|your first three months with us will be spent there]]. We believe you can't build a boat well until you understand what it's made of."],
+            ["T", "Across the yard you'll see the joinery, where the wooden cabins and furniture are made. There isn't a straight line anywhere inside a boat, so every cupboard has to be cut to fit a curve. You don't have to be brilliant at maths to do that, since a good eye matters more. [[13|Our other trades can all be picked up in three years, whereas a joiner needs four]] before we'd let them fit out a cabin alone."],
+            ["T", "Then there's the engine workshop. It's always the place that young people ask about first, and I can see why. I'm afraid, though, that [[14|we took on two apprentices there in September, and that's as many as we can train at the moment]]. Do ask us again next year if engines are what you love."],
+            ["T", "Behind that is the paint shop, which is a calm, quiet place. What you'd have to get used to is the timetable. [[15|The painters are at work by six and gone by two]], so that the first coat is on before the rest of the yard starts making dust."],
+            ["T", "Finally, at the bottom of the site, there's the repair yard. The boats that come back to us are generally too large to go under a roof. [[16|The team down there is out in the cold and the rain for most of the year]], so I'd only recommend it to someone who really doesn't mind that."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["T", "Now, a few words about the apprenticeship itself. It lasts three or four years, depending on the trade, and you're paid from the very first day. You'll also study for a qualification at Westbay College. Many firms send their apprentices to college one day a week, and we did the same until two years ago. We found, though, that people forgot what they'd learned between one visit and the next. So [[17|our apprentices go for four weeks at a time, twice a year]], and nobody is asked to study in the evenings."],
+            ["T", "People often ask me what new apprentices find most difficult. They expect me to say the early mornings, or being on their feet all day, and it's true that both take time to get used to. What they really struggle with, though, is how exact the work has to be. At school, nearly right is often good enough. Here, [[18|if a piece of wood is one millimetre too short, you throw it away and begin again]]."],
+            ["T", "If you'd like to apply, you'll find the form on the table by the door. We don't ask for a letter from your school. There's a space for your exam results, but there's no need to send us the certificates. What I do want to see is [[19|a few photographs of something you've built or repaired yourself]], whether that's a bookshelf, a bicycle or a model plane."],
+            ["T", "And one last piece of advice. Last year we interviewed forty people for six places. Hardly anyone arrived late, and nobody was turned down because of the clothes they wore. The commonest reason by far was that [[20|they couldn't tell us a single thing about the boats we build]]. So please spend ten minutes finding out about us before you come. Right, if you'd like to follow me, we'll start in the design office."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 11,
+          "to": 16,
+          "lead": "What does the manager say about each of the following parts of the company?",
+          "boxTitle": "Comments",
+          "options": [
+            "All apprentices begin their training here.",
+            "Its skills take the longest to learn.",
+            "Protective clothing has to be worn.",
+            "It has the most modern equipment.",
+            "The work is mainly done outside.",
+            "No apprentices are needed this year.",
+            "The working day starts very early.",
+            "Good maths skills are essential."
+          ],
+          "items": [
+            { "q": 11, "text": "Design office", "answer": "H" },
+            { "q": 12, "text": "Moulding shop", "answer": "A" },
+            { "q": 13, "text": "Joinery", "answer": "B" },
+            { "q": 14, "text": "Engine workshop", "answer": "F" },
+            { "q": 15, "text": "Paint shop", "answer": "G" },
+            { "q": 16, "text": "Repair yard", "answer": "E" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 17,
+          "to": 20,
+          "items": [
+            {
+              "q": 17,
+              "stem": "The company's apprentices attend college",
+              "options": ["for several weeks at a time.", "on one day every week.", "after work in the evenings."],
+              "answer": "A"
+            },
+            {
+              "q": 18,
+              "stem": "What is the biggest challenge for new apprentices, according to the manager?",
+              "options": ["standing for many hours", "getting up early for work", "the need to be extremely accurate"],
+              "answer": "C"
+            },
+            {
+              "q": 19,
+              "stem": "With their application form, people should send",
+              "options": ["a reference from a teacher.", "copies of their exam certificates.", "pictures of something they have made."],
+              "answer": "C"
+            },
+            {
+              "q": 20,
+              "stem": "Why did most applicants fail to get a place last year?",
+              "options": ["They were late for the interview.", "They knew little about the company.", "They were not suitably dressed."],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A shopping street closed to traffic",
+      "context": "two urban planning students discussing a case study of a shopping street that was closed to traffic",
+      "speakers": { "L": { "name": "Leila", "g": "f", "accent": "gb" }, "A": { "name": "Adam", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 24,
+          "lines": [
+            ["L", "Hi, Adam. Have you had a chance to look at the Castle Street case study yet?"],
+            ["A", "Yes, I went through it last night. It's the shopping street in Dunmere that was closed to traffic, isn't it?"],
+            ["L", "That's right, about three years ago, and I think our presentation should start with why the council did it."],
+            ["A", "Well, I assumed it was about safety, because a busy street with lots of people crossing must have plenty of accidents."],
+            ["L", "I thought so too, but look at page four. There had hardly been any, because the traffic moved so slowly."],
+            ["A", "Oh, yes, I see. So what did the council say?"],
+            ["L", "Their report gives two reasons, and the first was health. [[21|The air in Castle Street was some of the dirtiest in the region]], and they felt they had to act."],
+            ["A", "OK, that makes sense. And what was the second?"],
+            ["L", "Money, really. Shops were shutting, because [[22|people were driving to the retail park outside town, and the council hoped a street without cars would bring them back]]."],
+            ["A", "I also saw something about lorries shaking the old buildings to pieces."],
+            ["L", "That came from the local history society, who wrote a lot of letters about it, but the council never used that argument."],
+            ["A", "Fine, we'll leave it out. And it wasn't about saving money on road repairs, I suppose?"],
+            ["L", "Hardly, because the new paving cost far more than the repairs ever had."],
+            ["A", "OK, so what about the results? Did anything surprise you?"],
+            ["L", "Yes, the traffic counts did. I was certain the cars would just move to Albert Road and Canal Road."],
+            ["A", "So was I, and everybody said that would happen. But [[23|the numbers on those two roads hardly changed]], so it seems some people just stopped making the journey."],
+            ["L", "It's amazing, isn't it? What about rents, which went up by a fifth?"],
+            ["A", "Well, that's hardly a shock, since a popular street always costs more."],
+            ["L", "True. And the street's busier in the evenings, but you'd expect that, with restaurants putting tables outside."],
+            ["A", "Yes, and there are fewer empty shops, of course, but that was the whole point of the scheme."],
+            ["L", "Here's one I didn't expect, though. [[24|The average amount spent on each visit went down]]."],
+            ["A", "Really? I'd have guessed the opposite."],
+            ["L", "Me too, but people came more often, so the shops still took more money in total."],
+            ["A", "That's interesting, and we should definitely mention it."]
+          ]
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "lines": [
+            ["L", "Now, the part I like best is the survey, where they asked different groups of people what they thought, a year after the closure."],
+            ["A", "Yes, let's go through them, starting with the shopkeepers. Before the closure they were all against it, weren't they? They were sure they'd lose customers."],
+            ["L", "They were, but a year later that fear had gone. [[25|What they were asking for was the same treatment for Chapel Street and Cross Lane]]."],
+            ["A", "That's quite a change. What about the people in the flats above the shops?"],
+            ["L", "The residents? You'd expect them to be delighted, with no engines and no fumes."],
+            ["A", "And weren't they?"],
+            ["L", "Not entirely. The cafés put tables outside, and [[26|people sit there talking and laughing until after midnight, so a lot of residents said they couldn't get to sleep]]."],
+            ["A", "I can imagine. Then there were the cyclists, and I assumed they'd say the ring road was dangerous."],
+            ["L", "No, there's a cycle lane on the ring road, so they were annoyed about something else. Cyclists now have to get off and push their bikes along Castle Street, and [[27|the cycling club says the council made that rule without ever talking to them]]."],
+            ["A", "Hmm, that's a fair point. And what about bus users?"],
+            ["L", "Well, the buses used to stop right outside the shops, and then the stops were moved to Canal Road."],
+            ["A", "Which is how far away?"],
+            ["L", "About 300 metres. So [[28|people with heavy bags had to carry them all that way]], and that was the complaint. The buses themselves ran just as often as before."],
+            ["A", "I imagine the delivery drivers hated the whole idea."],
+            ["L", "Less than you'd think, because they're still allowed in. [[29|It's just that they have to be out by half past nine in the morning, and with ten shops to supply, most said that wasn't long enough]]."],
+            ["A", "Right, and the last group was older people. Were they worried about the delivery vans?"],
+            ["L", "A few mentioned that, but most said they felt safer without the cars. [[30|What came up again and again was that there was nowhere to sit down]], because the council had taken out the old benches to make room for market stalls."],
+            ["A", "That's easy to fix, at least. So shall we put all this into a table for the presentation?"],
+            ["L", "Good idea. I'll start one tonight and send it to you."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 21,
+          "to": 22,
+          "stem": "Which TWO reasons did the council give for closing Castle Street to traffic?",
+          "options": [
+            "to reduce the number of accidents",
+            "to make the air cleaner",
+            "to attract shoppers back to the centre",
+            "to protect historic buildings",
+            "to cut the cost of road repairs"
+          ],
+          "answer": ["B", "C"]
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO results of the closure surprised both students?",
+          "options": [
+            "Shop rents increased.",
+            "The street was livelier after dark.",
+            "Fewer shops stood empty.",
+            "Traffic on nearby roads did not grow.",
+            "Shoppers spent less each time they came."
+          ],
+          "answer": ["D", "E"]
+        },
+        {
+          "type": "match",
+          "from": 25,
+          "to": 30,
+          "lead": "What was the main reaction of each of the following groups a year after the street was closed?",
+          "boxTitle": "Reactions",
+          "options": [
+            "They were afraid of losing business.",
+            "They were kept awake at night.",
+            "They felt less safe than before.",
+            "They needed more places to rest.",
+            "They had further to walk.",
+            "They were given too little time.",
+            "They wanted more streets to be included.",
+            "They had not been consulted."
+          ],
+          "items": [
+            { "q": 25, "text": "Shopkeepers", "answer": "G" },
+            { "q": 26, "text": "Residents", "answer": "B" },
+            { "q": 27, "text": "Cyclists", "answer": "H" },
+            { "q": 28, "text": "Bus users", "answer": "E" },
+            { "q": 29, "text": "Delivery drivers", "answer": "F" },
+            { "q": 30, "text": "Older people", "answer": "D" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Bamboo as a building material",
+      "context": "part of a lecture on bamboo as a building material",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. Today we're going to look at a building material that has been used for thousands of years and is getting a lot of fresh attention from architects and engineers: bamboo. I'll begin with the plant itself. Then we'll look at what makes it attractive to builders and at the difficulties, and I'll finish with a few thoughts about its future."],
+            ["L", "So, what is bamboo? It grows in the warmer parts of Asia, Africa and the Americas, and millions of families there build their homes with it. With its tall, hard stems it certainly looks like a tree, but in fact it's a [[31|grass]], a relative of rice and wheat. And it grows like one. Some kinds have been measured growing almost a metre in a single day. A stem is hard enough to build with after only three to five years, whereas a tree may need thirty or forty. What's more, cutting the stems doesn't kill the plant. New ones come up from the same [[32|roots]] the following year, so a farmer never has to plant the crop again. Those roots are useful in another way, too, since they hold the soil together on steep hillsides."],
+            ["L", "Let's turn to what builders like about it. A bamboo stem is hollow, with a solid wall across it at each joint, and that makes it very [[33|light]]. Two people can lift a long beam into place by hand, so there's no need for machines on site. It's also stronger than you might think. If you pull on the two ends of a stem, it's extremely hard to break, and for its weight it's as strong as [[34|steel]] in that kind of test. This is why, in Hong Kong, the scaffolding that builders stand on has long been made of bamboo, even on very tall buildings."],
+            ["L", "Bamboo also bends a long way before it breaks, which matters a great deal in an earthquake. When a powerful one hit the coffee-growing region of Colombia in 1999, engineers found that many bamboo houses were still standing, while buildings of [[35|concrete]] beside them had fallen down."],
+            ["L", "So what about the problems? The first is that bamboo doesn't last long if it's simply cut and used. The stem is full of starch, and that attracts [[36|insects]], which eat their way through it. An untreated stem may be useless within a few years. People used to deal with the problem by leaving the cut stems in a [[37|river]] for several weeks, so that the starch was washed out, or by hanging them in the smoke above a fire. Today, most producers soak the stems in borax, a cheap chemical that does the job more reliably."],
+            ["L", "The second problem is water. Bamboo that stays wet will rot, and strong sunlight makes it crack. Builders have a saying that a bamboo house needs good boots and a good hat. By that they mean a base of stone to keep the walls off the ground, and a wide [[38|roof]] that hangs well out over them."],
+            ["L", "Then there's the question of how to join one piece to another, and this is the hardest part of all. You can't treat bamboo like wood. Hammer [[39|nails]] into a stem and it splits from end to end. For centuries, people tied the stems together with rope, which works for a small house but not for a large one. The Colombian architect Simon Velez found a better answer. He joins the stems with steel bolts and then fills that part of the hollow stem with a cement mix, so the joint can carry a heavy load. With this method he has built bridges, churches and a huge hall for a world fair in Germany."],
+            ["L", "So, what about the future? There are two things holding bamboo back, I think. One is its image. In many of the countries where it grows, it's seen as a material for the [[40|poor]], something a family builds with only until it can afford bricks. The other is the law. Very few countries have official rules for building with bamboo, so it can be hard to get permission for a large project. Both of these things are slowly changing, though, and I expect we'll see a good deal more bamboo in our cities."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "Bamboo as a building material",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The plant",
+            "- although it looks like a tree, it is a kind of {31}",
+            "- some kinds grow almost a metre in one day",
+            "- stems are ready for building in three to five years",
+            "- after cutting, fresh stems grow from the same {32}",
+            "- these also keep soil in place on slopes",
+            "# Advantages for builders",
+            "- hollow stems are {33} enough to carry by hand",
+            "- as strong as {34} for its weight when stretched",
+            "- scaffolding in Hong Kong has long been made of it",
+            "- Colombia, 1999: bamboo homes were less damaged than {35} ones",
+            "# Problems",
+            "- the starch inside the stem is food for {36}",
+            "- in the past, stems were kept in a {37} for weeks, or smoked",
+            "- today they are soaked in borax, a cheap chemical",
+            "- to protect it from water: a stone base and a wide {38}",
+            "- {39} cannot be used because the stem splits",
+            "- Simon Velez joins stems with metal bolts and a cement mix",
+            "# The future",
+            "- still seen by many people as a material for the {40}",
+            "- few countries have official rules for bamboo buildings"
+          ],
+          "answers": {
+            "31": ["grass"],
+            "32": ["roots"],
+            "33": ["light"],
+            "34": ["steel"],
+            "35": ["concrete"],
+            "36": ["insects"],
+            "37": ["river"],
+            "38": ["roof"],
+            "39": ["nails"],
+            "40": ["poor"]
+          }
+        }
+      ]
+    }
+  ]
+}

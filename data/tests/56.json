@@ -1,0 +1,413 @@
+{
+  "id": 56,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "First day at a charity shop",
+      "context": "the manager of a charity shop talking to a new volunteer on his first day",
+      "speakers": { "M": { "name": "Manager", "g": "f", "accent": "gb" }, "K": { "name": "Kyle", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 5,
+          "lines": [
+            ["M", "Good morning, you must be Kyle. I'm Jean, the manager, and it's lovely to have you with us."],
+            ["K", "Hi, Jean, good to meet you. I hope I'm not too early."],
+            ["M", "Not at all. We don't open to customers until 9.30, so there's plenty of time to show you round. Did you find us all right?"],
+            ["K", "Yeah, no problem, I came on my bike. I've locked it to the railings out front, if that's OK."],
+            ["M", "I wouldn't leave it there, to be honest, because one was stolen from the street a few weeks ago. Bring it through the shop and leave it in the [[1|corridor]], where nobody can get at it."],
+            ["K", "Great, I'll do that right away. And where should I put my backpack?"],
+            ["M", "Well, people used to leave their bags in the office, and things went missing. So bags go in the [[2|cupboard]] under the stairs these days, and I keep it locked."],
+            ["K", "OK. Do I need to wear a uniform or anything like that?"],
+            ["M", "No, just whatever's comfortable, and nothing too smart for the dusty jobs. The one thing you must wear is your [[3|badge]], because customers like to know who works here. I've made you one already."],
+            ["K", "Oh, nice, and you spelled my name right."],
+            ["M", "I checked it twice. So how are you enjoying England so far?"],
+            ["K", "I love it, although the rain took some getting used to."],
+            ["M", "I'm sure it did."],
+            ["K", "So what will I be doing today?"],
+            ["M", "Well, this morning I'd like you in the back room, because we had a lot of donations at the weekend. Could you go through the [[4|toys]] for me? Check that nothing's broken or dirty, and put a price on each one."],
+            ["K", "Sure. And what do I do with the broken ones?"],
+            ["M", "There's a blue bin by the back door, and anything we can't sell goes in there."],
+            ["K", "Got it. And what about after lunch?"],
+            ["M", "This afternoon you can come out into the shop. We change the [[5|window]] every Monday, and Paula could do with some help. She wants coats and scarves in it this week."],
+            ["K", "Sounds fun, though I've never done anything like that before."],
+            ["M", "Don't worry, you'll soon pick it up."]
+          ]
+        },
+        {
+          "from": 6,
+          "to": 10,
+          "lines": [
+            ["M", "Right, let's fix your regular day. You put Thursday on your form, didn't you?"],
+            ["K", "Yes, Thursday's good, and I could do Tuesday too. I don't have classes on either."],
+            ["M", "Well, we've already got four people on a Thursday. Could you make it [[6|Tuesday]]? That's when the van comes, and there's always a lot to carry."],
+            ["K", "Sure, no problem. And is it a full day, like today?"],
+            ["M", "No, just ten till two, so you'll have the rest of the afternoon free."],
+            ["K", "Perfect. And what if I can't come one week? I have exams in the spring."],
+            ["M", "That's fine, just let us know the day before if you can. Don't email, though, because I hardly ever look at it. It's best to [[7|phone]] the shop, and whoever answers will write it in the diary."],
+            ["K", "OK, will do. Will I be serving customers at all?"],
+            ["M", "Not for the first week or two. Next week Paula will show you how to use the [[8|till]]. It's quite an old one, and the drawer sticks sometimes. After that you can serve whenever we're busy."],
+            ["K", "Fine. I worked in a coffee shop back home, so I've handled cash before."],
+            ["M", "Oh, that's useful to know."],
+            ["K", "One more question. What if somebody brings something in while you're out? Do we take everything?"],
+            ["M", "Nearly everything. People think we can't take electrical things, kettles and lamps and so on, but we can, because a man comes in and tests them. The only things we have to refuse are [[9|helmets]], for bikes or for riding. You can't tell if one's been in an accident."],
+            ["K", "That makes sense, I'll remember that."],
+            ["M", "Good. Oh, and one nice thing is that volunteers get a discount on [[10|clothes]]. They're half price for you. I'm afraid it doesn't cover books or anything else."],
+            ["K", "That's great. I need a warm coat for the winter, and they cost so much here."],
+            ["M", "Well, you'll see plenty of those today. Right, let's get your bike moved, and then I'll put the kettle on."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "layout": "notes",
+          "title": "Notes for a new volunteer at the charity shop",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# First day",
+            "- Shop opens to customers at 9.30",
+            "- Bicycle: leave it in the {1}",
+            "- Bags: keep in the {2}",
+            "- Always wear a {3}",
+            "- Morning: check the donated {4}",
+            "- Broken items: put in the blue bin",
+            "- Afternoon: help Paula with the {5} display",
+            "# Regular arrangements",
+            "- Usual day: {6}, 10 am to 2 pm",
+            "- If unable to come: {7} the shop the day before",
+            "- Next week: training on the {8}",
+            "- Electrical goods: can be accepted",
+            "- Shop cannot take: {9}",
+            "- Volunteers pay less for {10}"
+          ],
+          "answers": {
+            "1": ["corridor"],
+            "2": ["cupboard"],
+            "3": ["badge"],
+            "4": ["toys"],
+            "5": ["window"],
+            "6": ["Tuesday"],
+            "7": ["phone"],
+            "8": ["till"],
+            "9": ["helmets"],
+            "10": ["clothes"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A town's lantern parade",
+      "context": "the organiser of a town's lantern parade talking to people who are taking part",
+      "speakers": { "O": { "name": "Philip", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 14,
+          "lines": [
+            ["O", "Good evening, everyone, and thank you for coming. My name's Philip Hale, and I'm the organiser of this year's Ashwell Lantern Parade. As you know, it takes place on Saturday the 5th of December. I'll start with the arrangements in general, and then I'll show you on the map where everything will be."],
+            ["O", "Those of you who've walked with us before will notice a couple of things that are different this year. A lot of parents asked us to bring the start forward, so that small children wouldn't be out so late. We did look into it. The trouble is that the roads can't be closed until half past five, so we'll set off at six o'clock, as we always have. What we have done is [[11|make the walk itself a good deal shorter]]. Last year it took well over an hour, and some of the little ones had had enough long before the end, so we've left out the loop round the church."],
+            ["O", "The college drummers will be at the front again, as they are every year. And [[12|for the first time, the lanterns are going to be judged]], with a prize for the best one made by a child, by an adult and by a group. One or two people suggested finishing with fireworks. The council won't allow them so close to the houses, though, so I'm afraid that idea's been dropped."],
+            ["O", "Now, the lanterns themselves. You can buy one from us on the night for £4, but most people prefer to make their own. We're running workshops in the library on the two Saturdays before the parade. They're great fun, but there's no need to come if you'd rather work at home. Wherever you make yours, the first thing we insist on is safety. [[13|Candles are not allowed, so your lantern has to have a small battery light inside it]]."],
+            ["O", "As for what it's made of, most people build a frame from thin sticks and cover it with tissue paper. We've also seen lanterns made from plastic bottles, and even an old umbrella, so use whatever you like. People often ask whether they should cover the paper with something to keep the rain off. Don't bother. If it's really wet, we'll simply move the parade to the following evening. Finally, [[14|every lantern must have its owner's name written on the bottom]]. Dozens get left behind every year, and the judges will need to know whose is whose."]
+          ]
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "lines": [
+            ["O", "Right, if you look at the map, I'll show you where things will be on the night. We meet at half past five. Please don't wait outside the station itself, because the entrance has to be kept clear for passengers. The meeting point is a small car park [[15|directly opposite the station, on the other side of Station Road]]."],
+            ["O", "From there we walk along Station Road and turn right into High Street. If your lantern gets damaged on the way, look for the repair table. It'll be [[16|on the corner where those two streets meet, on the same side as the Market Square]], and the volunteers there will have plenty of tape and spare lights."],
+            ["O", "The public toilets in the Market Square are closed for repairs at the moment, I'm afraid. The ones to use are [[17|in High Street, facing the middle of the square from the other side of the road]]."],
+            ["O", "Our first-aiders will be in the Market Square. They won't be next to the road, where the crowd is thickest. You'll find them [[18|at the other end of the square, right in front of the Town Hall]]."],
+            ["O", "The parade itself doesn't go into the square. We carry straight on down High Street towards the river. The judges will be sitting at a table [[19|where Ferry Lane joins High Street, on the corner nearer the bridge]], so hold your lanterns up high as you go past."],
+            ["O", "Then we cross the bridge, and the parade finishes in Riverside Park. Last year the hot drinks stall was at the far end of the park, and half of you never found it. This time it will be [[20|just inside the park, right beside the bridge]]. The prizes will be given out in the park at about seven o'clock, and the school choir will sing while you warm up. Do remember that the roads are only closed to traffic until half past seven, so please keep to the pavements on your way home."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 11,
+          "to": 12,
+          "stem": "Which TWO things are different about the lantern parade this year?",
+          "options": [
+            "an earlier time for setting off",
+            "a shorter distance for people to walk",
+            "a group of musicians leading the parade",
+            "prizes for the lanterns that look best",
+            "a display of fireworks at the finish"
+          ],
+          "answer": ["B", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 13,
+          "to": 14,
+          "stem": "Which TWO things must people do if they make their own lantern?",
+          "options": [
+            "fit it with an electric light",
+            "go to one of the workshops beforehand",
+            "build it from certain kinds of material",
+            "protect it against wet weather",
+            "mark it with their own name"
+          ],
+          "answer": ["A", "E"]
+        },
+        {
+          "type": "map",
+          "from": 15,
+          "to": 20,
+          "kind": "map",
+          "title": "Ashwell town centre",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "plain" },
+              {
+                "k": "path",
+                "pts": [[0, 318], [140, 318], [600, 318]],
+                "w": 34,
+                "fill": "water",
+                "label": "River Kell"
+              },
+              {
+                "k": "path",
+                "pts": [[0, 85], [250, 85], [600, 85]],
+                "w": 22,
+                "fill": "road",
+                "label": "Station Road"
+              },
+              {
+                "k": "path",
+                "pts": [[250, 93], [250, 262], [250, 400]],
+                "w": 22,
+                "fill": "road",
+                "label": "High Street"
+              },
+              {
+                "k": "path",
+                "pts": [[258, 255], [600, 255]],
+                "w": 18,
+                "fill": "road",
+                "label": "Ferry Lane"
+              },
+              { "k": "zone", "x": 263, "y": 140, "w": 190, "h": 85, "fill": "paving", "label": "Market Square" },
+              { "k": "zone", "x": 462, "y": 145, "w": 100, "h": 75, "fill": "building", "label": "Town Hall" },
+              { "k": "zone", "x": 40, "y": 14, "w": 130, "h": 52, "fill": "building", "label": "Station" },
+              { "k": "zone", "x": 264, "y": 342, "w": 326, "h": 54, "fill": "grass", "label": "Riverside Park" },
+              { "k": "zone", "x": 55, "y": 200, "w": 95, "h": 62, "fill": "building", "label": "Church" },
+              { "k": "label", "x": 205, "y": 318, "text": "Bridge" },
+              { "k": "spot", "x": 105, "y": 122, "letter": "B" },
+              { "k": "spot", "x": 219, "y": 112, "letter": "F" },
+              { "k": "spot", "x": 282, "y": 112, "letter": "A" },
+              { "k": "spot", "x": 217, "y": 185, "letter": "H" },
+              { "k": "spot", "x": 286, "y": 182, "letter": "C" },
+              { "k": "spot", "x": 432, "y": 182, "letter": "E" },
+              { "k": "spot", "x": 282, "y": 281, "letter": "D" },
+              { "k": "spot", "x": 288, "y": 369, "letter": "I" },
+              { "k": "spot", "x": 566, "y": 369, "letter": "G" }
+            ]
+          },
+          "items": [
+            { "q": 15, "text": "Meeting point", "answer": "B" },
+            { "q": 16, "text": "Lantern repair table", "answer": "A" },
+            { "q": 17, "text": "Public toilets", "answer": "H" },
+            { "q": 18, "text": "First-aid post", "answer": "E" },
+            { "q": 19, "text": "Judges' table", "answer": "D" },
+            { "q": 20, "text": "Hot drinks stall", "answer": "I" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "An essay on the gig economy",
+      "context": "a business student discussing the first draft of her essay on the gig economy with her tutor",
+      "speakers": { "T": { "name": "Tutor", "g": "m", "accent": "gb" }, "M": { "name": "Megan", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["T", "Come in, Megan, and have a seat. So, I've been through your draft on the gig economy."],
+            ["M", "Thanks, Dr Ellis. I'm a bit nervous about it, to be honest."],
+            ["T", "There's no need to be, because it's an interesting topic. What made you choose it? Had you done that kind of work yourself?"],
+            ["M", "No, never, and we only had about ten minutes on it in lectures. [[21|It was my flatmate, really. She delivers meals by bike in the evenings, and her stories made me want to find out more]]."],
+            ["T", "I see. Well, let me start with what works. You've clearly done a lot of reading, although several of your sources are newspaper articles, and we'll come back to that. The writing's a little informal in places, too. [[22|What impressed me was how easy the essay is to follow, because each section leads into the next and I always knew where the argument was going]]."],
+            ["M", "Oh, good, because I spent ages on the plan."],
+            ["T", "It shows. Was there anything you found especially difficult?"],
+            ["M", "Yes, saying what the gig economy actually is. I thought that was because the term's so new, but it's been around for years, and there's a definition in our textbook. [[23|The trouble is that no two authors draw the line in the same place]]. Some count anyone who's freelance, while others only count people who find work through an app."],
+            ["T", "That's true, so choose one definition, say why, and stick to it."],
+            ["M", "OK. I was worried about my figures as well, because most of them are five or six years old."],
+            ["T", "That doesn't bother me. There hasn't been a big survey since then, so everybody uses those. What I did notice is that [[24|every one of them is from Britain]]."],
+            ["M", "Hmm, and my title says the essay's about the gig economy worldwide. Yes, I can see that's a weakness. Should I put them all in a table?"],
+            ["T", "No, they're fine in the text. Just find some from other parts of the world."],
+            ["M", "Right. There's something else I wanted to ask you. I was thinking of interviewing some riders, and my flatmate could introduce me to five or six."],
+            ["T", "Hmm, I'd think twice about that. It isn't the time, because a few interviews wouldn't take you long, and the permission form is only one page. [[25|The real problem is that half a dozen people can't tell you much about a workforce of millions]]."],
+            ["M", "No, I suppose not, which is a shame. So what should I do first? Should I rewrite the introduction, or draw up a new plan?"],
+            ["T", "No, leave the introduction until last, and there's no need for a new plan, because your structure's fine as it is. [[26|Start with the report I mentioned in my email, the one on platform work in Europe, and read that before you change a word]]."],
+            ["M", "OK, I'll get it from the library this afternoon."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["T", "Good. Now let's go through the essay section by section, starting with your introduction."],
+            ["M", "I wasn't sure about that one. Does it give enough background?"],
+            ["T", "More than enough. [[27|It runs to nearly two pages, and half of that would do]], so keep the question and your plan, and cut the rest."],
+            ["M", "OK. And what about the next part, on flexible hours?"],
+            ["T", "Well, you say that people can choose when they work, and that's fair. It's all very general, though. [[28|Take one real company, and show the reader what a rider's week actually looks like]]."],
+            ["M", "I could do that. Would that section be better later on, after the part about low pay?"],
+            ["T", "No, it's in the right place."],
+            ["M", "Then there's the section on legal rights, which I was afraid was a bit one-sided."],
+            ["T", "Not at all, you put the companies' case and the unions' case very fairly. My worry is a different one. [[29|The articles you rely on are several years old, and there have been important court decisions since they came out]], so you'll have to look those up."],
+            ["M", "Oh dear, I didn't know that, so I'll search for them tonight. And what did you think of the conclusion?"],
+            ["T", "It's a neat summary. After reading it, though, [[30|I still couldn't tell what you think. Is this kind of work good for people or not? Tell me, and say why]]."],
+            ["M", "I wasn't sure we were allowed to do that."],
+            ["T", "At this level you're expected to. Don't worry about the length, by the way, because you've got 300 words to spare."],
+            ["M", "That's a relief. Thanks, Dr Ellis. Shall I send you the next draft by the end of the month?"],
+            ["T", "Yes, that would be fine, and well done so far."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 26,
+          "items": [
+            {
+              "q": 21,
+              "stem": "Why did Megan decide to write about the gig economy?",
+              "options": ["She has done this kind of work.", "A lecture made her curious about it.", "A friend's experiences interested her."],
+              "answer": "C"
+            },
+            {
+              "q": 22,
+              "stem": "The tutor says that the best thing about the draft is",
+              "options": ["how clearly it is organised.", "how many sources Megan has used.", "how well the sentences are written."],
+              "answer": "A"
+            },
+            {
+              "q": 23,
+              "stem": "Megan found the term 'gig economy' hard to define because",
+              "options": ["it has only recently come into use.", "writers do not agree on its meaning.", "her textbook does not explain it."],
+              "answer": "B"
+            },
+            {
+              "q": 24,
+              "stem": "What do Megan and her tutor agree about the figures in the essay?",
+              "options": ["They are too old to use.", "They all come from one country.", "They should be shown in a table."],
+              "answer": "B"
+            },
+            {
+              "q": 25,
+              "stem": "The tutor thinks that interviewing delivery riders would",
+              "options": ["take up too much of Megan's time.", "need permission that is hard to get.", "involve too few people to be useful."],
+              "answer": "C"
+            },
+            {
+              "q": 26,
+              "stem": "What will Megan do first after the meeting?",
+              "options": ["read a report the tutor recommended", "write her introduction again", "make a new plan of the essay"],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "from": 27,
+          "to": 30,
+          "lead": "What does the tutor advise for each section of Megan's essay?",
+          "boxTitle": "Advice",
+          "options": [
+            "include a specific example",
+            "give her own opinion",
+            "put it in a different position",
+            "make it shorter",
+            "present both points of view",
+            "use more recent sources"
+          ],
+          "items": [
+            { "q": 27, "text": "Introduction", "answer": "D" },
+            { "q": 28, "text": "Flexible hours", "answer": "A" },
+            { "q": 29, "text": "Legal rights", "answer": "F" },
+            { "q": 30, "text": "Conclusion", "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Collecting water from fog",
+      "context": "part of a lecture on collecting water from fog",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. In this series we've been looking at ways of supplying water in dry regions. So far they've all been expensive ones: dams, deep wells, and plants that take the salt out of sea water. Today I want to talk about something much simpler, which is collecting water from fog."],
+            ["L", "So what exactly is fog? It's simply a cloud that touches the ground. Officially, we call it fog when you can't see further than [[31|1,000]] metres, and it's made of drops of water so small and light that they float in the air and never fall as rain. What matters for us is where it occurs. On certain coasts, in northern Chile, in Namibia and in the south-west of Morocco, very little rain falls, and yet fog rolls in from the sea on many days of the year."],
+            ["L", "The idea of using this water is not new. On one of the Canary Islands, hundreds of years ago, there was a famous tree that is said to have supplied a whole community. Fog collected on its [[32|leaves]], and the water dripped into holes dug in the ground below. The modern method, though, dates from the second half of the twentieth century, when scientists in Chile began testing nets on the hills above the coast."],
+            ["L", "Let's turn to how a fog collector works. It looks rather like a volleyball net: a large sheet of fine plastic mesh, stretched between two [[33|poles]] and set up so that it faces the wind. One collector is usually about as big as an advertising board at the side of a road. The mesh wasn't invented for this purpose. It was originally made for farmers, who hang it over their [[34|crops]] to shade them, and that's why it's cheap and easy to get hold of."],
+            ["L", "As the wind pushes the fog through the mesh, tiny drops stick to the threads and join together. When they're heavy enough, they run down into a gutter along the bottom, and from there into a tank. Collectors are usually built on high ground, so the water then simply runs downhill through a pipe to the village below. Nobody has to buy or look after a [[35|pump]]. In fact, the whole system has no moving parts at all, which matters a great deal in places that are a day's journey from the nearest town."],
+            ["L", "Interestingly, nature got there first. In the Namib Desert there's a small black beetle that climbs to the top of a sand dune early in the morning, when the fog comes in. It stands with its head down, facing the wind. Drops of water slowly form on its [[36|back]] and then roll down into its mouth. Scientists have studied this insect closely, and designers have tried to copy it in new materials for collecting water."],
+            ["L", "So where has this been tried? The best-known early project was in northern Chile, where in the early 1990s a line of nets on a ridge began supplying a small fishing village. Until then, all the village's drinking water had been delivered by [[37|truck]], which was expensive and not always reliable. The nets gave people a good deal more water than they'd had before."],
+            ["L", "What is thought to be the largest scheme today is in the south-west of Morocco, where nets high on a mountain supply a group of villages in the dry country below. The benefit there has been social as much as practical. Fetching water from distant wells used to take the women and girls there several hours a day. With a tap in the house, girls can spend that time at [[38|school]]."],
+            ["L", "So should every dry country be putting up nets? I'm afraid not. The method only works where there's frequent fog together with a steady wind, and in practice that means hills or mountains near the sea. The nets themselves are light, and [[39|storms]] regularly rip them to pieces, so somebody has to check them and mend them. Experience has shown that a project survives only when local people are trained to carry out [[40|repairs]] themselves, and feel that the nets belong to them."],
+            ["L", "Even then, fog is seasonal, so for part of the year the tanks may be almost empty. Fog collection is never going to replace dams or wells. For a small community in the right place, though, it can be the cheapest clean water there is."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "Collecting water from fog",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# Fog",
+            "- a cloud at ground level; the drops are too light to fall as rain",
+            "- official definition: you cannot see further than {31} metres",
+            "- some dry coasts have little rain but frequent fog (Chile, Namibia, Morocco)",
+            "- on one island, people once got water from the {32} of a tree",
+            "# How a fog collector works",
+            "- a sheet of mesh is supported by two {33}",
+            "- the mesh is cheap: farmers use it to protect {34} from the sun",
+            "- drops join together and run down into a tank",
+            "- water reaches the village without a {35}",
+            "- in nature: an African beetle gathers water on its {36}",
+            "# Projects",
+            "- Chile, 1990s: a fishing village stopped relying on water brought by {37}",
+            "- Morocco: nets on a mountain supply several villages",
+            "- girls no longer carry water, so can attend {38}",
+            "# Limits",
+            "- needs frequent fog and steady wind, usually on high ground",
+            "- nets are light and often destroyed by {39}",
+            "- local people need to learn how to do {40}",
+            "- supply changes with the season"
+          ],
+          "answers": {
+            "31": ["1,000", "1000"],
+            "32": ["leaves"],
+            "33": ["poles"],
+            "34": ["crops"],
+            "35": ["pump"],
+            "36": ["back"],
+            "37": ["truck"],
+            "38": ["school"],
+            "39": ["storms"],
+            "40": ["repairs"]
+          }
+        }
+      ]
+    }
+  ]
+}

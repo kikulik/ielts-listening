@@ -1,0 +1,368 @@
+{
+  "id": 52,
+  "say": { "kind of lead": "kind of led", "lead pencils": "led pencils", "any lead in them": "any led in them", "Nicolas-Jacques": "Nicola Jacques" },
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Having a bicycle serviced",
+      "context": "a woman talking to a mechanic at a bicycle repair shop",
+      "speakers": { "A": { "name": "Mechanic", "g": "m", "accent": "gb" }, "B": { "name": "Customer", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 4,
+          "lines": [
+            ["A", "Good morning. What can I do for you?"],
+            ["B", "Hi. I've brought my bike in because it's not running very well."],
+            ["A", "OK, and what seems to be the trouble with it?"],
+            ["B", "Well, I bought it second-hand about a month ago, and the gears keep slipping. It also makes a horrible noise whenever I stop."],
+            ["A", "I see, and do you ride it a lot?"],
+            ["B", "Every day. I cycle to work along the river."],
+            ["A", "Well, let me tell you what we offer, and then you can decide what you need. The simplest thing is our safety check, which takes about ten minutes, and there's no charge for it."],
+            ["B", "That sounds good. What exactly do you look at?"],
+            ["A", "Only three things, really. We test the brakes and the tyres, and we check that your [[1|saddle]] is at the right height. We don't touch the gears in a safety check, though."],
+            ["B", "So it wouldn't really solve my problem."],
+            ["A", "I'm afraid not. For that you'd need a service, and most of our customers choose the basic one."],
+            ["B", "And what does that include?"],
+            ["A", "First we put the gears right, so they'd stop slipping. Then we take the [[2|chain]] off, clean it and oil it."],
+            ["B", "Do you wash the whole bike as well?"],
+            ["A", "Not in the basic service, no, it's just that one part."],
+            ["B", "I see, and what would that cost me?"],
+            ["A", "It was £38 last year. It's [[3|£45]] these days, I'm afraid, because all our costs have gone up."],
+            ["B", "That still seems reasonable. Could you do it today?"],
+            ["A", "Yes, it only takes an hour and a half, so if you leave the bike with us this morning, it'll be ready the same day. And you get a written [[4|report]] with it, which tells you about anything that'll need replacing in the next few months."],
+            ["B", "Oh, that's useful, because I don't know much about bikes."]
+          ]
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "lines": [
+            ["B", "And what about the full service? How is that different?"],
+            ["A", "That's a much bigger job. We take the whole bike apart and wash every piece of it. Then we fit new [[5|cables]], for the brakes and for the gears, which makes a real difference on an older bike."],
+            ["B", "Does it include new tyres?"],
+            ["A", "No, tyres would be extra, although yours look fine to me."],
+            ["B", "Good, and how much is the full service?"],
+            ["A", "That one's £85."],
+            ["B", "Hmm, that's quite a lot more. How long would you need the bike for?"],
+            ["A", "A couple of days. Today's Tuesday, so normally I'd say you could have it back on Thursday."],
+            ["B", "Thursday would be perfect."],
+            ["A", "Oh, sorry, I've just remembered that we're shut on Thursday this week. It would have to be [[6|Friday]]."],
+            ["B", "OK, I can manage that. Do you give any discounts? I saw something about students on your door."],
+            ["A", "Oh, that was a summer offer, and it's finished. We do take ten per cent off for [[7|hospital]] staff."],
+            ["B", "Really? I'm a nurse at the hospital, and I've got my staff card with me."],
+            ["A", "Perfect, then you qualify."],
+            ["B", "In that case, I'll have the full service. The only trouble is that I need to get to work this week."],
+            ["A", "That's not a problem, because we can lend you a hire bike. They're usually £8 a day, but there's no charge if you're having a full service."],
+            ["B", "Oh, wonderful. What are the bikes like?"],
+            ["A", "They're nothing special, to be honest. Each one comes with a strong lock, and there's a [[8|basket]] on the front, which is handy for shopping."],
+            ["B", "Do I get a helmet too?"],
+            ["A", "No, we don't lend those, so you'd have to bring your own."],
+            ["B", "That's fine, I have one. Do I pick the bike up here?"],
+            ["A", "No, there isn't room to keep them in the shop. They're at our workshop, which is round the corner in [[9|Mill]] Lane, just off Victoria Road."],
+            ["B", "Mill Lane. Yes, I think I know it. Do you need to see my passport or anything?"],
+            ["A", "No, nothing like that. We just need to see something with your address on it."],
+            ["B", "Would a [[10|bill]] do? I think I've got my phone bill in my bag."],
+            ["A", "Yes, that's fine, as long as it's a recent one. I'll just fill in the form, and you can collect the hire bike in about ten minutes."],
+            ["B", "That's great, thanks so much for your help."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "layout": "table",
+          "title": "BICYCLE REPAIR SHOP: SERVICES",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Service", "What is included", "Cost", "Other information"],
+            ["Safety check", "brakes, tyres and {1} checked", "free", "takes ten minutes"],
+            ["Basic service", "gears adjusted\n{2} cleaned and oiled", "£{3}", "takes 90 minutes\nwritten {4} given"],
+            ["Full service", "all parts washed\nnew {5} fitted", "£85", "ready on {6}\n10% off for {7} staff"],
+            ["Hire bike", "supplied with a lock and a {8}", "free with full service", "collect from workshop in {9} Lane\nshow a recent {10}"]
+          ],
+          "answers": {
+            "1": ["saddle"],
+            "2": ["chain"],
+            "3": ["45"],
+            "4": ["report"],
+            "5": ["cables"],
+            "6": ["Friday"],
+            "7": ["hospital"],
+            "8": ["basket"],
+            "9": ["Mill"],
+            "10": ["bill"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Volunteering at a community cinema",
+      "context": "the manager of a volunteer-run cinema talking to new volunteers",
+      "speakers": { "H": { "name": "Manager", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 14,
+          "lines": [
+            ["H", "Good evening, everyone, and welcome to the Plaza. My name's Ruth Palmer and I'm the manager here. As you probably know, this cinema is run almost entirely by volunteers. We simply couldn't open our doors without people like you. Before I explain the different jobs, I'd like to tell you a little about the place itself."],
+            ["H", "The building dates from the 1930s, and when our group took it over twelve years ago, it was in a very poor state. Things are much better today, largely thanks to last year's appeal, which raised over £60,000. Many people think that money went on the roof, but in fact the roof was repaired earlier with a grant from the council."],
+            ["H", "What the appeal did pay for was [[11|a full set of new seats]], which are far kinder to your back than the old ones. It also gave us [[12|a lift up to the balcony]], so that people in wheelchairs can sit upstairs. We'd hoped to replace the heating as well, but there wasn't enough money left. That's the aim of this year's appeal. And the screen, which some of you asked about, is only four years old."],
+            ["H", "Now, you'll be giving up your free time, so what do you get in return? We can't pay you, of course, and I'm sorry to say we can't cover your bus fares or petrol either. What we can do is [[13|let you in to see a film without paying. You'll get one ticket for every shift you work]], and you can use it for any film you like. You're also welcome to [[14|help yourself to tea or coffee from the kiosk whenever you're on duty]], though the ice cream and popcorn are for customers only."],
+            ["H", "In the past, every volunteer was given a sweatshirt with the cinema's name on it. They cost us far too much, though, so these days it's just a badge. And first-aid training is only offered to our duty managers."]
+          ]
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "lines": [
+            ["H", "Right, let's go through the jobs one by one. You don't have to choose tonight."],
+            ["H", "I'll start with the box office, which is where the tickets are sold. New volunteers often worry about being left alone with a long queue. That never happens, because [[15|we always put two people on the desk together]]. One of you sells tickets while the other looks after bookings made online."],
+            ["H", "Next to the box office is the kiosk, which sells snacks and soft drinks, and also wine and beer. Because of the alcohol, the law says that [[16|nobody under eighteen is allowed to serve there]], so I'm afraid that rules out our youngest volunteers. Don't worry about carrying heavy boxes, by the way. The supplier brings everything in and puts it on the shelves for us."],
+            ["H", "Then there are the ushers, who check tickets at the door and show people to their seats. We don't give you a uniform, so just wear something dark, with your badge. Once the film has started, there's a seat for you at the back, and [[17|unless somebody needs help, you can simply sit and enjoy it]]. A lot of our ushers say that's why they chose the job."],
+            ["H", "The job that everybody asks about is the projection room, and I have to be honest with you here. We already have eight trained projectionists, which is as many as we can use, so [[18|we won't be taking anyone else on until next year]]. If you're keen, give me your name and I'll get in touch when there's a place."],
+            ["H", "The publicity team designs our posters, writes the monthly newsletter and keeps the website up to date. We used to push leaflets through every door in town, and I'm glad to say we've stopped. In fact, [[19|most of the team hardly ever come into the building. They work on their own laptops in their own kitchens]] and send everything in by email."],
+            ["H", "And finally, there's the cleaning team, who come in on Monday and Friday mornings. I know it isn't the most exciting job, and perhaps that's why only four people do it at the moment. [[20|We really need at least ten, so this is where you could make the biggest difference]]. It only takes an hour and a half, and there's always cake afterwards."],
+            ["H", "So, have a think about it. There's a list on the table by the door, and you can put your name next to anything that interests you. Thank you all for coming."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 11,
+          "to": 12,
+          "stem": "Which TWO improvements were paid for by last year's appeal?",
+          "options": ["more comfortable seating", "repairs to the roof", "better access to the balcony", "a new heating system", "a new screen"],
+          "answer": ["A", "C"]
+        },
+        {
+          "type": "multi",
+          "from": 13,
+          "to": 14,
+          "stem": "Which TWO things are given to all volunteers?",
+          "options": ["free cinema tickets", "money for travel", "an item of clothing", "first-aid training", "hot drinks during shifts"],
+          "answer": ["A", "E"]
+        },
+        {
+          "type": "match",
+          "from": 15,
+          "to": 20,
+          "lead": "What does the manager say about each of the following volunteer jobs?",
+          "boxTitle": "Comments",
+          "options": [
+            "It can be done from home.",
+            "A uniform is provided.",
+            "Volunteers work in pairs.",
+            "It is short of volunteers.",
+            "It involves heavy lifting.",
+            "It allows you to watch films.",
+            "Volunteers must be adults.",
+            "It has enough volunteers at present."
+          ],
+          "items": [
+            { "q": 15, "text": "Box office", "answer": "C" },
+            { "q": 16, "text": "Kiosk", "answer": "G" },
+            { "q": 17, "text": "Ushers", "answer": "F" },
+            { "q": 18, "text": "Projection room", "answer": "H" },
+            { "q": 19, "text": "Publicity", "answer": "A" },
+            { "q": 20, "text": "Cleaning", "answer": "D" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A survey of rock pools",
+      "context": "a marine biology student talking to his tutor about a survey of rock pools",
+      "speakers": { "T": { "name": "Tutor", "g": "f", "accent": "gb" }, "O": { "name": "Owen", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 24,
+          "lines": [
+            ["T", "Come in, Owen. So, you've done most of the fieldwork for your rock pool survey, and I'd like to hear how it went."],
+            ["O", "Pretty well, I think, and I've brought my results to show you."],
+            ["T", "Good. Before we look at them, remind me where you did it. Was it the town beach?"],
+            ["O", "No, I went to Pendry Cove in the end. The town beach is nearer the campus, but the rocks there are almost flat, so there are hardly any pools."],
+            ["T", "I see. I thought you might have picked Pendry because of the survey our students did there ten years ago."],
+            ["O", "I didn't hear about that until last week. No, [[21|what I liked was that it has pools all the way from the top of the shore down to the low-water mark]], and I wanted to compare them."],
+            ["T", "That makes sense. And how many visits did you make?"],
+            ["O", "Three altogether, although the first one was a bit of a disaster. I only managed to do two pools that day."],
+            ["T", "Oh dear. Did the tide come in before you'd finished?"],
+            ["O", "No, I'd checked the tide tables, so I had plenty of time, and it was a lovely calm, dry day."],
+            ["T", "So what went wrong?"],
+            ["O", "It was the square frame that I use for counting. [[22|The one I'd borrowed from the lab was too big to fit inside most of the pools]], so I had to go home and make a smaller one."],
+            ["T", "Ah, that happens a lot. Now, let's talk about your method. You say here that you counted every animal you could see in each pool."],
+            ["O", "That's right, and I gave each pool ten minutes. Was that long enough?"],
+            ["T", "Ten minutes is fine, and working around midday was sensible too. My worry is something else. Did you lift up the seaweed to look underneath?"],
+            ["O", "No, because I didn't want to disturb anything."],
+            ["T", "I understand that. The trouble is that [[23|a lot of animals shelter under the weed when the tide's out, and you'll have missed them]], so your numbers are probably too low."],
+            ["O", "I hadn't thought of that."],
+            ["T", "So what else would you like to do in the three weeks you've got left?"],
+            ["O", "I wondered about adding a second beach, so that I could compare the two."],
+            ["T", "Hmm, that's a lot of extra work for a second-year project, and I'd rather you learned more about one place. You could go back in winter, perhaps, and see what's different."],
+            ["O", "The report's due in November, though."],
+            ["T", "Of course it is, I'd forgotten. Well then, what about the water itself? Pools high up the shore get very warm on a sunny day."],
+            ["O", "And that might explain which animals I found in them. I could borrow a thermometer from the lab, and [[24|take a reading in every pool on my next visit]]."],
+            ["T", "Yes, do that. It won't take you long."]
+          ]
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "lines": [
+            ["T", "Now let's go through what you found, one group at a time, starting with the limpets."],
+            ["O", "OK. I expected to see them mostly near the top of the shore, but in fact [[25|there wasn't a single pool without them]], high or low."],
+            ["T", "That doesn't surprise me, because limpets can cope with almost anything. What about barnacles?"],
+            ["O", "They were a problem. They're tiny, and on some rocks there were thousands of them, so [[26|I couldn't possibly count them one by one]]."],
+            ["T", "No, nobody does. So what did you do?"],
+            ["O", "I worked out how much of the rock they covered, as a percentage."],
+            ["T", "Good, that's the usual way. And the green seaweed?"],
+            ["O", "That was interesting. There was a little in the pools low down, but [[27|the ones right at the top were full of it]], and the water looked like soup."],
+            ["T", "Yes. Rain collects in those pools, and green seaweed doesn't mind fresh water. Now, anemones. Did you find many of those?"],
+            ["O", "Quite a few, yes, the dark red ones. I thought they'd be in the deeper pools, but depth didn't seem to matter. [[28|Every one I found was under a ledge, or on the dark side of a rock]]."],
+            ["T", "So they were out of the sun."],
+            ["O", "Exactly. I never saw one in bright light."],
+            ["T", "And what about crabs?"],
+            ["O", "There were more than I'd expected, considering I didn't look under the weed, but [[29|nearly all of them were tiny, no wider than my thumbnail]]."],
+            ["T", "Yes, rock pools are a kind of nursery for crabs, and the adults move down the shore with the tide. And finally, fish. I'd be surprised if you saw any at all."],
+            ["O", "I did, actually. They were small and brown, and very quick, but they were [[30|only in the two pools that were more than half a metre deep]]."],
+            ["T", "That fits, because in shallow water the seabirds catch them too easily. Well, this is a good start, Owen. Add the temperature readings, and send me a draft by the end of the month."],
+            ["O", "I will. Thanks very much."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 24,
+          "items": [
+            {
+              "q": 21,
+              "stem": "Why did Owen choose Pendry Cove for his survey?",
+              "options": ["It is the easiest beach to reach.", "It was the site of earlier research.", "It has pools at many different levels."],
+              "answer": "C"
+            },
+            {
+              "q": 22,
+              "stem": "On his first visit, Owen could not finish his work because",
+              "options": ["his equipment was the wrong size.", "the sea came in too early.", "the weather was too bad."],
+              "answer": "A"
+            },
+            {
+              "q": 23,
+              "stem": "What does the tutor say was wrong with Owen's method?",
+              "options": ["He worked too quickly at each pool.", "He left the seaweed where it was.", "He chose the wrong time of day."],
+              "answer": "B"
+            },
+            {
+              "q": 24,
+              "stem": "Before he writes his report, Owen is going to",
+              "options": ["measure how warm the pools are.", "survey a second beach.", "return to the cove in winter."],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "from": 25,
+          "to": 30,
+          "lead": "What did Owen's survey find about each of the following?",
+          "boxTitle": "Findings",
+          "options": [
+            "always in shaded places",
+            "mainly young ones",
+            "present in every pool",
+            "none found",
+            "only in the deepest pools",
+            "mostly high up the shore",
+            "exact number not known",
+            "fewer than expected"
+          ],
+          "items": [
+            { "q": 25, "text": "Limpets", "answer": "C" },
+            { "q": 26, "text": "Barnacles", "answer": "G" },
+            { "q": 27, "text": "Green seaweed", "answer": "F" },
+            { "q": 28, "text": "Anemones", "answer": "A" },
+            { "q": 29, "text": "Crabs", "answer": "B" },
+            { "q": 30, "text": "Small fish", "answer": "E" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The history of the pencil",
+      "context": "part of a lecture on the history of the pencil",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. In this series of lectures we've been looking at everyday objects and asking where they came from. Today it's the turn of something that most of you probably have in your bags, and that's the pencil. It looks like a very simple thing, yet its history takes in war, crime and some rather clever chemistry."],
+            ["L", "Let's begin with the word itself. Pencil comes from a Latin word which meant little tail. Originally, it was the name the Romans gave to a very fine [[31|brush]], which artists used for detailed work, and for centuries a pencil was simply something to paint with. The writing tool we know today only appeared after a discovery in the north of England."],
+            ["L", "In the 1500s, in the valley of Borrowdale, local people came across a strange black material in the ground. The story goes that a storm had blown down some large trees and uncovered it. The first people to find a use for it were shepherds, who discovered that it was ideal for marking their [[32|sheep]]. What they had found was graphite, and nowhere else has it ever been dug up in such a pure, solid form."],
+            ["L", "Nobody understood that at the time, of course. People took the material for a kind of lead, and that mistake is the reason we still talk about lead pencils, although there has never been any lead in them. The name graphite wasn't invented until 1789, and it comes from a Greek word meaning to [[33|write]]. We know today that graphite is a form of carbon, just as diamonds are."],
+            ["L", "As a writing material, graphite made a wonderful dark line. It was soft, though, and it left the writer's fingers filthy. The first answer was to wrap each stick in sheepskin, or to tie [[34|string]] tightly round it. Before long, however, craftsmen began to glue thin sticks of graphite between two pieces of wood, and the pencil as we know it was born."],
+            ["L", "Graphite soon found a new use, and this one was military. If the moulds for making cannonballs were lined with graphite, the balls came out smoother and rounder. That made the Borrowdale mine extremely valuable, so the government took control of it and placed [[35|guards]] there. Even so, graphite was regularly stolen and smuggled out of the valley."],
+            ["L", "So how did pencil making spread beyond England? The key date here is 1795. France was at war with Britain and could no longer buy English graphite, so an army officer called Nicolas-Jacques Conté was asked to find another way. Makers in Germany had already tried mixing graphite powder with sulphur, but their pencils were poor. Conté mixed the powder with [[36|clay]], shaped the mixture into thin sticks and baked them in a very hot oven."],
+            ["L", "His method had one great advantage. By changing the amounts in the mixture, a maker could decide how hard a pencil would be and how dark a line it would make. Pencils are still made in this way, and that's what the letters on the side tell you: H is for hard, and B is for [[37|black]]."],
+            ["L", "In the nineteenth century, pencil making grew into a huge industry, above all in Germany and the United States. American makers found that the best wood for the case was cedar. It's light, it has a pleasant smell and, most importantly, it's soft enough to [[38|sharpen]] without breaking into splinters."],
+            ["L", "The United States also gave us the pencil that can correct its own mistakes. For a long time, people had removed pencil marks by rubbing them with a piece of soft [[39|bread]]. Then, in 1858, a man in Philadelphia was given a patent for a pencil with an eraser fixed to one end."],
+            ["L", "And what about colour? Around 1890, a company from central Europe brought out a new and very expensive pencil, and every one of them was painted [[40|yellow]]. It sold so well that other makers soon copied the idea, and in the United States that is still the colour most people expect a pencil to be."],
+            ["L", "So the next time you pick up a pencil, remember how much history you're holding. Next week, we'll turn to the ballpoint pen."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "The history of the pencil",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Origin of the word",
+            "- 'pencil' was first the name of a fine {31} used in painting",
+            "# Graphite in England",
+            "- found at Borrowdale in the 1500s, after a storm",
+            "- local people used it to mark their {32}",
+            "- mistaken for lead, which pencils have never contained",
+            "- 1789: called 'graphite', from the Greek for 'to {33}'",
+            "- sticks were covered with animal skin or {34} to keep hands clean",
+            "- later, graphite was glued inside a wooden case",
+            "- the government put {35} at the mine to prevent theft",
+            "# A French invention (1795)",
+            "- France could not get English graphite during a war",
+            "- Conté combined powdered graphite with {36} and heated it",
+            "- pencil grades today: H means hard and B means {37}",
+            "# Later developments",
+            "- cedar was the best wood because it is easy to {38}",
+            "- people once used {39} to rub out mistakes",
+            "- 1858: a patent for a pencil with an eraser on the end",
+            "- about 1890: a costly pencil coloured {40} was widely copied"
+          ],
+          "answers": {
+            "31": ["brush"],
+            "32": ["sheep"],
+            "33": ["write"],
+            "34": ["string"],
+            "35": ["guards"],
+            "36": ["clay"],
+            "37": ["black"],
+            "38": ["sharpen"],
+            "39": ["bread"],
+            "40": ["yellow"]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "id": 58,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Beginners' sessions at a climbing centre",
+      "context": "a woman asking at the reception desk of a climbing centre about sessions for beginners",
+      "speakers": { "A": { "name": "Receptionist", "g": "m", "accent": "gb" }, "B": { "name": "Customer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 5,
+          "lines": [
+            ["A", "Good morning, and welcome to Kestrel Climbing Centre. How can I help you?"],
+            ["B", "Hi. I've never climbed before, and I'd like to give it a try. Do you have anything for beginners?"],
+            ["A", "We do. Most people start with a taster session, which is an hour and a half with an instructor in a small group."],
+            ["B", "That sounds perfect. I work during the week, so I was hoping to come on a Saturday."],
+            ["A", "I'm afraid we're too busy with children's parties on Saturdays to run it then. It's every [[1|Sunday]] evening, from seven o'clock."],
+            ["B", "Oh, I can manage that, because I'm always free then. And what does it cost? A friend of mine came here last month and paid £25, I think."],
+            ["A", "She probably had a private lesson, which is £25. The taster session is [[2|£16]], and that covers the shoes and the harness."],
+            ["B", "That's not bad at all. And what should I wear?"],
+            ["A", "Just something loose and comfortable, like a T-shirt and leggings. Our shoes are quite a tight fit, though, so we ask everyone to bring a pair of thin [[3|socks]] with them. Thick ones won't go in."],
+            ["B", "Good to know. I'd have worn my walking ones."],
+            ["A", "There's also a health form to fill in before you start, which only takes a minute. Is there anything we should know about?"],
+            ["B", "Not really. I'm pretty fit, and I run twice a week. Oh, I did hurt my [[4|shoulder]] two years ago, when I fell off my bike."],
+            ["A", "I see. Well, just put it on the form, so that the instructor knows about it."],
+            ["B", "OK. And is it safe? I'm a bit nervous about heights, to be honest."],
+            ["A", "Most beginners are. You're on a rope the whole time, and the instructor holds the other end. We used to begin with a safety talk, but people didn't really listen. So these days everyone watches a short [[5|video]] in the café before they go near the wall."],
+            ["B", "That's a good idea. It sounds as if I'll be in safe hands."],
+            ["A", "You will, I promise."]
+          ]
+        },
+        {
+          "from": 6,
+          "to": 10,
+          "lines": [
+            ["B", "And if I enjoy it, what comes next? I saw something about a course on your website."],
+            ["A", "That's right, the six-week course for beginners. It's one evening a week, for two hours each time."],
+            ["B", "And is it the same instructor as the taster?"],
+            ["A", "Usually, yes. That's Dan, who's been here ever since the centre opened."],
+            ["B", "What's his surname? I'd like to look him up on your website."],
+            ["A", "It's [[6|Rudkin]]. That's R-U-D-K-I-N."],
+            ["B", "Thanks, I've got that. When does the next course start?"],
+            ["A", "Let me check. The February course has already started, so the next one begins on the 4th of [[7|March]]. That's a Tuesday."],
+            ["B", "Good, that gives me time to do the taster first. And what do you learn in six weeks?"],
+            ["A", "Quite a lot. In the first week you learn to put the harness on and tie a proper knot. After that you climb with a partner, and you take turns to hold the rope."],
+            ["B", "And do I get a certificate at the end?"],
+            ["A", "Not a certificate, no. In the final week there's a short [[8|test]], when Dan watches you climb and checks you can keep your partner safe. If you pass, you can come and climb here without an instructor."],
+            ["B", "Oh, I'd like that. Is anything else included in the price? Parking, maybe?"],
+            ["A", "No, I'm afraid you pay for the car park like everyone else. But people on the course do get a free [[9|locker]], so you can leave your bag and coat."],
+            ["B", "That's useful, as I'd be coming straight from work. So how do I book?"],
+            ["A", "You can do it online or here at the desk. You'll become a member at the same time, and for that I'll need a [[10|photo]] of you, which goes on your membership card."],
+            ["B", "Oh, I haven't got one with me."],
+            ["A", "That's no problem. We can take one here at the desk when you come."],
+            ["B", "Let's do that on Sunday, then. Thanks very much for your help."],
+            ["A", "You're welcome. See you then."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "layout": "notes",
+          "title": "Kestrel Climbing Centre: sessions for beginners",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# Taster session",
+            "- 90 minutes with an instructor, in a small group",
+            "- held on {1} evenings",
+            "- cost: £{2}, including hire of equipment",
+            "- bring thin {3} to wear in the shoes",
+            "- write about {4} injury on health form",
+            "- safety {5} shown before the session",
+            "# Six-week course",
+            "- one evening a week, two hours each time",
+            "- instructor: Dan {6}",
+            "- next course begins on 4th {7}",
+            "- week 6: a short {8}",
+            "- course members get a {9} without charge",
+            "- to join: a {10} is needed for the card"
+          ],
+          "answers": {
+            "1": ["Sunday"],
+            "2": ["16", "sixteen"],
+            "3": ["socks"],
+            "4": ["shoulder"],
+            "5": ["video"],
+            "6": ["Rudkin"],
+            "7": ["March"],
+            "8": ["test"],
+            "9": ["locker"],
+            "10": ["photo", "photograph"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A new park-and-ride bus service",
+      "context": "a council officer talking at a public meeting about a new park-and-ride bus service",
+      "speakers": { "A": { "name": "Angela", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 16,
+          "lines": [
+            ["A", "Good evening, everyone, and thank you for coming. My name's Angela Turner, and I'm the transport officer at Radley Council. Our new park-and-ride service starts on the 2nd of June, and I'd like to explain how it'll work before I take your questions."],
+            ["A", "Let me begin with why we're doing this. The local paper says the council wants cleaner air in the town centre, and fewer cars would certainly help. I've also heard people say it's simply a way of making money. It isn't. The truth is that [[11|the Queen Street car park is closing in the autumn, when work begins on the new library, and with it we lose 400 places to park]]. Those drivers have to go somewhere."],
+            ["A", "So, what about the buses themselves? We did look at electric ones, but at the moment they cost far more than we can afford. Some towns have taken out seats to make space for bicycles, and we decided against that too. What we have insisted on is [[12|a floor at the same height as the pavement, so that a wheelchair or a pushchair can roll straight on]] without any help from the driver."],
+            ["A", "Next, paying. On our ordinary buses you pay the driver, and that slows everything down, so we won't do that here. There won't be a barrier at the entrance to the car parks either, because the parking itself is free. [[13|You simply buy your ticket from the machine at the bus stop while you're waiting]], and show it as you get on."],
+            ["A", "A return ticket costs £3.50, which is far less than two hours' parking in the centre. People have asked me whether there's a cheaper one for children, and whether the price drops after the morning rush. The answer to both is no. The reason is that [[14|the ticket isn't for one person at all. It's for the car, so everybody who arrived in it travels on the same one]]."],
+            ["A", "Some of you who live beside the sites have been worried about them. We've had letters asking for a high fence, and others asking for staff to be on duty all day. A fence would be ugly, frankly, and we can't pay for staff at four sites. [[15|What we have agreed to do is plant a line of trees along every side that faces houses]], so in a few years you'll hardly see the cars."],
+            ["A", "For the first month we'd really like to hear what you think. We won't hand out forms on the bus, and you needn't wait for our next public meeting in September. [[16|Every bus stop has a number printed on it. Send a text to that number]], and it comes straight to my team."]
+          ]
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "lines": [
+            ["A", "Right, the car parks. There'll be four in the end, one on each side of the town, and each is a little different."],
+            ["A", "Northfield is on the north side, beside the hospital. People tend to imagine it's our biggest site, though in fact it's fairly small. What's different there is the timetable. Hospital staff work shifts, so [[17|the last bus back to Northfield leaves the centre at midnight, a good hour after the others have stopped]]."],
+            ["A", "Millbrook, to the west, stands on the site of the old cattle market. If you're coming in from the motorway, this is the one I'd recommend, because [[18|there's room for 650 cars, and none of the other three comes anywhere near that]]. Even on the last Saturday before Christmas you should find a space."],
+            ["A", "Quarry Lane is on the south side. Several of you have suggested cycle lockers there, and we'd love to put some up, but the money hasn't been found yet. And I have to be honest with you. The builders found a problem with the drains in March, so [[19|while the other three will be ready on the 2nd of June, Quarry Lane won't take its first cars until September]]."],
+            ["A", "And finally Eastwood, on the east side next to the leisure centre. There's no building here, just the usual shelters, so please don't expect a waiting room. However, [[20|we've put in twelve points where you can plug in an electric car while you're in town]], and it's the only one of our sites that has them."],
+            ["A", "So that's the service. We'll look at how it's going after six months, and if it's popular we may add a fifth site. Right, who'd like to ask the first question?"]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 16,
+          "items": [
+            {
+              "q": 11,
+              "stem": "The main reason for starting the park-and-ride service is",
+              "options": ["to make the air cleaner.", "to earn money for the council.", "to replace lost parking spaces."],
+              "answer": "C"
+            },
+            {
+              "q": 12,
+              "stem": "What does the speaker say about the buses?",
+              "options": ["They run on electricity.", "They have no step at the door.", "They have room for bicycles."],
+              "answer": "B"
+            },
+            {
+              "q": 13,
+              "stem": "Passengers will pay for their journey",
+              "options": ["at a machine before they board.", "to the driver of the bus.", "as they enter the car park."],
+              "answer": "A"
+            },
+            {
+              "q": 14,
+              "stem": "What does the speaker say about tickets?",
+              "options": ["Children pay a lower price.", "One is enough for a whole car.", "They cost less later in the day."],
+              "answer": "B"
+            },
+            {
+              "q": 15,
+              "stem": "To help people living near the car parks, the council will",
+              "options": ["hide them behind trees.", "put a fence round them.", "keep staff there all day."],
+              "answer": "A"
+            },
+            {
+              "q": 16,
+              "stem": "How can passengers give their opinion in the first month?",
+              "options": ["by completing a form", "by coming to another meeting", "by sending a message by phone"],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "from": 17,
+          "to": 20,
+          "lead": "Which feature does the speaker mention for each of the following car parks?",
+          "boxTitle": "Features",
+          "options": [
+            "the most parking spaces",
+            "places to charge a car battery",
+            "an indoor waiting room",
+            "a later opening date",
+            "lockers for bicycles",
+            "buses that run later at night"
+          ],
+          "items": [
+            { "q": 17, "text": "Northfield", "answer": "F" },
+            { "q": 18, "text": "Millbrook", "answer": "A" },
+            { "q": 19, "text": "Quarry Lane", "answer": "D" },
+            { "q": 20, "text": "Eastwood", "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Designing a solar-powered water pump",
+      "context": "two engineering students discussing their project to design a solar-powered water pump",
+      "speakers": { "L": { "name": "Lauren", "g": "f", "accent": "us" }, "C": { "name": "Marcus", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 27,
+          "lines": [
+            ["L", "Hi, Marcus. Shall we go through the pump project before we see Dr Reid on Friday?"],
+            ["C", "Good idea. Could we start with what the school asked for?"],
+            ["L", "Sure. Mrs Bell, the teacher who runs the garden, gave us two firm conditions, and the first was about money. [[21|Whatever we design, the parts mustn't come to more than £150]], because that's all the parents managed to raise."],
+            ["C", "Right, and I also thought she wanted it to be quiet, with the classrooms so near."],
+            ["L", "I asked her about that, and she said noise doesn't matter, because they only water the beds before lessons start."],
+            ["C", "And did she say how much water she needs each day?"],
+            ["L", "She didn't give us a figure, just enough for twelve beds, so we'll have to work that out ourselves."],
+            ["C", "OK, so what was the other condition?"],
+            ["L", "That was the children. [[22|She wants every wire and connection shut away where small hands can't reach it]]."],
+            ["C", "Fair enough, and she told us she doesn't mind what it looks like. So, the test last week. Shall we take it one part at a time, starting with the solar panel?"],
+            ["L", "Right, and we only got about half the power we expected from it."],
+            ["C", "I know, and my first thought was that we need a larger one."],
+            ["L", "I don't think so, because forty watts should be plenty. [[23|The trouble was where we stood it. By two o'clock it was in the shadow of the lab wall]]."],
+            ["C", "That's true, so next time we'll find a spot out in the open."],
+            ["L", "Exactly. And the battery did its job, at least."],
+            ["C", "It did, but I'm not sure we want one. It's heavy, and the school would have to replace it every three or four years."],
+            ["L", "Without one, though, the pump stops every time a cloud goes over."],
+            ["C", "That's true, but if the pump fills a tank on sunny days, the water's there whenever they want it."],
+            ["L", "Hmm. [[24|OK, you've convinced me. We'll do without it]]."],
+            ["C", "Then there's the pump itself, and that was my fault, I'm afraid."],
+            ["L", "It wasn't anybody's fault, because we didn't know the bucket would empty so fast."],
+            ["C", "Still, [[25|it ran with no water in it for ten minutes, and the motor won't turn at all now]]."],
+            ["L", "Could we borrow one from the department?"],
+            ["C", "I asked, and they don't lend equipment for outdoor projects. A new one's only £18, though, so it won't hurt the budget."],
+            ["L", "Fine. Next there's the pipe, because the flow was really slow, even before the pump died. I looked it up, and [[26|a pipe only twelve millimetres across loses a lot of energy. We should go up to twenty]]."],
+            ["C", "OK, I'll order some. And last, there's the frame that holds the panel, which I was quite proud of."],
+            ["L", "You should be, because it's really solid. My worry is that wood needs painting every year, and I can't see the school doing that."],
+            ["C", "So what are you suggesting?"],
+            ["L", "[[27|That we build the final one out of aluminium tube]]. It's light, and nobody has to look after it."],
+            ["C", "It's harder to cut, but fine, I'll talk to the workshop."]
+          ]
+        },
+        {
+          "from": 28,
+          "to": 30,
+          "lines": [
+            ["C", "So when do we test again? I could have the new parts by Wednesday."],
+            ["L", "I'd rather not rush it this time."],
+            ["C", "Should we ask Dr Reid to look over the design first?"],
+            ["L", "We can't see her until Friday, and I don't want to wait that long. [[28|What we should do first is sit down with a calculator. Let's work out how many litres an hour we ought to get]], and then we'll know if a test has gone well."],
+            ["C", "Yeah, that makes sense, and there's no point buying parts until we've done that. By the way, I looked through your background section for the report, and it's good."],
+            ["L", "Thanks, and I've finished the drawings as well."],
+            ["C", "I saw, and they're much better than mine would have been. [[29|What bothers me is the part about costs]]. We've only listed what we paid for the parts, not what the school will pay to keep it running."],
+            ["L", "You're right, that part's thin. And for the presentation, I thought we could film the pump working in the garden and show that."],
+            ["C", "If it's cloudy the day we film, we've got nothing. Why don't we take the whole thing into the room? With a strong lamp over the panel, it'll pump water in front of everybody."],
+            ["L", "Would a lamp really work?"],
+            ["C", "I tried it in the lab, and it does."],
+            ["L", "[[30|Then let's do that. It's far better than a film]]. And you should do most of the talking, because you explain things so well."],
+            ["C", "Nice try, but Dr Reid said half each, remember?"],
+            ["L", "OK, half each. I'll start on the slides."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 21,
+          "to": 22,
+          "stem": "Which TWO requirements did the teacher give the students for their pump system?",
+          "options": [
+            "It must be quiet.",
+            "It must supply a fixed amount of water.",
+            "It must look attractive.",
+            "It must stay within a budget.",
+            "It must be safe for pupils."
+          ],
+          "answer": ["D", "E"]
+        },
+        {
+          "type": "match",
+          "from": 23,
+          "to": 27,
+          "lead": "What do the students say about each of the following parts of their design?",
+          "boxTitle": "Comments",
+          "options": [
+            "It was damaged in the test.",
+            "A larger size is needed.",
+            "It will be left out.",
+            "It cost more than expected.",
+            "It was borrowed from the department.",
+            "It must be put somewhere else.",
+            "It will be made of another material."
+          ],
+          "items": [
+            { "q": 23, "text": "the solar panel", "answer": "F" },
+            { "q": 24, "text": "the battery", "answer": "C" },
+            { "q": 25, "text": "the pump", "answer": "A" },
+            { "q": 26, "text": "the pipe", "answer": "B" },
+            { "q": 27, "text": "the frame", "answer": "G" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 28,
+          "to": 30,
+          "items": [
+            {
+              "q": 28,
+              "stem": "What do the students decide to do next?",
+              "options": ["calculate how much water to expect", "ask their tutor to check the design", "buy the parts they need"],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "Marcus thinks the weakest part of their report is",
+              "options": ["the background to the project.", "the drawings of the system.", "the section about money."],
+              "answer": "C"
+            },
+            {
+              "q": 30,
+              "stem": "What do the students agree about their presentation?",
+              "options": ["They will show a short film.", "They will run the pump in the room.", "Marcus will do most of the speaking."],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The invention of the barcode",
+      "context": "part of a lecture on the invention of the barcode",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. Today I'd like to tell you about an invention that most of us see dozens of times a day and never think about: the barcode. It was a good idea that had to wait more than twenty years for technology to catch up with it."],
+            ["L", "Let's start in Philadelphia in 1948. The head of a local supermarket chain visited one of the city's colleges and asked whether it could find a way of recording automatically what each customer was buying at the till. The college wasn't interested. However, a graduate student called Bernard Silver happened to hear the conversation, and he mentioned it to his friend Norman Joseph Woodland."],
+            ["L", "The two men set to work. Their first system used patterns printed in a special [[31|ink]], which glowed when ultraviolet rays fell on it. It did work, but it cost a great deal and the patterns soon faded, so they gave it up."],
+            ["L", "Woodland was so sure the problem could be solved that he left the college and moved to Florida to think about it. One day, sitting on a beach, he remembered Morse code, which he'd learned as a boy scout. He drew some dots and dashes in the sand, and then, without really knowing why, he pulled them towards him with his [[32|fingers]]. The dots and dashes became long lines, some narrow and some wide. That, he realised, was a code a machine could read."],
+            ["L", "Woodland then made one more improvement. A set of straight lines has to be held the right way round, so he bent the lines into circles, one inside another, like a target. A pattern like that could be read from any [[33|direction]]. This is the design that appears in the patent the two friends received in 1952."],
+            ["L", "So why didn't barcodes appear in shops in the 1950s? The answer is that nobody could build a cheap machine to read them. The inventors' own reader was the size of a desk, and it needed an extremely bright [[34|lamp]], which became very hot. Woodland took a job with IBM, the patent was sold, and Silver died in 1963, long before the idea reached the shops."],
+            ["L", "What changed things was a quite separate piece of technology, the [[35|laser]], which was invented in 1960. It produced a thin, powerful beam that could sweep across a pattern many times a second. Later, smaller and cheaper computers arrived to make sense of the signal, and scanning became practical at last."],
+            ["L", "Let's turn to the code we see today. By the early 1970s American food shops had formed a committee to agree on a single code for the whole trade. One company offered a round pattern much like Woodland's, but in tests the presses couldn't [[36|print]] it properly: they pushed the ink to one side and spoiled the circles. George Laurer, an engineer at IBM, proposed a rectangle of straight bars. If the ink spread along the bars, they simply became a little longer and could still be read. In 1973 the committee chose his design."],
+            ["L", "The first product carrying the new code was scanned in June 1974, at a supermarket in the state of Ohio. It wasn't a loaf of bread or a tin of soup. It was a pack of chewing [[37|gum]], and it cost 67 cents."],
+            ["L", "You might expect the idea to have spread quickly after that, and yet it didn't. Scanners were expensive, so shops waited until most products carried a code, while manufacturers waited until most shops had scanners. Shoppers were suspicious too. Until then every tin and packet had its price stuck on it, and people feared that these [[38|labels]] would disappear, leaving them unable to check what they were paying."],
+            ["L", "So what won people over? For customers it was speed: the queue at the till moved much faster. For the shops, the real prize was information. Every sale was recorded, so a manager knew exactly how much [[39|stock]] was left and could order more before the shelves were empty."],
+            ["L", "Finally, a word about a younger relative of the barcode. In 1994 a Japanese company that supplied the motor industry wanted a better way of following car [[40|parts]] as they moved through its factories. Its engineers designed a square code that holds far more information than a set of bars and can be read very quickly: QR stands for quick response. Today we scan these codes with our phones to pay a bill or look at a menu, a use that nobody had in mind in 1994."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "The invention of the barcode",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The first idea",
+            "- 1948: a supermarket boss asked a Philadelphia college for a way to record sales",
+            "- an early system used an {31} that glowed but did not last",
+            "- on a beach, Woodland stretched Morse code into lines using his {32}",
+            "- patent of 1952: circles, which a machine could scan from any {33}",
+            "# A long wait",
+            "- the first reader was large and needed a very bright {34}",
+            "- Silver died before barcodes were used in shops",
+            "- invention of the {35} in 1960 made scanning practical",
+            "# The modern code",
+            "- circles rejected: presses could not {36} them cleanly",
+            "- 1973: food shops chose George Laurer's design of straight bars",
+            "- 1974: the first item sold using the code was chewing {37}",
+            "# Results",
+            "- shops were slow to buy scanners",
+            "- shoppers feared losing the price {38} on goods",
+            "- managers always knew how much {39} remained",
+            "- QR code, 1994: created in Japan to track car {40} during production",
+            "- a QR code stores more information than bars"
+          ],
+          "answers": {
+            "31": ["ink"],
+            "32": ["fingers"],
+            "33": ["direction"],
+            "34": ["lamp"],
+            "35": ["laser"],
+            "36": ["print"],
+            "37": ["gum"],
+            "38": ["labels"],
+            "39": ["stock"],
+            "40": ["parts"]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "id": 60,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Booking a boiler service",
+      "context": "a man phoning a heating company to arrange a service for his boiler",
+      "speakers": { "A": { "name": "Lisa", "g": "f", "accent": "gb" }, "B": { "name": "Mr Hollis", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 3,
+          "lines": [
+            ["A", "Good morning, Wrenfield Heating, Lisa speaking. How can I help you?"],
+            ["B", "Oh, hello. I'd like to book a service for my boiler, please, because it hasn't been looked at for a couple of years."],
+            ["A", "Of course. Can I take your name, please?"],
+            ["B", "Yes, it's David Hollis."],
+            ["A", "Thank you, Mr Hollis. Have you used us before?"],
+            ["B", "No, I haven't, but a neighbour gave me your number and said your engineers were very reliable."],
+            ["A", "That's nice to hear. And where do you live?"],
+            ["B", "In Stanmere, the village just past the reservoir, at number 6, Orchard Close."],
+            ["A", "Oh, I know it, we've got several customers out that way. What type of home is it?"],
+            ["B", "It's a [[1|bungalow]], so everything's on one floor, and we moved here when I retired."],
+            ["A", "Lovely. And where's the boiler, in the kitchen, I suppose?"],
+            ["B", "It used to be in the kitchen, and then we had new units put in, so the builders moved the boiler out to the [[2|garage]]."],
+            ["A", "Right, that's better for the engineer, really, as he'll have more room to work out there. And what fuel does the boiler use?"],
+            ["B", "It runs on [[3|oil]], like most of the houses round here, and there's a big tank at the side of the house."],
+            ["A", "That's fine, we look after plenty of those. Do you know how old the boiler is?"],
+            ["B", "About twelve years, I think. It was put in by the people who lived here before us."]
+          ]
+        },
+        {
+          "from": 4,
+          "to": 10,
+          "lines": [
+            ["A", "OK. Is this just a routine service, or have you noticed any problems?"],
+            ["B", "Well, there are one or two things, and the first is a noise. When the heating comes on in the morning, the boiler makes a strange sound."],
+            ["A", "What sort of sound is it?"],
+            ["B", "It's hard to describe, really. It's a noise like a [[4|kettle]], just before the water boils, and it goes on for a minute or so."],
+            ["A", "Ah, yes, we hear that quite often, and it usually means there's some dirt inside. The engineer can clean that out. Is there anything else?"],
+            ["B", "Yes, one of the radiators isn't working properly. The one in the hall was cold last winter, and my son fixed that, and this time it's the one in the [[5|bathroom]]. It stays cold, even with the heating on full."],
+            ["A", "I'll make a note of that so he can have a look. It may just need the air letting out."],
+            ["B", "I hope so. When could somebody come?"],
+            ["A", "Let me check the diary. I could send an engineer next Tuesday morning."],
+            ["B", "Tuesday's no good, I'm afraid, as I'm taking my wife to the hospital. What about later in the week?"],
+            ["A", "Let me see. The rest of the week's full, so the first day I can do is [[6|Saturday]] morning, between eight and ten."],
+            ["B", "Saturday's fine, I'll be in all day."],
+            ["A", "Good. The engineer will need some space to work, so is there anything in front of the boiler?"],
+            ["B", "Well, we keep all sorts of things in the garage, and there's a big [[7|freezer]] standing right in front of it."],
+            ["A", "He'll need about a metre clear. Could you move it before he arrives?"],
+            ["B", "Yes, my son can help me with that. And how much will the service cost?"],
+            ["A", "A standard service is £95, which covers the labour and a new [[8|filter]], because we fit one every time. Any other parts are extra."],
+            ["B", "That sounds reasonable. Do I pay the engineer in cash?"],
+            ["A", "Our engineers don't carry cash now, I'm afraid. He'll have a machine with him, so you can pay him by [[9|card]]."],
+            ["B", "That's easy enough. Oh, and one last thing. We've got one of those carbon monoxide things on the garage wall, and I've no idea if it still works."],
+            ["A", "He can test the [[10|alarm]] for you while he's there, and we don't charge for that."],
+            ["B", "That's good to know. Thanks very much for your help."],
+            ["A", "You're welcome, Mr Hollis. We'll send you a text the day before, to remind you. Goodbye."],
+            ["B", "Goodbye."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "layout": "notes",
+          "title": "BOILER SERVICE: CUSTOMER NOTES",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Customer: David Hollis",
+            "Heard about the company from a neighbour",
+            "Address: 6 Orchard Close, Stanmere",
+            "Type of property: a {1}",
+            "Boiler: now in the {2}",
+            "Type of fuel: {3}",
+            "Age of boiler: about twelve years",
+            "# Problems",
+            "Makes a noise like a {4} when the heating starts",
+            "Radiator in the {5} is not getting warm",
+            "# Visit",
+            "Engineer to visit on {6} morning",
+            "Before the visit: customer will move the {7}",
+            "Price includes a new {8}",
+            "Pay the engineer by {9}",
+            "Free extra: a check of the carbon monoxide {10}"
+          ],
+          "answers": {
+            "1": ["bungalow"],
+            "2": ["garage"],
+            "3": ["oil"],
+            "4": ["kettle"],
+            "5": ["bathroom"],
+            "6": ["Saturday"],
+            "7": ["freezer"],
+            "8": ["filter"],
+            "9": ["card"],
+            "10": ["alarm"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Before a hot-air balloon flight",
+      "context": "a pilot giving a briefing to passengers before a hot-air balloon flight",
+      "speakers": { "P": { "name": "Alan", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 14,
+          "lines": [
+            ["P", "Good morning, everybody, and thank you for getting up so early. My name's Alan, and I'm your pilot today. Before we go anywhere near the balloon, I'd like to explain what's going to happen this morning. Please gather round where you can hear me."],
+            ["P", "The first job is to get the balloon ready, and I'd like you to be part of that. My crew, Neil and Elaine, will lift the basket down from the trailer themselves, because it's extremely heavy. Please stand well back while they do that. After that we pull the balloon out of its bag, and [[11|I'll want all of you to help us unroll it and lay the material flat on the grass]]."],
+            ["P", "Then Elaine will start up a large fan beside the basket, which blows cold air inside for a few minutes. While the balloon fills, [[12|two of you will stand at the mouth of it and hold it wide open]]. The gas cylinders in the basket were all checked at the depot last night, so there's nothing for you to do there."],
+            ["P", "Next, a word about clothes. People always expect it to be freezing up there, but we travel along with the wind, so you won't feel any breeze. There's no need for another jumper. My crew wear thick gloves for handling the ropes, but you won't be doing that, so leave yours in the car. [[13|I would put a cap on, though, if you've brought one]]. The burner is right above your heads, and it gives out a lot of heat."],
+            ["P", "Sunglasses won't be much use, as the sun will be behind us for most of the flight. [[14|What really matters is your feet. We'll be landing in a field, and the grass will be soaking wet at this hour, so if you have boots that keep the water out, go and put them on now]]."]
+          ]
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "lines": [
+            ["P", "Some of you asked me why we fly at this hour. People assume it's for the sunrise, and I admit the light is lovely for photographs. It certainly isn't to give my crew empty roads to drive on. The real reason is that [[15|just after dawn the wind is at its lightest and steadiest]]. Later on, the sun heats the ground and the air starts to rise in patches."],
+            ["P", "I should be honest about what a pilot can do. We go wherever the wind is going, and exactly as fast as it's blowing, so I can't hurry us along or turn us round. [[16|What I am in charge of is how high we are]], and for that I use the burner."],
+            ["P", "At some point I'll bring us down low over the fields beside the river. The sides of the basket come up to your chest, so you're welcome to lean on the edge and look straight down. It's the best moment for taking pictures. [[17|I would ask you to keep your voices down, though, if there are horses or cattle underneath us]], because a sudden shout from the sky can send them running."],
+            ["P", "Then there's the landing. You'll want to watch the ground coming up, but please turn round so that your back is towards the way we're travelling. [[18|Take hold of the rope handles in front of you and bend your knees a little]]. Nobody gets out until I say so, because the balloon would get lighter and might lift off again."],
+            ["P", "Neil and Elaine will have followed us in the truck. They'll go and speak to the farmer, and they can usually drive right up to the basket, so there's no long walk to a road. [[19|What I will ask of you is a hand with squeezing the air out of the balloon and rolling it back into its bag]]."],
+            ["P", "Finally, a word for anyone who's worried about heights. Most people find that it doesn't trouble them at all. If you do feel uneasy, I can't offer you a seat, I'm afraid, as there's nowhere to sit down. Stepping back from the side isn't possible either, since each of you has a place along the edge. [[20|The thing that works is to fix your eyes on the hills far away, and not on the ground below]]. Right, that's enough from me for the moment. If there are no questions, let's walk over to the trailer and get the balloon out of its bag."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 11,
+          "to": 12,
+          "stem": "Which TWO jobs will passengers do before the flight?",
+          "options": [
+            "lifting the basket off the trailer",
+            "spreading the balloon out on the ground",
+            "keeping one end of the balloon open",
+            "switching on the fan",
+            "checking the gas supply"
+          ],
+          "answer": ["B", "C"]
+        },
+        {
+          "type": "multi",
+          "from": 13,
+          "to": 14,
+          "stem": "Which TWO things does the pilot advise passengers to wear?",
+          "options": ["gloves", "an extra layer of clothing", "something to cover the head", "waterproof footwear", "sunglasses"],
+          "answer": ["C", "D"]
+        },
+        {
+          "type": "mcq",
+          "from": 15,
+          "to": 20,
+          "items": [
+            {
+              "q": 15,
+              "stem": "Why does the pilot fly early in the morning?",
+              "options": ["The air is calm at that time.", "The light is good for photographs.", "The roads are quiet for the crew."],
+              "answer": "A"
+            },
+            {
+              "q": 16,
+              "stem": "During the flight, the pilot is able to control",
+              "options": ["the speed the balloon travels at.", "the direction the balloon takes.", "the height the balloon flies at."],
+              "answer": "C"
+            },
+            {
+              "q": 17,
+              "stem": "What are passengers asked to do when the balloon is flying low?",
+              "options": ["keep away from the edge", "avoid making a noise near animals", "put their cameras away"],
+              "answer": "B"
+            },
+            {
+              "q": 18,
+              "stem": "When the balloon is about to land, passengers should",
+              "options": ["face the way the balloon is moving.", "hold on and bend their legs.", "climb out as soon as possible."],
+              "answer": "B"
+            },
+            {
+              "q": 19,
+              "stem": "What will passengers have to do after the balloon lands?",
+              "options": ["walk to the nearest road", "ask the farmer for permission", "help to pack the balloon away"],
+              "answer": "C"
+            },
+            {
+              "q": 20,
+              "stem": "The pilot advises anyone who feels nervous in the air to",
+              "options": ["look into the distance.", "move back from the side.", "sit down for a few minutes."],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A field trial of cover crops",
+      "context": "two agriculture students discussing the results of a field trial of cover crops",
+      "speakers": { "M": { "name": "Holly", "g": "f", "accent": "gb" }, "C": { "name": "Caleb", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 25,
+          "lines": [
+            ["M", "So, Caleb, shall we go through the results before we start on the report and the presentation?"],
+            ["C", "Sure, we had five cover crops, all sown after the wheat harvest, with three plots of each."],
+            ["M", "Right, let's take them in the order they're in the table, so clover first."],
+            ["C", "I had high hopes for clover, because it's supposed to feed the soil with nitrogen."],
+            ["M", "Me too, but look at the photos from December. [[21|There's hardly anything there, and it only covered about a tenth of the ground]]."],
+            ["C", "Do you think slugs ate it?"],
+            ["M", "No, there was no sign of that. We just sowed it too late, which is why the soil tests show no difference at all."],
+            ["C", "OK, that's a result too, I guess. Mustard was the opposite, wasn't it?"],
+            ["M", "Completely. It was up to my knees in six weeks."],
+            ["C", "And then it died in that cold week in January, which I thought would spoil everything."],
+            ["M", "It didn't matter by then, because the dead stems were still lying on the surface. [[22|When we did the count in March, there was almost nothing coming up in those plots that shouldn't be there, hardly a thistle or a blade of grass]]."],
+            ["C", "Right, so that's the headline for mustard. What about rye?"],
+            ["M", "Rye did well on the same measure, didn't it?"],
+            ["C", "It came second, yeah, but for me the big thing with rye is the drainage water. [[23|The samples from under the rye had far less nitrate in them than any of the others]]."],
+            ["M", "So whatever fertiliser the wheat hadn't used stayed in the field."],
+            ["C", "Exactly, it didn't end up in the stream, and we should make a lot of that."],
+            ["M", "Agreed. Then there's radish, and some of those roots were as long as my arm."],
+            ["C", "And they'd gone straight down through that layer the tractors have pressed solid. [[24|When we pushed the probe in afterwards, it went in far more easily than on the bare plots]]."],
+            ["M", "Yes, the numbers are clear on that, so that leaves oats."],
+            ["C", "Honestly, I thought oats were boring, because nothing stood out in the tables."],
+            ["M", "Not in the tables, no, but remember the storm in November? On the bare plots, the rain cut little channels all the way down the slope."],
+            ["C", "Oh, right, and the mud ended up on the track."],
+            ["M", "Whereas [[25|the oat plots held together, and nothing moved]]. I've got pictures of both, side by side."]
+          ]
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "lines": [
+            ["C", "Dr Patel will ask us about weaknesses. Should we say the plots were pretty small?"],
+            ["M", "That size is normal for this kind of work, so nobody will criticise it. What bothers me is the slope, as the soil's much heavier at the bottom."],
+            ["C", "But we had three plots of each crop around the field, which evens that out."],
+            ["M", "I suppose that's the point of repeating them. So what would you say?"],
+            ["C", "[[26|That we only have results for one winter, and a mild one]]. In a hard winter you'd get a different picture."],
+            ["M", "Yes, you're right, that's the real limit on what we can claim."],
+            ["C", "Good. And how do we show the results? I was going to put everything in one big table."],
+            ["M", "People don't read tables on a slide, so I'd rather have a bar chart for each measure."],
+            ["C", "With four measures, that's four charts, and you can't compare anything."],
+            ["M", "True. What about the photographs, then, like the oat plots after the storm?"],
+            ["C", "They're great for a slide or two, but they aren't data."],
+            ["M", "No, I suppose not. [[27|OK, one table, then, but let's colour the best result in each column]]."],
+            ["C", "Deal. And we should thank Mr Aldous, as it's his field. I guess he's grown cover crops for years."],
+            ["M", "Never, as it happens. [[28|When I first asked him, he said he couldn't see what we'd learn from it]]."],
+            ["C", "Is he chasing you for the numbers?"],
+            ["M", "Not at all, he told me there was no hurry."],
+            ["C", "And what do we recommend to farmers? I'd say sow a mixture, since that's what the seed companies sell."],
+            ["M", "We didn't test a mixture, though, and we can't recommend something we never grew."],
+            ["C", "Fair point. Then how about sowing earlier, which would've saved the clover?"],
+            ["M", "That's one crop out of five. The message is simpler, because [[29|each crop fixed a different problem. So look at what's wrong with your field, and pick the one that deals with it]]."],
+            ["C", "Yeah, I like that, it's practical."],
+            ["M", "Right, so what's left before Thursday? I've already drafted the methods section."],
+            ["C", "Great. I was going to go over the rye figures again, but I did that last night, and they're fine."],
+            ["M", "Then could you go back to the field? [[30|We still need the spring soil samples from each plot]], and the lab closes on Wednesday."],
+            ["C", "Sure, I'll drive out there tomorrow morning."],
+            ["M", "Thanks, and I'll make a start on the slides, so we can go through them together on Thursday."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "from": 21,
+          "to": 25,
+          "lead": "What was the main result for each of the following cover crops?",
+          "boxTitle": "Results",
+          "options": [
+            "It made hard soil looser.",
+            "It was destroyed by pests.",
+            "It produced very little growth.",
+            "It stopped soil being washed away.",
+            "It added nitrogen to the soil.",
+            "It prevented weeds from growing.",
+            "It reduced the loss of nutrients."
+          ],
+          "items": [
+            { "q": 21, "text": "Clover", "answer": "C" },
+            { "q": 22, "text": "Mustard", "answer": "F" },
+            { "q": 23, "text": "Rye", "answer": "G" },
+            { "q": 24, "text": "Radish", "answer": "A" },
+            { "q": 25, "text": "Oats", "answer": "D" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 26,
+          "to": 30,
+          "items": [
+            {
+              "q": 26,
+              "stem": "The students agree that the main weakness of their trial is that",
+              "options": ["the plots were too small.", "the soil varied across the field.", "it covered only one season."],
+              "answer": "C"
+            },
+            {
+              "q": 27,
+              "stem": "How will the students show their main results?",
+              "options": ["in a single table", "in a set of bar charts", "mainly in photographs"],
+              "answer": "A"
+            },
+            {
+              "q": 28,
+              "stem": "What does Holly say about the farmer who owns the field?",
+              "options": ["He has grown cover crops before.", "He doubted the trial would be useful.", "He wants the results quickly."],
+              "answer": "B"
+            },
+            {
+              "q": 29,
+              "stem": "In their report, the students will advise farmers to",
+              "options": ["choose a crop to suit the field.", "sow several crops together.", "sow earlier in the autumn."],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What will Caleb do before the students' next meeting?",
+              "options": ["write the section on methods", "collect more soil samples", "check the figures for rye"],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The first synthetic dyes",
+      "context": "part of a lecture on the first synthetic dyes",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. Today we're looking at a discovery that changed both the chemical industry and the clothes people wore: the first synthetic dyes. I'll begin with how cloth was coloured before the 1850s, then tell the story of the discovery itself, and finally look at what followed from it."],
+            ["L", "Until the middle of the nineteenth century, almost every dye in the world came from a plant or an animal. Blue came from the indigo plant. The best red was obtained from a plant called madder, and in this case it was the [[31|root]] that dyers used, dried and ground into a powder. These natural dyes had their problems. Supplies depended on the harvest, and many colours faded quickly in sunlight. Some were also extremely hard to obtain. The most famous purple of the ancient world came from sea [[32|snails]], and thousands of them were needed to dye a single robe. That made it so expensive that for centuries only rulers wore it."],
+            ["L", "So how did this change? Let's turn to a young man called William Perkin. In 1856 he was eighteen and a student of chemistry in London. He had set up a simple laboratory at his family's home, and during the Easter holiday he gave himself a difficult task there. He wanted to make quinine, which was the only effective treatment for malaria at the time. Quinine was taken from the [[33|bark]] of a South American tree, so supplies were limited, and a cheap way of making it would have been extremely valuable."],
+            ["L", "Perkin's starting material was a chemical obtained from coal tar. This is a thick black liquid that was left over when gas was made from coal to light streets and houses. The gas companies had little use for it and treated much of it as [[34|waste]]. The experiment failed. What Perkin found at the bottom of his flask was not quinine at all, only a black solid that most chemists would simply have thrown away. But when he cleaned out the flask with [[35|alcohol]], he noticed that the liquid turned a beautiful purple."],
+            ["L", "The colour was so strong that he wondered whether it could be used as a dye. Over the next few days he ran a simple test, dipping a piece of [[36|silk]] into the purple liquid. It took the colour well and, more importantly, the colour stayed. It did not fade in the wash or when it was left in sunlight."],
+            ["L", "So what did he do next? Perkin took out a patent, left college against the advice of his professor, and decided to manufacture the dye himself. His brother joined him, and the money to build a factory beside a canal near London came from his [[37|father]], who was a builder."],
+            ["L", "The new colour was soon given the name mauve, which is the French name of a wild flower. Then came a piece of luck. In 1858 Queen Victoria appeared at her daughter's [[38|wedding]] in a mauve dress, and the French Empress was fond of the colour too. Within a few years mauve was the height of fashion across Europe, and Perkin was a rich man. Other chemists rushed to follow him, and a bright red, then blues and greens, quickly appeared."],
+            ["L", "The industry did not stay where it had started, though. It had been born in Britain, but by 1900 the great majority of the world's dyes were made in [[39|Germany]], where companies employed large teams of trained chemists."],
+            ["L", "The effects on farming were severe. After 1869, when chemists learned to make the red of the madder plant in a factory, the farmers in France and Holland who grew madder lost their market. The indigo plantations of India later went the same way."],
+            ["L", "The dye companies, meanwhile, did not stop at colour. Their researchers noticed that certain dyes coloured bacteria and left the cells around them untouched. That suggested that a chemical might attack a disease without harming the patient. From this idea came the first modern [[40|drugs]], produced by the very firms that had made dyes. So Perkin, who had failed to make quinine, opened the way to a new kind of chemistry that has saved a great many lives. Next week we'll look at how that happened."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "The first synthetic dyes",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Dyes before the 1850s",
+            "- nearly all dyes came from plants or animals",
+            "- a strong red was extracted from the {31} of the madder plant",
+            "- purple dye from sea {32} was too costly for most people",
+            "# Perkin's discovery in 1856",
+            "- William Perkin was an eighteen-year-old chemistry student",
+            "- his aim: to produce quinine, which came from the {33} of a tree",
+            "- coal tar, the source of his raw material, was regarded as {34} by the gas industry",
+            "- he first saw a purple colour when cleaning a flask with {35}",
+            "- a piece of {36} dyed with it kept its colour in sunlight",
+            "# Mauve becomes fashionable",
+            "- the cost of setting up a factory was met by his {37}",
+            "- the colour became fashionable after the Queen wore it to a {38}",
+            "- chemists soon produced many other colours",
+            "# Wider effects",
+            "- by 1900 the leading producer of dyes was {39}",
+            "- synthetic red and indigo ended the farming of dye plants",
+            "- dye companies went on to develop the first modern {40}"
+          ],
+          "answers": {
+            "31": ["root", "roots"],
+            "32": ["snails"],
+            "33": ["bark"],
+            "34": ["waste"],
+            "35": ["alcohol"],
+            "36": ["silk"],
+            "37": ["father"],
+            "38": ["wedding"],
+            "39": ["Germany"],
+            "40": ["drugs"]
+          }
+        }
+      ]
+    }
+  ],
+  "say": { "quinine": "quineen" }
+}

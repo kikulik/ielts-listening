@@ -4,11 +4,17 @@
    thing said and always straight after "but", Part 4 always notes with ONE WORD ONLY. This prints
    those habits for each test named (docs/AUTHORING.md, "Variety") and the parts that two tests in
    the list build the same way.
+   Tests 51 on are built like the exam itself, which does repeat its frame (Cambridge IELTS 16–21,
+   measured; "From test 51" in the guide). For them this prints their measures beside the exam's
+   and fails if one leaves the frame (tools/exam-listening.cjs), if two of them build both Part 2
+   and Part 3 the same way, or if the tests listed repeat an answer word, a speaker's name or a
+   right pair of letters too often.
      node tools/variety.cjs            all tests
      node tools/variety.cjs 31-40      a range: each test, and how they differ from each other */
 const fs = require('fs');
 const path = require('path');
 const M = require('../js/markup.js');
+const { EXAM_FROM, examFaults, measures, repeats } = require('./exam-listening.cjs');
 
 const DIR = path.join(__dirname, '..', 'data', 'tests');
 const pad = n => String(n).padStart(2, '0');
@@ -59,19 +65,27 @@ function report(test) {
   const letters = mcq.map(it => it.answer).sort().join('');
   const four = mcq.filter(it => it.options.length > 3).length;
   const q1 = test.parts[0].sections[0].lines.map(l => l[1]).find(t => t.includes('[[1|')) || '';
-  return { id: test.id, cue: share('cue'), end: share('end'), typed: all.length, letters, four, spelledQ1: SPELLED.test(q1), parts: test.parts };
+  return { id: test.id, cue: share('cue'), end: share('end'), typed: all.length, letters, four, spelledQ1: SPELLED.test(q1), parts: test.parts, test };
 }
 
 function print(r) {
   const pc = v => `${Math.round(v * 100)}%`;
-  console.log(`Test ${pad(r.id)}  typed answers ${r.typed}: after a correction word ${pc(r.cue)}${r.cue > TARGET.cue ? ' (too many)' : ''}, ` +
+  console.log(`Test ${pad(r.id)}  typed answers ${r.typed}: after a correction word ${pc(r.cue)}${r.id < EXAM_FROM && r.cue > TARGET.cue ? ' (too many)' : ''}, ` +
     `ending the turn ${pc(r.end)}; multiple-choice answers ${r.letters || 'none'}${r.four ? `, ${r.four} with four options` : ''}${r.spelledQ1 ? '; question 1 is a spelled name' : ''}`);
   for (const p of r.parts) console.log(`   ${p.n}  ${setting(p.context).padEnd(28)} ${partSign(p)}`);
+  if (r.id >= EXAM_FROM) console.log(`   ${measures(r.test)}`);
 }
 
-/* Parts that two tests in the list build the same way, and Part 1 / Part 4 in the old mould. */
-function overlaps(reports) {
-  const out = [];
+/* Parts that two tests in the list build the same way, and Part 1 / Part 4 in the old mould. Tests
+   in the exam's frame share their Part 1 and Part 4: of those, only two with the same Part 2 and
+   the same Part 3 are built alike. */
+function overlaps(all) {
+  const out = [], reports = all.filter(r => r.id < EXAM_FROM), middle = {};
+  for (const r of all.filter(x => x.id >= EXAM_FROM)) {
+    const sign = `${partSign(r.parts[1])} / ${partSign(r.parts[2])}`;
+    if (middle[sign]) out.push(`Parts 2 and 3 of tests ${middle[sign]} and ${r.id}: ${sign}`);
+    else middle[sign] = r.id;
+  }
   for (let n = 1; n <= 4; n++) {
     const seen = {};
     for (const r of reports) {
@@ -101,6 +115,12 @@ if (require.main === module) {
   reports.forEach(print);
   const same = overlaps(reports);
   console.log(same.length ? `\nBuilt alike:\n${same.map(s => `   ${s}`).join('\n')}` : '\nNo two tests build a part the same way.');
+  const frame = reports.filter(r => r.id >= EXAM_FROM).flatMap(r => examFaults(r.test, r.cue));
+  if (frame.length) console.log(`\nOutside the exam's frame:\n${frame.map(f => `   FRAME  ${f}`).join('\n')}`);
+  else if (reports.some(r => r.id >= EXAM_FROM)) console.log('Tests 51 on: within the exam\'s frame.');
+  const again = repeats(reports.filter(r => r.id >= EXAM_FROM).map(r => r.test));
+  if (again.length) console.log(`\nRepeated from test to test:\n${again.map(s => `   REPEAT  ${s}`).join('\n')}`);
+  if (frame.length || again.length || same.some(x => x.startsWith('Parts 2 and 3'))) process.exit(1);
 }
 
 module.exports = { report, overlaps, TARGET };

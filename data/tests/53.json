@@ -1,0 +1,446 @@
+{
+  "id": 53,
+  "say": { "James Estes": "James Esteez" },
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Hiring a skip",
+      "context": "a woman phoning a company to hire a skip for her building waste",
+      "speakers": { "A": { "name": "Steve", "g": "m", "accent": "gb" }, "B": { "name": "Mrs Marsh", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["A", "Good morning, Dale Valley Skips, Steve speaking."],
+            ["B", "Oh, hello. I'd like to hire a skip, please, but I've never had one before, so I'm not really sure how it works."],
+            ["A", "That's no problem at all, a lot of our customers are first-timers. Can I ask what the job is?"],
+            ["B", "Yes, of course. We're having a new [[1|kitchen]] fitted, and the builders, who start on Monday, have asked me to organise a skip."],
+            ["A", "I see. They do make a mess, don't they?"],
+            ["B", "So I'm told, and I'm dreading it, to be honest."],
+            ["A", "Well, it'll be worth it when it's all done. So what's going in the skip, any soil or concrete?"],
+            ["B", "No, nothing like that. It's mostly the old [[2|tiles]] from the walls and the floor, hundreds of them, and then the cupboards, of course."],
+            ["A", "That's fine, they're heavy but the lorry can manage them. Can I take your name?"],
+            ["B", "Yes, it's Linda Marsh."],
+            ["A", "Thanks, Mrs Marsh, and what's the address for the skip?"],
+            ["B", "It's 14 [[3|Kelford]] Road. That's K-E-L-F-O-R-D."],
+            ["A", "Kelford Road, right, is that the one that runs behind the hospital?"],
+            ["B", "That's it, and we're about halfway along."],
+            ["A", "I know it well. So, where would you like the skip to go? If it goes on the road, you'll need a permit from the council, and that takes about a week to come through."],
+            ["B", "Oh, I'd rather not wait that long. Could it go on the [[4|drive]], if I move the car out of the way?"],
+            ["A", "Yes, that's much easier, and there's no permit needed then. How wide is the entrance?"],
+            ["B", "About three metres, I think, and there's no gate."],
+            ["A", "That's plenty, because the lorry only needs two and a half. And what size of skip were you thinking of?"],
+            ["B", "I've really no idea. What do people usually have?"],
+            ["A", "For a job like yours, I'd say our medium one, which holds about 60 [[5|bags]] of rubbish. The small one takes half that, and you'd fill it in a day."],
+            ["B", "Medium, then. And how much is that?"],
+            ["A", "For a week, it's £265. Oh, sorry, that's the large one I'm looking at, and the medium is [[6|£235]]."],
+            ["B", "Does that include taking it away?"],
+            ["A", "It does, yes. Delivery and collection are both in the price, and if you need it longer, it's £10 a day after that."],
+            ["B", "A week should be enough, I hope."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["B", "Is there anything I'm not allowed to put in it?"],
+            ["A", "One or two things, yes, but most building waste is fine."],
+            ["B", "What about an old carpet? There's one in the garage that I'd love to get rid of."],
+            ["A", "Carpet's fine, as long as you roll it up first. The thing we can't take is [[7|paint]], even if the tin's nearly empty, because the tip won't accept it from us."],
+            ["B", "Oh, I see. I'll keep that out, then."],
+            ["A", "Thanks. And please don't fill the skip above the sides, because the driver can't take it on the road like that."],
+            ["B", "OK. I'm a bit worried about the drive, though, because it was only laid in the spring. Will the skip mark it?"],
+            ["A", "It shouldn't. The driver always puts some [[8|boards]] down first, and the skip sits on top of them, so we've never had a complaint."],
+            ["B", "That's good to know. So when can you bring it? Friday would suit me best."],
+            ["A", "Let me have a look. No, Friday's full, I'm afraid, with both lorries out all day. But I could do [[9|Thursday]] morning, if that's any good."],
+            ["B", "Thursday's fine, I'll be at home anyway. What sort of time?"],
+            ["A", "Between eight and ten, and he'll ring you when he's about half an hour away. Could you have the car off the drive by then?"],
+            ["B", "Yes, I'll move it the night before. And what do I do when the skip's full?"],
+            ["A", "Just send us a [[10|text]] the day before you want it collected. The mobile number's on your receipt, and it's better than this office line, which is often busy."],
+            ["B", "Right, I'll do that. Can I pay now, by card?"],
+            ["A", "Of course. Have you got it there?"],
+            ["B", "Yes, just a second, I'll go and fetch it."],
+            ["A", "No hurry, take your time."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "layout": "notes",
+          "title": "Hiring a skip",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# The job",
+            "- Job: fitting a new {1}",
+            "- Mainly: old {2} and cupboards",
+            "# Customer",
+            "- Name: Linda Marsh",
+            "- Address: 14 {3} Road",
+            "# The skip",
+            "- Position: on the {4} (no permit needed)",
+            "- Size: medium (holds about 60 {5})",
+            "- Cost for one week: £{6}",
+            "- Extra days: £10 each",
+            "# Rules",
+            "- Cannot go in the skip: {7}",
+            "- Must not be filled above the sides",
+            "# Delivery and collection",
+            "- Driver will lay {8} under the skip",
+            "- Delivery: {9} morning",
+            "- Driver will phone 30 minutes before arriving",
+            "- To arrange collection: send a {10} the day before"
+          ],
+          "answers": {
+            "1": ["kitchen"],
+            "2": ["tiles"],
+            "3": ["Kelford"],
+            "4": ["drive"],
+            "5": ["bags"],
+            "6": ["235"],
+            "7": ["paint"],
+            "8": ["boards"],
+            "9": ["Thursday"],
+            "10": ["text"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A visit to a lavender farm",
+      "context": "a guide welcoming visitors to a lavender farm",
+      "speakers": { "J": { "name": "Judith", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 14,
+          "lines": [
+            ["J", "Good morning, everyone, and welcome to Hollowell Lavender Farm. My name's Judith, and my family has worked this land for three generations. Before you set off, I'd like to tell you a little about the farm."],
+            ["J", "People often ask me how a farm in this part of England came to grow lavender. Some have heard that my grandfather fell in love with it on a trip to France, and he did go there, but that was many years afterwards. It wasn't a matter of money either, because the sheep he kept were still earning him a decent living. The plain truth is that [[11|this hillside is dry and stony, and he couldn't get anything else to grow well on it]]. Lavender, luckily, likes exactly that kind of ground."],
+            ["J", "Now, the harvest normally begins in the second week of July. After such a cold spring, I was expecting us to be late this year, but the hot weather in June has put us right back on time. Nearly all the fields are cut by machine these days, and only the oldest one is still done by hand. What's different this summer is that [[12|on Saturdays you can pick up a pair of scissors and cut a row alongside us]]. People seem to love it."],
+            ["J", "Most of what we cut is turned into oil. You'll see little bottles of it in our shop, and a few shops in town stock it as well, but together they take less than a quarter of what we produce. [[13|All the rest goes to a firm in Bristol that makes soap]]."],
+            ["J", "One more thing before we look at the map. You'll notice a great many bees in the fields, but please don't worry about them. They're far too busy with the flowers to take any interest in you, and there's no need to keep away from them. You're welcome to touch the plants and smell them as much as you like, too. All I ask is that [[14|you keep to the grass paths between the rows]], so that nothing gets trodden on."]
+          ]
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "lines": [
+            ["J", "Right, let's look at the map I gave you. We're standing at the entrance, on Coombe Lane, at the bottom of the map. The farm track runs north from here, straight up to the farmhouse."],
+            ["J", "I'll start with the gift shop, since most of you will want it at some point. As you come in through the entrance, the car park is on your right. [[15|The shop is immediately on your left, facing the car park across the track]]. It sells our oil and soap, and bunches of dried lavender."],
+            ["J", "If you'd like to see how the oil is made, do visit the distillery. Walk up the track towards the farmhouse and look to your right. [[16|It's the long, low building beside the track on that side, about halfway between the car park and the farmhouse]]. We'll be running it at 2 o'clock this afternoon."],
+            ["J", "The flowers that don't go for oil are hung up in the drying barn for about a fortnight. [[17|The barn is right next to the farmhouse, on its western side, between the house and the stream]]. It smells wonderful in there, so do put your head round the door."],
+            ["J", "Many of you will have brought lunch with you, and there's a picnic area with tables. It's on the far side of the stream. It isn't north of the orchard, though, which is where people tend to look for it. [[18|The tables are to the south of it, between the orchard and the lane]]."],
+            ["J", "Now, we also keep twelve beehives here, for the honey. They used to stand beside the orchard, but that was rather close to the picnic tables, so we moved them right across the farm. [[19|You'll find them just north of the pond, on the edge of the lavender fields]]. The honey is on sale in the shop."],
+            ["J", "Finally, if you'd like to grow some lavender at home, we sell young plants in pots. The plan was to set this up between the farmhouse and the pond, but the ground there turned out to be too wet. [[20|So the plant sales area is on the south side of the pond]], and you can pay there or in the shop."],
+            ["J", "Well, that's everything from me. The farm is open until 5 o'clock, and I'll be around all day if you have any questions. Enjoy your visit."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 14,
+          "items": [
+            {
+              "q": 11,
+              "stem": "Why did the guide's grandfather start growing lavender?",
+              "options": ["Other crops did badly on the land.", "He had seen it growing abroad.", "His sheep were bringing in less money."],
+              "answer": "A"
+            },
+            {
+              "q": 12,
+              "stem": "What does the guide say about this year's harvest?",
+              "options": ["It will begin later than normal.", "It will all be done by hand.", "Visitors will be able to help."],
+              "answer": "C"
+            },
+            {
+              "q": 13,
+              "stem": "Most of the farm's lavender oil is sold to",
+              "options": ["people who visit the farm.", "a company that makes soap.", "shops in the local town."],
+              "answer": "B"
+            },
+            {
+              "q": 14,
+              "stem": "In the lavender fields, visitors are asked",
+              "options": ["to stay on the paths.", "not to touch the plants.", "to keep their distance from the bees."],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "map",
+          "from": 15,
+          "to": 20,
+          "kind": "map",
+          "title": "Hollowell Lavender Farm",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "grass" },
+              {
+                "k": "path",
+                "pts": [[150, 0], [140, 130], [155, 260], [135, 400]],
+                "w": 14,
+                "fill": "water",
+                "label": "Stream"
+              },
+              {
+                "k": "path",
+                "pts": [[0, 376], [600, 376]],
+                "w": 24,
+                "fill": "road"
+              },
+              {
+                "k": "path",
+                "pts": [[0, 376], [230, 376]],
+                "w": 24,
+                "fill": "road",
+                "label": "Coombe Lane"
+              },
+              {
+                "k": "path",
+                "pts": [[300, 364], [300, 170]],
+                "w": 14,
+                "fill": "road",
+                "label": "Farm track"
+              },
+              { "k": "zone", "x": 255, "y": 110, "w": 90, "h": 60, "fill": "building", "label": "Farmhouse" },
+              { "k": "zone", "x": 330, "y": 290, "w": 110, "h": 52, "fill": "parking", "label": "Car park" },
+              { "k": "round", "x": 490, "y": 170, "rx": 55, "ry": 38, "fill": "water", "label": "Pond" },
+              { "k": "zone", "x": 185, "y": 14, "w": 340, "h": 66, "fill": "field", "label": "Lavender fields" },
+              { "k": "zone", "x": 15, "y": 165, "w": 100, "h": 100, "fill": "wood", "label": "Orchard" },
+              { "k": "gate", "x": 300, "y": 358, "text": "Entrance" },
+              { "k": "spot", "x": 65, "y": 115, "letter": "A" },
+              { "k": "spot", "x": 212, "y": 140, "letter": "B" },
+              { "k": "spot", "x": 405, "y": 140, "letter": "C" },
+              { "k": "spot", "x": 495, "y": 100, "letter": "D" },
+              { "k": "spot", "x": 262, "y": 232, "letter": "E" },
+              { "k": "spot", "x": 338, "y": 232, "letter": "F" },
+              { "k": "spot", "x": 490, "y": 242, "letter": "G" },
+              { "k": "spot", "x": 65, "y": 320, "letter": "H" },
+              { "k": "spot", "x": 252, "y": 315, "letter": "I" }
+            ]
+          },
+          "items": [
+            { "q": 15, "text": "Gift shop", "answer": "I" },
+            { "q": 16, "text": "Distillery", "answer": "F" },
+            { "q": 17, "text": "Drying barn", "answer": "B" },
+            { "q": 18, "text": "Picnic area", "answer": "H" },
+            { "q": 19, "text": "Beehives", "answer": "D" },
+            { "q": 20, "text": "Plant sales", "answer": "G" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Observing a forest school session",
+      "context": "two education students discussing a forest school session they observed",
+      "speakers": { "M": { "name": "Amber", "g": "f", "accent": "us" }, "C": { "name": "Callum", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 24,
+          "lines": [
+            ["M", "So, Callum, shall we go through our notes on the forest school visit?"],
+            ["C", "Good idea. I really enjoyed the morning, though it wasn't what I'd expected at all."],
+            ["M", "Me neither. What surprised you most?"],
+            ["C", "Well, not the rain, because we'd been told they go out in all weathers."],
+            ["M", "Right, and I knew there'd be a lot of adults, because the school had asked some parents to come and help."],
+            ["C", "For me, it was the knives. [[21|I'd assumed they'd be plastic, and they were real, sharp ones]], in the hands of six-year-olds."],
+            ["M", "I know, I couldn't believe it either, and yet nobody got hurt. The other thing I didn't see coming was [[22|how the children just decided for themselves what to do]]. I thought the leader would set tasks, like in a normal lesson."],
+            ["C", "Same here. I kept waiting for her to tell everyone what to make, and she never did. The wood's tiny, of course, but we'd both seen it on the map beforehand."],
+            ["M", "Yes, that wasn't news. So what did the children actually get out of it? The books make some pretty big claims."],
+            ["C", "They do, like the one about children concentrating better for the rest of the day."],
+            ["M", "Maybe so, but we didn't follow them back to class, so we can't tell."],
+            ["C", "True. What I did notice was that girl, Ruby, who hardly speaks in class, according to her teacher."],
+            ["M", "Oh, yes! [[23|She was showing the others how to tie the rope, and telling them where to stand]]. She seemed so sure of herself out there."],
+            ["C", "And I loved the den-building. Nobody told them to work as a team, and yet [[24|one of them held the branch while another tied it on]]."],
+            ["M", "Yes, they shared out the jobs without any fuss. Some people say it makes kids fitter, too, with all that climbing and carrying."],
+            ["C", "You can't judge that from one morning, though."],
+            ["M", "No, you can't. And I thought they'd pick up the names of trees and flowers, but she didn't teach them any."],
+            ["C", "No, I asked one boy what tree he was sitting under, and he had no idea."]
+          ]
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "lines": [
+            ["C", "The part I'll remember is the fire. I was nervous just watching it."],
+            ["M", "Me too. But did you notice that she didn't read out a list of rules?"],
+            ["C", "No, and she didn't make them stand a long way back, either. They were sitting right beside it."],
+            ["M", "She just asked them what could go wrong, and [[25|they worked out the dangers for themselves]], like loose hair and running about."],
+            ["C", "And because the ideas were theirs, they stuck to them."],
+            ["M", "It makes you wonder why more schools don't do this. Is it the parents, do you think?"],
+            ["C", "You'd think so, but the head told me the parents here are all for it."],
+            ["M", "Then maybe it's finding somewhere to go, because not every school has a wood next door."],
+            ["C", "She said any corner with a few trees will do. No, the real problem is the leader's course. [[26|It lasts nearly a year, and the school has to pay for all of it]]."],
+            ["M", "I had no idea. Anyway, I've started on the reading for our background section."],
+            ["C", "And do the studies agree with each other?"],
+            ["M", "Pretty much. The results nearly all point the same way, which is nice."],
+            ["C", "So what's the catch?"],
+            ["M", "Well, [[27|each one follows about a dozen kids in a single school]], and you can't prove much with that."],
+            ["C", "No, that's tiny, and I suppose it's all about little ones."],
+            ["M", "That's what I thought, but there's actually quite a lot on teenagers now."],
+            ["C", "Right. So what's our presentation going to be about? We could do the history, how the idea came over from Scandinavia."],
+            ["M", "Everyone's going to do that, though. How about comparing it with a classroom lesson?"],
+            ["C", "We'd have to go back and watch the same class indoors, and there isn't time."],
+            ["M", "True. Well, what interested us both was the leader. [[28|What the adult does, and what she chooses not to do]]."],
+            ["C", "Yes, let's build it round that."],
+            ["M", "And how do we show people what it looked like? I took lots of photos."],
+            ["C", "We can't put those up, because the children are in every one and we haven't got permission."],
+            ["M", "Oh, of course, and the same goes for my video."],
+            ["C", "Yes, but [[29|I drew a plan of the site, with arrows showing where each group went]], and we could put that on a slide."],
+            ["M", "Perfect. So, what's left to do?"],
+            ["C", "Well, I'll type up our notes tonight."],
+            ["M", "Great. I was going to look for one more study, but I think we've got enough. [[30|I'll email the leader instead, and ask if she'd answer a few questions]], mainly about her training."],
+            ["C", "Good idea. She did say she was happy to help."],
+            ["M", "OK. Shall we meet again on Thursday?"],
+            ["C", "Fine, see you then."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 21,
+          "to": 22,
+          "stem": "Which TWO things surprised the students about the session?",
+          "options": [
+            "the weather it took place in",
+            "the kind of tools the children had",
+            "the number of adults there",
+            "the size of the wood",
+            "who chose the activities"
+          ],
+          "answer": ["B", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO benefits for the children did the students see for themselves?",
+          "options": ["more confidence", "improved fitness", "knowledge of plants", "the ability to cooperate", "better concentration"],
+          "answer": ["A", "D"]
+        },
+        {
+          "type": "mcq",
+          "from": 25,
+          "to": 30,
+          "items": [
+            {
+              "q": 25,
+              "stem": "How did the leader keep the children safe near the fire?",
+              "options": ["She kept them well away from it.", "She gave them rules to follow.", "She got them to identify the risks."],
+              "answer": "C"
+            },
+            {
+              "q": 26,
+              "stem": "Callum says the main thing that stops schools running forest school is",
+              "options": ["the cost of training staff.", "the lack of a suitable site.", "parents' worries about safety."],
+              "answer": "A"
+            },
+            {
+              "q": 27,
+              "stem": "What do the students say about the research on forest school?",
+              "options": ["The findings often disagree.", "The studies are on a small scale.", "Older children have been left out."],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "The students decide that their presentation will concentrate on",
+              "options": ["where forest school came from.", "the part played by the adult.", "how it differs from indoor lessons."],
+              "answer": "B"
+            },
+            {
+              "q": 29,
+              "stem": "What will the students show to help the audience picture the session?",
+              "options": ["a drawing made by Callum", "a short piece of film", "photographs taken by Amber"],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "Before the students meet again, Amber will",
+              "options": ["type up the notes from the visit.", "search for another study.", "get in touch with the leader."],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Sea otters and kelp forests",
+      "context": "part of a lecture on sea otters and kelp forests",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. Today I want to talk about one animal, the sea otter, and about the part it plays in one of the richest habitats in the ocean, the kelp forest."],
+            ["L", "Let's start with the animal itself. Sea otters are found along the coasts of the North Pacific, from northern Japan round to Alaska and down as far as California. That water is cold, and most sea mammals deal with the cold in the same way. Seals and whales, for example, have a thick layer of [[31|fat]] beneath the skin. The sea otter has none at all. What it does have is fur, the densest fur of any animal, and it spends hours each day cleaning it so that the water never reaches its skin."],
+            ["L", "Even so, keeping warm uses up a huge amount of energy. To get that energy, a sea otter has to eat about a quarter of its own [[32|weight]] every single day. So it spends much of its life diving to the sea bed for crabs, clams and sea urchins."],
+            ["L", "Many of these animals have hard shells, and the otter has a clever way of getting into them. It floats on its back, balances a [[33|stone]] on its chest and bangs the shellfish down on it until the shell breaks. It will often keep a favourite one tucked in a fold of loose skin under its front leg. Very few mammals, apart from ourselves, have learned to do anything like this."],
+            ["L", "The kelp matters to the otter in another way, too. Before it goes to [[34|sleep]], it rolls over and over in the kelp until the long strands are wrapped round its body. That way, it isn't carried out to sea by the tide."],
+            ["L", "Now, that wonderful fur very nearly destroyed the species. From the middle of the eighteenth century, hunters killed sea otters in enormous numbers, because the skins could be sold for very high prices in China. There had once been well over a hundred thousand of the animals. By the early 1900s, only one or two thousand were left, in a few small groups. In the end, in 1911, the countries involved signed a [[35|treaty]] that banned the hunting, and numbers slowly began to rise again."],
+            ["L", "So what does all this have to do with kelp? Kelp is a giant seaweed. It grows up from the sea bed towards the light, in good conditions by as much as half a metre a day, and it forms what really are underwater forests. Its great enemy is the sea urchin, a small animal covered in sharp spines. And urchins don't climb up to the top of the kelp, where they would do little harm. They eat through the [[36|base]], where it grips the sea bed, and the whole thing simply floats away."],
+            ["L", "Where there are plenty of otters, the urchins are kept under control. Take the otters away, and the urchins multiply. What used to be forest is soon nothing more than bare [[37|rock]], covered in urchins."],
+            ["L", "We know this largely thanks to an American biologist, James Estes. In the 1970s, he went to the Aleutians, off the coast of Alaska, and compared [[38|islands]] where otters had come back with others where they were still missing. Around the first group he found thick, healthy kelp. Around the second there was almost none. Biologists call an animal like this a keystone species, after the stone at the top of an arch. Take it out, and everything else falls down."],
+            ["L", "Does it matter if a few kelp forests disappear? It does, for at least three reasons. First, a kelp forest is home to hundreds of species, and young [[39|fish]] in particular hide among the kelp until they are big enough for open water. Second, kelp grows so fast that it takes in large amounts of carbon, and some of that ends up on the deep sea floor. And third, a thick bed of kelp acts as a kind of brake. It takes some of the energy out of the [[40|waves]] before they reach the shore, so the coast behind it wears away more slowly."],
+            ["L", "Not everyone is pleased to see the otter return, of course. People who make their living from crabs and other shellfish often see it as a rival. But the evidence suggests that a coast with otters is a richer coast."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "Sea otters and kelp forests",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The sea otter",
+            "- found in cold water along North Pacific coasts",
+            "- body has no layer of {31}, unlike other sea mammals",
+            "- must eat a quarter of its own {32} daily",
+            "- uses a {33} on its chest to break open shellfish",
+            "- wraps itself in kelp before going to {34}",
+            "# Hunting",
+            "- skins fetched high prices in China",
+            "- only one or two thousand animals survived",
+            "- hunting made illegal in 1911 by an international {35}",
+            "# Otters, urchins and kelp",
+            "- kelp can grow half a metre a day",
+            "- urchins attack the {36} of the kelp, which then drifts off",
+            "- where otters are absent, only bare {37} remains",
+            "- James Estes (1970s) looked at {38} with otters and those without",
+            "- the otter is known as a 'keystone species'",
+            "# Value of kelp forests",
+            "- a safe place for young {39} to grow",
+            "- kelp absorbs a lot of carbon",
+            "- kelp makes the {40} less powerful, protecting the coast"
+          ],
+          "answers": {
+            "31": ["fat"],
+            "32": ["weight"],
+            "33": ["stone"],
+            "34": ["sleep"],
+            "35": ["treaty"],
+            "36": ["base"],
+            "37": ["rock"],
+            "38": ["islands"],
+            "39": ["fish"],
+            "40": ["waves"]
+          }
+        }
+      ]
+    }
+  ]
+}

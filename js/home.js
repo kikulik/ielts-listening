@@ -9,7 +9,7 @@
   const check = new Audio();
   check.preload = 'none';
   const LEAD = {
-    listening: n => `${n} full tests in the real exam format: four parts, 40 questions, about 30–33 minutes. Each recording plays once, with time to read the questions first and to check your answers after.`,
+    listening: n => `${n} full tests in the real exam format: four parts, 40 questions, about half an hour. Each recording plays once, with time to read the questions first and to check your answers after.`,
     reading: n => `${n} full Academic Reading tests in the real exam format: three long passages, 40 questions, 60 minutes. The passage stays beside its questions, as in the computer-delivered test.`
   };
 

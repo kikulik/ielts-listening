@@ -1,6 +1,6 @@
 # Writing a listening test
 
-Each test is one file, `data/tests/NN.json` (`01.json` … `30.json`). The audio is made from
+Each test is one file, `data/tests/NN.json` (`01.json` … `60.json`). The audio is made from
 the transcript by a speech engine, so the transcript **is** the recording. Every test must be
 original work: never copy or closely paraphrase a Cambridge, IDP or British Council test.
 
@@ -113,6 +113,81 @@ recordings does **not** change (never faster); the difficulty is in the language
   two words.
 - **Length.** The upper half of each part’s range (Part 3: 950–1,050 words; Part 4: 900–1,000).
 
+## From test 51: the exam's own frame
+
+The learner asked for ten listening tests “from the same reference” as reading tests 41–50: the real
+Cambridge tests. The 24 tests of Cambridge IELTS 16–21 were measured (task types, limits, breaks,
+transcripts with timings, answers and where each is said) with the same code that measures ours.
+The real tests are much more regular than tests 31–50, shorter, and their answers are plainer words.
+Tests 51 on keep to these figures; tests 1–50 stay as they are. `node tools/variety.cjs 51-60`
+prints each test's measures beside the exam's and fails if one leaves the frame
+(`tools/exam-listening.cjs`).
+
+| | Cambridge 16–21 | tests 41–50 |
+|---|---|---|
+| Words spoken: Part 1 / 2 / 3 / 4 | 626 / 696 / 735 / 712 (a test 2,770; 2,600–3,130) | 947 / 943 / 1,048 / 996 (3,905) |
+| Words a sentence: Part 1 / 2 / 3 / 4 | 8.9 / 15.4 / 10.7 / 16.5 | 11.0 / 19.7 / 12.0 / 21.3 |
+| Part 1 | ten gaps of notes, a form or a table and nothing else, in every test; one task in 71%, two in 29% | two tasks, one of them not completion |
+| Part 4 | one set of notes, 31–40, ONE WORD ONLY in 23 of 24 | two tasks, never notes alone |
+| Kinds of task in a test | 4 (3–5) | 5–7 |
+| Limits | ONE WORD ONLY 59%, ONE WORD AND/OR A NUMBER 39% | six different limits |
+| Typed answers of one word or a number | 98% | 66% |
+| Answer words | 6.6 letters, 21% of nine letters or more (egg, tower, soil, fuel, oxygen) | 9.1 letters, 47% |
+| Typed answers straight after a correction word | 19% (5–35%) | 1% |
+| Typed answers with a wrong candidate said near them | 25%; with letters to choose, 42% | — |
+| Words from one answer to the next | 51–70 (never under 19 in Part 1, 23 in Part 4) | 79–91 |
+| A note row round a gap | Part 1: 3.5 content words, Part 4: 5.6; 45% of them heard near the answer | Part 4: 13 words, 34% |
+| Words on the question paper: Part 1 / 2 / 3 / 4 | 88 / 151 / 189 / 158 | 121 / 151 / 202 / 184 |
+| Multiple choice | always three options; half the stems are questions, half the start of a sentence; an option 5.5 words | three or four options |
+| Choose TWO of five | 2.4 sets a test | 1.1 |
+| Matching | 1.3 sets a test: 6 items / 8 options, 5 / 7 or 4 / 6; now and then three options used again | 5 / 7 |
+| Map or plan | one test in four, in Part 2 | four in ten |
+| Spelling in Part 1 | a name spelled out in one test of five; about one number and one or two names among the ten answers | spelling in most tests |
+
+So, for tests 51 on:
+
+- **Part 1** (540–760 words, about 650; two speakers): ten gaps, as notes, a form or a table, or two
+  of these (1–6 notes and 7–10 a table). ONE WORD AND/OR A NUMBER, sometimes ONE WORD ONLY. The
+  rows are short labels (“Cost of hire: £{3} a day”, “Bring: a {7}”). The break is after question
+  4, 5 or 6. About one answer is a number (a price, a date, a time), one or two are names (a day, a
+  month, a street), and in two or three tests of ten a name or a code is spelled out, at a different
+  question each time.
+- **Part 2** (610–800, about 700; one speaker, a host only now and then): two or three tasks from
+  multiple choice (three options), choose TWO of five (two sets, one after the other), matching,
+  and in one test of four a map or plan to label. The break is after 14, 15 or 16.
+- **Part 3** (610–890, about 740; two speakers, students or a student and a tutor): two or three
+  tasks from the same list. The commonest build is two sets of choose TWO and then six items to
+  match to eight options; multiple choice with matching is next. In one test of eight a flow-chart
+  (ONE WORD ONLY, or a box of words). The break is after 24, or after 25 or 26.
+- **Part 4** (590–800, about 710; one speaker, no break): one set of notes for 31–40, ONE WORD
+  ONLY: three or four headings, 13–18 bullets, ten of them with a gap, about 160 words on the paper.
+  A bullet with a gap has five or six content words and keeps about half of them from the
+  recording; the gap itself is a plain noun, verb or adjective said once.
+- **Answers** are words every band 6 candidate knows and can spell. The difficulty is in catching
+  them: the speaker says a second word of the same kind near one answer in four (“170 acres, that's
+  69 hectares”), corrects themselves or the other speaker before one answer in five, and goes
+  straight on. Do not use the rarer vocabulary of tests 41–50 for answers.
+- **Sentences** are the exam's: short turns in Part 1, a talk in Part 2 at about 15 words a
+  sentence, a lecture in Part 4 at about 16. Not the long, clause-heavy sentences of tests 41–50.
+- **What still varies**, as in the exam: the setting (Part 1 is a phone call in about half, else a
+  desk, a survey, two friends or neighbours, a first day at work), the tasks of Parts 2 and 3 and
+  their order, where the breaks fall, form or notes or table in Part 1, the subject of the lecture.
+  No two tests of 51 on build both Part 2 and Part 3 the same way. The habits of tests 1–30 that
+  the exam does not have stay out: question 1 is not always a spelled surname, and not half of the
+  answers come after “but”.
+- **From test to test.** Ten tests written apart came back with the same stock: “Thursday” the
+  answer in seven of them, “library” and “text” in three, a Helen Marsh in two, B and D the right
+  pair in eight of twenty choose-two tasks, two pairs of students whose café recordings were too
+  noisy. A learner who sits the tests in order learns such habits faster than any vocabulary. So
+  when a batch is written, read the answers, the names and the right letters of all its tests
+  side by side: an answer word in at most two tests of a batch, people and places named
+  differently, the right pairs and the first multiple-choice letter spread evenly, no two
+  discussions that turn on the same incident. `node tools/variety.cjs 51-60` marks with `REPEAT`
+  an answer word or a speaker's name in three or more tests and a pair of letters that is right
+  in more than a quarter of the choose-two tasks.
+- The pace of the recordings does not change. The real recordings run at about 150–175 words a
+  minute while someone speaks; ours stay at the rules in “Pace of the recordings”.
+
 ## Blueprint per part
 
 | Part | Who | Length (words) | Usual tasks |
@@ -121,6 +196,8 @@ recordings does **not** change (never faster); the difficulty is in the language
 | 2 | One speaker (sometimes introduced by a host), everyday social context: tour, talk, radio item | 750–950 | Multiple choice, map/plan labelling, matching, choose two, notes |
 | 3 | Two or three people, education or training: students and/or a tutor discussing an assignment | 850–1050 | Multiple choice, matching opinions, choose two, flow-chart, sentence completion |
 | 4 | One speaker, academic subject (a lecture, a student’s presentation, a talk to a society), **no break** | 800–1000 | Note completion, ONE WORD ONLY, or a table, flow-chart, sentences, summary, diagram, matching, multiple choice, short answers, with other limits |
+
+These lengths and tasks are for tests 1–50. Tests 51 on have the exam's own, in “From test 51”.
 
 Parts 1–3 have **two sections** (a break where the candidate reads the next questions);
 Part 4 has **one**. Section splits are usually 1–5/6–10 (or 1–6/7–10), 11–15/16–20,
@@ -393,5 +470,6 @@ add a stray sound before a single letter said alone.
 3. Every typed answer is in the recording, spelled as the key spells it, and keeps to the limit.
 4. Maps and diagrams: walk the directions on the coordinates.
 5. `node tools/variety.cjs N`: no more than 30% of typed answers after a correction word, and
-   nothing in Part 1 or Part 4 flagged as built like the old tests.
+   nothing in Part 1 or Part 4 flagged as built like the old tests. From test 51: no line marked
+   `FRAME`, and for the whole batch (`node tools/variety.cjs 51-60`) no line marked `REPEAT`.
 6. `node tools/format-test.cjs N`.

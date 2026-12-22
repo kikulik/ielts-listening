@@ -5,6 +5,10 @@ const PART_RANGE = { 1: [1, 10], 2: [11, 20], 3: [21, 30], 4: [31, 40] };
 const SPEAKERS = { 1: [2, 3], 2: [1, 2], 3: [2, 4], 4: [1, 1] };
 const SECTIONS = { 1: 2, 2: 2, 3: 2, 4: 1 };
 const WORDS = { 1: [650, 1050], 2: [650, 1050], 3: [750, 1150], 4: [700, 1100] };
+/* Tests 51 on are as long as the exam's own parts, measured on Cambridge IELTS 16-21
+   (docs/AUTHORING.md, "From test 51"). */
+const EXAM_FROM = 51;
+const EXAM_WORDS = { 1: [540, 760], 2: [610, 800], 3: [610, 890], 4: [590, 800] };
 const HARD_WORDS = [450, 1400];
 const VOICES_PER_KIND = 4;
 
@@ -79,7 +83,7 @@ function partWords(part) {
   return (part.sections || []).flatMap(s => s.lines || []).reduce((n, l) => n + wordCount(M.plain(l[1] || '')), 0);
 }
 
-function checkPart(part, r) {
+function checkPart(part, r, id) {
   if (!part || typeof part.n !== 'number') return r.err('part without "n"');
   if (typeof part.topic !== 'string' || part.topic.length < 3 || part.topic.length > 70) r.err(`part ${part.n}: "topic" should be a short title`);
   if (typeof part.context !== 'string' || !/^[a-z]/.test(part.context) || /\.$/.test(part.context)) {
@@ -87,7 +91,7 @@ function checkPart(part, r) {
   }
   checkSpeakers(part, r);
   checkSections(part, r);
-  const words = partWords(part), [lo, hi] = WORDS[part.n];
+  const words = partWords(part), [lo, hi] = (id >= EXAM_FROM ? EXAM_WORDS : WORDS)[part.n];
   if (words < HARD_WORDS[0] || words > HARD_WORDS[1]) r.err(`part ${part.n}: ${words} words, far outside ${lo}-${hi}`);
   else if (words < lo || words > hi) r.warn(`part ${part.n}: ${words} words, aim for ${lo}-${hi}`);
   return words;
@@ -109,7 +113,7 @@ function checkTest(test, id, r) {
   if (!Array.isArray(test.parts) || test.parts.length !== 4) return r.err('needs exactly 4 parts');
   test.parts.forEach((p, i) => { if (p.n !== i + 1) r.err(`part ${i + 1} has "n": ${p.n}`); });
   checkSay(test, r);
-  return test.parts.map(p => checkPart(p, r));
+  return test.parts.map(p => checkPart(p, r, id));
 }
 
-module.exports = { PART_RANGE, wordCount, partWords, checkTest };
+module.exports = { PART_RANGE, EXAM_FROM, EXAM_WORDS, wordCount, partWords, checkTest };

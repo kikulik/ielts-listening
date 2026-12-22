@@ -1,0 +1,381 @@
+{
+  "id": 51,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Registering a kitten with a vet",
+      "context": "a man phoning a veterinary practice to register his new cat",
+      "speakers": { "A": { "name": "Receptionist", "g": "f", "accent": "gb" }, "B": { "name": "Mr Price", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 5,
+          "lines": [
+            ["A", "Good morning, Greenway Veterinary Practice. How can I help you?"],
+            ["B", "Oh, hello. I've just got a kitten, and I'd like to register him with you, if that's possible."],
+            ["A", "Of course, and congratulations. I'll just take a few details from you, so could I have your name first?"],
+            ["B", "Yes, it's Daniel Price."],
+            ["A", "Thank you, Mr Price. And what's your address?"],
+            ["B", "It's 27 Castle Road. Oh, sorry, no, that's my old flat, and I moved out in June. It's 27 [[1|Forest]] Road."],
+            ["A", "Same number, different road, so that should be easy to remember. Right, I can see the number you're calling from, so I'll put that down. We also send out reminders when vaccinations are due, and most people get them by email. Is that all right for you?"],
+            ["B", "Could you send them by [[2|post]] instead? I hardly ever look at my emails, to be honest."],
+            ["A", "No problem. So, tell me about your kitten. What's he called?"],
+            ["B", "His name's Pepper."],
+            ["A", "That's a nice name. And where did you get him from?"],
+            ["B", "Well, a friend at work told me about a [[3|farm]] near Fenby, where there were five kittens that needed homes. I drove over that same evening and chose him."],
+            ["A", "Lucky Pepper. Do you know how old he is?"],
+            ["B", "He's about twelve weeks old, according to the farmer."],
+            ["A", "Twelve weeks, fine. And what does he look like? We keep a description on file, in case a pet ever gets lost."],
+            ["B", "He's black nearly all over, and just the end of his [[4|tail]] is white. It looks as if he's dipped it in a pot of paint."],
+            ["A", "Oh, how sweet. And what are you feeding him at the moment?"],
+            ["B", "Well, the farmer gave me a bag of dry food, and Pepper wasn't interested in that at all. So he mostly gets [[5|chicken]], which I cook and cut up small."],
+            ["A", "That's fine for a week or two, though he'll need proper kitten food soon. The vet can talk to you about that."],
+            ["B", "OK, good. I was wondering what to buy."]
+          ]
+        },
+        {
+          "from": 6,
+          "to": 10,
+          "lines": [
+            ["A", "Now, is Pepper in good health, as far as you can tell?"],
+            ["B", "I think so, and he's certainly lively. One of his eyes was a bit red when I got him, but that's cleared up. The only thing is that he keeps scratching his left [[6|ear]]."],
+            ["A", "Hmm, that's quite common in young kittens. It's often just mites, and they're easy to treat, so try not to worry. Has he had any vaccinations yet?"],
+            ["B", "No, none at all."],
+            ["A", "Then we should see him soon. Could you bring him in on Tuesday morning?"],
+            ["B", "I'm at work on Tuesdays, and I never get away before six. Is there anything later in the week?"],
+            ["A", "Let me have a look. Yes, Dr Lowe has a space on [[7|Wednesday]] at 4.15, if that's any good."],
+            ["B", "That would suit me very well, because I finish at lunchtime that day."],
+            ["A", "Lovely, I'll book that for you."],
+            ["B", "Thanks. And how much is it going to cost?"],
+            ["A", "A first health check for a kitten was £29 last year. It's gone up a bit, I'm afraid, to [[8|£35]]. Vaccinations are extra, and the vet will explain those on the day."],
+            ["B", "That's fine, I expected it to be more. Is there anything I should bring with me?"],
+            ["A", "Well, he must travel in a proper cat carrier, not a cardboard box, because they always escape from those. And put a [[9|blanket]] in with him, one that he sleeps on at home. A familiar smell helps to keep a cat calm in the waiting room."],
+            ["B", "Good idea, I'll do that. One last thing: is there anywhere to park?"],
+            ["A", "We haven't got a car park of our own, I'm afraid. Most of our clients park behind the [[10|cinema]], which is two minutes' walk from here, and it's free."],
+            ["B", "Oh, I know where you mean. Thanks very much for your help."],
+            ["A", "You're welcome, Mr Price. We look forward to meeting you and Pepper."],
+            ["B", "See you then. Goodbye."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "layout": "form",
+          "title": "NEW PET REGISTRATION FORM",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "rows": [
+            "# Owner",
+            "Name: Daniel Price",
+            "Address: 27 {1} Road",
+            "Phone: the number he is calling from",
+            "Reminders to be sent by: {2}",
+            "# Kitten",
+            "Name: Pepper (male, about 12 weeks old)",
+            "Came from: a {3} near Fenby",
+            "Colour: black, with white at the end of his {4}",
+            "Food at present: mainly {5}",
+            "Health problem: scratches his left {6}",
+            "Vaccinations: none so far (vet to explain these)",
+            "# First appointment",
+            "Day and time: {7} at 4.15 with Dr Lowe",
+            "Fee for first check-up: £{8}",
+            "Bring: a carrier with a {9} inside",
+            "Parking: behind the {10} (no charge)"
+          ],
+          "answers": {
+            "1": ["Forest"],
+            "2": ["post"],
+            "3": ["farm"],
+            "4": ["tail"],
+            "5": ["chicken"],
+            "6": ["ear"],
+            "7": ["Wednesday"],
+            "8": ["35", "thirty-five"],
+            "9": ["blanket"],
+            "10": ["cinema"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "An open day at a lifeboat station",
+      "context": "a volunteer crew member talking to visitors at a lifeboat station open day",
+      "speakers": { "R": { "name": "Rob", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 14,
+          "lines": [
+            ["R", "Good morning, everyone, and welcome to the open day here at Stonewick Lifeboat Station. My name's Rob, and I've been a volunteer on the crew for eleven years. Before you look round, I'd like to tell you a bit about us, and then about what's happening today."],
+            ["R", "People often ask me how I came to join. A lot of our crew grew up in fishing families, and you might think I did too. In fact, nobody in my family had ever been to sea, and I couldn't even sail a boat until the crew taught me. What happened was that, at nineteen, I went for a walk round the headland and got cut off by the tide. [[11|It was this crew that came out and picked me up]], and I signed up the following spring."],
+            ["R", "The boat you can see behind me arrived three years ago. Visitors always want to know if it's faster than the old one. It is, a little, though on our short trips that only saves a minute or two. And it can't carry any more survivors than the old boat could. What really matters to us is that it has water jets in place of propellers. That means [[12|we can turn it in a very small space and take it right in among the rocks]]."],
+            ["R", "You might also be surprised by the kind of work we do. Thirty years ago, most of our call-outs were to fishing boats, but today they carry such good equipment that they hardly ever need us. We do still get a few walkers who've been caught by the tide, as I was. But of the 41 times we went out last year, [[13|more than half were to people on paddleboards and in kayaks]] who'd been carried out to sea."],
+            ["R", "Everything we raise today will stay here in Stonewick. Some of you kindly gave money last year for the roof of this building, and that was mended in the winter. Training our new volunteers costs a lot too, but head office pays for that. So this year [[14|the money will go on helmets, boots and waterproof suits]], because the crew's kit is nearly worn out."]
+          ]
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "lines": [
+            ["R", "Right, let me take you through today's events. The one nobody should miss is the rescue demonstration out in the bay, which goes ahead whatever the weather does. The programme says it's at twelve, but [[15|we've had to put it back to half past one]], because the coastguard helicopter is needed somewhere else this morning."],
+            ["R", "Then there's the boathouse tour, where you can see the workshop and the room where we get changed. It's free, and children are very welcome. The only thing is that there isn't much space, so we take just ten people at a time. [[16|You'll need to put your name on the list at the front desk]], and I'd do that as soon as we finish here."],
+            ["R", "If you've ever wanted to tie a proper sailor's knot, two of our older crew members are running a workshop all day. There's no need to sign up for that one. The programme tells you to go to the quay. It was so windy down there this morning, though, that [[17|we've set the tables up in the crew room upstairs]]."],
+            ["R", "Our old lifeboat, which was retired three years ago, is giving trips round the bay every half hour until four o'clock. There's no list for those, so you can just join the queue at the harbour steps. I'm sorry to say that [[18|we can't take anyone under the age of seven]], because our lifejackets simply don't fit them. Each trip takes about twenty minutes, so you won't miss much of the day."],
+            ["R", "For children, there's a treasure hunt round the station, with ten pictures of sea creatures to find. It runs all day and it suits any age. [[19|Maps are 50p each from the shop]], and everyone who finishes gets a badge."],
+            ["R", "And finally, there's something for the boat owners among you. Two of our mechanics are checking lifejackets in the car park. A lot of the jackets we see are too old to work properly, and their owners have no idea. It doesn't cost anything, and it only takes five minutes. Of course, [[20|you'll have to go and fetch your own jacket first]], so it's lucky that most of you are local."],
+            ["R", "That's all from me. If you have any questions, just stop anyone in a blue crew shirt. Have a wonderful day."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 14,
+          "items": [
+            {
+              "q": 11,
+              "stem": "Why did the speaker decide to join the lifeboat crew?",
+              "options": ["His relatives had always been members.", "He had once been rescued himself.", "He wanted to use his sailing skills."],
+              "answer": "B"
+            },
+            {
+              "q": 12,
+              "stem": "The speaker says the main advantage of the new lifeboat is that",
+              "options": ["it gets to emergencies much sooner.", "it has room for more people.", "it is easier to control near rocks."],
+              "answer": "C"
+            },
+            {
+              "q": 13,
+              "stem": "Last year, most of the station's call-outs were to help",
+              "options": ["people doing water sports.", "those working on fishing boats.", "walkers trapped by the rising sea."],
+              "answer": "A"
+            },
+            {
+              "q": 14,
+              "stem": "What will the money raised at the open day be spent on?",
+              "options": ["repairs to the station's roof", "new protective clothing for the crew", "courses for new crew members"],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "from": 15,
+          "to": 20,
+          "lead": "What does the speaker say about each of the following parts of the open day?",
+          "boxTitle": "Information",
+          "options": [
+            "Booking is necessary.",
+            "It has moved to a different place.",
+            "It is only on in the morning.",
+            "There is a small charge.",
+            "It will begin later than planned.",
+            "It is unsuitable for young children.",
+            "It may be cancelled in bad weather.",
+            "Something must be brought from home."
+          ],
+          "items": [
+            { "q": 15, "text": "Rescue demonstration", "answer": "E" },
+            { "q": 16, "text": "Boathouse tour", "answer": "A" },
+            { "q": 17, "text": "Knot-tying workshop", "answer": "B" },
+            { "q": 18, "text": "Boat trips", "answer": "F" },
+            { "q": 19, "text": "Treasure hunt", "answer": "D" },
+            { "q": 20, "text": "Lifejacket check", "answer": "H" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "An oral history of a shoe factory",
+      "context": "two history students discussing an oral history project about a former shoe factory",
+      "speakers": { "E": { "name": "Kate", "g": "f", "accent": "gb" }, "J": { "name": "Josh", "g": "m", "accent": "us" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 24,
+          "lines": [
+            ["E", "Hi, Josh. Have you got time to talk about the oral history project?"],
+            ["J", "Sure, we've finished all the interviews about Barlow's shoe factory, so now we should decide what to do with them."],
+            ["E", "Yes, but first our tutor, Dr Mason, wants a paragraph on any problems we had. What would you say went wrong?"],
+            ["J", "Less than I expected. I was sure some people would change their minds at the last moment."],
+            ["E", "And every single one turned up."],
+            ["J", "The recorder behaved itself too, and I never needed the spare batteries."],
+            ["E", "True, the trouble was where we used it. [[21|That café was a terrible choice, because you can hear the coffee machine all through two of the interviews]]."],
+            ["J", "Yeah, we should have asked for a room at the library. What about our questions, though? I thought people might not want to talk about the day the factory shut."],
+            ["E", "So did I, but in fact they were quite open about it. No, my other problem is the length, because we planned thirty minutes each and [[22|Frank went on for nearly two hours]]."],
+            ["J", "That's right, and every hour of talk means five hours of typing for us."],
+            ["E", "Exactly. Now, what did you make of what they actually told us?"],
+            ["J", "Well, most of them started at fifteen, straight from school, which seems so young."],
+            ["E", "It does to us, though it was normal back then, and my grandmother did the same. I wasn't surprised at all."],
+            ["J", "Fair enough. What I really didn't expect was [[23|how much the firm organised outside working hours]], like the dances, the football team and the trip to the seaside every July."],
+            ["E", "Me neither. I'd always imagined a factory as somewhere you just did your hours and went home."],
+            ["J", "Right. And then there's the pay, which I thought they'd all complain about."],
+            ["E", "Oh, we knew from the reading that wages at Barlow's were good, so that wasn't news."],
+            ["J", "No, I guess not. Several of them said how loud the machines were, too."],
+            ["E", "Well, you'd expect that in any factory. What amazed me was [[24|the families, like Doris having her mother, two sisters and her husband all in the same building]]."],
+            ["J", "Oh, yeah, that amazed me too. One man counted eleven relatives on the payroll."]
+          ]
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "lines": [
+            ["E", "Right, let's go through the recordings one by one and plan the presentation. Shall we start with Doris?"],
+            ["J", "Doris was wonderful. I love the story about her first morning, when the whole room sang to welcome her."],
+            ["E", "I know, it's funny and it tells you what the place was like. [[25|I think the audience should hear that before we say a single word]]."],
+            ["J", "Great idea, let's do that. Then there's Frank, who's so sure about everything. He says the factory shut in 1979, and that 600 people worked there."],
+            ["E", "And the newspaper report I found gives 1982. I like Frank, but [[26|we'd better look up his dates and numbers in the town archive]] before we repeat them."],
+            ["J", "Agreed, I can do that on Thursday. Next is the office manager, who had to leave early, right?"],
+            ["E", "Yes, after about fifteen minutes. She'd only just started on the last year of the factory, which is the part we know least about."],
+            ["J", "Could we just use what we have?"],
+            ["E", "It stops in the middle of a story, so [[27|I'd rather phone her and see if she'll talk to us again next week]]."],
+            ["J", "OK, it's worth it. Walter's is one of the café ones, and you can hardly hear him. Maybe we should just leave him out."],
+            ["E", "Oh, no, we can't do that. What he says about the cutting machines is better than anything in the books."],
+            ["J", "Then how about this? Nobody could follow it if we played it, so [[28|we type out the best parts and put his words up on the screen]]."],
+            ["E", "Yes, that would work. What about the man who started as an apprentice?"],
+            ["J", "He was very rude about the last owner. Some of it's funny, but the owner's still alive, and I'm not sure we're allowed to play it in public."],
+            ["E", "Hmm, I don't know the rules on that either. Could we cut those parts?"],
+            ["J", "There wouldn't be much left. [[29|Let's take it to Dr Mason and see what she says]]."],
+            ["E", "Good plan. That leaves the factory nurse. We'll use some of hers, of course, and it seems a pity that nobody else will ever hear the rest."],
+            ["J", "True. Do you remember the woman at the town museum, though? She said they have nothing at all on health at the factory."],
+            ["E", "Oh, yes, so [[30|let's offer them a copy]]. Do we have to get the nurse to sign something first?"],
+            ["J", "No, she's already signed the form that says anyone can use it."],
+            ["E", "Perfect, then that's all six done. I'll write up our list tonight and send it to Dr Mason."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 21,
+          "to": 22,
+          "stem": "Which TWO problems did the students have with their interviews?",
+          "options": [
+            "Some people decided not to take part.",
+            "The recording equipment did not work properly.",
+            "There was too much background noise.",
+            "People avoided talking about a painful subject.",
+            "Some of the interviews lasted too long."
+          ],
+          "answer": ["C", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO things about life at the factory surprised both students?",
+          "options": [
+            "the age at which people started work",
+            "the number of social activities on offer",
+            "the level of the workers' wages",
+            "the number of relatives working together",
+            "the noise made by the machines"
+          ],
+          "answer": ["B", "D"]
+        },
+        {
+          "type": "match",
+          "from": 25,
+          "to": 30,
+          "lead": "What do the students decide to do with the recording of each of the following people?",
+          "boxTitle": "Decisions",
+          "options": [
+            "Ask for a second interview.",
+            "Check it against written sources.",
+            "Pass it on to another organisation.",
+            "Decide not to use it.",
+            "Play it at the start of their talk.",
+            "Ask the speaker to sign a form.",
+            "Get their tutor's advice on it.",
+            "Show it as text, without sound."
+          ],
+          "items": [
+            { "q": 25, "text": "Doris", "answer": "E" },
+            { "q": 26, "text": "Frank", "answer": "B" },
+            { "q": 27, "text": "the office manager", "answer": "A" },
+            { "q": 28, "text": "Walter", "answer": "H" },
+            { "q": 29, "text": "the former apprentice", "answer": "G" },
+            { "q": 30, "text": "the factory nurse", "answer": "C" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Cork and the cork oak",
+      "context": "part of a lecture on cork and the cork oak tree",
+      "speakers": { "L": { "name": "Lecturer", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. Today I want to talk about a material that most of us handle without ever thinking about it, and that's cork. We'll look at the tree it comes from and at how it's harvested. Then we'll consider why people have found it so useful for so long."],
+            ["L", "Cork is the outer bark of the cork oak, an evergreen tree that grows round the western Mediterranean, in southern Europe and North Africa. Portugal produces more of it than any other country, roughly half of the world's supply. The climate in that region is hot and dry for much of the year, and the tree's thick bark is thought to have developed as a protection against [[31|fire]]. The outside of the trunk may be blackened, yet the wood underneath is unharmed, and the tree soon puts out new leaves. Many cork oaks reach an age of two hundred years."],
+            ["L", "Let's turn to the harvest. Unlike timber, cork is collected without felling the tree. A cork oak is first stripped of its bark when it's about twenty-five years old. You might expect this to be done in winter, when there's little other work on a farm, but in fact it always happens in [[32|summer]]. That's when the tree is growing fastest, and the bark comes away from the trunk easily."],
+            ["L", "The job is still done almost entirely by hand, by workers using a small [[33|axe]], and the skill takes years to learn. If the cut goes too deep and reaches the living layer underneath, the tree may be damaged for good. Not surprisingly, these workers are said to be among the best paid on any farm in Europe."],
+            ["L", "Once a tree has been stripped, it needs nine years to grow a new layer that's thick enough to harvest. To keep track, a worker paints a [[34|number]] on the trunk in white. It shows the year of that harvest, so anyone can see at a glance when the tree will be ready again."],
+            ["L", "Even then, the farmer has to be patient. The bark from the first harvest is rough and uneven, and the second is only a little better. Both are ground up for products like flooring. It isn't until the [[35|third]] harvest, when the tree is over forty years old, that the cork is smooth enough to be made into stoppers for wine bottles."],
+            ["L", "So what happens after the harvest? The sheets of bark are stacked in the open air for several months to dry. Next they are [[36|boiled]] in water for about an hour, which cleans them and makes them soft enough to be pressed flat. Stoppers are then cut out of the best sheets. Whatever is left over is ground into small pieces and pressed into boards, so that nothing is wasted."],
+            ["L", "What is it, then, that makes cork so special? The first scientist to describe its structure was the Englishman Robert Hooke. In 1665 he examined a thin slice of cork under his microscope and saw that it was made up of a great many tiny empty boxes. He called each one a [[37|cell]], from the Latin word for a small room, and biologists have used his term ever since."],
+            ["L", "Those cells are filled with air, which is why a piece of cork weighs so little and floats so well. People discovered this long ago. The Romans tied pieces of cork to their fishing nets to keep them afloat, and they also used it for the soles of their [[38|shoes]], as some shoemakers still do."],
+            ["L", "Cork is also waterproof, and it springs back into shape after it's been squeezed, which is exactly what you need for closing a bottle. And because it burns very slowly, it makes a good barrier against heat. Engineers have even used it on [[39|rockets]], to protect them from the extreme temperatures they meet on the way into space."],
+            ["L", "Finally, a word about the cork forests themselves. They're among the richest places for wildlife in Europe, and rare animals such as the Iberian lynx and the Spanish imperial eagle depend on them. They're also farmed: each autumn, black [[40|pigs]] are let loose under the trees to feed on the fallen acorns, and the ham that comes from them is famous."],
+            ["L", "The future of these forests is uncertain, though. Many wine makers have moved to plastic stoppers or metal caps. If demand for cork goes on falling, farmers will have little reason to look after the trees."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "Cork and the cork oak",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The tree",
+            "- an evergreen oak from the western Mediterranean",
+            "- thick bark keeps the trunk safe from {31}",
+            "- can reach 200 years of age",
+            "# Harvesting and processing",
+            "- first harvest when the tree is about 25",
+            "- bark is always taken in {32}, the season of quickest growth",
+            "- done by hand: trees are stripped using a small {33}",
+            "- a white {34} on the trunk records when bark was last taken",
+            "- suitable for bottle stoppers from the {35} harvest onwards",
+            "- sheets are dried outdoors, then {36} in water",
+            "# Properties and uses",
+            "- 1665: Robert Hooke's study of cork gave science the word {37}",
+            "- very light because it is full of air",
+            "- ancient uses: floats for fishermen; soles of {38}",
+            "- waterproof, so ideal for closing bottles",
+            "- slow to burn: has shielded {39} from great heat",
+            "# The cork forests",
+            "- home to rare animals such as the Iberian lynx",
+            "- {40} are kept under the oaks to eat fallen acorns",
+            "- at risk if demand for cork falls"
+          ],
+          "answers": {
+            "31": ["fire"],
+            "32": ["summer"],
+            "33": ["axe", "ax"],
+            "34": ["number"],
+            "35": ["third"],
+            "36": ["boiled"],
+            "37": ["cell"],
+            "38": ["shoes"],
+            "39": ["rockets"],
+            "40": ["pigs"]
+          }
+        }
+      ]
+    }
+  ]
+}

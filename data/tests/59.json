@@ -1,0 +1,416 @@
+{
+  "id": 59,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "A community choir",
+      "context": "a woman telling a friend about the community choir she sings in",
+      "speakers": { "H": { "name": "Wendy", "g": "f", "accent": "gb" }, "G": { "name": "Greg", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["G", "Hello, Wendy. You're looking very pleased with yourself today."],
+            ["H", "Hi, Greg. It's my choir practice tonight, and that always cheers me up."],
+            ["G", "I had no idea you could sing."],
+            ["H", "Well, I'm not sure I can, but I joined the Tannerfield Community Choir in January and I love it."],
+            ["G", "Good for you. Is it a big choir, then?"],
+            ["H", "There are about ninety of us altogether, although we don't all sing together. There are three separate groups, in fact."],
+            ["G", "And which one are you in?"],
+            ["H", "The main choir, which is the biggest group, with about fifty singers. We used to meet on Tuesdays, but our conductor teaches a class that night. So it's every [[1|Thursday]] evening, from half past seven."],
+            ["G", "And where do you practise, in the church hall?"],
+            ["H", "No, that's far too small for fifty people. We sing in the [[2|library]] on Bridge Street, because they let us in after it shuts."],
+            ["G", "Singing in a library is a funny idea."],
+            ["H", "I know, but luckily nobody tells us to be quiet."],
+            ["G", "And is the music all classical?"],
+            ["H", "Not at all. It's mainly folk songs, with one or two pop songs, and our conductor, Sandra, arranges them all herself."],
+            ["G", "That sounds fun, though I imagine it's mostly women."],
+            ["H", "It is, I'm afraid. We've got plenty of women, and what the main choir really needs is more [[3|men]]. There are only six of them at the moment."],
+            ["G", "Only six out of fifty, poor things!"],
+            ["H", "Exactly. Anyway, the second group is the daytime group, and they meet on Friday mornings at the community centre."],
+            ["G", "Who goes to that one?"],
+            ["H", "Mostly retired people, and a few parents with small babies. They don't do folk, though. They sing songs from old [[4|films]], the famous ones that everybody remembers."],
+            ["G", "My mum would enjoy that, as long as it isn't expensive."],
+            ["H", "It isn't, really. In the main choir we pay £50 a term, which seems fair to me. The daytime group meets for a shorter time, so their term costs just [[5|£38]], and they get tea and biscuits for that."],
+            ["G", "I'll tell her about it. And what's the third group?"],
+            ["H", "That's the youth choir, for eleven to eighteen-year-olds. They practise on Saturday mornings at the high school, and they mostly sing pop."],
+            ["G", "Do you ever sing with them?"],
+            ["H", "Once a year, at their big concert. It was going to be in June this year, until somebody remembered the school exams. So they've put it back to [[6|July]], when all that's finished."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["G", "You know, I've been looking for something to do in the evenings, so could I come along?"],
+            ["H", "Of course you could, and we'd love to have you, especially as you're a man."],
+            ["G", "I can't read music, though, so I hope there isn't a test first."],
+            ["H", "No, there's no audition, and half of us can't read music either. Sandra teaches every song by ear, a line at a time."],
+            ["G", "That's a relief. And would I have to pay straight away?"],
+            ["H", "No, you wouldn't. Sandra likes people to try it properly, so you don't pay anything for the first [[7|month]]. After that, you decide whether to stay."],
+            ["G", "And should I bring anything with me?"],
+            ["H", "Not much, really. Sandra hands out the words, and they'll lend you a folder to keep them in. You will need a [[8|pencil]], though, because she's always changing things and you have to write it all down."],
+            ["G", "OK, and what about concerts, is there a uniform?"],
+            ["H", "Sort of. Everybody wears black, top and bottom. Then the women add a red scarf, and the men put on a red [[9|tie]]. Don't buy one, by the way, because Sandra keeps a box of spare ones."],
+            ["G", "I think I can manage a red tie. Is there anything else I should know?"],
+            ["H", "Just one thing. Try to get there ten minutes early, if you can. The staff clear a space for us, and then we all help to put out the [[10|chairs]]."],
+            ["G", "Fine, I'll come along tonight, then."],
+            ["H", "Lovely. I'll save you a place at the back with the other men, and you'll enjoy it, I promise."],
+            ["G", "We'll see, but thanks, Wendy."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "table",
+          "title": "Tannerfield Community Choir",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Group", "When", "Where", "Music", "Other points"],
+            ["Main choir", "{1} evenings", "the {2}, Bridge Street", "mainly folk", "short of {3}"],
+            ["Daytime group", "Friday mornings", "community centre", "songs from {4}", "£{5} a term"],
+            ["Youth choir", "Saturday mornings", "high school", "pop", "concert in {6}"]
+          ],
+          "answers": { "1": ["Thursday"], "2": ["library"], "3": ["men"], "4": ["films"], "5": ["38", "thirty-eight"], "6": ["July"] }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "layout": "notes",
+          "title": "Joining the main choir",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "- no audition and no need to read music",
+            "- no charge in the first {7}",
+            "- bring a {8} for making notes",
+            "- concert dress for men: a red {9}",
+            "- arrive early to help set out the {10}"
+          ],
+          "answers": { "7": ["month"], "8": ["pencil"], "9": ["tie"], "10": ["chairs"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A shared office space",
+      "context": "the manager of a shared office space showing new members round",
+      "speakers": { "M": { "name": "Stacey", "g": "f", "accent": "us" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["M", "Good morning, everybody, and welcome to Drayton Yard. My name's Stacey, and I'm the manager here, so I'm the person to come to when something isn't working. Before I take you round, let me go through a few things that every new member needs to know."],
+            ["M", "Let's begin with when you can get in. Our premium members can come and go at any hour of the day or night, because they have their own keys. Most of you have chosen the standard membership, and [[11|your card will open the front door from seven in the morning until ten at night, Monday to Friday]]. That's a good deal longer than the hours when there's someone at reception, which are nine to five thirty."],
+            ["M", "Many of you will want to bring in a client or a friend from time to time. That's fine, and it costs nothing. You don't have to tell us the day before either, as some places ask you to. The one rule is that [[12|your visitor mustn't be left to walk around the building alone]], so please meet them at the lifts and keep them with you until they leave."],
+            ["M", "So what does your monthly fee cover? Nearly everything. Each member can book a meeting room for up to four hours a week at no cost. We don't count pages at the printers either, whether you print in colour or in black and white. [[13|The lockers are the exception: there aren't enough for everybody, so we charge £8 a month for one]]."],
+            ["M", "A word about sharing the space. People often ask whether they can eat at their desks, and you can, even hot food, as long as you clear up afterwards. You're welcome to leave books and papers on your desk overnight too, because the cleaners simply work around them. What does upset people is noise, so [[14|if your phone rings, please take the call outside the work area]], in one of the booths I'll show you later."],
+            ["M", "And finally, do come to our lunch on the first Thursday of every month. You don't have to cook anything, because we order pizza for everyone. We used to invite accountants and lawyers to give advice, and frankly not many people came. So these days [[15|one of our own members stands up for ten minutes and tells us what they do]], and that's turned out to be far more popular."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["M", "Right, let's look at the plan I gave you. This is the second floor, where all the shared rooms are. The main work area fills the whole floor above us, and we'll go up there at the end. You can see the lifts at the bottom of the plan, on the south side, and reception is the first room on your left as you leave them. The main corridor runs north from the lifts to the far wall. Halfway along, a second corridor crosses it and runs from the west side of the building to the east. The kitchen is up in the north-east corner."],
+            ["M", "Let's start with the post room. [[16|It faces reception across the main corridor]], so you can pick up your letters on your way in. The room beside it, on the corner where the corridors cross, is only a cupboard for the cleaners."],
+            ["M", "For private calls, we have four phone booths. [[17|They're in the room just behind reception, on its north side]]. To get in, turn left at the crossing, and it's the first door on your left."],
+            ["M", "If you carry straight on at the crossing instead, the print room is on your right. [[18|It lies between the main corridor and the kitchen]], which is handy when you're waiting for a long document."],
+            ["M", "Now, the quiet room, where no talking is allowed at all. It used to be next to reception, which was a silly place for it. We've moved it to the east end of the building, and [[19|you'll find it directly opposite the kitchen, on the south side of the corridor]]."],
+            ["M", "That leaves the large meeting room, which seats sixteen. From the crossing, walk to the western end of the corridor, and [[20|it's the last door on your right, in the north-west corner]]. The smaller room you pass just before it is rented by a firm of architects, so please don't walk in there by mistake. OK, let's go and see it all for ourselves."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 15,
+          "items": [
+            {
+              "q": 11,
+              "stem": "With a standard membership, people can use the building",
+              "options": ["on weekdays until late evening.", "at any hour of the day.", "only while reception is staffed."],
+              "answer": "A"
+            },
+            {
+              "q": 12,
+              "stem": "What must members do when they bring a visitor?",
+              "options": ["pay a small fee", "tell staff a day ahead", "stay with the visitor throughout"],
+              "answer": "C"
+            },
+            {
+              "q": 13,
+              "stem": "Which of these do members have to pay extra for?",
+              "options": ["having their own locker", "printing documents in colour", "booking a meeting room"],
+              "answer": "A"
+            },
+            {
+              "q": 14,
+              "stem": "Members are asked not to",
+              "options": ["eat hot food at their desks.", "answer phone calls in the work area.", "leave belongings on desks overnight."],
+              "answer": "B"
+            },
+            {
+              "q": 15,
+              "stem": "What happens at the monthly lunchtime meeting?",
+              "options": ["Members share food they have made.", "An expert gives members free advice.", "A member talks about their work."],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "map",
+          "from": 16,
+          "to": 20,
+          "kind": "plan",
+          "title": "Drayton Yard: second floor",
+          "map": {
+            "shapes": [
+              { "k": "zone", "x": 0, "y": 0, "w": 600, "h": 400, "fill": "plain" },
+              { "k": "zone", "x": 20, "y": 62, "w": 560, "h": 332, "fill": "building" },
+              {
+                "k": "path",
+                "pts": [[32, 210], [568, 210]],
+                "w": 24,
+                "fill": "corridor"
+              },
+              {
+                "k": "path",
+                "pts": [[300, 342], [300, 221]],
+                "w": 24,
+                "fill": "corridor"
+              },
+              {
+                "k": "path",
+                "pts": [[300, 199], [300, 74]],
+                "w": 24,
+                "fill": "corridor"
+              },
+              { "k": "zone", "x": 32, "y": 74, "w": 150, "h": 122, "fill": "room" },
+              { "k": "zone", "x": 190, "y": 74, "w": 96, "h": 122, "fill": "room" },
+              { "k": "zone", "x": 314, "y": 74, "w": 122, "h": 122, "fill": "room" },
+              { "k": "zone", "x": 444, "y": 74, "w": 124, "h": 122, "fill": "room", "label": "Kitchen" },
+              { "k": "zone", "x": 32, "y": 224, "w": 120, "h": 158, "fill": "room" },
+              { "k": "zone", "x": 160, "y": 224, "w": 126, "h": 52, "fill": "room" },
+              { "k": "zone", "x": 160, "y": 284, "w": 126, "h": 50, "fill": "room", "label": "Reception" },
+              { "k": "zone", "x": 160, "y": 342, "w": 94, "h": 40, "fill": "room", "label": "Toilets" },
+              { "k": "zone", "x": 262, "y": 342, "w": 76, "h": 40, "fill": "room", "label": "Lifts" },
+              { "k": "zone", "x": 346, "y": 342, "w": 90, "h": 40, "fill": "room", "label": "Stairs" },
+              { "k": "zone", "x": 314, "y": 224, "w": 122, "h": 52, "fill": "room" },
+              { "k": "zone", "x": 314, "y": 284, "w": 122, "h": 50, "fill": "room" },
+              { "k": "zone", "x": 444, "y": 224, "w": 124, "h": 158, "fill": "room" },
+              { "k": "spot", "x": 107, "y": 135, "letter": "A" },
+              { "k": "spot", "x": 238, "y": 135, "letter": "B" },
+              { "k": "spot", "x": 375, "y": 135, "letter": "C" },
+              { "k": "spot", "x": 92, "y": 303, "letter": "D" },
+              { "k": "spot", "x": 223, "y": 250, "letter": "E" },
+              { "k": "spot", "x": 375, "y": 250, "letter": "F" },
+              { "k": "spot", "x": 375, "y": 309, "letter": "G" },
+              { "k": "spot", "x": 506, "y": 303, "letter": "H" }
+            ]
+          },
+          "items": [
+            { "q": 16, "text": "Post room", "answer": "G" },
+            { "q": 17, "text": "Phone booths", "answer": "E" },
+            { "q": 18, "text": "Print room", "answer": "C" },
+            { "q": 19, "text": "Quiet room", "answer": "H" },
+            { "q": 20, "text": "Large meeting room", "answer": "A" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A usability test of a library website",
+      "context": "two computing students discussing the results of their usability test of a library website",
+      "speakers": { "B": { "name": "Luke", "g": "m", "accent": "gb" }, "N": { "name": "Nina", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 24,
+          "lines": [
+            ["B", "Hi, Nina. Have you had time to go through the recordings from our usability test?"],
+            ["N", "Nearly all of them, yes. Shall we talk about how the test itself went before we get on to the results?"],
+            ["B", "Good idea, because Dr Lloyd wants a section on that in the report."],
+            ["N", "Well, I was really worried that we wouldn't find enough people, and then twelve volunteers signed up in a single day."],
+            ["B", "They were the right kind of people as well. We wanted students who had never opened the library website, and none of them had."],
+            ["N", "True. Our instruction sheet was a problem, though, wasn't it? We wrote it in a hurry, and [[21|nearly everybody had to read each task two or three times before they knew what we wanted]]."],
+            ["B", "I know, and we should have tried it out on a friend first."],
+            ["N", "And what about the software? I was sure the screen recording would crash halfway through."],
+            ["B", "So was I, and it didn't miss a single click. No, the other thing I'd mention is the wifi in that lab. [[22|Every page took ten or fifteen seconds to appear]], and that wasn't the website's fault."],
+            ["N", "Oh, yes, we should have used a cable instead."],
+            ["B", "Right. Now, we've got a second round of testing next month, so what should we do differently?"],
+            ["N", "I did wonder about cutting the number of tasks, because six is quite a lot for one person."],
+            ["B", "Hmm, I'd rather keep all six, or we can't compare the two rounds."],
+            ["N", "Fair enough. Here's another thing, though: everyone used the big computer in the lab, but most students look at the library site on their phones."],
+            ["B", "That's a good point. So in the next round, [[23|they should do the tasks on their own phones]]?"],
+            ["N", "Yes, it's much closer to real life."],
+            ["B", "What about asking people to think aloud while they click?"],
+            ["N", "We did ask them, and most of them went silent after a minute, so reminding them again won't change much."],
+            ["B", "Probably not. Should we offer them something for their time, like a coffee voucher?"],
+            ["N", "We haven't got any money for that, and anyway, people came without one."],
+            ["B", "True. There's one thing I noticed, though. People kept turning round to look at me whenever they got stuck, because I was sitting right beside them."],
+            ["N", "Yes, they were clearly hoping you'd help. [[24|Next time we should sit at the back of the room, where they can't see us]]."],
+            ["B", "Agreed, and then they'll have to work it out for themselves."]
+          ]
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "lines": [
+            ["N", "OK, let's go through the site one part at a time, starting with the home page."],
+            ["B", "I expected people to love it, because the library spent a lot of money on those big photos."],
+            ["N", "And nobody even mentioned the photos. What they did talk about was the welcome message, which goes on for three paragraphs, and [[25|five people said they weren't going to read all that]]."],
+            ["B", "Yes, one of them said he only wanted the links."],
+            ["N", "Then there's the search, where we asked them to find a particular book on statistics."],
+            ["B", "I thought that would take ages, because the search box is so small, and I was wrong. [[26|We'd allowed three minutes, and nobody needed more than one]]."],
+            ["N", "That's the best result we've got, really."],
+            ["B", "And the worst is booking a study room, isn't it?"],
+            ["N", "By far. The form has six separate steps, and although the labels are clear enough, it's simply too much work. [[27|Seven of the twelve stopped halfway through]] and said they'd rather phone the library."],
+            ["B", "We must put that figure in the report. Now, renewing loans was different, because everybody managed it in the end. The trouble is that you log in to see your account, and then [[28|the site wants your password again before you can renew anything, and people got quite cross about that]]."],
+            ["N", "I would, too. Then there's the opening hours, which was supposed to be the easy one."],
+            ["B", "It should have been, because the hours are on every single page. They're at the very bottom, though, in tiny grey letters, and [[29|most people scrolled straight past them]] and started hunting through the menus."],
+            ["N", "So the information is there, and nobody sees it."],
+            ["B", "Exactly. And the last one was the help page."],
+            ["N", "Yes, that one's interesting. When people got stuck, hardly anyone went there, so I asked them why afterwards. The link is called Ask Us, and [[30|they thought it would start a phone call or a chat with a librarian]]. They had no idea it was just a page of common questions."],
+            ["B", "So a different name would fix it, and even the word Help would do."],
+            ["N", "I think so. Right, shall we start writing all this up?"],
+            ["B", "Yes, let's do the first three parts today."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 21,
+          "to": 22,
+          "stem": "Which TWO problems did the students have when they carried out the test?",
+          "options": [
+            "instructions that were difficult to follow",
+            "a slow internet connection",
+            "finding enough people to take part",
+            "volunteers who already knew the website",
+            "recording software that stopped working"
+          ],
+          "answer": ["A", "B"]
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO changes will the students make to the second round of testing?",
+          "options": [
+            "testing the website on phones",
+            "giving each person fewer tasks",
+            "sitting where volunteers cannot see them",
+            "asking volunteers to think aloud",
+            "giving the volunteers a reward"
+          ],
+          "answer": ["A", "C"]
+        },
+        {
+          "type": "match",
+          "from": 25,
+          "to": 30,
+          "lead": "What did the volunteers say or do on each of the following parts of the website?",
+          "boxTitle": "What the volunteers did",
+          "options": [
+            "complained about the amount of text",
+            "failed to notice it",
+            "gave up before finishing",
+            "praised the pictures",
+            "finished sooner than expected",
+            "asked the students for help",
+            "were misled by its name",
+            "disliked having to sign in twice"
+          ],
+          "items": [
+            { "q": 25, "text": "Home page", "answer": "A" },
+            { "q": 26, "text": "Search", "answer": "E" },
+            { "q": 27, "text": "Booking a study room", "answer": "C" },
+            { "q": 28, "text": "Renewing loans", "answer": "H" },
+            { "q": 29, "text": "Opening hours", "answer": "B" },
+            { "q": 30, "text": "Help page", "answer": "G" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "Beavers and rivers",
+      "context": "part of a lecture on beavers and their effect on rivers",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning, everyone. Today I'd like to talk about an animal that changes the landscape more than any other, apart from ourselves: the beaver. I'll begin with its history in Britain, then look at how beavers build, and finally ask what their work does to our rivers, for better and for worse."],
+            ["L", "Beavers were once found on rivers across much of Britain. They disappeared about four hundred years ago, and the reason was hunting. People wanted three things from a dead beaver: its thick fur, its [[31|meat]], and a scented oil which went into perfumes and medicines."],
+            ["L", "For a long time that seemed to be the end of the story. Then, in 2009, a few beaver families were set free in a [[32|forest]] in the west of Scotland, in the first official trial. England followed with a five-year study of beavers on a river in Devon. When that study ended, in 2020, the government ruled that the animals could stay."],
+            ["L", "So what kind of animal are we talking about? The beaver is the largest rodent in Europe, about as heavy as a medium-sized dog, with a broad, flat tail and webbed back feet for swimming. Its best-known tools are its front teeth, and visitors are often surprised to find that these are bright orange. You might take the colour for dirt. Actually, it comes from the [[33|iron]] in the surface of the teeth, which makes them hard enough to cut through a tree, and they never stop growing."],
+            ["L", "And what does a beaver actually eat? Bark, leaves and water plants, and nothing else. Many people assume that beavers also catch fish, but they never do."],
+            ["L", "Let's turn to the building work. A beaver family begins by pushing branches into the bed of a stream. They weigh these down with stones, and then they fill the gaps with [[34|mud]], which they carry in their front paws. The finished dam may be only a metre high, yet it can hold back a surprising amount of water."],
+            ["L", "Why do they go to so much trouble? The answer is safety. The family's home, which is called a lodge, is a pile of sticks with a dry room inside it, and every [[35|entrance]] is below the surface of the pond. As long as the water stays deep, a fox or a dog simply cannot get in."],
+            ["L", "So what does all this mean for a river? First of all, a chain of beaver ponds slows the water down. After heavy rain, the ponds fill up and then let the water go little by little, and there is good evidence that this means less [[36|flooding]] for the villages further down the valley. The ponds are just as useful when there is no rain at all. When smaller streams dry up, a beaver pond goes on releasing water for weeks, so it protects the river in a [[37|drought]] as well."],
+            ["L", "A third benefit concerns the quality of the water. Rivers in farming country often turn brown after a storm, and a dam works as a filter. The ponds hold back some of the chemicals used on farms, and the [[38|soil]] that rain has washed off the land sinks to the bottom of the still water. As a result, the water leaving a pond is cleaner than the water entering it. The ponds also fill with life very quickly: frogs, insects and young fish all find a home there."],
+            ["L", "Not everybody is pleased to see the beaver back, and the complaints are easy to understand. The same dam that protects a village can leave a farmer's [[39|fields]] under water for weeks in spring. Beavers also cut down trees that their owners would much prefer to keep, and from time to time they block the drains that run under roads."],
+            ["L", "Fortunately, most of these problems have simple answers. Trees that matter can be protected by wrapping wire mesh around their trunks. With a pond that has grown too large, you can pull the dam down, but the beavers will have rebuilt it within days. Instead, a [[40|pipe]] is pushed through the dam, so that the water never rises above a chosen level."],
+            ["L", "So the beaver is neither a pest nor a miracle. It is an engineer that works for nothing, and the real question for the next few years is how much room we are prepared to give it."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "Beavers and rivers",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Beavers in Britain",
+            "- disappeared about 400 years ago",
+            "- killed for their fur, their {31} and an oil used in medicine",
+            "- 2009: trial release in a {32} in western Scotland",
+            "- Devon: after a five-year trial, beavers were allowed to stay",
+            "# The animal and its home",
+            "- Europe's largest rodent, with a flat tail and webbed feet",
+            "- front teeth contain {33}, so they are orange and strong",
+            "- feeds only on plants, never on fish",
+            "- dam: holes between the branches are closed with {34}",
+            "- lodge: the {35} is kept under water for safety",
+            "# Effects on rivers",
+            "- water from storms is released slowly: less {36} downstream",
+            "- ponds stop streams running dry during a {37}",
+            "- cleaner water: {38} carried by the stream sinks to the bottom",
+            "- homes for frogs, insects and young fish",
+            "# Problems and solutions",
+            "- farmers' {39} may be left under water",
+            "- trees cut down; drains blocked",
+            "- wire mesh protects tree trunks",
+            "- a {40} put through the dam limits the depth of the water"
+          ],
+          "answers": {
+            "31": ["meat"],
+            "32": ["forest"],
+            "33": ["iron"],
+            "34": ["mud"],
+            "35": ["entrance"],
+            "36": ["flooding"],
+            "37": ["drought"],
+            "38": ["soil"],
+            "39": ["fields"],
+            "40": ["pipe"]
+          }
+        }
+      ]
+    }
+  ]
+}

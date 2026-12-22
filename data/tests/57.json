@@ -1,0 +1,407 @@
+{
+  "id": 57,
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Renting a storage unit",
+      "context": "a woman phoning a self-storage company",
+      "speakers": { "A": { "name": "Keith", "g": "m", "accent": "gb" }, "B": { "name": "Caller", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 1,
+          "to": 6,
+          "lines": [
+            ["A", "Good morning, Tidewell Self-Storage, Keith speaking."],
+            ["B", "Oh, hello. I need to store some furniture for a few months, and I wondered what you've got."],
+            ["A", "Is it a whole house you're storing, or just a few things?"],
+            ["B", "Just one room, really, because we're having a new floor put in downstairs and the living room has to be emptied."],
+            ["A", "I see, and when does the work start?"],
+            ["B", "On the 3rd of March, they say, and it should take about ten weeks."],
+            ["A", "Well, we have three sizes of unit, so shall I go through them?"],
+            ["B", "Yes, please, I've got a pen here."],
+            ["A", "Right, the small one is two metres by one and a half."],
+            ["B", "I can't really picture that. Is it like a cupboard?"],
+            ["A", "Oh, it's a lot bigger than a cupboard. Think of a garden [[1|shed]] and you're about right."],
+            ["B", "I see. Well, that might do for the boxes, and there are about thirty of those. What does a small one cost?"],
+            ["A", "The small is [[2|£19]] a week."],
+            ["B", "Nineteen? I'm sure I saw 15 on your website."],
+            ["A", "That's for a locker, and you'd only get a couple of suitcases in one of those."],
+            ["B", "Oh, right. And where are the small units, because I don't want to carry boxes up lots of stairs?"],
+            ["A", "Well, they are on the first floor, though you won't have to carry anything up. There's a [[3|lift]] right beside them, and the lift's a big one."],
+            ["B", "Good. Is there anything else I should know about them?"],
+            ["A", "Only that there's no lock on the door, so you have to bring your own."],
+            ["B", "That's easy enough. The thing that really worries me is my mother's piano, which weighs a ton."],
+            ["A", "Ah, that won't go into a small unit, I'm afraid, because the doors are too narrow. You'd need a medium, which is three metres by three. The door's a metre and a half across, so a [[4|piano]] goes through quite easily."],
+            ["B", "That's a relief. And would the rest of the living room fit in with it?"],
+            ["A", "Oh yes, there'd be room for your sofa and chairs as well."],
+            ["B", "That sounds like the one for me. How much is it?"],
+            ["A", "A medium is £32 a week, and it's on the ground floor."],
+            ["B", "OK, and is everything covered if there's a fire, say?"],
+            ["A", "Yes, with a medium or a large unit, [[5|insurance]] is part of the price. People often think they get a lock as well, and they don't, although we sell them at the desk."],
+            ["B", "Fine. One more thing: I'll mostly come after work, when it's dark, so will I be able to see what I'm doing?"],
+            ["A", "In a medium, yes, because each one has its own [[6|light]]. In the small units you just have to leave the door open."],
+            ["B", "I wouldn't like that much."]
+          ]
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "lines": [
+            ["B", "And what about the large ones, just so I know?"],
+            ["A", "They're rather different, because they're really steel containers, six metres long."],
+            ["B", "Six metres! What do people put in them?"],
+            ["A", "Mostly furniture from big family houses, and they're long enough for a [[7|car]]. Two of our customers leave one with us every winter."],
+            ["B", "Really? I don't think I need that much room. What are they a week, out of interest?"],
+            ["A", "Let me see, the large is £64. No, sorry, that's the wrong line, it's [[8|£46]]."],
+            ["B", "That's not bad. Are they in the same building?"],
+            ["A", "No, they're outside. They used to be in the car park at the front. We've moved them round to the [[9|yard]] behind the building, so you can drive right up to the door."],
+            ["B", "That's handy. Getting everything to you is my next problem, as we've only got a small car."],
+            ["A", "Well, most people hire a removal firm. With a large unit, you'd have our [[10|van]] for a day at no charge, and with a medium, it's £30."],
+            ["B", "I'll think about it, because my brother's got a trailer."],
+            ["A", "Fine. Would you like to come and look at a medium first?"],
+            ["B", "Yes, I would. Are you open on Saturday?"],
+            ["A", "We are, from nine till five."],
+            ["B", "Lovely, I'll come in the morning, then. Thanks for your help."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "layout": "table",
+          "title": "Tidewell Self-Storage: units to rent",
+          "limit": "ONE WORD AND/OR A NUMBER",
+          "table": [
+            ["Unit", "Size", "Cost a week", "Where", "Other points"],
+            ["Small", "2 metres by 1.5\nabout the size of a {1}", "£{2}", "upstairs, next to the {3}", "no lock: bring your own"],
+            ["Medium", "3 metres by 3\ndoor wide enough for a {4}", "£32", "ground floor", "{5} included\nhas its own {6}"],
+            [
+              "Large",
+              "steel container, 6 metres long\nwill take a {7}",
+              "£{8}",
+              "outside, in the {9}",
+              "free use of a {10} for one day\n(£30 with a medium unit)"
+            ]
+          ],
+          "answers": {
+            "1": ["shed"],
+            "2": ["19", "nineteen"],
+            "3": ["lift"],
+            "4": ["piano"],
+            "5": ["insurance"],
+            "6": ["light"],
+            "7": ["car"],
+            "8": ["46", "forty-six"],
+            "9": ["yard"],
+            "10": ["van"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A tour of Wetherlow Caves",
+      "context": "a guide talking to visitors before a tour of some caves",
+      "speakers": { "G": { "name": "Guide", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 11,
+          "to": 15,
+          "lines": [
+            ["G", "Good morning, everybody, and welcome to Wetherlow Caves. I'm Carol, and I'll be taking you underground in a few minutes. Before we set off, there are a few things I need to tell you."],
+            ["G", "First, the rules, and there aren't many. Some of you have asked whether you should leave your bags up here at the entrance. There's no need, as long as they're on your back and not in your hand. Each of you has been given a helmet, and [[11|that has to stay on your head from the moment we go in until we're back in daylight]], because the roof is very low in places."],
+            ["G", "You're welcome to take photographs, with or without flash, since it does no harm down there. What does do harm is fingers. The formations you'll see have taken thousands of years to grow, and the oil from a single hand can stop them growing altogether, so [[12|please look and don't touch]]. And you don't have to whisper. In fact, in the biggest chamber I'll be asking you to shout."],
+            ["G", "People always ask me about the temperature. A lot of visitors expect it to be freezing, and they're surprised when it isn't. Others think it must get colder and colder the further down we go. It doesn't. [[13|It's nine degrees down there today, and it'll be nine degrees in January]], so in winter it feels quite warm."],
+            ["G", "Now, a little history. With so many old mines in these hills, you might think it was miners who found the caves, but they never dug on this side of the valley. There's also a story in the village about a farmer who climbed down after a lost sheep. It's a nice story, but I'm afraid that's all it is. [[14|The first people inside, as far as we know, were two brothers aged twelve and fourteen]], who went down on a rope in 1887 with a box of candles."],
+            ["G", "One last thing before we go. Today's tour won't be quite the same as usual. Don't worry, you'll see everything: the lowest passage was under water last week, but it's dry again now. And we'll come out where we always do, beside the gift shop. The difference is that there's a school party just ahead of us, and we'll have to wait for them in one or two places. So [[15|allow an hour and a half instead of the usual hour and ten minutes]]."]
+          ]
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "lines": [
+            ["G", "Right, let me tell you what's ahead of us, so you know what to look out for. Just inside the entrance is a small chamber we call the Porch. There's not much to see in it now, but once steps had been cut down to it, [[16|the family from the farm above us kept their butter and cheese on shelves along the back wall]] for many years, because it was the coolest place they had."],
+            ["G", "From there we go down forty steps into the Long Gallery. The formations in the Gallery are quite young, only a few thousand years old, so they're not what makes it special. Look at the walls. [[17|You'll see dozens of names and dates, some from the 1890s, written in candle smoke by the first tourists]]. Please don't add your own."],
+            ["G", "Next comes a round chamber called the Kitchen. It got its name because the roof is black, and people assumed that somebody had once cooked down there. In fact the black is a mineral in the rock, and nobody ever cooked or ate there at all. What the Kitchen did give us, [[18|when the floor was dug out in the 1920s, was the teeth and bones of a bear and several wolves]]."],
+            ["G", "The largest chamber is the Cathedral, which is over twenty metres high. I'm often asked whether we hold concerts in it. We did try once, with a choir, and it was so damp that nobody wanted to do it again. The sound is wonderful, though, and that's where you can shout. [[19|It's also where I'll switch off every light for one minute]], so that you can find out what it's like when you can't see your own hand."],
+            ["G", "The last part of the tour is Miller's Passage, a long, narrow tunnel that brings us back towards the surface. [[20|From October to April, about three hundred bats hang from its roof, fast asleep]], and we leave them in peace. At this time of year they've gone, so we can walk straight through. OK, helmets on, please, and follow me."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "multi",
+          "from": 11,
+          "to": 12,
+          "stem": "Which TWO things must visitors do during the tour?",
+          "options": [
+            "leave their bags at the entrance",
+            "turn off the flash on cameras",
+            "wear a helmet the whole time",
+            "keep their voices down",
+            "avoid touching the rock"
+          ],
+          "answer": ["C", "E"]
+        },
+        {
+          "type": "mcq",
+          "from": 13,
+          "to": 15,
+          "items": [
+            {
+              "q": 13,
+              "stem": "What does the guide say about the temperature in the caves?",
+              "options": ["It stays the same all year.", "It is lower than visitors expect.", "It drops as the tour goes deeper."],
+              "answer": "A"
+            },
+            {
+              "q": 14,
+              "stem": "The first people known to have gone into the caves were",
+              "options": ["men from a nearby mine.", "a farmer searching for an animal.", "two children from one family."],
+              "answer": "C"
+            },
+            {
+              "q": 15,
+              "stem": "How will today's tour be different from usual?",
+              "options": ["It will miss out one passage.", "It will take more time.", "It will end at another exit."],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "from": 16,
+          "to": 20,
+          "lead": "What is special about each of the following parts of the caves?",
+          "boxTitle": "What is special",
+          "options": [
+            "Animal remains were discovered there.",
+            "Wildlife shelters there in winter.",
+            "Food used to be stored there.",
+            "Early visitors left their mark there.",
+            "Musical events are held there.",
+            "It has the oldest rock formations.",
+            "Visitors will experience total darkness there."
+          ],
+          "items": [
+            { "q": 16, "text": "The Porch", "answer": "C" },
+            { "q": 17, "text": "The Long Gallery", "answer": "D" },
+            { "q": 18, "text": "The Kitchen", "answer": "A" },
+            { "q": 19, "text": "The Cathedral", "answer": "G" },
+            { "q": 20, "text": "Miller's Passage", "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "A podcast about dialect words",
+      "context": "two media students planning a podcast episode about local dialect words",
+      "speakers": { "D": { "name": "Dylan", "g": "m", "accent": "us" }, "H": { "name": "Hannah", "g": "f", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 21,
+          "to": 26,
+          "lines": [
+            ["H", "So, Dylan, about the podcast: Dr Field wants our plan by Friday."],
+            ["D", "I know. Are you still happy with dialect words as the topic?"],
+            ["H", "Very, it was a great idea. Did you study dialects back home, then?"],
+            ["D", "No, never, and it wasn't Dr Field's suggestion either, because she only told us to pick something local. It's just that [[21|ever since I got here, people keep saying things I've never heard before]]. Last week my landlady told me not to be so nesh."],
+            ["H", "Oh, that just means you feel the cold too easily."],
+            ["D", "I know that now, but I had to ask three people."],
+            ["H", "Well, our first plan was twenty words, with the meaning of each one, and I've gone off it."],
+            ["D", "Why, is it too much research?"],
+            ["H", "No, we've got weeks, and twenty isn't too many for half an hour. It's that [[22|one word after another is just a list, and nobody wants to listen to a list]]."],
+            ["D", "Yeah, like reading out a dictionary, I guess. So what do we build it around? I thought about a quiz, where the listener guesses the meaning."],
+            ["H", "Hmm, a quiz works on live radio, when people can phone in, but on a podcast there's nobody to answer."],
+            ["D", "True. Well, we could walk round the market with a microphone and stop people."],
+            ["H", "We'd get a lot of noise and not much else. Here's my idea: my gran comes out with these words all the time, my mum understands them and never says them, and my little brother hasn't got a clue."],
+            ["D", "Oh, I like that. [[23|Grandmother, mother and kid, all in one family]], so you'd actually hear the words dying out."],
+            ["H", "Exactly, so that's our structure."],
+            ["D", "And where do we record them? The studio on campus gives the cleanest sound."],
+            ["H", "It does, but my gran would freeze in a studio and be on her best behaviour."],
+            ["D", "The library has a quiet room, which is less scary."],
+            ["H", "It's still not her place. [[24|At her own kitchen table, with a cup of tea, she'll just talk]]."],
+            ["D", "And we'd get the kettle and the clock in the background. OK, why not, it might even add something."],
+            ["H", "Does anything worry you about all this?"],
+            ["D", "One thing. It's not that they'll say no, because your gran's already agreed, right?"],
+            ["H", "She can't wait."],
+            ["D", "And if listeners can't follow her, that's fine, because we can explain afterwards. My worry is that [[25|the minute she sees a microphone, she'll start talking like a newsreader]]."],
+            ["H", "Oh, she will, she does it on the phone. We'll have to get her telling stories, so she forgets it's there."],
+            ["D", "Good idea. And who does what? I assumed I'd do the editing and stay quiet, with my accent, I mean."],
+            ["H", "No way. I'll take care of the editing, and the history of the words can come from the lecturer we interview. [[26|You should be the one asking what things mean, because you're from outside and you really don't know]]. If I ask, it sounds fake."],
+            ["D", "Huh, the confused American. I can do that."]
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "lines": [
+            ["D", "By the way, did you look at Dr Field's comments on our last podcast?"],
+            ["H", "I did. I was sure she'd say the music drowned us out, and she liked it."],
+            ["D", "Yeah, and I thought I talked way too fast, but she said the pace was fine."],
+            ["H", "What she didn't like was the start. [[27|It was two minutes before we got to the point]], and she said most people would have given up by then."],
+            ["D", "That's fair. She also picked up on the sound level. [[28|My voice came out much louder than yours]], so listeners had to keep turning it up and down."],
+            ["H", "Yes, we have to fix that this time. I thought the ending was a bit sudden as well, but she didn't mention it."],
+            ["D", "Then let's not worry about it."],
+            ["H", "One more thing: every episode gets its own web page, so what do we put on ours?"],
+            ["D", "A photo of your gran would be nice."],
+            ["H", "She'd never forgive me, so no photos."],
+            ["D", "OK, how about a map, showing where each word is used?"],
+            ["H", "I'd love one, but we'd be guessing, because nobody's collected that information."],
+            ["D", "Right. Well, [[29|people will want to see how the words are spelled and what they mean, and a simple list would do that]]."],
+            ["H", "Definitely, and that's easy. Should we type out the whole episode as well, the way some podcasts do?"],
+            ["D", "Thirty minutes of talk? That'd take days, and it isn't required."],
+            ["H", "Fine by me. What I would like is [[30|some way for listeners to send in words from their own families]], just a box they can type in."],
+            ["D", "Yes, and then we'd have material for a second episode."],
+            ["H", "Let's finish this one first. Shall we write the questions for Gran?"],
+            ["D", "Sure, I'll get my laptop."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 21,
+          "to": 26,
+          "items": [
+            {
+              "q": 21,
+              "stem": "Why did Dylan choose dialect words as the topic?",
+              "options": ["He kept hearing unfamiliar words.", "He had studied dialects before.", "A tutor recommended the subject."],
+              "answer": "A"
+            },
+            {
+              "q": 22,
+              "stem": "Hannah thinks the problem with their first plan was that",
+              "options": ["it needed too much research.", "it would bore listeners.", "it included too many words."],
+              "answer": "B"
+            },
+            {
+              "q": 23,
+              "stem": "What do the students agree to build the episode around?",
+              "options": ["a quiz for listeners", "interviews in the market", "three generations of one family"],
+              "answer": "C"
+            },
+            {
+              "q": 24,
+              "stem": "They decide to make their recordings",
+              "options": ["in the university studio.", "in the speakers' own homes.", "in a room at the library."],
+              "answer": "B"
+            },
+            {
+              "q": 25,
+              "stem": "What worries Dylan about the older speakers?",
+              "options": ["They may refuse to take part.", "Listeners may not understand them.", "They may speak less naturally."],
+              "answer": "C"
+            },
+            {
+              "q": 26,
+              "stem": "Hannah thinks that Dylan should",
+              "options": ["ask questions as an outsider.", "explain the history of the words.", "do only the editing."],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 27,
+          "to": 28,
+          "stem": "Which TWO criticisms did the tutor make of the students' last podcast?",
+          "options": [
+            "The introduction went on too long.",
+            "The presenters spoke too quickly.",
+            "The music was too loud.",
+            "The voices were at different volumes.",
+            "It finished too suddenly."
+          ],
+          "answer": ["A", "D"]
+        },
+        {
+          "type": "multi",
+          "from": 29,
+          "to": 30,
+          "stem": "Which TWO things will the students put on the podcast's web page?",
+          "options": [
+            "pictures of the speakers",
+            "definitions of the words",
+            "a map of word use",
+            "the full text of the episode",
+            "a form for listeners' contributions"
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topic": "The psychology of queuing",
+      "context": "part of a lecture on the psychology of queuing",
+      "speakers": { "L": { "name": "Lecturer", "g": "m", "accent": "gb" } },
+      "sections": [
+        {
+          "from": 31,
+          "to": 40,
+          "lines": [
+            ["L", "Good morning. Today I want to look at something we all do and none of us enjoys, which is standing in a queue. Engineers have studied queues for more than a century, and they can work out exactly how many minutes a line will take. Psychologists ask a different question: they want to know how long the wait feels, and that depends on far more than the clock."],
+            ["L", "The best-known writer on the subject is David Maister, who published a short essay on the psychology of waiting in 1985. His first point was that time with nothing to do feels longer than time that is filled. That's why a good restaurant will hand you a [[31|menu]] while you're still standing at the door. You have something to read, and you feel that your meal has already begun."],
+            ["L", "Another of Maister's points was about information. A wait of unknown length feels longer than one with a clear end. If you're told at the bus stop that the next bus is nine minutes away, you relax; if you're told nothing, five minutes can feel like twenty. A wait that nobody explains is also harder to bear. When a pilot announces that the plane can't land yet because of [[32|snow]] on the runway, the passengers stay calm; leave them in silence, and they soon become angry."],
+            ["L", "Then there's the question of fairness. Most of us will put up with a long wait, yet we're furious when somebody who arrived after us is served first, and it seems that an unfair queue feels worst of all. Lastly, company makes a difference. Somebody waiting alone will judge the wait to be longer than somebody who is part of a [[33|group]], even if it's only a few strangers who have started to chat."],
+            ["L", "So how have organisations used these ideas? The most famous case comes from an American airport, where passengers kept complaining about the wait for their bags. The managers took on extra [[34|workers]] to unload the planes, and the bags did arrive sooner, yet the complaints continued. Then somebody looked at how the time was being spent. Passengers reached the carousel in about a minute and then stood beside it for much longer than that."],
+            ["L", "So the airport tried something else instead. It moved the arrival gates further away, so that the [[35|walk]] to the carousel took several times as long. By the time people got there, they had far less time to stand and wait, and the complaints almost disappeared. Nothing had become faster; the empty time had simply been filled."],
+            ["L", "The same trick is said to have been discovered many years earlier in tall office buildings, where people complained that the lifts were slow. Faster lifts would have cost a fortune, so what the owners did was hang [[36|mirrors]] beside the lift doors. People could check their hair or their clothes while they waited, and they stopped complaining."],
+            ["L", "Theme parks have learnt the lesson about information. Often you can't see how long the line is, because it's bent round corners. And at the start of each queue there's usually a [[37|sign]] telling you how long you'll wait. The time it shows is often a little longer than the real one, and that's deliberate: if you're told forty-five minutes and reach the ride in thirty-five, you feel you've won something."],
+            ["L", "Let's turn to the design of the queue itself. In a large post office, say, you can have a separate line for each [[38|counter]], or a single line that winds back and forth and feeds them all. With separate lines, the one beside you always seems to move faster. With one winding line that worry disappears, because whoever arrives first is served first. It doesn't always save time. What customers say, again and again, is that it's [[39|fairer]]."],
+            ["L", "Banks and airports adopted the single line long ago. Supermarkets have been slower to follow, largely, it seems, because one long line takes up more space than several short ones."],
+            ["L", "And who gives up and goes home? You might expect it to be someone in the middle of the line, with a long way still to go. Studies suggest that the person most likely to walk away is actually the one at the very [[40|back]], with nobody behind them. Once two or three others have joined the queue, people become more willing to stay, although they're no nearer the front than they were. A queue, in other words, is not just a matter of arithmetic: how it feels depends on what we can see, what we're told and who is standing next to us."]
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "layout": "notes",
+          "title": "The psychology of queuing",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# What makes a wait feel long (David Maister, 1985)",
+            "- empty time feels longer than filled time",
+            "- restaurants: customers still at the door receive a {31}",
+            "- a wait of unknown length feels longer",
+            "- passengers stay calm when a pilot explains a delay caused by {32}",
+            "- an unfair queue feels worst of all",
+            "- people on their own judge a wait as longer than people waiting in a {33}",
+            "# How organisations have used these ideas",
+            "- airport: hiring more {34} did not end the complaints",
+            "- the airport then gave people a longer {35} to the baggage area",
+            "- office buildings: {36} were put up next to the lifts",
+            "- theme parks: the time on the {37} is too long on purpose",
+            "# The design of the queue",
+            "- first design: every {38} has its own queue",
+            "- the next queue always seems faster",
+            "- a single winding queue: customers say it is {39} than separate queues",
+            "- supermarkets are slow to copy it: it needs more room",
+            "- the person most likely to give up is at the very {40}",
+            "- people stay once the queue has grown"
+          ],
+          "answers": {
+            "31": ["menu"],
+            "32": ["snow"],
+            "33": ["group"],
+            "34": ["workers"],
+            "35": ["walk"],
+            "36": ["mirrors"],
+            "37": ["sign"],
+            "38": ["counter"],
+            "39": ["fairer"],
+            "40": ["back"]
+          }
+        }
+      ]
+    }
+  ]
+}
