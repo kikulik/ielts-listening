@@ -18,7 +18,7 @@ the passages with each answer highlighted where it is found.
 - Tests 1–40 are each built to their own plan and have a picture: a drawing to label, or an
   illustration in a passage. Completion tasks are written so that no gap can be filled by
   matching words.
-- Tests 41–50 are built like the exam itself, as measured on Cambridge IELTS 16–21: shorter
+- Tests 41–60 are built like the exam itself, as measured on Cambridge IELTS 16–21: shorter
   passages, Passage 1 mostly notes with True / False / Not Given, mostly ONE WORD ONLY, and notes
   and summaries whose answers come in the order of the passage.
 - Marking follows the exam: typed answers are words from the passage, spelling counts, capitals

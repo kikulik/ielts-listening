@@ -1,0 +1,230 @@
+{
+  "id": 52,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The piano: an instrument that could whisper",
+      "paras": [
+        "For a keyboard player of the seventeenth century, loudness was largely out of reach. In the harpsichord, the leading instrument of the day, pressing a key causes a small quill to pluck a string, and [[1|the string sounds much the same whether the key goes down hard or gently]]. The clavichord, in which a slip of brass presses against the string, does answer to the finger, and musicians prized it for its expression. Its voice was so faint, however, that a conversation in the same room could drown it. What was wanted was the sensitivity of the one with the strength of the other.",
+        "The man who supplied it was Bartolomeo Cristofori, who from 1688 made and cared for instruments at the court of the Medici in Florence. [[2|He had not wished to take the post, he later told an interviewer, and the prince had replied that he would make him wish it]]. An inventory of the family's instruments drawn up in 1700 describes a new kind of keyboard that could play both 'soft and loud', in Italian 'piano' and 'forte', the words from which the modern name comes.",
+        "To strike a string is harder than to pluck it, because a hammer that stays against the string silences it at once. Cristofori's answer is known as the escapement. As a key goes down, [[3|the part that drives the hammer lets go of it just before the end of its journey]]; the hammer flies the last short distance freely, hits the string and drops back, leaving the note to ring. A hard blow on the key gives a fast hammer and a loud note, a light touch the reverse.",
+        "Applause was slow to come. In 1711 the writer Scipione Maffei published an admiring description of the invention, but he had to admit that [[4|some professional musicians thought its tone dull and too soft]]. The instruments were also costly, and the few buyers were people of the rank of the King of Portugal.",
+        "Germany took up the idea next. In the 1730s Gottfried Silbermann, a celebrated builder of organs, began making pianos on Cristofori's pattern and showed two of them to Johann Sebastian Bach. According to one of Bach's pupils, the great man liked the sound but complained that the high notes were weak and the keys heavy. Silbermann was offended. He nevertheless went on improving the design, and [[5|in the end won Bach's full approval]]. [[6|Frederick the Great of Prussia bought several of the instruments for his palaces]].",
+        "It was in London, though, that the piano ceased to be a curiosity for princes. In the 1760s Johannes Zumpe, an immigrant from Germany, began to produce small rectangular 'square pianos'. [[7|He left out the escapement, and his mechanism was altogether far simpler than Cristofori's]]. The result would not have satisfied a professional, but it was cheap and compact, and [[8|amateurs]] were delighted with it. Rival makers hurried to copy him. Others, among them John Broadwood, worked instead on the large wing-shaped grand, giving it more power and a wider range, and by the end of the century the harpsichord was going out of fashion.",
+        "The nineteenth century asked for more of everything. Pianists were now performing in public halls, and their music was growing faster and louder. Scales could already be played at great speed, but a key had to rise all the way before it would sound a second time. In 1821 Sébastien Érard of Paris patented a 'double escapement' that removed this obstacle, and rapid [[9|repetition]] of a single note became part of every virtuoso's equipment.",
+        "Loudness was a matter of heavier strings pulled tighter, and wooden frames, even when strengthened with metal bars, were apt to bend. In 1825 Alpheus Babcock of Boston patented a frame cast in one piece of iron. Its descendants are remarkable structures: in a modern concert grand the combined [[10|tension]] of the strings comes to about twenty tonnes. Hammers had to change too. Cristofori had covered his with leather, and so had most makers after him, but it was inclined to harden and give a harsh sound. A year after Babcock's patent Jean-Henri Pape, also working in Paris, turned to [[11|felt]], which is still used today. Finally, in 1859, the Steinway firm of New York patented a grand in which the strings were no longer all side by side. Those of the [[12|bass]] passed diagonally above those of the treble, so that longer strings could be fitted into the same case, with a gain in richness.",
+        "Meanwhile the upright piano, with its strings running vertically, had solved the problem of space. Factories brought the price down, and dealers let customers pay in [[13|instalments]], so that a clerk could hope to own what had once been a luxury for kings. In the middle-class parlour the piano was a sign of respectability as much as a source of music, and daughters in particular were expected to learn it.",
+        "The boom reached its height in the first years of the twentieth century; in 1909 American makers alone produced some 360,000 pianos. Then the gramophone, and after it the radio, brought music into the home without the need to practise. Manufacture moved eastwards, first to Japan and later to China, which by the 2010s was making about four in every five of the world's new pianos. The hammers inside them still fly free for the last fraction of their journey, as Cristofori arranged."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 7,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "A harpsichord player had little control over how loud each note was.", "answer": "TRUE" },
+            { "q": 2, "text": "Cristofori was eager to enter the service of the Medici.", "answer": "FALSE" },
+            { "q": 3, "text": "In Cristofori's piano the hammer was released before it reached the string.", "answer": "TRUE" },
+            { "q": 4, "text": "Cristofori altered his design in response to complaints about its sound.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "Bach thought better of Silbermann's later pianos than of the ones he saw first.", "answer": "TRUE" },
+            { "q": 6, "text": "Frederick the Great bought his pianos on Bach's advice.", "answer": "NOT GIVEN" },
+            { "q": 7, "text": "The mechanism of Zumpe's pianos was more complicated than that of Cristofori's.", "answer": "FALSE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 13,
+          "layout": "notes",
+          "title": "How the piano developed after 1760",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# London",
+            "- Zumpe's square pianos took up little room, cost little and pleased {8}",
+            "# Technical advances",
+            "- Érard, 1821: fast {9} of the same note was made possible, as a key no longer had to return to the top",
+            "- Babcock, 1825: a one-piece frame; in a modern grand it withstands an enormous {10}",
+            "- Pape, 1826: hammers were given a covering of {11}",
+            "- Steinway, 1859: strings belonging to the {12} crossed over the others, which allowed them to be longer",
+            "# The piano at home",
+            "- uprights needed less floor space",
+            "- the price could be met by ordinary customers in {13}"
+          ],
+          "answers": { "8": ["amateurs"], "9": ["repetition"], "10": ["tension"], "11": ["felt"], "12": ["bass"], "13": ["instalments", "installments"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Why cities are hotter than the country",
+      "letters": true,
+      "paras": [
+        "In the early years of the nineteenth century Luke Howard, a London manufacturer of chemicals already known for giving the clouds their names, set himself a duller task. Year after year he recorded the temperature outside the capital and compared his figures with those taken in its centre. By day there was almost nothing between them, but [[14|the nights in the city were warmer by an average of 3.7 degrees Fahrenheit, or about two degrees Celsius]]. He published the result in 'The Climate of London', and so became the first to show with figures that a city makes its own climate. What he had found is now called the urban heat island.",
+        "The effect is not constant. At noon the air of a city may be scarcely warmer than that of the farmland around it, and a visitor who took a reading only then might conclude that there was nothing to explain. [[15|The gap opens after sunset]]. Fields lose their warmth rapidly, while the city gives up its store little by little, and the difference reaches its peak some hours after dark. The weather matters too. Wind mixes the air of town and country, and cloud lies like a [[21|blanket]] over both, so that even open land stays mild. It is on calm, clear nights that the largest differences are found, and in the biggest cities they can approach ten degrees Celsius.",
+        "[[16|No single thing is to blame]]. Asphalt and dark roofing absorb most of the sunlight that falls on them, and brick and concrete hold the heat until evening. In the country much of the sun's energy is used up in evaporating moisture from soil and leaves; in the city, rain is carried off at once by [[22|drains]], and there is little left to evaporate. The form of the streets plays a part as well. A narrow street of tall buildings acts as a canyon, whose facing [[23|walls]] pass heat to and fro and keep out the breeze that might remove it. To all this the inhabitants add heat of their own, from engines, factories and air conditioning. A study of Phoenix, Arizona, published in 2014 calculated that in a hot spell the machines cooling its buildings raised the night air outside by more than one degree in some districts, which is a reason to turn them up further.",
+        "What this can mean for health was seen in August 2003, when a heatwave of two weeks killed nearly 15,000 people in France. Most were old, and many died at home. Researchers later compared elderly people in the Paris area who had died with others who had lived, using satellite images to estimate the temperature around each address, and [[17|found that the risk rose with the warmth of the night]]. The body can put up with a good deal in the afternoon if the hours of darkness offer it some [[24|recovery]]; where they do not, the strain on the heart simply continues. A separate study of the victims found that sleeping on the top floor, directly beneath the roof, was itself a danger.",
+        "The burden is not shared equally, even within one city. Wealthier districts tend to have parks, gardens and mature trees, poorer ones main roads, warehouses and car parks. In the United States part of the explanation is historical. In the 1930s a federal agency graded neighbourhoods by the risk they were thought to present to lenders, and in those marked in red, many of them home to Black families, mortgages were hard to obtain. [[18|A study of 108 American urban areas, published in 2020, found that the ground in the districts once marked red is now hotter than elsewhere, by 2.6 degrees Celsius on average]]. Decades without investment had left them with more asphalt and less shade.",
+        "[[19|Much can be done]]. A street tree shades the ground, and the water given off by its leaves cools the air. Measurements made from a bicycle in Madison, Wisconsin, showed that [[25|the benefit grew steeply once leaves covered about forty per cent of a block]]. White roofs send sunlight back to the sky, and roofs planted with grasses keep the rooms below them cooler. Stuttgart, which lies in a German valley where winds are light, has worked on a larger scale. It appointed a meteorologist to advise its planners as early as 1938, and it has kept valleys and hillsides around the centre free of building, so that cool air can flow down into the streets at night.",
+        "[[20|Each of these measures has its price]]. Trees need years to grow and water in the very weeks when it is scarce, and the researchers in Madison found that they did little after dark. A white roof that keeps out the sun in July does so in January as well, when the warmth would be welcome. In Los Angeles, where some streets have been given a pale coating, scientists reported that the road surface was cooler but that [[26|at midday people walking on it were exposed to more heat, since the sunlight was thrown back at them]]. And land kept open for the breeze is land on which no homes can be built. A city must therefore decide what it most needs, cooler afternoons or cooler nights, before it decides what to plant or paint."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "Several causes acting together",
+            "Why the hottest hours of the day do most harm",
+            "Methods of bringing the temperature down",
+            "The first proof of a difference",
+            "Past decisions and present inequality",
+            "The harm done by machines that cool",
+            "Disadvantages to be weighed",
+            "The conditions in which the contrast is greatest",
+            "The danger of nights that bring no relief"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iv" },
+            { "q": 15, "text": "Paragraph B", "answer": "viii" },
+            { "q": 16, "text": "Paragraph C", "answer": "i" },
+            { "q": 17, "text": "Paragraph D", "answer": "ix" },
+            { "q": 18, "text": "Paragraph E", "answer": "v" },
+            { "q": 19, "text": "Paragraph F", "answer": "iii" },
+            { "q": 20, "text": "Paragraph G", "answer": "vii" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "layout": "summary",
+          "title": "Warm nights in the city",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The contrast between urban and rural areas depends partly on the weather. When there is cloud, it has the effect of a {21} spread over town and country, and open land does not cool as it otherwise would. Several features of the city itself help to keep it warm. Little moisture remains to evaporate, because rain vanishes into the {22}. In narrow streets, heat travels back and forth between the {23} of the buildings on either side, with little breeze to remove it. The consequences may be serious for the old, whose bodies need the hours of darkness for {24} after a hot afternoon."
+          ],
+          "answers": { "21": ["blanket"], "22": ["drains"], "23": ["walls"], "24": ["recovery"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements are made about measures to cool cities?",
+          "options": [
+            "White roofs are an advantage at every season of the year.",
+            "Trees are much more effective when they cover a certain share of an area.",
+            "Stuttgart has improved its air flow by putting up buildings on its hillsides.",
+            "Trees have their greatest effect during the night.",
+            "A pale road surface can make conditions worse for pedestrians."
+          ],
+          "answer": ["B", "E"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "The Stanford prison experiment on trial",
+      "paras": [
+        "Few psychological studies are as well known to the public as the one that Philip Zimbardo ran in a basement at Stanford University in August 1971. Young men who seemed healthy and stable were divided at random into guards and prisoners in a mock jail. The study was planned to last for up to two weeks. After six days, with some guards humiliating their charges and several prisoners sent home in distress, it was stopped. The moral drawn was simple: put decent people in a bad place, and the place will win.",
+        "The story owes some of its force to the way it ends. Christina Maslach, a young psychologist who was close to Zimbardo, visited on the fifth evening, saw prisoners being led along with bags over their heads, and told him that what he was doing was wrong. He closed the prison the next day, and always gave her the credit. Yet the episode sits awkwardly with the moral it is meant to support. [[33|Here was somebody who walked into the same bad place and was not won over by it]].",
+        "The study soon escaped from the journals into newspapers, television and feature films. When American soldiers were found to have abused prisoners at Abu Ghraib in Iraq, Zimbardo appeared as an expert witness for one of the accused, and [[37|argued that the conditions in which the man had been placed must be judged as well as the man]]. Above all, it entered the textbooks. A review of thirteen leading introductions to psychology, published in 2014, found that eleven described it and that five of these gave no hint of any criticism. Objections had been in print since the 1970s. Zimbardo could plead that he was attempting something new; [[27|the authors of those books have no such excuse, and theirs seems to me the greater fault]].",
+        "The most basic objection concerns design. An experiment is a comparison, and here nothing was compared. [[28|There was no second prison, run on other lines, and so there is no telling which feature of the first one produced the cruelty]]. Nor were the guards left to find their own way into the part. Before the first day Zimbardo talked to them about making the prisoners feel powerless, and a recording survives in which the student acting as warden urges a guard to be 'tough' for the sake of the study. [[34|What men do after such encouragement tells us little about what they would have done without it]].",
+        "There is also the question of who volunteers. In 2007 Thomas Carnahan and Sam McFarland published the results of placing two advertisements for research subjects, alike except that one of them mentioned 'prison life'. [[38|Those who replied to that one scored higher on tests of aggression and lower on tests of empathy]]. If the same was true in 1971, the guards were not quite the ordinary men of legend. [[29|This is a reason for doubt and no more than that]]: the groups were small, and a mark on a questionnaire is not an act of cruelty.",
+        "The heaviest blow came from the archive. Thibault Le Texier, a French researcher, worked through the recordings and papers and interviewed fifteen of those who took part. [[30|In a book of 2018 and an article the following year]] he argued that the guards had been given precise instructions and that [[39|the conclusions had largely been written in advance]]. At about the same time a former prisoner, whose breakdown is one of the most famous moments of the affair, told a journalist that he had been acting in order to be let out. [[31|I would not lean too heavily on that, since he had earlier given a different account]].",
+        "Zimbardo, who died in 2024, replied to his critics at length. He had always reported that guards differed, he said, and that only a few on each shift were cruel; and a general request to be firm could not explain the humiliations that the worst of them invented. Some of this is fair. But he also maintained that the study should be read as a warning of what might happen to any of us, not as a prediction of what usually will. [[35|That gives away more than he seems to have noticed]]. A warning need only be possible, whereas a finding has to be demonstrated, and it was as a finding that the world was given Stanford.",
+        "In a study broadcast by the BBC in 2002, Alex Haslam and Stephen Reicher set up a prison of their own and gave the guards no guidance on how to behave. These guards were uneasy with their authority and never acted as a body; it was the prisoners who drew together, and they overthrew the system. [[40|People do not slip into tyranny by nature, the two psychologists concluded, but follow those who persuade them that it serves a worthy cause]]. [[32|The television cameras were a complication, as Zimbardo was quick to point out]]. Even so, one different outcome is enough to show that Stanford's was not inevitable.",
+        "Should the study then be struck from the syllabus? I think not, though it belongs in another chapter. As an experiment it is poor. As a lesson in how science is told it has few equals, for it shows how far a vivid tale can outrun its evidence. Students who are taught only that Stanford has been 'debunked' will merely have exchanged one neat story for another. [[36|Let them have the recordings, the objections and the defence, and be asked to reach a verdict of their own]]."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 32,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "The writers of textbooks are more to blame than Zimbardo himself.", "answer": "YES" },
+            { "q": 28, "text": "The study made clear which aspect of prison life caused the guards to behave badly.", "answer": "NO" },
+            { "q": 29, "text": "Carnahan and McFarland have proved that the guards of 1971 were unusually aggressive people.", "answer": "NO" },
+            { "q": 30, "text": "Le Texier ought to have published his findings in an academic journal before writing a book.", "answer": "NOT GIVEN" },
+            { "q": 31, "text": "The former prisoner's claim that he was acting should be treated with caution.", "answer": "YES" },
+            { "q": 32, "text": "The guards in the BBC study would have been harsher if they had not been filmed.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 33,
+          "to": 36,
+          "items": [
+            {
+              "q": 33,
+              "stem": "What point does the writer make about Christina Maslach's visit?",
+              "options": [
+                "It has been given too little attention in accounts of the study.",
+                "It came too late to be of help to the prisoners.",
+                "It led Zimbardo to change the moral that he drew from the study.",
+                "It weakens the claim that surroundings determine how people act."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 34,
+              "stem": "The writer mentions the recording of the student warden in order to show that",
+              "options": [
+                "the guards' conduct cannot be regarded as spontaneous.",
+                "the guards were unwilling to follow instructions.",
+                "Zimbardo was unaware of what his assistants were doing.",
+                "the prisoners had good reason to feel powerless."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 35,
+              "stem": "What does the writer think of Zimbardo's reply to his critics?",
+              "options": [
+                "It fails to mention the differences between individual guards.",
+                "It is unfair to those who questioned his methods.",
+                "One of its arguments does damage to his own case.",
+                "It makes predictions that later events have not confirmed."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 36,
+              "stem": "What does the writer recommend in the final paragraph?",
+              "options": [
+                "The study should be replaced in courses by one with a sounder design.",
+                "Students should weigh the evidence on both sides for themselves.",
+                "Teachers should make it plain that the study has been discredited.",
+                "The study should be taught as a story and not as a part of science."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 37,
+          "to": 40,
+          "options": [
+            "suggested that its conclusions had been reached before the evidence was in.",
+            "stressed the part played by leaders in bringing cruelty about.",
+            "persuaded Zimbardo to bring his study to an early end.",
+            "placed some of the responsibility on a person's surroundings.",
+            "confirmed that people fall naturally into the roles they are given.",
+            "raised the possibility that the participants were not typical of young men in general."
+          ],
+          "items": [
+            { "q": 37, "text": "Zimbardo's evidence in the Abu Ghraib case", "answer": "D" },
+            { "q": 38, "text": "The work of Carnahan and McFarland", "answer": "F" },
+            { "q": 39, "text": "Le Texier's examination of the Stanford archive", "answer": "A" },
+            { "q": 40, "text": "Haslam and Reicher's account of their own prison", "answer": "B" }
+          ]
+        }
+      ]
+    }
+  ]
+}

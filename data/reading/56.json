@@ -1,0 +1,228 @@
+{
+  "id": 56,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The stepwells of western India",
+      "paras": [
+        "In the west of India the year's rain comes almost all at once. Gujarat and Rajasthan receive nearly the whole of their supply between June and September. Some of it sinks through the sandy soil and collects far below. The level of this underground store is never still: high when the rains end, it may be many metres lower by the following May. An ordinary well with a rope and a bucket copes badly with such changes. The builders of the region therefore dug, beside the shaft, a long sloping trench and laid a staircase in it, so that anyone could walk down to the water, however low it stood.",
+        "The oldest of these stepwells, or 'vavs' as they are called in Gujarat, date from the first centuries AD. [[6|They were cut into solid rock and had almost no ornament]]. Where the ground was soft, the task was harder, for the sides of a trench several storeys deep press inwards and will collapse if they are not held apart. Masons therefore set frames of stone pillars and beams across the stairs at intervals. In time these supports were given floors and roofs and grew into [[1|pavilions]], standing one above another, in which people could sit. By the eleventh century a piece of engineering had become a form of architecture.",
+        "The most splendid example is Rani ki Vav, 'the queen's stepwell', at Patan, which was then a royal capital. A text written in 1304 attributes it to Udayamati, the widow of King Bhima I. Seven levels of stairs lead down past hundreds of carved gods, dancers and attendants. Scholars describe the whole design as an inverted [[2|temple]]: instead of climbing towards a tower, the worshipper goes down, and what is found at the holiest point is not a statue but the water itself.",
+        "Its splendour did not last. The river nearby burst its banks, and little by little the great staircase was choked with [[3|silt]]. When British archaeologists came to Patan in the late nineteenth century, they could see little more than the mouth of the shaft and a few broken columns. Only in the twentieth century was the rest dug out, and then it became clear what the long burial had done. [[7|Shielded from wind, sun and thieves, most of the figures were as crisp as on the day they were finished]]. In 2014 the well was named a World Heritage Site.",
+        "Stepwells did not follow a single plan. Chand Baori, at Abhaneri in Rajasthan, is older than Rani ki Vav and has no long corridor. It is a vast square pit, narrowing as it goes down, and [[8|three of its sides are lined with some 3,500 narrow steps]]. They are arranged in short double flights running from ledge to ledge, and when the sun is low the shadows turn them into row upon row of [[4|triangles]]. On the fourth side are galleries and balconies that were probably used by the ruling family.",
+        "No one would have built on this scale merely to fill a jar. The air in the depths was several degrees cooler than at ground level, and in the hot season a stepwell was the most comfortable place for miles. Many stood on the roads that linked the ports of Gujarat with the cities of the north, and there [[5|caravans]] halted in the shade until the worst of the afternoon was over. For the villagers, the well was also a shrine, where offerings were left for a goddess. Above all it belonged to women. Fetching water was their work, and [[9|on the steps they could linger and talk among themselves without being watched, as they could in few other places]].",
+        "Women were also among those who paid for the wells. Giving water to the thirsty was held to be an act of religious merit, and [[10|the donors named in inscriptions include merchants as well as kings]], but queens, mothers and widows are strikingly common. The well at Adalaj, completed in about 1499, is an example. An inscription there names its builder as Rudabai, the wife of a local Hindu chief, although by then the country was ruled by a Muslim sultan, and the carving mixes Hindu symbols with the flowers and geometrical patterns of Islamic art. A popular story claims that the sultan finished the work in the hope of marrying Rudabai, and that she drowned herself in the well. [[11|Of this the inscription says nothing]].",
+        "The decline began under British rule. Officials were alarmed to see people washing and standing in the same water that they drank, and preferred pumps and pipes. [[12|Their fears were not groundless]]: the guinea worm, a painful parasite, spreads in exactly this way, and stepwells were still being closed for that reason in the late twentieth century, shortly before India was declared free of the disease. Electric pumps later lowered the level of the groundwater until many of the wells were dry, and towns began to use them as rubbish dumps.",
+        "In recent years opinion has turned. Volunteers have removed tonnes of waste, and some wells are again collecting the rains and supplying gardens and fields. [[13|Few specialists imagine that they could satisfy the thirst of a modern city]]. But in a region where the groundwater is still falling, a structure that shows everyone how much is left has something to teach."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 5,
+          "layout": "notes",
+          "title": "Stepwells and their design",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Construction",
+            "- stairs allowed people to reach the water at any season",
+            "- in soft ground, the sides of the trench had to be held up",
+            "- the supports later developed into {1} with room for people to rest",
+            "# Rani ki Vav, Patan",
+            "- a design compared to that of a {2} turned upside down",
+            "- after the river flooded, the staircase was gradually filled by {3}",
+            "# Chand Baori, Abhaneri",
+            "- a square pit; when the sun is low, its steps look like lines of {4}",
+            "# Other uses",
+            "- wells on roads to the northern cities gave shelter from the heat to {5}"
+          ],
+          "answers": { "1": ["pavilions"], "2": ["temple"], "3": ["silt"], "4": ["triangles"], "5": ["caravans"] }
+        },
+        {
+          "type": "tfng",
+          "from": 6,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 6, "text": "The earliest stepwells were richly decorated.", "answer": "FALSE" },
+            { "q": 7, "text": "Most of the sculptures at Rani ki Vav were in good condition when they were uncovered.", "answer": "TRUE" },
+            { "q": 8, "text": "Chand Baori has more steps than any other stepwell in India.", "answer": "NOT GIVEN" },
+            { "q": 9, "text": "Stepwells gave women a rare opportunity to speak to one another in private.", "answer": "TRUE" },
+            { "q": 10, "text": "The stepwells paid for by merchants were smaller than those built by kings.", "answer": "NOT GIVEN" },
+            { "q": 11, "text": "The inscription at Adalaj confirms a well-known story about Rudabai's death.", "answer": "FALSE" },
+            { "q": 12, "text": "The British had some reason to consider stepwells a risk to health.", "answer": "TRUE" },
+            { "q": 13, "text": "Most experts believe that restored stepwells could meet the water needs of today's cities.", "answer": "FALSE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Coral reefs under stress",
+      "paras": [
+        "A coral reef looks like rock but is the work of animals. The coral polyp, a tiny relative of the jellyfish, draws minerals from seawater and lays down a cup of limestone beneath itself, and over thousands of years countless cups build up into a reef. Within its tissues live microscopic algae, which receive shelter and make use of the animal's waste. In return they hand over most of the [[14|sugars]] that they produce from sunlight, and these supply the greater part of the coral's energy. Reefs cover well under one per cent of the sea floor, yet about a quarter of all marine species are thought to depend on them.",
+        "The first convincing account of how reefs develop came from Charles Darwin. A ring of coral in the middle of a deep ocean, known as an atoll, was a puzzle, since reef-building corals grow only near the surface. Darwin proposed that the ring had begun as a fringe along the shore of a [[19|volcanic island]]. As the land slowly sank, the coral grew upwards and stayed in the light, until nothing remained inside it but a lagoon. An attempt to test the idea by drilling at Funafuti in the 1890s went down more than 300 metres without reaching the bottom of the reef. In 1952 American scientists on the atoll of Enewetak succeeded. Their drills passed through over 1,200 metres of limestone, all of it formed in shallow water, and then struck [[15|basalt]]. Darwin had been right.",
+        "A structure that can outlast an island is nevertheless easily harmed. [[23|If the sea stays only a degree or so above its normal summer maximum for several weeks]], the algae begin to give off harmful forms of oxygen, and the coral drives them out. As it is they that provide most of its colour, the tissue becomes transparent and the white [[16|skeleton]] shows through. A bleached coral is not dead, but it is starving. Should the water cool in time, the few algae that remain can multiply and the colony may recover. Should it not, the coral dies and seaweed soon covers what is left.",
+        "Local bleaching had been reported for decades before 1998, when for the first time it was recorded in every tropical ocean in a single year. Further global events followed in 2010 and 2014–17, and in the one that began in 2023 more than four fifths of the world's reef area was exposed to dangerous heat. The shrinking interval is as alarming as the heat. [[24|Even fast-growing corals need about ten years to re-establish themselves, and many reefs are no longer allowed that long]].",
+        "The gas chiefly responsible for the warming does a second kind of damage. About a quarter of the carbon dioxide released by human activity is absorbed by the ocean, where it forms a weak acid. The reactions that follow use up [[20|carbonate ions]], the very material from which corals make their limestone. Reefs in more acid water grow slowly and break easily.",
+        "Other dangers are closer at hand. The crown-of-thorns starfish climbs on to a coral, pushes its stomach out through its mouth and digests the living tissue. In some years it appears in millions. A study of the Great Barrier Reef found that coral cover had halved between 1985 and 2012, and blamed starfish for about two fifths of the loss. One explanation for these outbreaks is that [[17|fertiliser]] washed off the land by heavy rain feeds the plankton on which the young starfish live. Divers used to have to inject each animal many times with an acidic chemical; now a single injection of [[21|bile salts]] is enough.",
+        "Reefs also suffer from what is taken away. Parrotfish and other grazers keep down the seaweed that competes with coral for space. In much of the Caribbean such fish were caught in huge numbers, and by the 1980s the grazing was being done mainly by long-spined [[18|urchins]]. In 1983 a disease appeared that killed more than nine tenths of them, and on many reefs seaweed took over from coral.",
+        "Can the damage be repaired? The commonest method is a kind of gardening. Fragments of coral are grown on ropes or frames in underwater nurseries and then fixed to the reef; on average, some two thirds of them survive, at least in the short term. Others hope to improve the corals themselves. Ruth Gates in Hawaii and Madeleine van Oppen in Australia argued that evolution could be given a helping hand. In one Australian project, [[25|algae were kept in warm water in the laboratory for four years, and coral larvae given some of them stood up to heat better than others]].",
+        "Even sound has been tried. A healthy reef crackles with the noise of shrimps and fish, while a dying one falls quiet. On the Great Barrier Reef, researchers played recordings of a healthy reef beside heaps of [[22|coral rubble]] for six weeks, and twice as many fish settled there as at places left silent. Whether the coral itself would gain was not something so short a trial could show.",
+        "The difficulty is one of scale. The world's reefs extend over hundreds of thousands of square kilometres, whereas [[26|the typical restoration project would fit inside a football pitch]], and corals planted with great care can bleach in the next hot summer. Those who do this work seldom claim that it could take the place of cutting emissions. They hope to keep enough reefs alive for such cuts to be worth making."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 14,
+          "to": 18,
+          "layout": "summary",
+          "title": "How reefs live and why they decline",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Corals offer shelter to algae, and live largely on the {14} that these make for them. Reefs can last for immense periods: at Enewetak, drills had to go through more than a kilometre of limestone before they met the {15} on which the coral had first grown.",
+            "Today reefs are threatened in several ways. In unusually warm seas corals lose their algae and turn white, because the {16} can then be seen through the tissue. Starfish destroy large areas of living coral, and their numbers may rise when rain carries {17} from farms into the sea. In the Caribbean, where too many fish had been caught, a disease of the {18}, which had been doing most of the grazing, left nothing to hold back the seaweed."
+          ],
+          "answers": { "14": ["sugars"], "15": ["basalt"], "16": ["skeleton"], "17": ["fertiliser", "fertilizer"], "18": ["urchins"] }
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 22,
+          "layout": "sentences",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "According to Darwin, an atoll is what can still be seen after a {19} has disappeared beneath the sea.",
+            "Because of chemical changes in the ocean, corals find fewer of the {20} they need for building.",
+            "Crown-of-thorns starfish can now be killed with just one dose of {21}.",
+            "In one experiment, recorded noises were used to attract fish to piles of {22}."
+          ],
+          "answers": { "19": ["volcanic island", "island"], "20": ["carbonate ions"], "21": ["bile salts"], "22": ["coral rubble", "rubble"] }
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO of the following statements are made about coral bleaching?",
+          "options": [
+            "It was unknown to scientists until 1998.",
+            "It can result from a small but lasting rise in temperature.",
+            "It occurs when algae die inside the coral and lose their colour.",
+            "It leaves a coral with no chance of recovery.",
+            "It now happens too often for some reefs to grow back."
+          ],
+          "answer": ["B", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following points are made about attempts to help reefs?",
+          "options": [
+            "Algae raised in warm conditions made young corals more resistant to heat.",
+            "Most of the coral fragments that are planted out soon die.",
+            "Playing sounds to a reef has been shown to make its corals healthier.",
+            "The area treated by most projects is very small.",
+            "Those involved see their work as an alternative to reducing emissions."
+          ],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "What is wrong with a perfect fake?",
+      "paras": [
+        "In 1937 Abraham Bredius, [[27|then in his eighties and the most respected judge of Dutch painting alive]], told the readers of an English journal of a wonderful discovery. An unknown picture of Christ at supper had come to light: 'the masterpiece of Johannes Vermeer of Delft'. A Rotterdam museum acquired it for 520,000 guilders, and crowds came to see it. The painting was in fact less than two years old. Its author was Han van Meegeren, a Dutch artist whose own pictures the critics had long ceased to take seriously.",
+        "The truth emerged by accident. In 1945 a 'Vermeer' in the collection of the Nazi leader Hermann Göring was traced back to van Meegeren, who was arrested for selling a national treasure to the enemy. His defence was that he had painted it himself, and to prove it he produced another 'Vermeer' under the eyes of witnesses. In 1947 he was convicted of nothing worse than forgery and fraud, and by then many of his countrymen thought of him as the clever fellow who had fooled Göring. [[28|It is a flattering legend and he had no right to it]]. The people he had fooled first were the Dutch, and he had grown rich by it.",
+        "Van Meegeren's colours were mixed with a synthetic resin and the canvas was baked, so that new paint became as hard as old, and it was this resin, a product of the twentieth century, that the court's experts detected. [[29|Today hardly anyone needs a laboratory to see what is wrong]]. The heavy eyelids and hollow cheeks belong to the cinema of the 1930s, not to seventeenth-century Delft. How could Bredius have missed it? Because [[37|the style of one's own time is invisible, like an accent that everyone around one shares]]. A forger paints the Vermeer that his contemporaries would like to find, and only when their taste has passed does it show.",
+        "All this leaves an awkward question. Not a brushstroke of the picture altered on the day van Meegeren confessed. If it had moved visitors before, why not afterwards? Perhaps they had been admiring a famous name all along. [[30|There is some truth in this charge of snobbery, and the art world would do well to admit it]]. But it does not follow that nothing was lost when the name was removed.",
+        "The philosopher Alfred Lessing addressed the problem in an essay of 1965. [[31|He conceded that, simply as something to look at, the picture is as beautiful as it ever was]]. What it lacks, he argued, is [[32|originality]]. Vermeer's greatness lies not only in how his canvases look but in his having painted in that way at that moment, when nobody had done so before; three centuries later, anyone with enough skill could do the same. This is sound as far as it goes. Yet [[33|art students have always copied old masters, and no one feels cheated by the results]], which are no more original than van Meegeren's.",
+        "Nelson Goodman, writing in 1968, came at the matter from another side. Suppose that I can see no difference between a genuine picture and a fake. [[34|To be told that there is one, he said, gives me a reason to look harder]], and so trains my eye. What happened to Vermeer bears him out. While the forgeries were accepted, each made the next easier to believe; [[35|once they had been taken away, what the remaining pictures had in common stood out plainly]]. Against a fake that no eye could ever learn to detect, however, the argument is a good deal weaker.",
+        "The most persuasive answer, to my mind, is that of Denis Dutton. Every work of art, he held, is the end of a performance: somebody has done something against certain difficulties, and what we admire is that achievement. [[36|Imagine a pianist whose dazzling speed on a recording turns out to have been added by an engineer]]. The sounds are what they were, but our applause dies away. Van Meegeren, too, achieved something: he worked out how to harden paint and how to please Bredius. These were not the feats that the public was asked to applaud.",
+        "It is sometimes objected that the horror of fakes is a modern Western prejudice. In China, copying the masters was for centuries an honoured form of study, and in Europe Rubens sold pictures that his assistants had largely painted. The facts are correct but the conclusion is not. [[38|A pupil's copy was normally offered as a copy]]; Rubens could tell a client in writing which works were by his own hand and which were not; and Chinese collectors took endless trouble to identify false attributions. Such traditions did not confuse homage with lying.",
+        "Cynics reply that only money is at stake. Certainly a change of label can destroy almost the whole of a picture's price, but not without reason. [[39|Buyers had paid for what they supposed someone to have done, and it is because he had not done it that the sum becomes absurd]]. The visitor who stood before the picture in Rotterdam had bought nothing, yet was deceived in the same way.",
+        "A fake, then, cheats us about an achievement and not merely about a price. That is no reason to burn it. [[40|Hung under its maker's true name, with its story told beside it]], a van Meegeren has a good deal to teach about the 1930s, about experts and about our own eyes. It is then no longer a fake, only a poor painting with an interesting past."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 30,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "Bredius would have been harder to deceive if he had been a younger man.", "answer": "NOT GIVEN" },
+            { "q": 28, "text": "Van Meegeren deserved his reputation as the man who tricked Göring.", "answer": "NO" },
+            { "q": 29, "text": "Without scientific tests, people today would still take van Meegeren's picture for a Vermeer.", "answer": "NO" },
+            { "q": 30, "text": "It is partly true that people admire pictures because of the names attached to them.", "answer": "YES" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 36,
+          "layout": "summary",
+          "title": "Three philosophers on forgery",
+          "options": ["scarcity", "incentive", "novelty", "diversity", "virtuosity", "restorations", "attractiveness", "unity", "imitations", "obstacle"],
+          "rows": [
+            "Alfred Lessing accepted that van Meegeren's picture had lost none of its {31} when the truth came out. Its fault was a lack of {32}, since Vermeer's way of painting belonged to a particular moment. The writer points out, however, that nobody objects to the {33} made by those learning to paint.",
+            "For Nelson Goodman, the knowledge that two pictures differ acts as an {34} to examine them more closely. The case of Vermeer supports him, because the {35} of the genuine works became obvious when the false ones were removed. Denis Dutton compares a forgery to a musical recording in which the {36} of the player proves to be the work of somebody else."
+          ],
+          "answers": { "31": "G", "32": "C", "33": "I", "34": "B", "35": "H", "36": "E" }
+        },
+        {
+          "type": "mcq",
+          "from": 37,
+          "to": 40,
+          "items": [
+            {
+              "q": 37,
+              "stem": "According to the writer, why did Bredius fail to recognise the painting as a forgery?",
+              "options": [
+                "He was unaware that a synthetic resin could be used in paint.",
+                "He could not see that it reflected the taste of his own day.",
+                "He had a high opinion of van Meegeren's other pictures.",
+                "He was influenced by the enthusiasm of the crowds in Rotterdam."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 38,
+              "stem": "What does the writer conclude from the examples of China and Rubens?",
+              "options": [
+                "The dislike of fakes is found only in the modern West.",
+                "Collectors in the past did not mind who had made a work.",
+                "The assistants of great painters have been unjustly forgotten.",
+                "Copying was accepted where there was no intention to mislead."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 39,
+              "stem": "What point does the writer make about money in the ninth paragraph?",
+              "options": [
+                "The fall in the price of an exposed fake is usually exaggerated.",
+                "Those who buy pictures care more about profit than about art.",
+                "The financial loss is the result of a more basic deception.",
+                "People who only look at a fake have less to complain of than its buyer."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 40,
+              "stem": "What does the writer suggest should be done with van Meegeren's forgeries?",
+              "options": [
+                "They should be shown to the public as what they really are.",
+                "They should be destroyed so that they can deceive no one else.",
+                "They should be kept for the training of experts alone.",
+                "They should be valued as highly as other paintings of the 1930s."
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

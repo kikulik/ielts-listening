@@ -1,0 +1,215 @@
+{
+  "id": 58,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Glass: the long road to a clear window",
+      "paras": [
+        "Nature was making glass long before people were. When lava cools too quickly for crystals to form, the result is obsidian, a dark volcanic glass. Stone Age communities chipped it into knives and arrowheads, and [[7|pieces have been dug up hundreds of kilometres from the volcanoes that produced them]]. Making glass is another matter. Pure sand melts only at about 1,700°C, far beyond the reach of any ancient furnace, and the craft became possible only when it was noticed that natural soda, or the ashes of certain plants, allowed sand to melt at a much lower heat.",
+        "The Roman writer Pliny tells of merchants who landed on a beach, propped their cooking pots on blocks of soda from their cargo, and saw a strange liquid run from the fire. A cooking fire, however, is hardly hot enough. The oldest manufactured glass in fact comes from Mesopotamia, and dates from about 2500 BC. Vessels were still unknown. What archaeologists find is almost entirely [[1|beads]], often coloured in imitation of precious stones.",
+        "Hollow objects came about a thousand years later, and the finest were made in Egypt. A craftsman shaped a core of clay and sand around the end of a metal [[2|rod]] and covered it with molten glass. Threads of other colours were wound round the outside. Once everything had cooled, the metal was withdrawn and the core scraped out. The little bottles made in this way held perfumes and oils.",
+        "What turned glass from a luxury into an everyday material was the discovery, on the eastern shore of the Mediterranean in the first century BC, that it could be blown. Waste from a workshop in Jerusalem shows how this began: [[8|the first blowers used tubes that were themselves made of glass, and the iron pipe was a later improvement]]. A vessel that had taken hours could now be finished in minutes, and when the bubble was blown inside [[3|moulds]], the same shape and decoration could be produced again and again. In Rome, according to the geographer Strabo, a cup cost one copper coin.",
+        "The Romans were also the first to put glass in their windows. Their early panes were cast as slabs, thick and greenish, which let in some daylight but gave no view. Some have been found in private houses, but they were wanted above all for public [[4|baths]], since they kept the heat in.",
+        "By the thirteenth century the best glass in Europe came from Venice. In 1291 the city ordered its glassmakers to move their furnaces to the island of Murano. The reason given was the danger of fire, but an island also made it easier to guard the secrets of the trade. A glassmaker who left without permission risked a fine or a term as a rower in the galleys. [[9|A good many went nevertheless, and set up furnaces elsewhere in Europe]]. Murano's great achievement came in the fifteenth century. Ordinary glass has a green or brown tint, caused by traces of iron in the sand. By purifying their ash and adding a little [[5|manganese]], the island's makers obtained a glass so free of colour that they named it cristallo, after rock crystal. [[10|It was admired, and before long imitated, in every part of the continent]].",
+        "The next advance was made in England in the 1670s, when George Ravenscroft, a London merchant, set out to produce a rival to cristallo. In his first vessels the glass soon turned cloudy and filled with tiny [[6|cracks]]. He overcame the fault by including oxide of lead in the mixture. The new glass was heavy, sparkled when it was cut, and rang like a bell when struck.",
+        "For centuries window panes, too, began as a bubble. In the crown method the bubble was opened and spun until it flew out into a disc. The panes were cut from this, and [[11|the thick 'bull's-eye' left in the middle, now prized for its old-world charm, was then sold off for less than the rest]]. In the cylinder method a long bubble was slit down one side and unrolled. Neither could supply very large mirrors. From 1688 these were made in France by pouring the glass on to a metal table, rolling it out, and then grinding and polishing both faces.",
+        "The crown method is also behind a stubborn myth. The panes of old houses are often thicker at the bottom, and guides like to explain that glass is really a liquid, slowly sinking. Calculations show that at ordinary temperatures any such movement would take many millions of years to become visible. [[12|The panes were uneven from the day they were cut, and the men who fitted them generally put the heavier edge at the foot]].",
+        "A sheet that was both flat and cheap had to wait for Alastair Pilkington, an engineer with a glass firm in the north of England which happened to share his name. In 1952 he had the idea of letting a ribbon of molten glass float on a bath of molten tin. The surface of a liquid metal is perfectly level, so the glass would come off with two smooth faces and need no polishing. The trials took seven years and millions of pounds before the process was announced in 1959, and it was several more years before it earned a profit. [[13|The company then sold licences to its rivals around the world]]. Nearly all the flat glass now made is float glass."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "table",
+          "title": "Early advances in glassmaking",
+          "limit": "ONE WORD ONLY",
+          "table": [
+            ["Place and time", "Method", "Result or use"],
+            ["Mesopotamia, c. 2500 BC", "sand melted with soda or ash", "what archaeologists find: mostly {1}, meant to look like stones"],
+            ["Egypt, c. 1500 BC", "molten glass laid over a clay core that was held on a {2}", "small bottles for costly liquids"],
+            ["Eastern Mediterranean, 1st century BC", "glass blown through a tube", "thanks to {3}, many vessels of the same shape could be made"],
+            ["Roman empire", "slabs cast for windows", "most in demand for {4}, where it was important not to lose heat"],
+            ["Venice, 15th century", "cleaner ash, together with a small quantity of {5}", "cristallo, a glass without colour"],
+            ["England, 1670s", "lead oxide used by Ravenscroft", "no more of the {6} that had spoilt his first vessels"]
+          ],
+          "answers": { "1": ["beads"], "2": ["rod"], "3": ["moulds", "molds"], "4": ["baths"], "5": ["manganese"], "6": ["cracks"] }
+        },
+        {
+          "type": "tfng",
+          "from": 7,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 7, "text": "In the Stone Age, obsidian was carried far from the places where it had formed.", "answer": "TRUE" },
+            { "q": 8, "text": "Iron pipes were used in the earliest attempts at blowing glass.", "answer": "FALSE" },
+            { "q": 9, "text": "Some glassmakers left Venice in spite of the rules against doing so.", "answer": "TRUE" },
+            { "q": 10, "text": "Cristallo was more expensive than any other glass of its time.", "answer": "NOT GIVEN" },
+            { "q": 11, "text": "The centre of a disc of crown glass used to cost less than the other parts.", "answer": "TRUE" },
+            { "q": 12, "text": "The panes in old houses have changed their shape since they were put in.", "answer": "FALSE" },
+            { "q": 13, "text": "Pilkington's firm earned more from licences than from selling its own float glass.", "answer": "NOT GIVEN" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "Slime moulds: clever without a brain",
+      "letters": true,
+      "paras": [
+        "On a damp log in a shady wood there may sometimes be seen a bright yellow film, crossed by branching veins. If it is watched for a few hours, it moves. This is Physarum polycephalum, a slime mould, and for all its size, which can exceed that of a dinner plate, it is a single cell containing a vast number of nuclei. It is neither an animal nor a plant. Nor, despite its name, is it a mould: biologists used to place it among the fungi because it reproduces by means of [[19|spores]], but its nearest relatives are the amoebae. It lives on bacteria and decaying matter, and it has no brain and no nerves. Yet scientists who study decisions have made it a favourite subject.",
+        "Its fame began with a maze. In 2000 the Japanese researcher Toshiyuki Nakagaki and his colleagues placed pieces of Physarum throughout a small labyrinth. They grew and merged until one organism occupied every corridor. Food was then set down at two points. Over the following hours the slime mould withdrew from the dead ends, and next from the longer ways round, until little was left of it but one thick tube, lying along the shortest path between the two meals. [[24|Such behaviour, the team wrote, implied that even the material of a cell could display 'a primitive intelligence']].",
+        "Ten years later a group led by Atsushi Tero set it a harder problem. On a dish representing the region around Tokyo they arranged oat flakes in the positions of 36 towns, with the slime mould at the capital. The real railway has to avoid [[20|mountains]], so these were represented by patches of illumination, which Physarum dislikes. Within about a day it had linked the towns in a network that compared well with the actual one in length, efficiency and ability to survive a break in the line. From the rule the organism seemed to follow, by which busy tubes thicken and idle ones vanish, the group built a mathematical model, and [[15|they suggested that it could help in the design of other systems without central control, such as networks of wireless sensors]]. In Bristol, Andrew Adamatzky has since let slime moulds loose on maps of more than a dozen countries, and compared the results with their motorways.",
+        "Finding food is one thing, and choosing it wisely another. Audrey Dussutour, who works in Toulouse, [[23|offered Physarum a ring of eleven foods, each with a different proportion of protein to carbohydrate. The organism grew over several at once, covering just enough of each to obtain the mixture on which, as earlier trials had shown, it grew best]]. Many people do worse.",
+        "It can also keep a record of where it has been. As it crawls, Physarum leaves behind it a trail of transparent slime. In 2012 Chris Reid, then at the University of Sydney, placed a U-shaped barrier between the organism and a supply of sugar. Of the slime moulds tested on a clean surface, 96 per cent found their way round it in the time allowed. When the whole surface had been coated with slime beforehand, only a third succeeded. [[25|The trail, Reid concluded, tells the organism which ground it has already explored]]: it is a memory, but one kept outside the body.",
+        "Other experiments concern time and experience. In 2008 Tetsu Saigusa and his colleagues exposed slime moulds to three spells of cold, dry air at regular intervals. Each time they slowed down, and when the next spell was due many of them slowed down again, although no cold air came. In 2016 Dussutour's group showed that Physarum could get used to things. To reach its food, it had to cross a [[21|bridge]] containing quinine or caffeine, which are bitter but, in such amounts, harmless. At first it crossed slowly; after five days it crossed as if nothing were there. [[17|Two days without the substance were enough to bring its caution back]]. Stranger still, [[26|when a slime mould that had grown used to salt was allowed to fuse for three hours with one that had not, the second ignored salt as well]].",
+        "How is this done with no one in charge? The answer appears to lie in the liquid inside. The tubes contract in slow waves, pushing their contents back and forth roughly every two minutes. [[14|Where part of the organism touches something attractive, it pulses faster, and a chemical is released that softens the]] [[22|walls]] of the nearby tubes. These widen, more liquid flows through them, and the whole body is gradually drawn that way, while the parts that found nothing are starved and shrink. No part compares the choices; the comparison is simply the result of many small regions pulling against each other.",
+        "[[16|Whether any of this deserves to be called intelligence is disputed. Some biologists hold that the word loses its meaning if it is applied to a creature without a nervous system]]; others reply that learning and choice must have begun somewhere. The slime mould, meanwhile, goes on being useful. [[18|In 2020 astronomers in California borrowed the rules of its growth for a computer program, gave it the positions of 37,000 galaxies in place of oat flakes]], and let it trace the threads of thin gas that are believed to join them. Observations by the Hubble telescope suggested that it had placed them correctly."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "reuse": true,
+          "items": [
+            { "q": 14, "text": "an account of what takes place inside the organism when it comes across food", "answer": "G" },
+            { "q": 15, "text": "a type of technology that might be improved by imitating the organism", "answer": "C" },
+            { "q": 16, "text": "a disagreement about whether a particular term is appropriate", "answer": "H" },
+            { "q": 17, "text": "a mention of how long it takes for something learnt to be lost", "answer": "F" },
+            { "q": 18, "text": "an example of the organism's behaviour being used to study something immensely larger", "answer": "H" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 22,
+          "layout": "summary",
+          "title": "Studying Physarum",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Because it produces {19}, biologists once took Physarum polycephalum for one of the fungi, but it is now known to be a giant single cell related to the amoebae. In the Tokyo experiment, bright areas on the dish took the place of the {20} that a railway has to go round, and the organism kept away from them. Later work showed that it could learn to put up with an unpleasant taste: a {21} treated with bitter quinine or caffeine was the only way to its meal, and within days it no longer hesitated.",
+            "Its choices seem to depend on the movement of liquid. Contact with food releases a chemical which makes the {22} of its tubes less stiff, so that a greater volume can pass in that direction."
+          ],
+          "answers": { "19": ["spores"], "20": ["mountains"], "21": ["bridge"], "22": ["walls"] }
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 23,
+          "to": 26,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 23–26) and the list of researchers below. Match each statement with the correct researcher, A–D.",
+          "boxTitle": "List of Researchers",
+          "options": ["Toshiyuki Nakagaki", "Andrew Adamatzky", "Audrey Dussutour", "Chris Reid"],
+          "items": [
+            { "q": 23, "text": "This researcher showed that the organism can combine foods to give itself a suitable diet.", "answer": "C" },
+            {
+              "q": 24,
+              "text": "This researcher took part in a study which claimed that the organism had a simple form of intelligence.",
+              "answer": "A"
+            },
+            { "q": 25, "text": "This researcher found that the organism makes use of something it leaves behind.", "answer": "D" },
+            { "q": 26, "text": "This researcher's group found that one individual can acquire a habit from another.", "answer": "C" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Does brainstorming work?",
+      "paras": [
+        "Few habits of working life are as secure as the brainstorm. A whiteboard is wiped clean, and eight people round a table call out whatever comes into their heads. Yet psychologists have reported for more than sixty years that the method, as usually practised, does not do what it was invented to do. [[27|Offices are full of customs that nobody has tested. This one has been tested again and again, has failed, and has flourished all the same, and I can think of very few others of which that is true]].",
+        "Its inventor was Alex Osborn, a partner in a New York advertising agency, who described it in his book 'Applied Imagination' in 1953. He laid down four rules: do not criticise; welcome wild ideas; go for quantity; and build on what others have said. In a group that kept to them, he later claimed, the average person would think of twice as many ideas as when working alone. Business believed him. [[32|What has been forgotten is that Osborn never meant the group to do everything. He offered it as an addition to private thought, which was to come first]].",
+        "The first serious test was made at Yale in 1958 by Donald Taylor, Paul Berry and Clifford Block. Some of their volunteers brainstormed in groups of four. Others followed the same rules alone, and their lists were afterwards pooled, four at a time, with repeated ideas counted once. The pooled lists contained nearly twice as many different ideas as those of the real groups. Osborn's figure was about right, but it was the wrong way round. [[28|Nor was this a freak result: when the research was reviewed three decades later, the real groups had come off worse in 18 of 22 experiments, and had not clearly won in any]].",
+        "Why should this be? In 1987 Michael Diehl and Wolfgang Stroebe examined three suspects. People in a group may [[36|keep quiet because they are afraid of looking foolish]]. They may [[37|sit back and let the others do the work]]. Or they may simply get in each other's way, because only one person can speak at a time. To test the last, the researchers put volunteers in rooms of their own, where [[33|a set of lights showed when somebody else was talking. Those who had to wait until the lights went out produced about half as many ideas as those free to ignore them, even when they could not hear a word of what was being said]]. This third suspect, they concluded, was the chief offender.",
+        "The people who take part notice none of this. Asked afterwards, members of groups are more pleased with their performance than those who really worked alone. It is not hard to see why. In company there are few embarrassing silences, and other people's suggestions are easily remembered as one's own. [[29|A manager who judges a session by how cheerful everyone looked at the end of it is therefore reading the wrong instrument]].",
+        "Even Osborn's first rule has come under suspicion. In a study published in 2004, Charlan Nemeth and her colleagues asked groups in the United States and France how traffic congestion might be reduced. Some were given the usual ban on criticism, while [[38|others were told that they should debate, and even attack, each other's proposals]]. Counting ideas that came both during the session and after it, the second kind did rather better. The gap was not large, and [[30|the participants were volunteers, not colleagues with jobs to protect]]. Still, a rule that was supposed to be essential turned out to be unnecessary.",
+        "The defence of brainstorming has come from those who study firms. In 1996 Robert Sutton and Andrew Hargadon described their long observation of IDEO, a design company in California. Its sessions, they argued, did more than produce ideas: they spread knowledge of past solutions, gave designers varied work, let the able win the respect of their colleagues, and impressed clients. No doubt all this is so. But [[34|it changes the question. A practice sold as the best way of having ideas is now excused on the ground that it is good for the firm in other ways]]. [[31|And those other benefits hardly depend on it: any meeting at which talented people show each other what they are doing would supply most of them]].",
+        "If waiting is the main trouble, it can be abolished. When group members type their ideas into linked computers, [[39|all can contribute at the same moment and nobody has to queue]]. This helps, above all in large groups, although it is still argued whether they beat the same number of people working separately. A humbler method needs only paper. In an experiment by Paul Paulus and Huei-Chuan Yang, published in 2000, members of a group of four wrote down their ideas and passed them round without speaking. They did better than people whose ideas were never shared, which suggests that the ideas of others are a real stimulus.",
+        "The sensible course is close to what Osborn himself advised. Let people think alone, on paper, before they meet. [[40|Then bring them together for what a group does well, which is to compare, to argue, to choose the few proposals worth keeping and to build on them]]. I do not expect the advice to be popular. The solitary half hour gives nobody an audience, and [[35|it leaves each of us looking at a sheet of paper that shows exactly how little we have thought of. The old way spares us that, and I suspect that this, more than any belief in the results, is what keeps the whiteboard on the wall]]."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 27,
+          "to": 31,
+          "mode": "YES",
+          "items": [
+            { "q": 27, "text": "It is unusual for a practice to survive after so much evidence against it.", "answer": "YES" },
+            { "q": 28, "text": "Later researchers have found it difficult to obtain the same result as the Yale study.", "answer": "NO" },
+            { "q": 29, "text": "The mood of the participants is a poor guide to the success of a session.", "answer": "YES" },
+            { "q": 30, "text": "The volunteers in Nemeth's study found it hard to criticise people they did not know.", "answer": "NOT GIVEN" },
+            { "q": 31, "text": "Most of the advantages observed at IDEO could only have been produced by brainstorming.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "mcq",
+          "from": 32,
+          "to": 35,
+          "items": [
+            {
+              "q": 32,
+              "stem": "What point does the writer make about Osborn in the second paragraph?",
+              "options": [
+                "He was unwilling to let people outside advertising use his method.",
+                "He later withdrew the claim he had made about the output of groups.",
+                "His four rules were too complicated for most businesses to follow.",
+                "His followers have ignored an important part of what he recommended."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 33,
+              "stem": "What did the experiment with lights show?",
+              "options": [
+                "People produce fewer ideas when they are distracted by what others say.",
+                "Having to wait for a turn is enough in itself to reduce the number of ideas.",
+                "People work less hard when they know that others share the task.",
+                "Working in separate rooms removes the fear of being judged."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 34,
+              "stem": "What is the writer's main criticism of the argument based on IDEO?",
+              "options": [
+                "It defends brainstorming on different grounds from those on which it was promoted.",
+                "It relies on what the company's own clients said about the sessions.",
+                "It describes a firm whose designers were more talented than most.",
+                "It exaggerates how much knowledge was passed on in the sessions."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 35,
+              "stem": "In the final paragraph, the writer suggests that traditional brainstorming survives because",
+              "options": [
+                "managers remain convinced that it gives the best results.",
+                "working alone takes up more time than most firms can spare.",
+                "it protects people from seeing how few ideas they have had.",
+                "Osborn's advice on how to improve it was never clear."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "summary",
+          "title": "What goes wrong in groups, and what can be done",
+          "options": ["expertise", "selection", "anxiety", "secrecy", "effort", "disagreement", "invention", "delay", "reward"],
+          "rows": [
+            "Diehl and Stroebe considered several reasons for the poor results of groups. Some members say little out of {36} about how they will appear, and some leave the {37} to their colleagues, but the greatest problem is that people must take turns.",
+            "Various changes have been tried. Nemeth's work indicates that groups do at least as well when {38} is encouraged. Linked computers get rid of the {39} from which spoken sessions suffer. The writer's own advice is that ideas should first be sought in private, and that the group should then be used for their {40} and further development."
+          ],
+          "answers": { "36": "C", "37": "E", "38": "F", "39": "H", "40": "B" }
+        }
+      ]
+    }
+  ]
+}

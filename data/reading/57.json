@@ -1,0 +1,236 @@
+{
+  "id": 57,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Maria Sibylla Merian, painter of metamorphosis",
+      "paras": [
+        "In the summer of 1699 two women boarded a ship in Amsterdam that was bound for Suriname, a Dutch colony on the north-east coast of South America. One was Maria Sibylla Merian, who was fifty-two; the other was her younger daughter, Dorothea. Officials, soldiers and planters made the crossing regularly, but these two were going neither to govern the place nor to grow rich there. They were going to look at insects.",
+        "Merian had been born in Frankfurt in 1647 into a family of engravers and publishers. [[1|Her father died when she was three, and it was her stepfather, the flower painter Jacob Marrel, who taught her to draw]] and to handle colour. At thirteen she was keeping silkworms and noting down each change that they went through. Before long she was gathering every other kind of caterpillar that she could find, to see what it would become.",
+        "Nobody had asked her to do so, and the subject was hardly respectable. Many people still believed, as the ancient Greeks had, that insects arose of their own accord from mud, dew or decaying matter. In 1668 the Italian physician Francesco Redi published experiments showing that the maggots in rotten meat came from the eggs of flies. [[2|Merian had by then been making observations of her own for some eight years]].",
+        "In 1665 she married a painter, Johann Graff, and five years later they settled in Nuremberg, his home city. There she gave drawing lessons to the unmarried daughters of wealthy families, and [[3|the gardens of their parents, which were opened to her, supplied many of the caterpillars that she needed]]. She also issued three sets of flower engravings, intended for readers to copy in their own [[6|embroidery]]. In 1679 came the first part of her book on caterpillars, with fifty plates. Earlier naturalists had set out insects in rows, like coins in a cabinet. Merian put every stage of a creature's life on a single page, from egg to adult, arranged around the plant on which it fed. The commentary was written not in Latin but in [[7|German]], and [[4|a second part followed four years later]].",
+        "In 1685 Merian left her husband and joined the Labadists, a strict Protestant community living in a castle in Friesland, in the north of the Netherlands. [[5|Graff followed, hoping to win her back, but he was turned away]]. When the community began to break up she moved to Amsterdam, where her daughters helped her to earn a living from painting. The city was full of rich collectors, and she was invited to admire their cabinets of butterflies from the East and West Indies. The specimens were splendid, but they were also dead, and nothing about them revealed their [[8|origin]] or the way in which they had developed. She resolved to go and see for herself.",
+        "The city gave its permission, but most of the expense was hers. She sold 255 of her pictures, made her [[9|will]] and sailed. Suriname lived by sugar, and the planters laughed at a visitor who took an interest in anything else. Merian, for her part, was shocked by the way in which they treated the people they had enslaved, and said so in print. It was to those people, and to the Indigenous inhabitants, that she owed much of what she learnt. They brought her insects, told her what the plants were used for and, where thorns made the forest impassable, went ahead with [[10|axes]] to open a path.",
+        "The heat was hard to bear, and the work could not wait, since a caterpillar loses its colours soon after death. Merian therefore painted such creatures on the spot. Butterflies could be pressed and carried home, and other animals were put into [[11|brandy]]. She had meant to stay longer, but in 1701 a severe illness, possibly malaria, forced her to return.",
+        "Her great work, 'Metamorphosis Insectorum Surinamensium', appeared in Amsterdam in 1705, with sixty large plates and a text in Dutch or Latin. The engravers had to be paid long before any copies were sold, and some of the money was raised from [[12|subscribers]]. Caterpillars, moths, lizards and spiders were shown at life size among the leaves and fruits where she had found them, eating and being eaten. When she died in 1717, Peter the Great of Russia had just arranged to buy a large number of her paintings, and Linnaeus later relied on her plates in naming tropical species.",
+        "In the nineteenth century, however, her reputation fell. Later editions of her books had been enlarged with pictures that were not hers, and she was blamed for the errors in them. Naturalists also mocked one of her own plates, in which a huge hairy spider devours a hummingbird. In 1863 Henry Walter Bates reported from the Amazon that he had come upon just such a spider with two [[13|finches]] caught in its broken web, one of them still alive beneath it. Merian had been fairly represented after all. By the 1990s her portrait was on a German banknote, and she is now counted among the first to have studied living things together with their surroundings."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 5,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "It was Merian's father who gave her lessons in art.", "answer": "FALSE" },
+            { "q": 2, "text": "Merian began to study insects as a result of reading Redi's work.", "answer": "FALSE" },
+            { "q": 3, "text": "Merian's work as a teacher helped her to obtain insects.", "answer": "TRUE" },
+            { "q": 4, "text": "The first part of the caterpillar book sold better than the second.", "answer": "NOT GIVEN" },
+            { "q": 5, "text": "Merian's husband made an attempt to save their marriage.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 6,
+          "to": 13,
+          "layout": "notes",
+          "title": "The work of Maria Sibylla Merian",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Nuremberg",
+            "- published engravings of flowers as patterns for {6}",
+            "- book on caterpillars (1679): each insect's whole life in one picture; explanations given in {7}",
+            "# Amsterdam",
+            "- found that collectors' butterflies told her nothing of their {8} or growth",
+            "- before leaving for Suriname, sold paintings and prepared a {9}",
+            "# Suriname, 1699–1701",
+            "- local people cleared a way for her using {10}",
+            "- some animals were kept in {11} for the journey back to Europe",
+            "# The Suriname book, 1705",
+            "- costs partly met by {12}",
+            "# Later reputation",
+            "- a picture of a spider and its prey was ridiculed",
+            "- Bates supported her: he had seen a similar spider that had attacked {13}"
+          ],
+          "answers": {
+            "6": ["embroidery"],
+            "7": ["German"],
+            "8": ["origin"],
+            "9": ["will"],
+            "10": ["axes"],
+            "11": ["brandy"],
+            "12": ["subscribers"],
+            "13": ["finches"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The warship that sank and was saved",
+      "letters": true,
+      "paras": [
+        "In January 1625 King Gustavus Adolphus of Sweden signed a contract for four new warships. [[14|He was fighting a long war against Poland, whose king, his cousin, had a claim to the Swedish throne, and control of the Baltic Sea was essential to that war]]. Without a strong fleet he could neither supply his army on the far shore nor close the enemy's ports. The Vasa, the first of the larger ships, was to be a weapon of a new kind. She would carry heavy guns on two decks, one above the other, and few vessels afloat could match her. She was also to be a message: hundreds of carved and painted figures proclaimed the glory of the king to anyone who came near.",
+        "Nobody at that time could calculate whether a ship would be stable; builders relied on experience, and few had any experience of two gun decks. In the summer of 1628, with the Vasa lying at the quay, [[15|thirty men were made to run from side to side across her deck. After three runs she was rolling so violently]] that the [[21|admiral]] who was present, afraid that she would capsize there and then, ordered them to stop. The king, away at the war, was impatient, and nothing was done. On 10 August she set sail before a large crowd. A gust of wind leaned her over and she recovered; a second pushed her further, and the sea poured in through the lower gunports, which had been left open. She had travelled about 1,300 metres. Some thirty people died.",
+        "The captain was arrested within hours. He swore that the guns had been properly tied down and that nobody in his crew had been [[22|drunk]], and other witnesses supported him. The builders were questioned next. They had, they said, followed the measurements agreed with the king, and the king had approved them. The master shipwright, Henrik Hybertsson, could not be asked, for he had died the year before. When one of his partners was pressed to say why, then, the ship had gone down, he replied that only God knew. To go further would have meant asking what part the king himself had played, and [[16|the inquiry came to an end without finding anyone guilty]].",
+        "[[17|For the next three centuries, interest in the Vasa rose and fell with what she was thought to be worth]]. Her bronze guns were valuable, and in the 1660s divers working from a simple bell, in darkness and bitter cold, managed to bring up more than fifty of them. After that there was little left to sell, and the position of the wreck was forgotten. It was an engineer, Anders Franzén, who went looking for the ship herself. He knew that the shipworm, which eats sunken timber in saltier seas, cannot live in the waters around Stockholm. For several summers he dragged the harbour, collecting rusty stoves and bicycles. Then in August 1956 a device of his own design, made to cut a small sample from whatever it struck, came up with a plug of black [[23|oak]].",
+        "She lay in thirty-two metres of water, sunk deep in mud. One proposal was to fill the hull with table-tennis balls. [[18|The method chosen was slower]]. Navy divers spent two years cutting six tunnels through the clay beneath her with jets of water, with the whole weight of the ship above them. Steel [[24|cables]] were drawn through the tunnels and fastened to two pontoons on the surface, and in 1959 she was moved, in eighteen short lifts, to a shallower place. There the holes left by her rusted bolts were plugged, and the gunports were covered. On 24 April 1961, 333 years after she sank, the Vasa came back into the daylight.",
+        "She brought a great deal with her. More than 40,000 objects have been recovered, from sails and carvings to shoes, spoons and a barrel of butter, along with the skeletons of some of those who drowned. [[19|The hull has also helped to answer the question that defeated the inquiry]]. The part above the waterline was too tall and too heavily built for the part below, so that the ship's centre of gravity was too high. Nor are her two sides the same: the port side is the heavier. Four [[25|rulers]] found on board suggest a reason. Two are marked in Swedish feet and two in the shorter feet used in Amsterdam, so men working on the same ship were apparently not measuring in the same units.",
+        "Wood that has been soaked for centuries shrinks and splits if it is simply left to dry. [[20|The Vasa was therefore sprayed for seventeen years with polyethylene glycol, a kind of wax that takes the place of the water, and then dried slowly]]. The museum built for her opened in 1990. Around ten years later, however, white and yellow patches appeared on the timbers. Sulphur had entered them while she lay in the harbour, into which Stockholm had long emptied its [[26|sewage]], and in the damp air brought in by crowds of visitors it was turning into sulphuric acid, helped by iron from the bolts. The air is now strictly controlled and the bolts have been replaced with stainless steel. Yet the wood is weaker than it was and the hull is slowly sagging, so in 2024 work began on a new steel support. It is due to be finished in 2028, four hundred years after the ship's only voyage."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "headings",
+          "from": 14,
+          "to": 20,
+          "options": [
+            "A long struggle against decay",
+            "A clear warning and its consequences",
+            "Punishment for a careless captain",
+            "The needs and ambitions of a ruler",
+            "Evidence that explains an old mystery",
+            "Fresh plans for a second ship",
+            "An investigation that blamed nobody",
+            "From source of profit to object of a search",
+            "A patient return to the surface"
+          ],
+          "items": [
+            { "q": 14, "text": "Paragraph A", "answer": "iv" },
+            { "q": 15, "text": "Paragraph B", "answer": "ii" },
+            { "q": 16, "text": "Paragraph C", "answer": "vii" },
+            { "q": 17, "text": "Paragraph D", "answer": "viii" },
+            { "q": 18, "text": "Paragraph E", "answer": "ix" },
+            { "q": 19, "text": "Paragraph F", "answer": "v" },
+            { "q": 20, "text": "Paragraph G", "answer": "i" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "The test in which men ran to and fro on the deck was ended by an {21} who feared for the ship's safety.",
+            "The captain denied that any member of the crew was {22} when the ship sank.",
+            "Franzén knew that he had probably found the wreck when his sampling device returned with a piece of {23}.",
+            "The tunnels under the ship were needed for the {24} that linked her to floats on the surface.",
+            "The {25} discovered in the wreck show that the men who built the ship did not share one standard of length.",
+            "The sulphur in the timbers can be traced to the {26} that Stockholm used to put into its harbour."
+          ],
+          "answers": { "21": ["admiral"], "22": ["drunk"], "23": ["oak"], "24": ["cables"], "25": ["rulers"], "26": ["sewage"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Broken windows and the falling crime rate",
+      "paras": [
+        "An idea that fits into one sentence travels further than an idea that needs a chapter. In March 1982 the American magazine The Atlantic Monthly printed an article by James Q. Wilson and George Kelling that contained such a sentence: a broken window left unrepaired is soon followed by others. Small signs of disorder, they argued, tell offenders that nobody is in charge. Law-abiding residents withdraw indoors, and serious crime moves in. Few magazine articles have had so great an influence on the police, and [[27|few theories can have been put into practice so widely before anyone had properly tested them]].",
+        "The authors did offer one experiment. In 1969 the psychologist Philip Zimbardo had left a car without number plates in the Bronx, a poor district of New York, and another in Palo Alto, a prosperous Californian town. The first was attacked within minutes and stripped of everything of value within a day. The second stood untouched for more than a week, until Zimbardo took a sledgehammer to it himself, and others joined in. Wilson and Kelling read this as proof that visible damage invites more. [[28|But two cars are hardly a sample, and destruction that was begun by the experimenter is a poor guide to what happens when a neighbourhood is merely neglected]].",
+        "What made the theory famous was New York. In 1990 William Bratton took charge of the city's transit police and set about arresting people who jumped over the ticket barriers instead of paying. [[29|Some of them, it turned out, were carrying weapons or were already wanted for graver offences]], so that a trivial arrest could lead to an important one. As police commissioner from 1994 he extended the approach to the streets, where officers pursued public drinking and graffiti. In 1990 the city had recorded more than 2,200 murders; by 1998 there were fewer than 700. Police chiefs came from abroad to study his methods.",
+        "Yet crime was falling almost everywhere in the United States. San Diego, which had chosen to work with residents' groups and was making fewer arrests than before, saw a decline nearly as steep as New York's. [[30|A cure cannot take all the credit when patients who never received it recover at much the same rate]]. Scholars have proposed other causes: larger police forces, the end of the epidemic of crack cocaine, a growing economy, even the removal of lead from petrol. Their relative weight is still disputed.",
+        "In 2006 Bernard Harcourt and Jens Ludwig went back to New York's own figures. Crime had indeed fallen furthest in the precincts where arrests for minor offences had risen most. But [[31|those were also the precincts where the crack epidemic had driven crime up most sharply in the 1980s, and what has soared tends to come down again, whatever the police may do]]. Once this was allowed for, they found no good evidence that the arrests had made the difference.",
+        "A more basic question is whether disorder causes crime at all. In 1999 Robert Sampson and Stephen Raudenbush published a study based on film of more than 23,000 stretches of Chicago street, on which signs of disorder were counted. Disorder and crime were often found in the same places. But [[32|the link between them largely disappeared]], robbery being a possible exception, once other features of a neighbourhood were considered. Both grew from the same roots. One was [[33|concentrated poverty]]. The other was a shortage of what the authors called collective efficacy: [[34|trust among neighbours, joined to a readiness to step in for the common good]].",
+        "The theory is not empty, however. In 2008 Kees Keizer and his colleagues in the Dutch city of Groningen left an envelope, with a five-euro note visible inside, hanging out of a postbox. When the postbox was clean, 13 per cent of those who passed took the envelope; [[35|when it was covered with graffiti, 27 per cent did]]. Disorder, it seems, does loosen people's respect for rules. Even so, [[36|the theft of five euros is a very small matter, and it is a long way from there to robbery and murder]]. Nor did the experiment show that anybody needed to be arrested.",
+        "Arrests, meanwhile, have a cost that seldom appears in the figures. In 2011 New York's police stopped and questioned people almost 700,000 times, most of them young black or Hispanic men, and in nearly nine cases out of ten the person was neither arrested nor charged with anything. [[37|People who have been treated as suspects on their own doorstep do not readily come forward as witnesses, and without witnesses few serious crimes are solved]]. [[38|It would be unfair to lay all this at the door of the two authors]]. Kelling protested for years that he had wanted officers to use their judgement, not to make as many arrests as possible.",
+        "The most promising evidence comes from people who took the metaphor literally. In Philadelphia a team led by Charles Branas chose 541 abandoned plots of land and decided at random which of them would be improved. On some, [[39|rubbish was cleared, grass and a few trees were planted and a low wooden fence was put up]]; others were left alone. In the poorest neighbourhoods, gun violence around the improved plots fell by 29 per cent. The work was cheap, and nobody was arrested. Wilson and Kelling were right that surroundings matter. The mistake was to conclude that the people in them were the thing to be removed. [[40|When a window is broken, the first person to send for is a glazier, not a policeman]]."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make about Wilson and Kelling's theory in the first paragraph?",
+              "options": [
+                "It was too complicated for most readers of a magazine.",
+                "It said little about the behaviour of law-abiding people.",
+                "It was widely adopted before there was sound evidence for it.",
+                "It repeated what police officers had believed for a long time."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "The writer criticises the use made of Zimbardo's experiment because",
+              "options": [
+                "the damage to one of the cars was started by the researcher.",
+                "the two cars were not left standing for the same length of time.",
+                "the towns that were chosen had similar levels of wealth.",
+                "the people who attacked the cars were never identified."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "According to the writer, what was one benefit of arresting people who had not paid their fares?",
+              "options": [
+                "It raised money for the city's transport system.",
+                "It reduced the amount of graffiti in the city.",
+                "It persuaded foreign police chiefs to visit New York.",
+                "It led the police to people involved in more serious crime."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "The writer refers to San Diego in order to show that",
+              "options": [
+                "residents' groups can do the work of the police.",
+                "crime could fall sharply without New York's methods.",
+                "the economy was the main reason for the fall in crime.",
+                "crime figures from different cities cannot be compared."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 31,
+              "stem": "How did Harcourt and Ludwig account for the large falls in crime in some New York precincts?",
+              "options": [
+                "Those precincts had received additional officers.",
+                "Minor offences there were no longer being recorded.",
+                "Crime there had earlier risen to an unusually high level.",
+                "Drug dealers had been arrested there in large numbers."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 32,
+          "to": 36,
+          "layout": "summary",
+          "title": "Does disorder lead to crime?",
+          "options": ["dishonesty", "surveillance", "solidarity", "frequency", "connection", "punishment", "triviality", "hardship", "migration"],
+          "rows": [
+            "Sampson and Raudenbush recorded conditions in thousands of Chicago streets. They concluded that the apparent {32} between disorder and crime was mostly the result of causes that the two had in common. One of these was {33}, and the other was a lack of {34} among the people of a district.",
+            "In Groningen, Keizer's team found that signs of disorder on a postbox made {35} more common among passers-by. The writer accepts this result, but feels that the {36} of the offence limits what can be learnt from it."
+          ],
+          "answers": { "32": "E", "33": "H", "34": "C", "35": "A", "36": "G" }
+        },
+        {
+          "type": "tfng",
+          "from": 37,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 37,
+              "text": "Stopping large numbers of innocent people makes it harder for the police to deal with serious crime.",
+              "answer": "YES"
+            },
+            { "q": 38, "text": "Wilson and Kelling should be held fully responsible for the way in which their theory was applied.", "answer": "NO" },
+            { "q": 39, "text": "Planting trees did more than putting up fences to reduce violence in Philadelphia.", "answer": "NOT GIVEN" },
+            { "q": 40, "text": "Repairing damaged surroundings should come before action by the police.", "answer": "YES" }
+          ]
+        }
+      ]
+    }
+  ]
+}

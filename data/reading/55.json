@@ -1,0 +1,227 @@
+{
+  "id": 55,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The lift: how buildings learned to grow",
+      "paras": [
+        "The skyline of the modern city is usually credited to the steel frame, but a building of thirty storeys is of little use if nobody can reach the top. The machine that solved this problem has a long history, and its first passengers had no choice in the matter. Beneath the wooden floor of the Colosseum in Rome, gangs of slaves pushed against the bars of great [[1|capstans]] and so wound up the cages from which wild animals burst through trapdoors into the arena.",
+        "Comfort came much later, and to the rich first. In 1743 Louis XV of France had a 'flying chair' installed at Versailles to spare his mistress, the Duchess of Châteauroux, the long climb to the third floor. Ropes ran over pulleys to the top of the shaft, and because [[2|counterweights]] balanced the chair and its occupant, very little effort was needed to set it moving.",
+        "The nineteenth century turned the lift into a workhorse. In mills and warehouses, platforms driven by steam engines hauled sacks and bales from floor to floor. They were widely feared, since everything hung from a rope, and ropes wore through. In 1852 a firm that manufactured [[3|beds]] was moving into an old sawmill at Yonkers, near New York, and its mechanic, Elisha Otis, was asked to raise the heavy machinery to the upper floor. He set about making a hoist that could not fall.",
+        "His answer was simple. On top of the platform he fixed a stout [[4|spring]] of the kind used in wagons, which the pull of the rope kept bent. If the rope parted, the metal was no longer under strain; it snapped flat, and its ends were driven into teeth cut in the guide rails on either side. In 1854 Otis demonstrated the device at the Crystal Palace exhibition in New York. Standing on a platform high above the crowd, he ordered the rope to be cut. The platform dropped a few inches and stopped.",
+        "Orders still came slowly, and the first machines carried only goods. Not until 1857 was a passenger lift put into a shop, the New York store of E. V. Haughwout, who sold fine china and chandeliers. With only five floors the building hardly required one. It seems that Haughwout was relying on [[5|curiosity]]: people would come in for the ride and stay to buy. His customers, however, are said to have disliked the contraption, and it was shut down after about three years.",
+        "Large hotels were more successful with the idea, and by the 1870s many lifts were hydraulic. In the simplest kind the car stood on top of a long piston, which was forced upwards by the pressure of water. The ride was smooth and there was no rope to break. But the piston had to go somewhere when the car came down, so a [[6|pit]] had to be sunk as far into the earth as the building rose above it. The next step was taken at Mannheim in Germany in 1880, when Werner von Siemens carried thousands of visitors to the top of a viewing tower by electricity. Instead of standing in a basement, the [[7|motor]] was slung beneath the floor of the car, where it turned toothed wheels that climbed a rack fixed to the shaft.",
+        "The lift did more than save people's legs. In the apartment houses of the old cities the best address had been one flight above the street, where wealthy families lived. Each further staircase lowered the rent, and the attic, stifling in summer and freezing in winter, was left to [[8|servants]]. The lift turned this order upside down. Height now meant quiet, clean air and a view, and by the 1920s the most coveted home in New York was the penthouse, [[9|a word that had once meant no more than a shed leaning against a wall]].",
+        "For decades a lift was driven, like a tram, by a uniformed operator, who needed some skill to bring the car level with the floor. [[10|Lifts worked by push buttons were available by about 1900]], but passengers who found nobody inside tended to walk straight out again. Then, in September 1945, [[11|the operators of New York went on strike together with doormen and porters]], and well over a million people were unable to get to their offices. Emergency telephones and soothing recorded voices were introduced to calm the nervous, and by the 1970s the operator had almost disappeared.",
+        "Very tall towers brought a new difficulty: the more people a building holds, the more shafts it needs, until they consume the space they are meant to serve. One remedy is the 'sky lobby'. [[12|Express lifts run without a stop to a hall part of the way up, where passengers cross to a local lift for the rest of the journey]]. Weight is the other limit. Beyond about 500 metres a steel rope is so heavy that the machinery is occupied chiefly in lifting the rope itself, and lighter belts of carbon fibre have been developed to replace it.",
+        "A favourite story among managers tells of an office block whose tenants complained endlessly about the slowness of the lifts. [[13|Faster ones were too expensive, so mirrors were hung in the lobby instead; people looked at themselves and at one another, and no more was heard of the matter]]. Nobody has been able to say for certain where or when this happened, if it happened at all."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 8,
+          "layout": "notes",
+          "title": "The development of the lift",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Before the age of steam",
+            "- Colosseum: animals were brought up by the labour of men walking round {1}",
+            "- Louis XV's 'flying chair': the load of the passenger was offset by {2}",
+            "# Elisha Otis",
+            "- was working for a company that made {3} when he began designing a safer hoist",
+            "- his invention: when a rope broke, a {4} was released and locked the platform in place",
+            "- 1857: a lift for the Haughwout store, whose owner thought shoppers would be drawn in by their {5}",
+            "# Other sources of power",
+            "- hydraulic: comfortable, but a {6} was required that matched the height of the building",
+            "- electric (Siemens, 1880): a {7} was carried along under the passengers' feet",
+            "# Effect on buildings",
+            "- top floors, where {8} used to sleep, became the most desirable"
+          ],
+          "answers": {
+            "1": ["capstans"],
+            "2": ["counterweights"],
+            "3": ["beds"],
+            "4": ["spring"],
+            "5": ["curiosity"],
+            "6": ["pit"],
+            "7": ["motor"],
+            "8": ["servants"]
+          }
+        },
+        {
+          "type": "tfng",
+          "from": 9,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 9, "text": "The term 'penthouse' originally referred to a humble kind of structure.", "answer": "TRUE" },
+            { "q": 10, "text": "Lifts that needed no operator were first produced after the strike of 1945.", "answer": "FALSE" },
+            { "q": 11, "text": "The New York strike ended with an increase in the operators' pay.", "answer": "NOT GIVEN" },
+            { "q": 12, "text": "The purpose of a sky lobby is to let people reach any floor without changing lifts.", "answer": "FALSE" },
+            { "q": 13, "text": "In the story about the office block, the complaints stopped although the lifts were no quicker.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The riddle of the yawn",
+      "letters": true,
+      "paras": [
+        "Everybody yawns, several times a day, and nobody can say with confidence what for. The question is an old one. In the fifth century BC the Greek physician Hippocrates noticed that yawning often came before a fever, and supposed that the body was ridding itself of bad air, [[17|much as steam escapes from a cauldron when the water in it boils]]. The idea survived in various forms for two thousand years. Its modern descendant, still repeated in classrooms, is that we yawn because the blood is short of oxygen or overloaded with carbon dioxide.",
+        "The theory is popular and almost certainly wrong. In 1987 the American psychologist Robert Provine and his colleagues put it to the test. Student volunteers breathed air containing many times the normal quantity of carbon dioxide, and on another occasion pure oxygen. The first gas made them breathe faster, but they yawned no more than usual; the second did not make them yawn any less. [[22|Nor did it make any difference when the students exercised hard enough to double the rate at which they were breathing]]. Whatever a yawn may be for, Provine concluded, it is not a form of respiration.",
+        "Any better explanation has a good deal to account for. Yawning is found in most animals with backbones. Ultrasound pictures show that human beings do it in the womb, months before their lungs have met any air. It is commonest just after waking and in the hour before sleep, and dull lectures bring it on, but boredom is not the whole story. [[15|Paratroopers have been seen to yawn as they wait to make their first jump, and athletes before the race of their lives]]. Provine's own suggestion was that a yawn helps the body to change gear, from sleep to waking or from calm to alertness.",
+        "A more precise proposal came in 2007 from Andrew Gallup, then at the University at Albany. The brain produces a great deal of heat and works best within a narrow range of temperature. A yawn, Gallup argued, is its cooling system. Stretching the [[23|jaw]] increases the flow of blood to the skull, while the cool air drawn in carries some of the heat away. In his laboratory, volunteers watched films of other people yawning. Of those who held a warm pack to the forehead, 41 per cent yawned in response; of those with a cold pack, only 9 per cent did. The mouth itself proved to matter, for among volunteers instructed to breathe through the [[24|nose]], which is thought to cool the brain, there was no yawning at all.",
+        "If the theory is right, a yawn should be useless when the air is as hot as the body. Gallup and a colleague therefore showed pictures of yawning faces to people walking in the streets of Tucson, Arizona. Nearly half of them yawned in [[25|winter]], but only about a quarter in the fierce heat of summer. Later he compared the yawns of a range of mammals, from mice to elephants. The length of a yawn, it emerged, could not be predicted from the size of the animal, since a horse's is shorter than a human being's. What counted was the brain, and above all the number of [[26|neurons]] packed into its outer layer. The theory has its opponents all the same. They object that the effect must be very small, and that [[16|the temperature of a human brain in the act of yawning has hardly ever been measured directly]].",
+        "None of this explains the strangest property of the yawn, which is that it spreads. Seeing one is enough for about half of all adults, and covering the mouth does not protect the onlooker. Even the sight is unnecessary. [[19|Provine found that people yawned when they were merely given a passage about yawning to read]]. In 2003 Steven Platek and his colleagues reported that some individuals were much more easily affected than others, and that [[20|those who caught yawns readily were also faster at identifying pictures of their own faces]] and better at working out what other people were thinking. A contagious yawn, they suggested, might be a primitive form of empathy.",
+        "Several findings seemed to agree. The Italian researchers Ivan Norscia and Elisabetta Palagi spent a year discreetly noting yawns on trains, in restaurants and at work, and in 2011 reported that a yawn passed most readily between relatives, less so between friends, and least of all between strangers. Children, who are still learning to understand the feelings of others, rarely catch yawns before the age of four or five. [[14|In a London experiment of 2008, 21 out of 29 dogs yawned after watching a person do so]], while none reacted to a person who simply opened his mouth.",
+        "The case is far from closed, however. In 2014 Alex Bartholomew and Elizabeth Cirulli published a study in which more than 300 volunteers watched a three-minute film of people yawning. [[18|The one factor that clearly counted was age, older people being less likely to respond]]; once this was allowed for, empathy, intelligence and tiredness explained nothing. Even age accounted for only 8 per cent of the differences between individuals. Gallup, for his part, has offered an explanation that does without fellow feeling: [[21|if a yawn sharpens the mind of one animal, a yawn that spreads may make the whole group more watchful when danger is near]]. An act so ancient and so widespread is unlikely to be pointless, but its point is still to be proved."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 17,
+          "items": [
+            { "q": 14, "text": "evidence that a yawn can pass from one species to another", "answer": "G" },
+            { "q": 15, "text": "examples of people who yawn when they are about to face a challenge", "answer": "C" },
+            { "q": 16, "text": "the objection that an important piece of data has seldom been collected", "answer": "E" },
+            { "q": 17, "text": "a comparison between the body and a heated container", "answer": "A" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 18,
+          "to": 22,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 18–22) and the list of researchers below. Match each statement with the correct researcher or researchers, A–E.",
+          "boxTitle": "List of Researchers",
+          "options": ["Robert Provine", "Andrew Gallup", "Steven Platek", "Ivan Norscia and Elisabetta Palagi", "Alex Bartholomew and Elizabeth Cirulli"],
+          "items": [
+            { "q": 18, "text": "Contagious yawning becomes less common as people grow older.", "answer": "E" },
+            { "q": 19, "text": "Written words on the subject are sufficient to make a person yawn.", "answer": "A" },
+            { "q": 20, "text": "People who yawn when others do are quick to recognise themselves.", "answer": "C" },
+            { "q": 21, "text": "The spread of yawning may help a group to stay safe.", "answer": "B" },
+            { "q": 22, "text": "Physical activity that speeds up breathing has no effect on yawning.", "answer": "A" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 23,
+          "to": 26,
+          "layout": "summary",
+          "title": "Yawning and the temperature of the brain",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Andrew Gallup believes that yawning prevents the brain from overheating. When the {23} is stretched, more blood is sent to the head, and the air that enters removes heat. In his experiments, cooling the forehead greatly reduced yawning, and nobody yawned who had been told to use only the {24} for taking in air.",
+            "In Tucson, passers-by were found to yawn more often in {25}, as the theory predicted. A comparison of mammals then showed that how long a yawn lasts is linked less to an animal's size than to how many {26} its brain contains."
+          ],
+          "answers": { "23": ["jaw"], "24": ["nose"], "25": ["winter"], "26": ["neurons"] }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "What really happened on Easter Island?",
+      "paras": [
+        "Few stories are so convenient to a moralist as that of Easter Island. On a lonely speck of land in the Pacific, it is said, a gifted people cut down every tree in order to move their giant statues, and then starved, fought and dwindled, so that the Dutch sailors who landed in 1722 met only the remnant of a great society. Jared Diamond gave this account its best-known form in his book 'Collapse' in 2005. [[27|Readers hardly needed to be told that the island stood for the Earth, and that they were holding the axe]]. That, more than the strength of the evidence, is why the tale has travelled so far.",
+        "Part of it is true. The island, which its people call Rapa Nui, was settled by Polynesians, who carved nearly a thousand of the statues known as moai. It once carried a forest containing millions of palms. [[36|By 1722 that forest had all but vanished, and no serious scholar disputes it]]. What is disputed is how it was lost, and whether the society went with it.",
+        "The first blow to the old account concerned dates. It had been thought that settlers arrived by about AD 800 or earlier still. The archaeologists Terry Hunt and Carl Lipo discarded the less reliable radiocarbon samples and concluded that nobody had lived there before about 1200. This matters. [[28|The older dates allowed for centuries in which people and forest had lived in balance, before folly set in. On the shorter timetable the trees began to go almost as soon as the canoes were pulled ashore]].",
+        "Hunt and Lipo also produced a second suspect. The Polynesian rat came with the settlers, found almost no enemies, and multiplied. Many of the ancient palm nuts found on the island bear the marks of its teeth, and a forest whose seeds are devoured cannot renew itself. Other researchers reply that charcoal and burnt stumps point plainly to fire. I see no need to choose: people cleared the trees, and rats kept them from returning. [[29|Nor does the rat acquit the settlers, in whose canoes it came]]. But farmers who burn woodland to plant food are not mad; much of Europe was cleared in the same way.",
+        "What, then, of the statues? Dragging them on rollers would indeed have taken a great many logs. In 2012, however, Hunt and Lipo took a concrete copy weighing over four tonnes, stood it upright and had eighteen people rock it from side to side with three ropes. It 'walked' a hundred metres in less than an hour. One specialist dismissed the exercise as a stunt, and [[30|a single trial with a statue of modest size cannot settle how the largest were moved. Yet the islanders themselves have always said that the moai walked, and those left lying beside the ancient roads have the wide base and forward lean that such a method demands]].",
+        "Nor did the loss of the trees leave the people without food. They covered their fields with broken rock, [[31|which kept the wind off the young plants]], held moisture in the ground and slowly fed it with minerals. In 2024 a survey using satellite images found that [[32|these rock gardens occupied only a fraction of the area that had been claimed for them]]. Together with fishing, they could have fed a few thousand people, which is roughly the number the Dutch reported. The vanished multitude of fifteen thousand or more was probably never there.",
+        "The supposed wars have fared no better. The ground is littered with flakes of black volcanic glass called mata'a, and [[33|generations of visitors took these for the points of spears]]. In 2016 Lipo and his colleagues published measurements of more than four hundred. A weapon meant for stabbing has to be long and pointed; [[34|the mata'a came in every outline imaginable]], few of them suited to piercing anything. Traces of wear suggest that they were used for cutting plants.",
+        "In 2024, finally, geneticists published the genomes of fifteen islanders whose remains are kept in a museum in Paris. A sudden fall in numbers during the 1600s ought to have left its mark in their DNA, and there was none: the population had been small and had grown steadily until the 1860s. [[37|Fifteen may sound too few to bear such a conclusion, but each genome is a record of thousands of ancestors, and so great a disaster could not have been hidden]]. The same genomes contained [[35|a share of Native American ancestry, acquired before any European had entered the Pacific]]. Somebody had crossed the ocean to or from South America, [[38|the original home of the sweet potato, on which the islanders lived]].",
+        "There was a collapse on Rapa Nui, but it came later and [[39|we know exactly who caused it, because it was recorded at the time]]. In 1862 and 1863 slave traders from Peru carried off some 1,500 people, perhaps half of the population. The handful who were sent home brought smallpox with them. By 1877 only about 110 islanders remained. To go on teaching that these people destroyed themselves is to move the blame from the raiders to the raided.",
+        "The loss of the forest was real and should not be explained away by those who prefer a cheerful story to a gloomy one. But the parable of a people who brought about their own ruin does not fit what has been found. [[40|If we must have a lesson from Rapa Nui, let it be how much a small community achieved, for five centuries, on a small and windy rock, and that is something to respect]]."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 30,
+          "items": [
+            {
+              "q": 27,
+              "stem": "According to the writer, the traditional story of Easter Island became popular mainly because",
+              "options": [
+                "it was supported by the reports of Dutch sailors.",
+                "it described the achievements of a gifted people.",
+                "it could be read as a warning about the present.",
+                "it was backed by unusually convincing evidence."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "Why does the writer consider the later date of settlement to be important?",
+              "options": [
+                "It rules out a long period of harmony before the forest was damaged.",
+                "It proves that radiocarbon dating cannot be relied on.",
+                "It gives the settlers more time in which to have carved the statues.",
+                "It shows that the forest had begun to shrink before people arrived."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "What is the writer's view of the part played by rats?",
+              "options": [
+                "It has been exaggerated, since fire alone destroyed the forest.",
+                "It is impossible to judge from the nuts that have been found.",
+                "It shows that the settlers were foolish to clear land for farming.",
+                "It does not free the settlers from responsibility for what happened."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "What does the writer say about the experiment of 2012?",
+              "options": [
+                "It was carried out mainly to attract publicity.",
+                "It is not proof in itself, but other evidence supports it.",
+                "It showed how even the largest statues were transported.",
+                "It contradicts what the islanders say about their past."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "layout": "summary",
+          "title": "New evidence about the islanders",
+          "options": ["religion", "diversity", "hunger", "shelter", "isolation", "sharpness", "conflict", "age", "extent"],
+          "rows": [
+            "The islanders spread stones over their fields, which gave their crops {31} as well as moisture and minerals. A survey carried out in 2024 revealed that the {32} of these gardens had been greatly overestimated, and it now seems unlikely that the population was ever very large.",
+            "Objects called mata'a, which used to be regarded as evidence of {33}, have also been re-examined. The {34} of their shapes suggests that they had some other purpose. Finally, a study of DNA has shown that the {35} of the islanders was less complete than had been supposed."
+          ],
+          "answers": { "31": "D", "32": "I", "33": "G", "34": "B", "35": "E" }
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            {
+              "q": 36,
+              "text": "It is generally accepted that the island had lost nearly all its trees by the time Europeans arrived.",
+              "answer": "YES"
+            },
+            { "q": 37, "text": "The genetic study is convincing in spite of the small number of people examined.", "answer": "YES" },
+            { "q": 38, "text": "The islanders obtained the sweet potato directly from South America.", "answer": "NOT GIVEN" },
+            { "q": 39, "text": "It is difficult to establish who was responsible for the fall in population in the 1860s.", "answer": "NO" },
+            { "q": 40, "text": "The way the islanders coped with their surroundings deserves admiration.", "answer": "YES" }
+          ]
+        }
+      ]
+    }
+  ]
+}

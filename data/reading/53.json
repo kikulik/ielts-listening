@@ -1,0 +1,233 @@
+{
+  "id": 53,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Saving the Leaning Tower of Pisa",
+      "paras": [
+        "When the people of Pisa began a bell tower for their cathedral in 1173, their city was one of the great sea powers of the Mediterranean, and the tower was meant to show it. Its eight storeys of marble would weigh in the end some 14,500 tonnes. Its foundation, however, was a ring of masonry only three metres deep, and the ground below could hardly have been worse. About ten metres of sand and silt, laid down when the site was part of an [[1|estuary]], covered a much thicker layer of soft clay from the bed of an ancient sea.",
+        "The building did not go quickly. Work stopped in about 1178, when the masons had reached the fourth storey, and nearly a century went by before it was taken up again; a second long break followed. Pisa's wars with its neighbours are usually blamed. [[7|Modern calculations suggest that the delays were the tower's salvation]]. Little by little its weight pressed the water out of the clay, which grew firmer, and had the builders carried straight on, the whole structure would have fallen over.",
+        "By the time the upper storeys were added, the tower was tilting towards the south, and the masons did what they could to disguise it. They tried to bring each new level back towards the vertical, with the result that the tower does not slope in a straight line, as the mast of a sinking ship does, but bends like a [[2|banana]]. In the bell chamber, finished in about 1370, six [[3|steps]] were built behind the arches on the south side but only four on the north.",
+        "In 1838 the architect Alessandro della Gherardesca decided to improve it. The building had by now sunk so far that the bases of its lowest [[4|columns]] had vanished from sight, and he had a walkway dug around the tower so that visitors could admire them again. [[8|The trench went below the level of the groundwater, which came pouring in on the south side]], and the tower lurched, by perhaps as much as half a degree.",
+        "The next attempt was made under Mussolini. What the rest of the world regarded as an attraction, the dictator is said to have considered an [[5|embarrassment]] to the new Italy, and in 1934 engineers drilled 361 holes into the base and pumped in some 80 tonnes of cement. The tower responded by leaning a little further. By the late 1980s its top stood more than four metres out of line.",
+        "What finally brought action was a disaster elsewhere. In March 1989 the medieval civic tower of Pavia, in northern Italy, collapsed without warning and killed four people. [[9|There the stonework had failed and not the soil]], but the Pisan tower had weak masonry too, and in January 1990 it was closed to the public. [[10|Officials in the city, which lived largely from its tourists, protested]], but in vain, and the government appointed an international committee of engineers and historians to decide what should be done.",
+        "Their first step was meant to gain time. In 1993 a ring of concrete was cast around the base, and 600 tonnes of [[6|lead]] were stacked on it on the north side, to balance the overhang on the south. It worked: very slightly, the tower moved back. But the pile was ugly, and it was decided to replace it with cables anchored deep in the ground. To dig the necessary trench without another flood, the engineers froze the soil with liquid nitrogen. One night in September 1995, soon after the freezing was halted, the tower began to move south. [[11|It was covering in a single day nearly the distance that it normally took a year to cover]]. The scheme was abandoned at once, and more weights were hurried into place.",
+        "The solution eventually adopted was championed by one of the committee's members, John Burland, a professor of soil mechanics at Imperial College London. If the south side could not safely be raised, the north side might be lowered. Small quantities of earth would be drawn out from beneath it through sloping tubes, and the ground would close gently over the cavities. The idea was not a new one. An Italian engineer had suggested it for Pisa in 1962, and [[12|a similar method had been used in Mexico City, where the cathedral was sinking unevenly]].",
+        "After a trial on a concrete model nearby, work under the tower itself began in February 1999, with steel cables fastened around it in case of accident. They were never needed. For more than two years a few shovelfuls of soil were removed at a time, and every movement was measured before the next was allowed. When the tower reopened in December 2001 its lean had been reduced by about half a degree, which returned it roughly to its position before the walkway was dug. Few visitors would notice the difference.",
+        "One puzzle remained. Pisa has been shaken by several strong earthquakes since the Middle Ages, and a tilting tower ought to have been among the first victims. In 2018 a group of engineers offered an explanation. A tall, stiff building on such yielding ground sways too slowly to be greatly affected by the rapid shaking of an earthquake. [[13|The soil that so nearly destroyed the tower, in other words, has also been its protector]]."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "layout": "notes",
+          "title": "The tower and its lean",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Construction",
+            "- shallow foundation in poor ground: the sand and silt had collected when there was an {1} here",
+            "- efforts to straighten the upper levels left the tower with a shape compared to that of a {2}",
+            "- the bell chamber was given more {3} on one side than on the other to hide the tilt",
+            "# Attempts that did harm",
+            "- 1838: Gherardesca's path was intended to let people see the foot of the {4}",
+            "- 1934: holes filled with cement for Mussolini, who reportedly thought the lean was an {5}",
+            "# Emergency measures",
+            "- 1993: large amounts of {6} used as a counterweight"
+          ],
+          "answers": { "1": ["estuary"], "2": ["banana"], "3": ["steps"], "4": ["columns"], "5": ["embarrassment"], "6": ["lead"] }
+        },
+        {
+          "type": "tfng",
+          "from": 7,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 7, "text": "The tower would have been safer if it had been built without interruptions.", "answer": "FALSE" },
+            { "q": 8, "text": "Gherardesca had been warned that his digging might let in water.", "answer": "NOT GIVEN" },
+            { "q": 9, "text": "The disaster at Pavia was the result of unstable ground.", "answer": "FALSE" },
+            { "q": 10, "text": "There was local opposition to the closing of the tower in 1990.", "answer": "TRUE" },
+            { "q": 11, "text": "In September 1995 the tower was leaning over far more quickly than usual.", "answer": "TRUE" },
+            { "q": 12, "text": "The removal of soil produced better results in Mexico City than in Pisa.", "answer": "NOT GIVEN" },
+            { "q": 13, "text": "The ground beneath the tower has helped it to withstand earthquakes.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "How we know a face",
+      "letters": true,
+      "paras": [
+        "All human faces are built to one plan: two eyes above a nose above a mouth. The differences between them are a matter of millimetres, yet a glance is enough to pick out an old schoolfriend in a crowded station after twenty years. [[17|Research published in 2018 suggested that the average person knows about 5,000 faces]], counting those of friends, colleagues and the famous. Few of us can say how it is done. Ask for a [[23|verbal description]] of a close relative and the result will usually fit thousands of other people. The skill is so effortless that for a long time few scientists thought it needed explaining.",
+        "It was through its absence that they came to notice it. In 1947 the German neurologist Joachim Bodamer described soldiers who had lost the ability after being wounded in the head. Their sight was not the problem. One of them could see perfectly well that a face was a face, and could name its parts, but it meant nothing to him; he judged whether he was looking at a man or a woman by the hairstyle or the [[24|headgear]]. Bodamer called the condition prosopagnosia, from the Greek for 'face' and 'not knowing'. If this one ability could be lost while others remained, he reasoned, it must depend on some process of its own.",
+        "Healthy volunteers supplied the next clue. In 1969 Robert Yin asked people to memorise pictures of faces, houses and aeroplanes. [[20|Everything was harder to remember upside down, but faces, which had been the easiest when upright, suffered far more than the rest]]. The usual explanation is that a face is taken in as a whole, and that when it is inverted we are reduced to examining it piece by piece. A striking demonstration followed in 1980. [[15|Peter Thompson, of the University of York, took a portrait of Margaret Thatcher, then Britain's prime minister, cut out the eyes and the mouth, and turned them over]]. Seen upside down, the picture appears almost normal; turned the right way up, it is startlingly wrong.",
+        "By the 1990s it was possible to watch the brain at work. Nancy Kanwisher and her colleagues put volunteers in a scanner and, in a study published in 1997, reported that a small area on the underside of the brain responded much more strongly to faces than to household objects, houses or even human hands. They named it the fusiform face area. [[22|For Kanwisher it is a piece of specialised equipment, given over to faces and to little else]].",
+        "Isabel Gauthier read the same evidence differently. Faces, she pointed out, are the one class of object that all of us have studied since birth, and which we need to tell apart as individuals. [[19|Perhaps the area served expertise of any kind, and faces were merely the commonest example]]. To test this she used Greebles, invented creatures that differ from one another only in small details. As volunteers learnt over several hours to recognise individual Greebles, the 'face area' became more active when they saw them. She later reported a similar effect in bird watchers looking at birds and in car enthusiasts looking at cars.",
+        "Some of the most telling evidence has come from people who have never known a face. Prosopagnosia was long thought to be extremely rare, and always the result of injury. [[21|But when Brad Duchaine and his colleagues set up a website on the subject, they heard from well over a thousand people who had had the difficulty all their lives]], often with relatives who shared it. The proportion affected is now put at around two per cent. Many reach adulthood before they discover that others do not depend, as they do, on a voice or a way of walking. [[18|Duchaine also tested a man with a severe form of the condition on Gauthier's Greebles, and he learnt them as well as anyone]].",
+        "At the other extreme are those who hardly ever forget a face. In 2009 Richard Russell, working with Duchaine, described four of them and gave them the name 'super-recognisers'. They could identify celebrities from photographs taken long before they were famous. The gift can be awkward: [[14|one woman explained that she often pretended not to know people, since they were alarmed to be greeted by somebody who had once passed them in the street]]. The police soon saw a use for it. In 2015 London's force set up a unit of officers with this talent, who searched [[25|security footage]] for the faces of known offenders.",
+        "Such people are valuable because the rest of us are worse than we suppose. We are excellent with the faces we know and poor with those we do not, for two photographs of one stranger may look like two different people. In 2014 David White and his colleagues asked Australian passport officers to decide whether a photograph showed the person standing in front of them. The officers wrongly accepted one false picture in seven. [[16|On a standard test of matching faces they did no better than members of the public]], and those with twenty years in the job were no more accurate than recent arrivals. A few, however, made no mistakes at all. The lesson the researchers drew was that passport offices should rely less on training and more on [[26|staff selection]]."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 17,
+          "items": [
+            { "q": 14, "text": "a reason why someone chose to conceal an unusual ability", "answer": "G" },
+            { "q": 15, "text": "a description of how a well-known person's picture was altered", "answer": "C" },
+            { "q": 16, "text": "a comparison of the performance of professionals and ordinary people", "answer": "H" },
+            { "q": 17, "text": "an estimate of how many people a typical individual can recognise", "answer": "A" }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "features",
+          "from": 18,
+          "to": 22,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 18–22) and the list of researchers below. Match each statement with the correct researcher, A–E.",
+          "boxTitle": "List of Researchers",
+          "options": ["Robert Yin", "Nancy Kanwisher", "Isabel Gauthier", "Brad Duchaine", "Richard Russell"],
+          "items": [
+            {
+              "q": 18,
+              "text": "This researcher showed that someone unable to recognise faces could still learn to tell apart other things that look much alike.",
+              "answer": "D"
+            },
+            {
+              "q": 19,
+              "text": "This researcher proposed that a part of the brain deals with whatever a person has had long practice in distinguishing.",
+              "answer": "C"
+            },
+            {
+              "q": 20,
+              "text": "This researcher found that the way up in which pictures were shown mattered more for one type of image than for others.",
+              "answer": "A"
+            },
+            {
+              "q": 21,
+              "text": "This researcher was contacted by large numbers of people with a condition previously considered very uncommon.",
+              "answer": "D"
+            },
+            { "q": 22, "text": "This researcher believes that one region of the brain has a single main purpose.", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 23,
+          "to": 26,
+          "layout": "sentences",
+          "limit": "NO MORE THAN TWO WORDS",
+          "rows": [
+            "Few people can give a {23} that would allow a member of their own family to be identified.",
+            "One of Bodamer's patients could guess a person's sex only from the hair or from {24}.",
+            "The super-recognisers employed by the police in London looked for criminals in {25}.",
+            "White's team concluded that greater attention to {26} would reduce the number of errors made by passport offices."
+          ],
+          "answers": {
+            "23": ["verbal description", "description"],
+            "24": ["headgear"],
+            "25": ["security footage", "footage"],
+            "26": ["staff selection", "selection"]
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Will planting trees save the climate?",
+      "paras": [
+        "In July 2019 the journal 'Science' published a paper by Jean-François Bastin and colleagues in Zurich which claimed that the Earth had room for another 0.9 billion hectares of tree cover, an area about the size of the United States. Once grown, the authors calculated, these trees could hold 205 billion tonnes of carbon, and they described the restoration of forests as the most effective answer to climate change so far proposed. Newspapers were delighted, and so were politicians. [[32|It is not hard to see why. A tax on fuel makes enemies; a tree makes none, and no voter has to give up anything for its sake]].",
+        "Other scientists were less impressed. Within months the same journal had printed several replies, one of which judged the figure to be about five times too high. The paper, its critics said, had treated land without trees as though its soil contained no carbon, and had included regions where new forest would warm the planet and not cool it. The authors stood by their arithmetic, but in 2020 they withdrew the words 'most effective'. This is how science is supposed to proceed. [[33|What is regrettable is that the original claim went round the world while the correction was read by almost nobody outside the profession]].",
+        "The claim encourages the belief that to plant a tree is to have one. In November 2019 volunteers in Turkey put 11 million saplings into the ground, most of them on a single day. A few months later a forestry workers' union inspected some of the sites and announced that up to 90 per cent of the young trees it had seen were dead. The government replied that 95 per cent were healthy. [[36|I do not know which figure is nearer the truth]], but the quarrel is instructive. [[27|Campaigns of this kind publish the number of trees that go into the soil; hardly any send someone back five years later to see how many are still alive]].",
+        "Then there is the question of what is planted. In 2019 a team led by Simon Lewis examined the promises that governments, chiefly in the tropics, had made to restore forest, and found that almost half of the area was to become plantations, typically of a single fast-growing species such as eucalyptus. But [[28|such plantations are cut every ten years or so, and most of their carbon is soon back in the air]]. Natural forest, the team calculated, would store about forty times as much. Nor need it be expensive. [[37|Where living woodland stands close by, cleared land will very often become forest again unaided, provided that it is fenced and left alone]].",
+        "Where trees are planted matters as much. To enthusiasts, the savannas of Africa and Brazil are empty space waiting to be filled. [[29|They are nothing of the kind. Most of these grasslands are not forests that people have ruined but ancient landscapes in their own right]], with plants and animals that cannot live in shade and a great deal of carbon in their roots and soil. To cover them with pines is to destroy one natural system in the name of another.",
+        "In the far north the objection is one of physics. [[30|Open ground under snow throws most of the sunlight that strikes it back into space; a dark conifer forest on the same ground soaks it up]]. In 2000 the climate scientist Richard Betts calculated that in many such regions the warming caused in this way could cancel out the benefit of the carbon stored.",
+        "Even a well-placed forest offers limited security. The carbon in coal has been locked away for hundreds of millions of years and, if left alone, will stay there. [[31|The carbon in a tree is on loan: a dry summer, a beetle or a change of government can release it in a season]]. Worse, trees are too often a replacement for other measures. A company that buys 'offsets' pays for planting elsewhere and subtracts the result from its own account. [[38|The arrangement lets it call itself green today and leave the costly business of changing its factories until tomorrow]].",
+        "The success most often quoted on the other side is Costa Rica. Forest covered more than half of the country in 1950 and only about a quarter by the 1980s; today the figure is again above one half. Since 1997 landowners have been paid to look after their trees, largely out of a tax on fuel, and this is generally said to explain everything. It does not. [[34|The recovery had begun before the first payment was made, as exports of beef declined and ranchers gave up their pastures, on which forest then returned of its own accord]]. Several studies have found the effect of the payments to be real but modest. A law of 1996 that forbids the clearing of forest probably helped as well. The achievement is a splendid one, but it was not, in the main, the work of the spade.",
+        "None of this is an argument against planting. [[39|The right species in the right place, tended for years, can cool a city, hold a hillside together and store some carbon too]]. But there is an order of priority. The first task is to stop burning coal, oil and gas. The second is to protect the forests that exist. [[40|An ancient forest that is lost today will not be replaced by saplings within the lifetime of anyone now living]]. The third is to let land recover where it can. [[35|Planting comes fourth: a useful servant of the other three, and a dangerous substitute for them]]."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 31,
+          "layout": "summary",
+          "title": "Problems with tree planting",
+          "options": ["reflection", "ownership", "degradation", "survival", "transport", "permanence", "diversity", "felling", "expense"],
+          "rows": [
+            "Those who organise mass planting seldom check on the {27} of their saplings. Many of the forests that governments have promised are really plantations, whose regular {28} means that they store carbon only briefly. Savannas are another mistaken choice, as they are wrongly thought to be the result of {29}. In snowy regions, new forest reduces the {30} of sunlight and may therefore add to warming. Finally, no forest can guarantee the {31} of the carbon store that it creates, as coal left in the ground does."
+          ],
+          "answers": { "27": "D", "28": "H", "29": "C", "30": "A", "31": "F" }
+        },
+        {
+          "type": "mcq",
+          "from": 32,
+          "to": 35,
+          "items": [
+            {
+              "q": 32,
+              "stem": "According to the writer, why did the 2019 paper please politicians?",
+              "options": [
+                "It showed that their existing policies on forests were working.",
+                "It gave them a reason to introduce a tax on fuel.",
+                "It offered a solution that demanded no sacrifice from the public.",
+                "It suggested that the United States had the most land available."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 33,
+              "stem": "What does the writer regret about the dispute that followed the paper?",
+              "options": [
+                "The general public heard little about how it ended.",
+                "The authors refused to alter anything that they had written.",
+                "The critics themselves made errors about carbon in the soil.",
+                "The journal was slow to publish the views of other scientists."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 34,
+              "stem": "What point does the writer make about Costa Rica?",
+              "options": [
+                "Its forests now cover less of the country than is usually claimed.",
+                "Its payments to landowners have had no effect at all.",
+                "Its law against clearing forest came too late to be of use.",
+                "Its forests grew back mainly because of changes in farming."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 35,
+              "stem": "Which of the following best summarises the writer's argument in the passage as a whole?",
+              "options": [
+                "Trees should be planted only in countries that have lost most of their forest.",
+                "Tree planting can support more important measures but must not take their place.",
+                "Scientists should agree on how much carbon trees can store before more are planted.",
+                "Governments should leave the restoration of forests to private landowners."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 36, "text": "The Turkish government deliberately exaggerated the success of its planting campaign.", "answer": "NOT GIVEN" },
+            { "q": 37, "text": "Forest will rarely return to cleared land unless people plant it.", "answer": "NO" },
+            { "q": 38, "text": "Buying offsets allows companies to put off reducing their own emissions.", "answer": "YES" },
+            { "q": 39, "text": "Planting trees can bring benefits other than the storage of carbon.", "answer": "YES" },
+            { "q": 40, "text": "New planting can make up for the loss of an old forest within a few decades.", "answer": "NO" }
+          ]
+        }
+      ]
+    }
+  ]
+}

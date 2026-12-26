@@ -1,0 +1,236 @@
+{
+  "id": 51,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Cork: the bark that seals a bottle",
+      "paras": [
+        "The cork oak, Quercus suber, grows in the countries around the western Mediterranean, and about half of the cork that the world uses comes from Portugal. Most trees will die if the bark is removed all the way round the trunk. The cork oak survives because beneath its outer bark lies a living layer that at once begins to make more. This thick coat probably evolved as a protection against [[1|fire]]. Drought, the other great danger of the region, is met by roots that go down many metres.",
+        "The bark is taken in early summer, when the tree is growing fast and its coat comes away most easily. Machines have been tried, but most of the work is still done by hand, by pairs of men with axes. The blade opens a long vertical cut; then the [[2|handle]], whose end is shaped like a wedge, is pushed in and used to prise the bark off in large curved planks. A cut that goes too deep injures the living layer and may spoil every later harvest. Afterwards the last digit of the year is painted on the bare trunk, to show when it was stripped.",
+        "It must then be left alone for at least nine years. A tree is about twenty-five when it is stripped for the first time, and what it gives is hard, cracked and fit only for grinding up. The second harvest is better but still uneven. Not until the third, when the tree is over forty, is the bark good enough to seal a bottle. A vineyard repays its owner within a few years, but whoever plants a cork oak, according to a Portuguese saying, is thinking of their [[3|grandchildren]].",
+        "What makes the material worth waiting for can be seen only under a microscope. Robert Hooke, one of the first people to look, described it in his 'Micrographia' of 1665. With a sharp penknife he shaved off a very thin slice and found that it was full of tiny compartments, which put him in mind of a [[4|honeycomb]]. He called them cells, and biology has used the word ever since. The popular story that he was thinking of the rooms in a monastery is not supported by his book.",
+        "The cells that Hooke saw were dead and empty. Each is a sealed box of air, and a cubic centimetre holds tens of millions of them. Their walls contain some lignin, the substance that stiffens wood, but the main ingredient is [[5|suberin]], a waxy material through which neither liquid nor gas passes easily. The walls are also slightly folded, like the sides of an accordion. [[8|A piece of rubber that is squeezed from one end swells at the sides; cork hardly does so]], and springs back when it is let go. It can therefore be forced into the neck of a bottle, where it presses outwards against the glass for decades.",
+        "Little of this was needed by its first users. In the ancient Mediterranean, fishermen tied pieces of cork to their nets as floats, and the Romans used it for the soles of shoes. They also closed wine jars with it, although a cork cut by hand rarely fitted well, and it had to be covered with [[6|pitch]] before the jar was airtight. Other jars were closed with a disc of clay. After the fall of Rome much of Europe seems to have given up cork for wine, and used wooden plugs wrapped in cloth.",
+        "Its return depended on another industry. Early glass bottles were too thin to have a tight plug driven into them. In the seventeenth century, however, English glassmakers gave up heating their furnaces with wood and turned to [[7|coal]]; the higher temperatures helped them to produce bottles that were thick, dark and strong. Cork suited them perfectly, but once pushed right in it was hard to pull out. [[9|The corkscrew, first mentioned in the later part of the century, seems to have been copied from a spiral tool with which soldiers removed unfired charges from their guns]].",
+        "Cutting stoppers wastes a great deal of bark. [[10|Towards 1900 a New York manufacturer discovered that cork scraps, if heated under pressure, stick together without any glue]]. The boards made in this way were soon lining cold stores, and later floors, walls and recording studios. Cork has even protected parts of space rockets from heat. Yet it is the stopper that brings in most of the industry's income.",
+        "That income has been under threat. In 1981 Swiss research showed that the smell of wet cardboard in some 'corked' wines was due chiefly to a compound known as TCA, which forms when moulds meet certain chemicals containing chlorine. [[11|It does no harm to the drinker]], but a few parts in a million million are enough to ruin a wine. Tired of complaints, many producers in Australia and New Zealand [[12|changed to screw caps around the year 2000]], and others chose plastic. The cork makers replied by giving up chlorine as a bleach and testing their stoppers more strictly.",
+        "More than an industry is at stake. In Portugal the oaks stand well apart in a landscape called the montado, with sheep, pigs and crops beneath them. As the trees need not be felled, the land has remained a refuge for wildlife, including the Iberian imperial eagle. [[13|Conservationists have warned that if winemakers no longer want cork, owners will have little reason to look after these woods]], and that neglect, followed by summer fires, could destroy them."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 7,
+          "layout": "notes",
+          "title": "Cork",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The tree and its harvest",
+            "- the thick bark probably developed to help the tree survive {1}",
+            "- the {2} of the axe doubles as a lever for removing the bark",
+            "- useful bark comes so late that people are said to plant the oaks for their {3}",
+            "# Structure",
+            "- to Hooke (1665), the pattern of cells looked like a {4}",
+            "- cell walls consist largely of {5}, which acts as a barrier",
+            "# Early uses",
+            "- floats for nets, and soles",
+            "- Roman wine jars: a coating of {6} was required to complete the seal",
+            "# Return of the wine cork (17th century)",
+            "- a change of fuel to {7} in England led to tougher bottles"
+          ],
+          "answers": { "1": ["fire"], "2": ["handle"], "3": ["grandchildren"], "4": ["honeycomb"], "5": ["suberin"], "6": ["pitch"], "7": ["coal"] }
+        },
+        {
+          "type": "tfng",
+          "from": 8,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 8, "text": "Cork and rubber change shape in the same way when they are compressed.", "answer": "FALSE" },
+            { "q": 9, "text": "The design of the corkscrew was probably based on a piece of military equipment.", "answer": "TRUE" },
+            { "q": 10, "text": "The method of making boards from waste cork was discovered by accident.", "answer": "NOT GIVEN" },
+            { "q": 11, "text": "Wine that contains TCA is dangerous to drink.", "answer": "FALSE" },
+            { "q": 12, "text": "Australian winemakers found screw caps cheaper than natural corks.", "answer": "NOT GIVEN" },
+            { "q": 13, "text": "A fall in demand from the wine trade could put the cork oak woods at risk.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "How geckos walk on ceilings",
+      "letters": true,
+      "paras": [
+        "In the houses of tropical Asia the tokay gecko is a familiar guest. It runs up walls, crosses the ceiling upside down in pursuit of insects, and can hang from a sheet of glass by a single toe. Aristotle remarked, more than two thousand years ago, on the ease with which geckos go up and down a tree, even head first. How they do it remained an open question until the present century.",
+        "There was no shortage of guesses. The most obvious was glue, but glue must be made somewhere, and the gecko's toes turned out to have no [[19|glands]]. Another was suction. But in a vacuum, where suction cannot work, their feet held as firmly as before. A third idea was that tiny hooks caught in the roughness of a wall. That might explain a gecko on brick or bark, but not one on polished [[20|glass]]. Finally there was static electricity. In the 1930s the German scientist Wolf-Dietrich Dellit directed X-rays at the air around a gecko's foot on a metal plate, so that any electric charge would leak away. The animal stayed where it was, although some researchers now think that electricity may play a minor part.",
+        "The true answer lay in structures too small to be examined properly before the middle of the twentieth century. The underside of each toe is crossed by ridges, and ordinary microscopes had long since shown that these were covered with fine hairs, or setae. In the 1960s the electron microscope revealed that every seta, itself only a tenth of a millimetre long, divides at the end into hundreds of branches, each finishing in a flat tip called a spatula. A single foot carries hundreds of thousands of setae. Their material is nothing special: [[18|it is keratin, the same tough protein as in human fingernails]], and it is not in the least sticky.",
+        "In 2000 a team led by the American biologist Kellar Autumn succeeded in measuring the grip of one seta, which they had fixed to a fine needle and brought into contact with a tiny sensor. [[15|At first it would not hold at all]]. Only when they imitated the movement of a living foot, pressing the hair lightly and then dragging it back by a few thousandths of a millimetre, did it take hold, and [[23|the force was then about ten times what the performance of whole animals had led them to expect]]. If all the setae of a gecko gripped at once, they could in theory support a child. [[17|An animal that weighs a few hundred grams at most evidently calls on only a tiny fraction of its strength]].",
+        "What kind of force was it? Two candidates were left. One depended on the extremely thin film of water that covers most surfaces. The other was the van der Waals force, a weak attraction that arises between any two objects when they are almost touching. In 2002 Autumn's group tried setae on two materials, one that attracts water and one that repels it. Had water been responsible, the hairs should have failed on the second, but they gripped both equally well. The conclusion was that what counts is not chemistry but the [[21|shape]] of the tips and their minute size, which let enormous numbers of them come close enough to a surface for the force to act.",
+        "A grip of this strength would be useless if it could not be released, and a running gecko lifts its feet many times a second. The secret is the angle. Once a seta is tilted to about thirty degrees from the surface, it simply comes away. The gecko achieves this by curling its toes upwards from the ends, much as a person removes a strip of [[22|tape]], so that only a few hairs have to be freed at any moment. Nor do the feet clog with dirt, as anything sticky soon would. In 2005 geckos whose toes had been covered with microscopic beads recovered their hold after a few steps on clean glass. [[24|No liquid was involved; walking was enough, since the beads were drawn more strongly to the glass than to the setae]].",
+        "The system has its limits. Geckos slip on Teflon when it is dry, although, curiously, they can hold on to it when it is wet. On wet glass the opposite is true. Size is another limit. In 2016 researchers at Cambridge compared 225 climbing species, from mites to geckos, and found that [[26|the heavier the animal, the greater the proportion of its surface that is taken up by adhesive pads]]. A gecko is about as large as such a climber can be. [[14|A human being would need pads over some forty per cent of the body, or shoes in European size 145]].",
+        "Since any material will do if it is finely enough divided, engineers have been eager to make gecko feet of their own. In 2003 physicists in Manchester produced a tape covered with tiny plastic hairs, a small patch of which held up a toy Spider-Man. [[25|It could be used only a few times before losing its grip]]. Stickybot, a robot built at Stanford University, climbed glass, though far more slowly than its model. [[16|The most promising application may be in orbit, where old satellites and pieces of rocket need to be collected]]. Suction does not work there, and an object that is pushed hard will drift away. A gripper with gecko-like pads takes hold at a light touch and lets go on command, and it was tried out on the International Space Station in 2021."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "reuse": true,
+          "items": [
+            { "q": 14, "text": "an estimate of what people would require in order to climb as geckos do", "answer": "G" },
+            { "q": 15, "text": "a mention of an experiment that did not work to begin with", "answer": "D" },
+            { "q": 16, "text": "a suggestion for using artificial gecko feet to clear away waste", "answer": "H" },
+            { "q": 17, "text": "a claim that geckos make use of very little of the holding power they have", "answer": "D" },
+            { "q": 18, "text": "a comparison between the material of a gecko's foot and part of the human body", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 22,
+          "layout": "summary",
+          "title": "Explaining the gecko's grip",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Several early theories had to be abandoned. Glue was ruled out because the toes contain no {19} to supply it. Suction failed a test in a vacuum, and tiny hooks could not explain a gecko on {20}, which offers them nothing to catch. In 2002 Autumn's group showed that water was not responsible either. The van der Waals force is effective because of the {21} and tiny size of the ends of the hairs. To free a foot, the gecko curls its toes, so that they come off the surface like {22}."
+          ],
+          "answers": { "19": ["glands"], "20": ["glass"], "21": ["shape"], "22": ["tape"] }
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO of the following statements are made about the gecko's setae?",
+          "options": [
+            "Their existence was unknown before the electron microscope.",
+            "They work best on materials that attract water.",
+            "The force of a single one was greater than had been predicted.",
+            "They are kept clean by a liquid that the foot produces.",
+            "They lose the dirt on them as the animal walks."
+          ],
+          "answer": ["C", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following points does the writer make about climbing animals and the devices that imitate them?",
+          "options": [
+            "The tape made in Manchester did not stay sticky for long.",
+            "The robot Stickybot could move as fast as a real gecko.",
+            "Geckos are unable to grip Teflon in any conditions.",
+            "Heavier climbing animals devote a larger share of their surface to pads.",
+            "The gripper tested in space has to be pressed firmly against an object."
+          ],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Why job interviews mislead us",
+      "paras": [
+        "Few employers would appoint someone they had never met. Test scores and references may be consulted, but it is the interview that settles the matter, and in its usual form it is little more than a conversation, in which each candidate is asked whatever happens to occur to the person behind the desk. Psychologists have been studying this custom for about a century, and their findings have been discouraging. That a human judgement should sometimes be wrong is no surprise. [[27|What needs explaining is that our faith in this one has been so little disturbed by the evidence]].",
+        "Part of the trouble was identified as early as 1920, when the American psychologist Edward Thorndike examined the marks that army officers had given their men for physique, intelligence, leadership and character. These are different things, and a strong man may well be a fool. [[28|Yet the marks rose and fell together far more closely than was believable: an officer who thought well of a man in one respect thought well of him in all]]. Thorndike spoke of a 'halo'. It is hard to imagine better conditions for a halo than an interview, where a warm smile or a shared home town can colour everything that is said in the following half-hour.",
+        "A more dramatic demonstration came about by accident. In 1979 the Texas legislature obliged a medical school in Houston to take fifty more students when its selection was already over. The school had to go back to applicants whom it had turned down, largely because of the impression they had made at interview. [[29|By the end of their training, and of a further year in hospital, there was no meaningful difference between the two groups]], whether in examination results, in work with patients or in the numbers who gave up. The hours spent on interviewing had, it seems, bought nothing.",
+        "One case proves little, but larger surveys point the same way. In 1998 Frank Schmidt and John Hunter brought together eighty-five years of research on how well various methods of selection predict performance at work. Giving candidates a sample of the job to do came out well, and so did the structured interview, in which everyone is asked the same questions and the answers are scored on a fixed scale. The informal kind lagged behind. [[30|A re-examination of the data published in 2022 concluded that most of these figures had been too high, but it put the structured interview at the top of the list]].",
+        "It might be replied that a chat, even if it tells us little, can do no harm. An experiment published in 2013 by Jason Dana, Robyn Dawes and Nathanael Peterson suggests otherwise. They asked students to predict the marks that a fellow student would obtain in a particular term, and told them that [[37|the best single guide was the average that the person had achieved up to then]]. Before making one prediction, the participants also interviewed the student concerned for twenty minutes. In some of these meetings, the person being questioned was secretly [[38|following a rule based on the letters in each question, so that a 'yes' or a 'no' had nothing to do with the truth]].",
+        "No interview broke down, and [[39|those who had been fed nonsense were as likely as the others to say that they had learnt something useful]]. Worse, [[40|predictions made after an interview were further from the mark than if the participants had ignored it and simply repeated the earlier average]]. The mind, it appears, will make a story out of anything, and a vivid story drives out a dull but reliable number.",
+        "Why do experienced managers not notice? The reason, I believe, lies less in vanity than in the way the results come back to them. [[31|Those they appoint can be watched, and most will do reasonably well; those they reject are never heard of again]]. A manager who has turned away a dozen excellent people has no means of finding out, and may retire with an unspotted opinion of his or her own insight.",
+        "The remedy has been available for decades, and many public bodies and large companies have adopted the structured interview, [[32|at least on paper]]. Elsewhere it is resisted. [[33|Managers complain that it reduces them to reading from a list, and I suspect that this wounded pride, not any quarrel with the research, is the real obstacle]]. A more serious objection is that a fixed list will miss whatever is unusual in a candidate. [[34|But nothing in the method forbids an interviewer to ask for more detail]], provided that everyone is given the same opportunity. It does demand more preparation, since somebody must first decide what the job requires; but an employer who cannot say that is in no position to choose anyone.",
+        "None of this means that the friendly conversation should be abolished. [[35|Candidates are making a choice as well, and they are entitled to meet their future colleagues, to ask awkward questions and to judge whether they would be happy in the place]]. An hour of unplanned talk serves that purpose very well. What it should not do is pass for a measurement. [[36|The sensible course is to hold it once the scores have been added up and the decision made]]. We shall not stop forming impressions of people we meet, but we can decide how much they are allowed to count."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "In the first paragraph, what does the writer find most in need of explanation?",
+              "options": [
+                "the fact that interviewers sometimes make mistakes",
+                "the continuing belief in the value of interviews",
+                "the failure of employers to consult references",
+                "the length of time psychologists have spent on the subject"
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "The writer refers to Thorndike's work in order to show that",
+              "options": [
+                "army officers were poor judges of physical strength.",
+                "people from the same town tend to favour one another.",
+                "strong men are seldom suited to positions of leadership.",
+                "a good opinion of one quality spreads to unrelated ones."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "What does the writer conclude from the events in Houston?",
+              "options": [
+                "The interviews had not helped the school to choose better students.",
+                "The school had been wrong to accept so many extra students.",
+                "The students admitted late had to work harder than the rest.",
+                "The staff had not taken enough time over their interviews."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "What does the writer say about the study published in 2022?",
+              "options": [
+                "It covered a longer period of research than the one of 1998.",
+                "It found that samples of work were of no value in selection.",
+                "It lowered many estimates but supported the structured interview.",
+                "It showed that informal interviews had been judged too harshly."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "According to the writer, managers remain confident in their judgement mainly because",
+              "options": [
+                "they are too vain to admit that they have been wrong.",
+                "they never discover how good the people they rejected were.",
+                "most of the people they appoint perform exceptionally well.",
+                "their long experience has made them better interviewers."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 36,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "Public bodies began using structured interviews earlier than private companies did.", "answer": "NOT GIVEN" },
+            { "q": 33, "text": "Managers' dislike of structured interviews is probably a matter of self-esteem.", "answer": "YES" },
+            { "q": 34, "text": "A structured interview prevents the interviewer from exploring an answer further.", "answer": "NO" },
+            { "q": 35, "text": "An informal meeting is a good way for applicants to find out whether a job would suit them.", "answer": "YES" },
+            { "q": 36, "text": "Employers should talk informally with candidates before they decide whom to appoint.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 37,
+          "to": 40,
+          "layout": "summary",
+          "title": "An experiment in prediction",
+          "options": ["honesty", "chance", "sympathy", "precision", "history", "curiosity", "trust", "haste"],
+          "rows": [
+            "In the experiment published in 2013, participants had to predict another student's marks. They were informed that the person's academic {37} was the best basis for doing so. In some of the interviews, each 'yes' or 'no' was in effect determined by {38}. The interviewers noticed nothing wrong, and placed as much {39} in what they had learnt as those who had received genuine replies. The overall effect of an interview was to reduce the {40} of the predictions."
+          ],
+          "answers": { "37": "E", "38": "B", "39": "G", "40": "D" }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": 59,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "Angkor, the city beneath the forest",
+      "paras": [
+        "In the north-west of Cambodia stand the ruins of Angkor, capital of the Khmer empire for most of the time between the ninth century and the fifteenth. The empire is traditionally dated from 802, when Jayavarman II had himself proclaimed supreme ruler on the plateau of Phnom Kulen. The kings who followed wished to be remembered, and most of them built. Angkor Wat, often described as the largest religious monument in the world, was raised in the twelfth century by Suryavarman II. Earlier rulers had generally honoured Shiva above the other Hindu gods, but he dedicated his temple to [[1|Vishnu]]. Some decades later Jayavarman VII, a Buddhist, added the walled city of Angkor Thom and, at its centre, the Bayon, with enormous stone faces on its towers.",
+        "The surfaces that were to be carved had to be of sandstone, and the nearest good supply lay at the foot of Phnom Kulen, more than thirty kilometres away. How the blocks were moved was long a matter of guesswork. In 2012 two Japanese researchers reported finding more than fifty quarries and, on satellite images, a line of forgotten canals leading from them towards the temples. Elephants may have dragged the stone to the bank, but the greater part of the journey, it now appears, was made on [[2|rafts]].",
+        "The same mastery of water sustained the city. Rain falls on Cambodia for only about half the year, and the Khmer stored it in vast rectangular reservoirs called barays, the largest of them almost eight kilometres long. In the 1970s the archaeologist Bernard-Philippe Groslier called Angkor a 'hydraulic city', whose power rested on irrigated rice. Others objected that the barays had been of little use to farmers. In Hindu belief the gods live on a mountain with an [[3|ocean]] around it; the temples were plainly copies of the former, and the barays, on this view, stood for the latter. Excavation has since uncovered working inlets and outlets, and most scholars now accept that the reservoirs were practical as well as sacred.",
+        "Of the city itself little remained. Stone was reserved for the gods; the people, and even the king, lived in buildings of timber and bamboo, which rot quickly in a tropical climate. Fortunately there had been a witness. Zhou Daguan, a member of a Chinese diplomatic mission, arrived in 1296 and stayed for almost a year. He found busy markets in which the buying and selling was done by [[4|women]], while officials went about in the shade of parasols. A person's standing could be read from a roof. The great were allowed [[5|tiles]] on certain parts of their homes, but ordinary people, however rich, had to be content with thatch.",
+        "Nineteenth-century Europe preferred a more romantic story. The French naturalist Henri Mouhot visited Angkor in 1860 and died of fever in Laos the following year. His journal placed the ruins above anything left by Greece or Rome, and out of its success grew the legend of a lost city, discovered in the jungle by a European. Cambodians had never lost it. [[8|Buddhist monks had gone on living at Angkor Wat through all the intervening centuries]], and pilgrims had come from as far away as Japan.",
+        "The city around the temples, however, really did have to be found. Radar images taken from aircraft had hinted at its extent, but the forest hid the details. In 2012, and over a much larger area in 2015, a team led by the archaeologist Damian Evans fixed a laser scanner to a [[6|helicopter]]. Most of the pulses that such an instrument sends down are reflected by leaves, but a few slip between them and return from the ground, and when a computer has removed the rest, the surface appears as if every tree had been felled.",
+        "Around the great temples, straight streets divided the land into blocks. Within these lay rows of low mounds on which wooden houses had once stood, and each small cluster of houses seems to have had the use of a [[7|pond]]. [[9|Beyond the crowded centre, suburbs of scattered homes, rice fields and local shrines stretched over roughly a thousand square kilometres]]. In 2021 [[10|researchers who combined the scans with the results of decades of excavation]] calculated that between 700,000 and 900,000 people had lived there when Angkor was at its height, in the thirteenth century.",
+        "Why did they leave? The traditional answer is a single date: [[11|in 1431 the army of Ayutthaya, a kingdom in what is now Thailand, captured the city]]. Few historians now think that enough. In 2010 a team under Brendan Buckley published a record of the climate based on the rings of ancient cypress trees in Vietnam. [[12|It revealed a drought lasting for decades in the middle of the fourteenth century, and a briefer but at times more severe one early in the fifteenth]]. Between the dry periods came some monsoons of exceptional violence. Floodwater tore some canals open and filled others with sand, and in so closely linked a system damage to one part was passed on to the next.",
+        "There were other reasons to go. Commerce by sea with China was growing, and Phnom Penh, on the Mekong, was better placed to profit from it than an inland capital. Nor does the departure seem to have been sudden. [[13|Layers of mud from the moat of Angkor Thom suggest that activity in the heart of the city had been dwindling for decades before Ayutthaya's soldiers arrived]]. Angkor seems to have been given up by degrees."
+      ],
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 7,
+          "layout": "notes",
+          "title": "Angkor, capital of the Khmer empire",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# The monuments",
+            "- Angkor Wat: put up by Suryavarman II in honour of {1}",
+            "- sandstone came from quarries near Phnom Kulen",
+            "-- most of the way, the blocks were probably carried on {2}",
+            "# The barays",
+            "- Groslier: their purpose was to irrigate fields",
+            "- other scholars: they were symbols, representing the {3} of Hindu belief",
+            "# Zhou Daguan's description (1296)",
+            "- business in the markets was in the hands of {4}",
+            "- {5} on a house were a privilege of people of high rank",
+            "# The surveys of 2012 and 2015",
+            "- the laser equipment was carried over the forest by a {6}",
+            "- the centre had a regular plan, with homes built on raised ground",
+            "- neighbouring households apparently shared a {7}"
+          ],
+          "answers": { "1": ["Vishnu"], "2": ["rafts"], "3": ["ocean"], "4": ["women"], "5": ["tiles"], "6": ["helicopter"], "7": ["pond"] }
+        },
+        {
+          "type": "tfng",
+          "from": 8,
+          "to": 13,
+          "mode": "TRUE",
+          "items": [
+            { "q": 8, "text": "Angkor Wat had been without a religious community for centuries when Mouhot went there.", "answer": "FALSE" },
+            { "q": 9, "text": "Houses in the suburbs of Angkor were larger than those in the centre.", "answer": "NOT GIVEN" },
+            { "q": 10, "text": "The 2021 estimate of Angkor's population drew on more than one kind of evidence.", "answer": "TRUE" },
+            { "q": 11, "text": "The army of Ayutthaya deliberately damaged Angkor's canals.", "answer": "NOT GIVEN" },
+            { "q": 12, "text": "The drought of the fifteenth century went on for longer than that of the fourteenth.", "answer": "FALSE" },
+            { "q": 13, "text": "The centre of Angkor was already in decline by the time the city was captured.", "answer": "TRUE" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "A map of the tongue that was never true",
+      "letters": true,
+      "paras": [
+        "For most of the twentieth century, schoolbooks printed a drawing of the human tongue divided into provinces like a small country. Sweetness was tasted at the tip, bitterness at the back, and salt and sour along the sides. Classes were often invited to confirm this with cotton buds and a few solutions. [[14|Pupils who could taste sugar where no sugar should have been tasted generally concluded that they had done the experiment badly]]. In fact the map was wrong, and the evidence against it had been available from the beginning.",
+        "In 1901 the German scientist David Hänig published the results of letting drops of sweet, salt, sour and bitter liquid fall at intervals along the [[19|rim]] of the tongue; the middle, which has few taste buds, he left aside. Sensitivity rose and fell a little from place to place, but the differences were slight. Four decades later the Harvard psychologist Edwin Boring included Hänig's findings in a history of his subject, and redrew them as a graph. [[16|Nothing on it showed how small the variations were, and readers took the lowest points of its curves to mean that nothing was tasted there at all]]. From that error came the map. [[18|In 1974 Virginia Collings went over the same ground as Hänig]]. She too found minor variations, and she too found that every taste could be perceived wherever there were taste buds.",
+        "A taste bud is a cluster of some fifty to a hundred cells, and a single bud can respond to all the basic tastes. What differs is the receptor, the protein on a cell's surface to which a substance in food attaches itself. Sweetness is recognised by essentially one receptor, bitterness by about twenty-five. [[17|The imbalance makes sense. Sugars signal energy, and one signal is enough; but the poisons with which plants defend themselves come in countless chemical forms, and an animal has to be warned of as many of them as possible]]. It does not need to tell one from another.",
+        "The list of basic tastes has itself been revised. In 1908 Kikunae Ikeda, a chemist in Tokyo, became curious about the savoury quality of the broth made from the seaweed called kombu, an essential ingredient of Japanese cooking. He traced it to a substance called glutamate and named the taste umami. In the West the claim was doubted for most of the century: glutamate, it was said, was merely an [[20|enhancer]], which brought out the flavour of other things. The argument was settled only around 2000, when receptors that respond to it were identified. Some researchers would now add a sixth taste, for fat, although volunteers find it hard to put into words and the case remains open.",
+        "Nor do all human beings taste alike. In the 1990s the psychologist Linda Bartoshuk drew attention to the varying reactions of her subjects to a bitter medicine known as PROP. Roughly a quarter noticed nothing, and half found it moderately unpleasant. To the rest, whom she called 'supertasters', it was almost unbearable. [[23|The tongues of this last group tend to be more thickly covered with the small bumps that carry the taste buds]]. The name suggests a gift that any chef would envy, but it is a mixed blessing. Coffee and cabbage can be too bitter to enjoy, and [[24|the burn of a chilli is felt more fiercely]].",
+        "Other species inhabit different worlds of taste. Cats show no interest in sweet things, and in 2005 the reason was found: one of the two genes needed to build the sweet receptor no longer works. [[15|For a hunter that eats almost nothing but meat, the loss was of no consequence]], and similar losses have been found in sea lions and dolphins. Hummingbirds tell the opposite story. Birds as a group lack the sweet receptor of mammals, yet these live on [[21|nectar]] and a few insects. They are able to recognise it because their umami receptor has been altered in the course of evolution and now responds to sweetness.",
+        "All this concerns taste in the strict sense, which supplies only part of what is meant by flavour. As food is chewed, its odours are carried up from the back of the mouth into the nose, and most of the difference between one fruit and another is perceived there. [[25|The brain, however, credits the whole experience to the mouth]], so that a person with a heavy cold complains of being unable to taste, although the taste buds are working perfectly well. The heat of chillies is not a taste either. [[26|Their active ingredient sets off nerves whose task is to warn of scalding]]; it is, strictly speaking, a form of pain. Mint plays the reverse trick, and no part of the mouth is actually cooled.",
+        "Other senses take part too. In a study published in 2004, Massimiliano Zampini and Charles Spence had volunteers bite into crisps while listening through headphones to the noise they were making. When it was made louder, the crisps were judged to be crisper and fresher, although all were alike. Spence and other colleagues have since shown that a strawberry [[22|mousse]] tastes sweeter from a white plate than from a black one, and that yoghurt seems thicker from a light plastic spoon than from a weighted one. The tongue, it might be said, merely sends in a report; the brain, after consulting several others, decides what has been eaten."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 18,
+          "reuse": true,
+          "items": [
+            { "q": 14, "text": "a reference to people who blamed themselves for an unexpected result", "answer": "A" },
+            { "q": 15, "text": "a suggestion that an animal's diet made one kind of taste unnecessary", "answer": "F" },
+            { "q": 16, "text": "an account of how a set of findings came to be misunderstood", "answer": "B" },
+            { "q": 17, "text": "a reason why one taste is detected in more ways than another", "answer": "C" },
+            { "q": 18, "text": "a mention of an investigation that was repeated many years later", "answer": "B" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 19,
+          "to": 22,
+          "layout": "sentences",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Hänig confined his tests to the {19} of the tongue.",
+            "Western scientists long believed that glutamate was only an {20} and had no taste of its own.",
+            "A change in one receptor allows hummingbirds to detect the {21} that they depend on.",
+            "The colour of the plate was found to influence how sweet a flavoured {22} seemed to be."
+          ],
+          "answers": { "19": ["rim"], "20": ["enhancer"], "21": ["nectar"], "22": ["mousse"] }
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO of the following statements are made about supertasters?",
+          "options": [
+            "They make up about half of the population.",
+            "The surface of their tongue is usually different from that of other people.",
+            "They are more likely than other people to become chefs.",
+            "They learn in time to enjoy bitter food and drink.",
+            "They are more strongly affected than other people by hot spices."
+          ],
+          "answer": ["B", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following points does the writer make about flavour in Paragraph G?",
+          "options": [
+            "People are mistaken about where much of it is perceived.",
+            "The odours of food are strongest before it is chewed.",
+            "A heavy cold prevents the taste buds from working.",
+            "Part of what is felt in eating comes from nerves that give warning of harm.",
+            "Mint has its effect by lowering the temperature of the mouth."
+          ],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Why do we dream?",
+      "paras": [
+        "Most people spend an hour or two of every night in dreams, and have forgotten nearly all of them by breakfast. The benefits of sleep itself are plain enough. What is gained by believing, for some minutes, that one has arrived at an examination without any clothes is less obvious. Theories are plentiful, [[37|but to ask what dreams are for is to take it for granted that they are for something, and those who have offered answers have seldom stopped to defend that step]].",
+        "The most famous answer is Sigmund Freud's. In 'The Interpretation of Dreams', which bears the date 1900, he argued that every dream fulfils a wish, usually one so unwelcome to the sleeper that it has to appear in disguise. The fault of the theory is not that it is far-fetched. [[38|It is that a dream which plainly granted a wish was counted in its favour, while a dream which did not was said to be more cleverly disguised]]. In 1953 Eugene Aserinsky and Nathaniel Kleitman, working in Chicago, offered something firmer. At intervals, they reported, the eyes of sleepers dart about beneath the lids, and people woken during this rapid eye movement (REM) sleep can usually describe a dream.",
+        "On that discovery Allan Hobson and Robert McCarley built a theory that turned Freud upside down. In REM sleep, they proposed in 1977, bursts of activity rise from the brainstem, which controls such things as breathing. They carry no message. [[30|The higher regions, receiving them as if they came from the world outside, do their best to make a story of them]], and the story is odd because the material is. No hidden wish is required.",
+        "Francis Crick, already famous for his work on DNA, went further. In 1983 he and Graeme Mitchison suggested that a brain crowded with associations will begin to form false ones, and that REM sleep is when these are weakened and cleared away. We dream, in their phrase, in order to forget. [[28|It followed that people who train themselves to recall their dreams might be doing themselves no favour, since they were holding on to what the brain was trying to throw out]].",
+        "Both theories treated dreaming and REM sleep as one thing. The neuropsychologist Mark Solms showed in the 1990s that they are not. [[27|Among the several hundred patients with brain injuries whom he questioned were some who no longer dreamed at all, although their REM sleep was undisturbed]]. The damage lay not in the brainstem but higher up, in many cases in pathways concerned with wanting and seeking. [[32|Solms drew the conclusion that Freud, by then dismissed by most scientists, had been on the right track in connecting dreams with desire]].",
+        "If desire drives them, perhaps dreams do some useful work. The Finnish researcher Antti Revonsuo proposed in 2000 that [[33|they are a rehearsal]]. [[31|Ancestors who had fled from wild animals night after night, at no risk, would have been quicker to flee by day]], and would have left more descendants. The theory explains why so many dreams are unpleasant, and children who have lived through war do report more threats in their dreams than others. But when researchers examined a collection of recurrent dreams, they found that fewer than 15 per cent showed a realistic danger to life, and that [[34|the dreamer hardly ever got away]].",
+        "Others approach the matter from the side of learning. Robert Stickgold had volunteers play the computer game Tetris over three days, and many saw its falling shapes as they drifted off to sleep. [[35|So did three out of five patients with amnesia, who could not remember having played]]. In 2021 Erik Hoel took an idea from engineers who train computers. [[36|A program that studies a limited set of examples too closely becomes perfect at those and useless at anything else]]; one remedy is to feed it distorted ones. Dreams, he suggests, do the same for a brain whose days are all alike, and their strangeness is the very thing that makes them useful. The idea is elegant but has yet to be properly tested.",
+        "It may also explain too much. G. William Domhoff, of the University of California, has spent decades analysing thousands of dream reports. [[29|The typical dream, he finds, is far more ordinary than its reputation]]: it concerns people the dreamer knows, in believable places, and the matters that occupy the dreamer by day. For Domhoff dreaming is what an imaginative brain does when it is active but has nothing to attend to. It has no function at all.",
+        "The evidence is poor on every side. Nobody has ever observed a dream. What is studied is a report, given by a witness who has just woken, whose memory is fading and who naturally puts what remains into order. [[39|Dream diaries are worse, for they are kept by people who find their dreams interesting, and who write down the ones worth telling]]. Anyone who relied on them would believe that the night is full of flying and falling.",
+        "Where proof is lacking, the duty to supply it surely falls on those who claim that dreams have a purpose. So far they have not done so. Domhoff's position, though the least exciting, is therefore the one to hold until something better appears. It need not disappoint anyone. The sound of a beating heart does nothing for the body, yet doctors have learned a great deal by listening to it. [[40|Dreams may be like that: of no service to the dreamer, and still well worth attention for what they let us overhear]]."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "features",
+          "from": 27,
+          "to": 32,
+          "reuse": true,
+          "lead": "Look at the following statements (Questions 27–32) and the list of researchers below. Match each statement with the correct researcher, A–E.",
+          "boxTitle": "List of Researchers",
+          "options": ["Allan Hobson", "Francis Crick", "Mark Solms", "Antti Revonsuo", "G. William Domhoff"],
+          "items": [
+            { "q": 27, "text": "It is possible to lose the ability to dream without any change in the pattern of sleep.", "answer": "C" },
+            { "q": 28, "text": "Making an effort to remember dreams may be unwise.", "answer": "B" },
+            { "q": 29, "text": "The content of dreams is less peculiar than is generally supposed.", "answer": "E" },
+            { "q": 30, "text": "Dreams result from the brain's attempt to interpret signals that have no meaning.", "answer": "A" },
+            { "q": 31, "text": "Dreaming once gave human beings a better chance of staying alive.", "answer": "D" },
+            { "q": 32, "text": "An explanation of dreams that had fallen out of favour was partly correct.", "answer": "C" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 36,
+          "layout": "summary",
+          "title": "Do dreams have a use?",
+          "options": ["fatigue", "preparation", "enjoyment", "specialisation", "punishment", "escape", "confidence", "recollection"],
+          "rows": [
+            "Revonsuo regards dreams as a form of {33} for dangerous situations. This would account for the number of bad dreams that people have, but a study of recurrent dreams found that few of them contained a realistic threat and that {34} was very rare.",
+            "Other researchers have looked at learning. Stickgold's work with Tetris showed that a recent activity may come back at the start of sleep even in people who have no {35} of it. Hoel, borrowing from computer science, believes that the oddness of dreams protects the brain from too much {36}."
+          ],
+          "answers": { "33": "B", "34": "F", "35": "H", "36": "D" }
+        },
+        {
+          "type": "mcq",
+          "from": 37,
+          "to": 40,
+          "items": [
+            {
+              "q": 37,
+              "stem": "What point does the writer make about theories of dreaming in the first paragraph?",
+              "options": [
+                "There have been too few of them for the question to be settled.",
+                "They have failed to separate the benefits of dreams from those of sleep.",
+                "They usually rest on an assumption that is not justified by their authors.",
+                "They pay too much attention to dreams that cause embarrassment."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 38,
+              "stem": "What is the writer's main objection to Freud's theory?",
+              "options": [
+                "No dream could ever be accepted as evidence against it.",
+                "It is too strange to be believed.",
+                "It deals only with wishes that the dreamer finds unwelcome.",
+                "It was overtaken by the discovery of REM sleep."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 39,
+              "stem": "The writer refers to flying and falling in order to",
+              "options": [
+                "show how quickly the details of a dream are forgotten.",
+                "give examples of what people dream about most often.",
+                "suggest that some reports of dreams are invented.",
+                "illustrate the false impression that one kind of evidence would give."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 40,
+              "stem": "Which of the following best expresses the writer's view in the passage as a whole?",
+              "options": [
+                "Dreams have a purpose, but it will not be found by studying reports of them.",
+                "Dreams probably have no purpose, but something can be learned from them.",
+                "Dreams serve several purposes, each of which one of the theories has identified.",
+                "Dreams have neither a purpose nor any value to those who study the mind."
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

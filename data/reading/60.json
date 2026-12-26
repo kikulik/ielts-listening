@@ -1,0 +1,226 @@
+{
+  "id": 60,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The sewing machine and the patent war",
+      "paras": [
+        "Until the middle of the nineteenth century every garment in the world was held together by stitches made by hand. A practised seamstress could manage about forty of them a minute, and a man's shirt of good quality took her some fourteen hours. The work was badly paid, and much of it was done by candlelight.",
+        "The idea of handing it over to a machine was not new. In 1755 Charles Weisenthal, a German living in London, patented a needle with a point at both ends, which did not have to be turned round between stitches. In 1790 an English cabinetmaker, Thomas Saint, went much further and drew a complete machine for stitching leather. [[1|As far as anyone knows, he never made one]]. His drawings, filed among patents for boots and shoes, were forgotten until 1874, when a manufacturer came across them and had the machine built.",
+        "The first machines to do regular work belonged to a French tailor, Barthélemy Thimonnier. By 1831 he had about eighty of them in a Paris workshop, making uniforms for the army with a hooked needle that produced a chain stitch. [[2|The tailors of the city, who saw their living about to disappear, broke in and wrecked the machines]]. Thimonnier continued to improve his design, but died poor in 1857.",
+        "In New York, at about the same period, Walter Hunt built a machine that worked on a different principle. Its needle had the eye at the point and carried one thread through the cloth, where a shuttle passed a second thread through the loop. The result, the lockstitch, did not come undone when a thread broke. [[3|Hunt, who was always turning to some new invention, sold his interest in the machine without protecting it by a patent]].",
+        "Elias Howe, a mechanic from Massachusetts, arrived at the same combination on his own and patented it in 1846. To make it known he had held a contest at a Boston clothing factory, in which he sewed five seams before any of five skilled seamstresses could finish one. [[4|The spectators were impressed, but not one of them bought a machine]]. His brother had better luck in London, where a corset maker named William Thomas paid £250 for one and later employed Howe to adapt it to his trade. [[5|Thomas patented the invention in Britain in his own name]], and the two men quarrelled. When Howe reached New York again in 1849, almost penniless, [[6|he found that machines built on his principle were on sale in several cities]].",
+        "The most successful of the newcomers was Isaac Singer, a former actor. Asked in 1850 to repair a machine of another make, he decided that he could design a better one, and he patented it the following year. Howe's machine had held the cloth upright and was worked by turning a handle. In Singer's the needle moved straight up and down over a flat table, and the addition of a [[9|treadle]] left the sewer with both hands free to guide the material. It also contained Howe's needle and shuttle. [[7|Howe demanded payment; Singer refused, and fought him until 1854, when the courts decided for Howe]].",
+        "That verdict settled one quarrel among many. Every leading company owned some part of the modern machine, none could build a good one without the others, and all were suing each other. The way out was suggested by Orlando Potter, president of the firm of Grover and Baker and by training a [[10|lawyer]]. In 1856 three companies and Howe put their patents into a common stock, which each of them could use. [[8|Any other maker might do the same on payment of fifteen dollars a machine]]. The 'Sewing Machine Combination', often described as the first patent pool in American industry, lasted until 1877, and it made Howe a rich man.",
+        "Even so, a machine cost more than many families could save in a year. Edward Clark, Singer's partner, had observed that showrooms near the company's offices hired out [[11|pianos]] by the month, and in 1856 he offered sewing machines on similar terms, with each payment counting towards the price. Sales almost tripled within the year. Young women were employed to sew in the shop windows, as proof of how little skill was needed. The company opened a factory in Glasgow in 1867, and the one that replaced it in the 1880s, at nearby Clydebank, was the largest of its kind in the world.",
+        "A machine that joined cloth was of limited use to people who did not know how to cut it. In 1863 Ebenezer Butterick, a tailor, began to sell patterns in a range of sizes. The earliest were cut from card, but he soon changed to [[12|tissue]], which could be folded into an envelope and posted to customers anywhere.",
+        "For those who sewed for wages, the gains were less certain. Ready-made clothing became a great industry, but much of it was produced in crowded rooms by immigrants working for a contractor. The cloth arrived already cut; they were paid by the piece, and might have to hire the machine they worked at and buy their own [[13|thread]]. As stitching became faster, the rate for each garment fell.",
+        "Electric models appeared as early as 1889, although few homes yet had the supply to run them. The mechanism inside altered far less. Most domestic machines sold today still form a lockstitch, with a needle whose eye is at the point."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 8,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "There is no evidence that Thomas Saint built the machine he had drawn.", "answer": "TRUE" },
+            { "q": 2, "text": "The tailors who attacked Thimonnier's workshop were punished.", "answer": "NOT GIVEN" },
+            { "q": 3, "text": "Hunt obtained a patent before giving up his rights in his machine.", "answer": "FALSE" },
+            { "q": 4, "text": "Howe's performance in the Boston contest led to immediate orders.", "answer": "FALSE" },
+            { "q": 5, "text": "William Thomas made a large profit from Howe's invention.", "answer": "NOT GIVEN" },
+            { "q": 6, "text": "While Howe was abroad, other people had begun to sell machines that used his ideas.", "answer": "TRUE" },
+            { "q": 7, "text": "Singer agreed to pay Howe without the need for legal action.", "answer": "FALSE" },
+            { "q": 8, "text": "Under the 1856 agreement, companies outside the group could use its patents for a fee.", "answer": "TRUE" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 9,
+          "to": 13,
+          "layout": "notes",
+          "title": "The sewing machine from 1850",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Improvement and agreement",
+            "- Singer's design: once a {9} had been added, neither hand was needed to drive it",
+            "- the plan to share patents came from Orlando Potter, the head of one firm, whose original profession was that of a {10}",
+            "# Reaching the public",
+            "- Clark's scheme of small regular payments was based on the way {11} were supplied",
+            "- Butterick's patterns were easy to send by mail once they were made of {12}",
+            "# Effects on workers",
+            "- in the clothing industry, some workers had to pay for the {13} that they used",
+            "- earnings per item went down as production speeded up"
+          ],
+          "answers": { "9": ["treadle"], "10": ["lawyer"], "11": ["pianos"], "12": ["tissue"], "13": ["thread"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The morning the sky exploded over Tunguska",
+      "letters": true,
+      "paras": [
+        "Soon after seven o'clock on the morning of 30 June 1908, a ball of fire brighter than the sun crossed the sky of central Siberia and blew up above the forest near the Stony Tunguska river. At the trading post of Vanavara, about 65 kilometres away, a farmer named Semyonov was sitting outside his house. He felt a heat so fierce that his shirt seemed to be burning; then [[16|the blast threw him several metres from his porch and he lost consciousness]]. Closer to the centre, Evenk herders were hurled into the air with their tents, and whole herds of reindeer perished. In so empty a region, however, very few people are known to have been killed.",
+        "The event left its mark on instruments across the world. Earthquake recorders jumped in Irkutsk and as far off as Germany, and in Britain a set of barographs, which register the pressure of the air, drew a sudden unexplained wave. For several nights afterwards the sky over northern Europe hardly darkened, and a newspaper could be read out of doors at midnight. [[18|Nobody, however, saw that the wave, the shaking and the glow had one and the same origin]], and it was some twenty years before a British meteorologist put the records side by side.",
+        "[[14|No scientist went to look. The region was roadless, frozen for most of the year and swarming with mosquitoes for the rest, and Russia was soon occupied with war, revolution and civil war]]. Only in 1921 did Leonid Kulik, a specialist in minerals at a museum in Petrograd, come across old press reports and begin to question witnesses. Certain that a giant meteorite lay in the forest, he won support for an expedition partly by describing the valuable iron that might be dug out of it. He set out in 1927, but found the local people unwilling to help. Many Evenks believed that the place had been visited by Ogdy, a [[20|god]] who sent thunder, and that it was better left alone.",
+        "What he finally saw from a ridge above the site astonished him. As far as the horizon the trees lay flat, their roots all pointing towards one spot; the damage is now known to cover more than 2,000 square kilometres. Kulik followed the fallen trunks inwards, expecting to arrive at a huge crater. There was none. At the very centre, where the destruction ought to have been worst, the trees were still upright. Every branch had gone, and so had the [[21|bark]], but they had not fallen.",
+        "Kulik would not give up his meteorite. The ground at the centre was a swamp dotted with round pits, some of them fifty metres wide, and he took these for the holes made by fragments. On a later visit his men spent weeks cutting a trench to drain one of them. At the bottom was a [[22|stump]], still rooted where the tree had grown, which meant that nothing could have struck there. Drilling brought up mud and ice but no metal. Kulik had the area photographed from the air in 1938, but he died in 1942, a prisoner of war, without having found a gram of his iron.",
+        "The answer came from the trees. When the fallen forest was mapped in detail around 1960, the outline of the damage proved to be shaped not like a circle but like a [[23|butterfly]]. To reproduce it, Soviet researchers stood hundreds of [[24|matchsticks]] on a board, let small explosive charges slide down a sloping wire and set them off at various heights. One arrangement gave the right pattern: an object arriving at a slant and exploding before it reached the ground. Trees directly below the blast had been struck from above and stayed on their feet; those further out were pushed over. Most specialists now think that a stony asteroid some fifty to sixty metres across [[17|was torn apart between five and ten kilometres up]], with the force of several million tons of explosive, although a small comet has not been ruled out.",
+        "An explosion without a crater was bound to attract other ideas. [[15|In 1946 the Soviet author Alexander Kazantsev published a short story in which the blast was caused by a nuclear-powered spacecraft from another planet]], and some readers have treated it as history ever since. Physicists have proposed a tiny black hole and a lump of antimatter, without any evidence from the site. More seriously, a team from Bologna suggested in 2007 that Lake Cheko, a few kilometres from the centre, fills a hole dug by a surviving fragment. [[19|Russian scientists later counted the layers of mud on its bed and concluded that the lake had existed long before 1908]].",
+        "What had seemed a freak of history became a warning on 15 February 2013, when an object about twenty metres across exploded over the Russian city of Chelyabinsk. [[25|It had come from the direction of the sun, and no telescope had seen it approach]]. Some 1,500 people sought medical help. [[26|Almost all of them had been hurt not by the object but by flying glass]], for many had gone to the window to look at the flash when the shock wave arrived. A piece weighing over half a ton was later raised from a lake. Astronomers have since extended their search for such bodies, and in 2022 NASA steered a spacecraft into a small asteroid, Dimorphos, and measurably altered its orbit. Asteroid Day, held each year on 30 June, reminds the public why this matters."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 19,
+          "reuse": true,
+          "items": [
+            { "q": 14, "text": "reasons why the site was not examined soon after the event", "answer": "C" },
+            { "q": 15, "text": "a mention of a work of fiction that influenced what some people believed", "answer": "G" },
+            { "q": 16, "text": "a description of the physical effect of the explosion on a named individual", "answer": "A" },
+            { "q": 17, "text": "an estimate of how high above the Earth the object broke up", "answer": "F" },
+            { "q": 18, "text": "a failure to realise that several observations were connected", "answer": "B" },
+            { "q": 19, "text": "an account of how the age of a natural feature was investigated", "answer": "G" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 20,
+          "to": 24,
+          "layout": "summary",
+          "title": "Solving the puzzle of Tunguska",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "When Leonid Kulik travelled to the region in 1927, he got little assistance from the Evenks, who believed that a {20} had visited the place. At the centre of the flattened forest the trees had lost every branch and all their {21}, yet still stood. Kulik blamed a meteorite for the pits in the swamp, until a {22} came to light at the bottom of one.",
+            "Decades later, when the damage was mapped, its outline resembled a {23}. In a small model of the forest, with {24} in place of trees, explosive charges produced the same pattern."
+          ],
+          "answers": { "20": ["god"], "21": ["bark"], "22": ["stump"], "23": ["butterfly"], "24": ["matchsticks"] }
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following statements does the writer make about the object that exploded over Chelyabinsk?",
+          "options": [
+            "It was about the same size as the Tunguska object.",
+            "Its approach to the Earth was not noticed.",
+            "It was completely destroyed in the air.",
+            "It caused injuries mainly in an indirect way.",
+            "It had been pushed off course by a spacecraft."
+          ],
+          "answer": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Should English spelling be reformed?",
+      "paras": [
+        "English spelling is easily made fun of. The letters 'ough' stand for one sound in 'cough', another in 'though' and others again in 'through', 'bough' and 'thorough'. The case for reform usually opens with a list of this kind, and often it closes there too. [[27|Yet the words on the list are always the same ones]]. They are striking but not typical: most English words, the long ones above all, are built on patterns that can be learnt.",
+        "How did the oddities arise? Printing reached England in 1476, and in the two centuries that followed printers gradually settled on fixed forms for most words. Unluckily, the pronunciation of the long vowels was changing during the same period, so that many spellings record the speech of people long dead. Scholars made matters worse. They put a 'b' into 'debt' to honour its Latin ancestor, and an 's' into 'island' in the mistaken belief that it too came from Latin. [[28|All this tells us where the irregularities came from. It does not tell us that we should keep them]].",
+        "And they have a price. In 2003 Philip Seymour and his colleagues published a comparison of children learning to read in English and twelve other European languages. In most countries, pupils could read simple words accurately before the end of their first school year. Those learning in English needed more than twice as long to reach the same point. The English-speaking children, who were Scottish, had admittedly started school younger than most of the others. [[29|But the authors considered this, and found that age did not account for the gap]]. Anyone who defends the present system must admit that beginners pay for it.",
+        "Would reform remove that price? Its history is not encouraging. The one reformer who can claim a real success is the American Noah Webster, whose dictionaries of 1806 and 1828 gave his country 'color' and 'center'. He had also wanted 'tung' for 'tongue' and 'wimmen' for 'women', and these went nowhere. [[36|What survived was a handful of small changes that disturbed nobody's reading]]. They had the further advantage of appearing [[37|when Americans were eager to show that they were no longer British in anything]].",
+        "Theodore Roosevelt had no such luck. In 1906 he ordered the government's printers to adopt a list of 300 simplified words, many of which were already in use. [[38|The newspapers had not enjoyed themselves so much for years]], printing column after column of comic misspellings in the president's name. Congress voted before the end of the year to restore the old forms, and Roosevelt gave way. If a president could not change 300 words, it is hard to imagine who could change thousands.",
+        "Bolder schemes have done no better. The playwright George Bernard Shaw, who died in 1950, left money for an entirely new alphabet of at least forty letters. [[39|His will was challenged in the courts, and only a fraction of the sum was released]]; it paid for a competition and an edition of one of his plays. The Initial Teaching Alphabet, introduced in some British schools in 1961, had 44 characters and a humbler aim: children would use it for a year or two and then move on. Many did make a quick start. But [[40|when the day came to exchange it for ordinary spelling, the lead they had built up tended to melt away]], and the experiment was quietly dropped.",
+        "Such failures have, I think, a deeper cause than bad luck: English spelling does more than represent sounds. [[30|The 'g' in 'sign' is silent, but it is heard in 'signature', and it tells the reader at a glance that the two belong together]]. Write 'sign' as it is spoken and the family is broken up. For a child of six this is no comfort; for the fluent reader, who is looking for meaning, it is a real service.",
+        "Then there is the question of whose speech should be written down. A Scot sounds the 'r' in 'car' and a Londoner does not; 'bath' has one vowel in Leeds and another in Sydney. Today's spelling belongs to none of them, and so it serves them all. [[32|Reformers reply that some average pronunciation could be agreed upon, but they never say whose habits would be sacrificed to reach it]].",
+        "Nor should the past be forgotten. Within two generations of a thorough reform, everything printed before it would look foreign. Famous novels would of course be reissued. [[33|But a culture is more than its classics, and no publisher is going to reissue the letters, local newspapers and official reports of four centuries]].",
+        "[[34|German offers a useful test]]. The reform agreed there in 1996 was mild, dealing mainly with the use of one letter and the division of compound words. Hundreds of authors nevertheless signed protests, voters in one state rejected it, a leading newspaper went back to the old rules, and in 2006 some of the most disputed changes were withdrawn. All this happened in a language whose governments could at least sit round one table. English has no such table.",
+        "What, then, can be done for the beginner? [[35|A good deal, if teachers present spelling as a system with a history, and show how words are related, instead of handing out lists to be memorised]]. As for the spellings themselves, they are not sacred. [[31|Where writers begin of their own accord to prefer a shorter form, dictionaries should record it without complaint. That is how English has always changed, and it needs no committee]]."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What criticism does the writer make of reformers in the first paragraph?",
+              "options": [
+                "They fail to see the humour in English spelling.",
+                "They rely on a small number of unrepresentative examples.",
+                "They pay too much attention to long and unusual words.",
+                "They disagree about how certain words are pronounced."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 28,
+              "stem": "What point does the writer make about the origins of irregular spellings?",
+              "options": [
+                "They show that scholars understood Latin better than printers did.",
+                "They prove that early printers were careless in their work.",
+                "They are too uncertain to be of use in the debate.",
+                "They explain the irregularities but do not justify them."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 29,
+              "stem": "What does the writer say about the 2003 study of children learning to read?",
+              "options": [
+                "Its main finding is not undermined by a difference between the groups.",
+                "Its results applied to Scottish children but not to others.",
+                "It showed that children should begin school at a later age.",
+                "It tested children on words that were too simple."
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 30,
+              "stem": "The writer refers to the words 'sign' and 'signature' in order to show that",
+              "options": [
+                "silent letters are a particular problem for young children.",
+                "fluent readers pay little attention to how words are spelt.",
+                "spelling can reveal a connection which speech conceals.",
+                "the pronunciation of related words tends to grow more alike."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 31,
+              "stem": "What is the writer's view of changes to spelling in the future?",
+              "options": [
+                "They should be resisted by those who compile dictionaries.",
+                "They should be accepted when they arise naturally through use.",
+                "They should be planned by a group of experts.",
+                "They should be tried out first in schools."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 32,
+          "to": 35,
+          "mode": "YES",
+          "items": [
+            { "q": 32, "text": "Reformers have explained which speakers would have to give way over pronunciation.", "answer": "NO" },
+            { "q": 33, "text": "Republishing great works of literature would not be enough to keep the written past accessible.", "answer": "YES" },
+            { "q": 34, "text": "The 1996 reform has made it easier for German children to learn to spell.", "answer": "NOT GIVEN" },
+            { "q": 35, "text": "Learning lists of words by heart is the best way for beginners to master spelling.", "answer": "NO" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "layout": "summary",
+          "title": "Attempts to change English spelling",
+          "options": ["litigation", "secrecy", "patriotism", "transition", "modesty", "poverty", "ridicule", "logic", "indifference"],
+          "rows": [
+            "Webster's reforms lasted partly because of their {36}, and partly because they suited the {37} of Americans at the time. Roosevelt had the power to give orders to the government's printers, but his list of words was greeted with {38} in the press.",
+            "Shaw's plan for a new alphabet received much less money than he had intended, as a result of {39}. The Initial Teaching Alphabet helped many children at first, but the benefit was often lost during the {40} to normal spelling."
+          ],
+          "answers": { "36": "E", "37": "C", "38": "G", "39": "A", "40": "D" }
+        }
+      ]
+    }
+  ]
+}

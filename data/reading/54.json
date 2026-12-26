@@ -1,0 +1,249 @@
+{
+  "id": 54,
+  "skill": "reading",
+  "parts": [
+    {
+      "n": 1,
+      "topic": "The kakapo: rescuing a parrot that cannot fly",
+      "paras": [
+        "The kakapo breaks most of the rules of its family. It is a parrot, but it cannot fly; it sleeps through the day and feeds at night; and a large male, at well over two kilograms, is heavier than any other parrot alive. It is also among the longest-lived of birds, and may reach sixty years or more.",
+        "Such a creature could only have developed in New Zealand, where, apart from bats, there were no land mammals at all. Its enemies were other birds, chiefly eagles and harriers, which searched for their prey by sight. [[1|Against them the kakapo had moss-green feathers and a habit of standing perfectly still when alarmed, and it was very hard to find]]. Neither was of any use against a hunter with a good nose, for the bird gives off a strong, sweet, musty smell.",
+        "Hunters of that kind arrived with the first people. The Maori, who settled the islands some seven centuries ago, brought dogs and a species of rat with them. [[2|They ate the kakapo's meat, which was considered a delicacy, and wove its feathers into cloaks]]. [[3|By the time Europeans began to settle in large numbers, the bird had gone from much of the North Island]], though it was still plentiful in the wet and lonely forests of the south-west. The newcomers brought cats and more kinds of rat. Worst of all, in the 1880s they released stoats, [[4|in the hope that these would reduce the rabbits that were ruining the sheep farmers' pastures]].",
+        "One man tried to act in time. In 1894 Richard Henry was appointed caretaker of Resolution Island, a reserve off the south-west coast. Over the next six years, working from a small boat, he carried hundreds of kakapo and kiwi across from the mainland. The channel was thought wide enough to keep them safe. It was not. [[5|In 1900 a stoat was seen on the island; the animals had swum there]], and within a few years Henry's birds had been destroyed.",
+        "For much of the following century the kakapo was feared to be extinct, or about to be. Searches in the south-west in the 1970s found eighteen birds, every one of them male. Then, in 1977, a population that included females was discovered on Stewart Island, in the far south. [[6|There were no stoats there, but there were cats, and these were killing more than half of the adult birds each year]]. Between 1982 and 1997 all the birds that could be found on the island were taken to islands cleared of such predators, among them Codfish Island, known in Maori as Whenua Hou. By 1995 only fifty-one were left.",
+        "To increase that number was far from simple. In summer the male climbs to a ridge and digs several shallow bowls in the earth, joined by [[7|tracks]] that he keeps clear of twigs and leaves. Sitting in one of the bowls, he gives out a deep boom that may carry for several kilometres, and repeats it for up to eight hours a night. Females walk long distances to choose a mate, then raise the chicks alone. But all this happens only every two to four years. The adults live on leaves, stems and roots, whereas the young need a richer diet, and of all the plants of the southern forest it is the [[8|rimu]], a tall native tree, whose fruit matters most. In years when it bears little, the males stay silent.",
+        "It seemed obvious that extra food would help, and rangers began to leave out nuts, fruit and pellets. The birds did not breed any more often. What did change was the chicks. Well-fed mothers were found to be producing about twice as many [[9|sons]] as daughters, in a population that was already short of females. The probable explanation is that a big, strong male can father many young, so that a mother in fine condition gains by having one. The rangers did not stop the feeding but changed the rules: how much a female received now depended on her [[10|weight]], whatever her age, and the balance between the sexes was soon almost even.",
+        "Each kakapo has a [[11|transmitter]] strapped to its back, from which rangers can learn where it is, whether it has mated and when it is sitting on a nest. Eggs at risk are moved to an incubator, and artificial insemination has been used. Even so, more than half of all eggs fail to hatch, a result, at least in part, of inbreeding. A project begun in 2015 has therefore read the complete DNA of every kakapo then living, which helps managers to decide which birds should be kept together. Genetic work also brought a surprise. The Stewart Island birds, cut off for thousands of years, turned out to carry fewer harmful [[12|mutations]] than the vanished population of the mainland.",
+        "In 2019 a heavy crop of fruit led to the best season recorded until then, with more than seventy chicks surviving. It was also a warning: a [[13|fungus]] infected the lungs of twenty-one birds on Whenua Hou and killed nine. Space is now a difficulty as well. In 2023 ten males were taken to a fenced sanctuary on the North Island, the first kakapo to live on the mainland for almost forty years, but several climbed out, one of them probably by way of a fallen tree, and had to be sent back to the islands. In 2026, all the same, the total passed three hundred."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "from": 1,
+          "to": 6,
+          "mode": "TRUE",
+          "items": [
+            { "q": 1, "text": "The kakapo was well protected against the creatures that originally hunted it.", "answer": "TRUE" },
+            { "q": 2, "text": "The Maori valued the kakapo's feathers more highly than its meat.", "answer": "NOT GIVEN" },
+            { "q": 3, "text": "When large-scale European settlement began, kakapo were still common throughout New Zealand.", "answer": "FALSE" },
+            { "q": 4, "text": "Stoats were brought to New Zealand to control an animal that was harming agriculture.", "answer": "TRUE" },
+            { "q": 5, "text": "Stoats were carried to Resolution Island by boat.", "answer": "FALSE" },
+            { "q": 6, "text": "The cats on Stewart Island had been introduced to deal with rats.", "answer": "NOT GIVEN" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 13,
+          "layout": "notes",
+          "title": "Saving the kakapo",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "# Breeding",
+            "- on high ground, each male makes a group of hollows with {7} running from one to another",
+            "- his calls can be heard far away",
+            "- nesting takes place only in years when one kind of tree, the {8}, bears a large crop of fruit",
+            "# Extra food",
+            "- did not lead to more frequent breeding",
+            "- unwanted effect: mothers in good condition had too many {9} when females were already scarce",
+            "- solution: the amount of food for each female was decided by her {10}",
+            "# Science",
+            "- a {11} worn by every bird tells rangers about its movements and nesting",
+            "- DNA studies: damaging {12} were less common in Stewart Island birds than in those of the mainland",
+            "# Recent events",
+            "- 2019: many chicks survived, but a {13} caused lung disease on Whenua Hou",
+            "- 2023: a trial began at a mainland sanctuary"
+          ],
+          "answers": { "7": ["tracks"], "8": ["rimu"], "9": ["sons"], "10": ["weight"], "11": ["transmitter"], "12": ["mutations"], "13": ["fungus"] }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "topic": "The return of the tall timber building",
+      "letters": true,
+      "paras": [
+        "In 1666 a fire that began in a baker's shop destroyed most of the old city of London, and the law under which it was rebuilt required outer walls to be of brick or stone. Other cities learned the same lesson from disasters of their own, and by the twentieth century building regulations in most industrial countries confined wood to houses of a few storeys. Only in the last thirty years has that rule begun to be questioned.",
+        "Tall timber is not a new idea. The five-storey pagoda of the Horyu-ji temple in Japan, 32 metres high, has stood for some thirteen centuries in a land of earthquakes, helped by joints loose enough to let the building flex. In Norway a number of wooden 'stave churches' survive from the Middle Ages. [[16|Their builders raised the upright posts off the damp ground, on beams laid over a base of stone, and the outside was coated again and again with tar]].",
+        "What has made height possible again is a new material. Cross-laminated timber, or CLT, was developed in the 1990s, mainly in Austria and Germany. Wood is strong along the [[18|grain]] but weak across it, and it is across it, too, that wood swells and shrinks as the weather changes. In CLT, planks are laid side by side to form a sheet, and further sheets are glued on top, each turned at right angles to the one below, so that the strength of one makes up for the weakness of the next. The result is a stiff panel as large as a wall, cut by computer-guided machines, with the openings for doors and windows already in it.",
+        "The building that drew the world's attention to CLT was the Stadthaus, a nine-storey block of flats completed in Murray Grove, London, in 2009. Above a ground floor of concrete, everything that bears a load is timber: walls, floors, stairs, even the lift shaft. The panels were lifted straight into position, where four [[19|carpenters]] with electric screwdrivers put up the entire timber structure in twenty-seven working days. A visitor, however, would hardly guess what the block is made of, because the panels were covered with [[20|plasterboard]] inside and with grey and white cladding outside.",
+        "The first question concerns fire. A thin stick burns eagerly, but a thick beam does not. Its surface turns to [[21|charcoal]], which keeps heat and oxygen from the sound wood beneath, and the process advances at a slow and predictable rate. Designers can therefore make each part thicker than its load demands and allow for the loss. [[15|Steel, which does not burn, gives less warning: left unprotected in a fierce fire, it rapidly loses its strength and bends]]. The comparison is not wholly in timber's favour, however. In some experiments with large areas of exposed CLT, heat weakened the [[22|adhesive]], the burnt layers dropped off, and the fire, supplied with fresh wood, grew again.",
+        "The next question is how high timber can go. Mjøstårnet, an eighteen-storey tower beside a Norwegian lake, reached 85 metres in 2019 and held the record until 2022, when a slightly taller one was finished in Milwaukee, in the United States. Wood weighs about a fifth as much as concrete, which allows smaller foundations but creates a problem at the top, where wind makes a light building sway. [[23|The movement is no danger to the structure, but it can make the occupants feel distinctly unwell]]. In Mjøstårnet the floors of the upper storeys were therefore made of concrete, simply for the sake of its weight. The Milwaukee tower has concrete lift shafts and stands on a concrete base. [[24|Nearly all of the tallest 'timber' buildings are, on inspection, mixtures of this kind]].",
+        "The strongest argument for them is carbon. The manufacture of cement and steel is responsible for a large share of the world's emissions, whereas a tree takes carbon dioxide out of the air, and about half of the dry weight of its wood is carbon. A timber tower is, on this view, a store. But the forest must be replanted, and new trees need decades to take up what was removed. [[25|Much of a felled tree, moreover, goes into branches, bark and offcuts that never reach a building, and these are soon burnt or left to rot, giving up what they held]]. [[26|Then there is the question of what happens when the building comes down: if its panels are burnt or buried, the gain may prove to have been only a delay]]. Panels that are screwed together can in principle be taken apart and used again, but few such buildings are old enough for anyone to have tried.",
+        "There are other obstacles. A panel that is soaked during construction, or by a leaking pipe years afterwards, may rot unseen, and insurers are wary. In Britain the climate changed abruptly after the fire at Grenfell Tower in 2017, in which seventy-two people died. [[14|The tower was a concrete one, and the flames had spread through plastic in its cladding, but the ban that followed in England covered almost all combustible material in the outer walls of tall residential blocks]], structural timber included. A second Stadthaus could not now be built in the same way. [[17|Across the Atlantic the movement has been in the other direction: since 2021 the model code on which American states base their rules has allowed timber buildings of up to eighteen storeys]], far above the old limit."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "style": "paragraphs",
+          "from": 14,
+          "to": 17,
+          "reuse": true,
+          "items": [
+            { "q": 14, "text": "a reference to a restriction prompted by a disaster in a building that was not made of wood", "answer": "H" },
+            { "q": 15, "text": "a contrast between the ways in which two materials behave at high temperatures", "answer": "E" },
+            { "q": 16, "text": "a description of how some very old buildings were protected against decay", "answer": "B" },
+            { "q": 17, "text": "an example of regulations that have become less strict", "answer": "H" }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 18,
+          "to": 22,
+          "layout": "summary",
+          "title": "Building with cross-laminated timber",
+          "limit": "ONE WORD ONLY",
+          "rows": [
+            "Cross-laminated timber (CLT) is built up in layers, each set in a different direction from the last. This overcomes a natural fault of wood, which is strong in one direction but weak across the {18}. The best-known early example of its use is the Stadthaus in London, where it took a small team of {19} less than thirty working days to erect the timber structure, although inside the flats the panels cannot be seen, as they lie behind {20}.",
+            "In a fire, the inner part of a thick beam is protected by the {21} that forms on the surface. Experiments with CLT, however, have shown that if heat causes the {22} between its layers to fail, fresh timber may be exposed to the flames."
+          ],
+          "answers": { "18": ["grain"], "19": ["carpenters"], "20": ["plasterboard"], "21": ["charcoal"], "22": ["adhesive"] }
+        },
+        {
+          "type": "multi",
+          "from": 23,
+          "to": 24,
+          "stem": "Which TWO of the following statements are made about the tallest timber buildings?",
+          "options": [
+            "They require larger foundations than concrete buildings do.",
+            "Their movement in the wind may be unpleasant for the people inside.",
+            "The highest of them is to be found in Norway.",
+            "Concrete is used in their upper floors as a protection against fire.",
+            "Very few of them are made of timber alone."
+          ],
+          "answer": ["B", "E"]
+        },
+        {
+          "type": "multi",
+          "from": 25,
+          "to": 26,
+          "stem": "Which TWO of the following points does the writer make about timber buildings and carbon?",
+          "options": [
+            "The long-term benefit depends on what is done with the timber after use.",
+            "Newly planted trees quickly make up for those that have been cut down.",
+            "The emissions caused by making cement have been exaggerated.",
+            "Part of the carbon in a harvested tree is released before long.",
+            "Panels from many old timber buildings have already been reused."
+          ],
+          "answer": ["A", "D"]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topic": "Is geography destiny?",
+      "paras": [
+        "Why did some societies grow rich and powerful and others not? Of all the answers offered, geography is among the oldest, and the most likely to start a quarrel. It has been used to excuse conquest, and it seems to tell nations that their fate was settled before they were born. [[27|These are good reasons for handling the idea with care. They are not reasons for refusing to look at the evidence]].",
+        "In 'The Spirit of the Laws' (1748) the French philosopher Montesquieu argued that cold air made people vigorous and brave, while heat made them idle and timid. He even froze part of a sheep's tongue, as an experiment, and studied it through a lens. The ideal climate, predictably, turned out to be close to his own. [[28|Yet Montesquieu did not think that climate must have the last word. Good lawmakers, he wrote, were those who resisted its effects, and in this he was wiser than many who came after him]].",
+        "One of these was Ellsworth Huntington of Yale University. In 'Civilization and Climate' (1915) he claimed that human energy was greatest where temperatures were moderate and the weather changeable, and printed two maps to prove it, one of climate and one of civilisation. They matched well. But the second had been drawn from the opinions of scholars whom Huntington had written to, most of them from Europe and North America. [[29|They had, in effect, been invited to award marks for resembling themselves]]. Such work gave comfort to believers in empire, and when it fell into disgrace the damage was wide. [[32|For decades, few geographers cared to ask at all how the environment might have shaped history]].",
+        "It was an outsider, the physiologist Jared Diamond, who reopened the subject with 'Guns, Germs, and Steel' in 1997. [[30|He began by dismissing the notion that some peoples were cleverer than others; what differed, he argued, was what they had been given to work with]]. Few wild species can be domesticated. The Middle East possessed wheat, barley, sheep and goats. Of the fourteen large mammals widely farmed, thirteen came from Eurasia, one from South America, and none from Africa south of the Sahara.",
+        "The shape of the continents did the rest. Eurasia stretches from east to west, so that a crop could travel thousands of kilometres and still find familiar days and seasons. [[33|The Americas run from north to south, and maize, first grown in Mexico, needed thousands of years to adapt itself to the lands that lie towards Canada]]. Where farming flourished, populations became dense, and with them came writing, metal tools and armies. Peoples who had long lived beside their animals had also acquired some resistance to infections that would later kill far more Native Americans than any gun.",
+        "Historians complained that in a story covering thirteen thousand years human decisions had disappeared. Few were persuaded that Europe, rather than China, came to dominate the world because a broken coastline had kept it divided into rival states. [[31|Here the critics have a case. A theory that tells us why the ships of 1492 crossed the Atlantic from east to west, and not the other way, cannot tell us why they were Spanish]]. Some geographers went further and accused Diamond of bringing back Huntington in modern dress. [[36|That charge will not stand. Huntington set out to rank the peoples of the world; Diamond, to show that there was no basis for doing so]].",
+        "A more serious challenge came from economics. In 2002 Daron Acemoglu, Simon Johnson and James Robinson described a 'reversal of fortune'. Among the lands colonised by Europeans, those most prosperous in 1500, such as Mexico, Peru and India, are now generally poorer than those then thinly peopled, such as Canada and Australia. Since geography had not changed, their answer was institutions. [[34|Where the colonists found riches and a large labour force, they set up a system for extracting both, to the profit of a small elite]]; where they found neither, they worked the land themselves, and demanded secure property and a voice in government. Acemoglu and Robinson later added a smaller example. [[35|The town of Nogales is cut in two by the frontier between Mexico and the United States. The two halves share the same desert and the same air, yet incomes to the north of the fence are about three times those to the south]].",
+        "It is a powerful argument, but why did Europeans settle in one place and merely plunder another? [[37|Part of the answer is malaria and yellow fever, which made much of the tropics deadly to newcomers; another part is soil and climate, which suited sugar and the slave plantation in the Caribbean, and wheat and the family farm further north]]. Institutions, in short, have roots in the ground. As for the two Koreas, one people with utterly different fortunes since 1945, [[38|their case shows that institutions can outweigh everything else. It does not show that they always do]].",
+        "Geography, then, sets the range of what is possible, and people, through their institutions, choose within it. The range itself can shift: North Sea oil meant nothing to the Vikings. [[39|Singapore, hot, tiny and almost without natural resources, made its fortune from a position on a busy strait]], but only after its government had decided to exploit it. Nor is this a counsel of despair. [[40|A country that understands how far disease, or distance from the sea, is holding it back can set about reducing the handicap. One that is told such things are irrelevant is left to conclude that the fault lies in its own people]]."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 27,
+          "to": 31,
+          "items": [
+            {
+              "q": 27,
+              "stem": "What point does the writer make about geographical explanations in the first paragraph?",
+              "options": [
+                "They are accepted more readily by wealthy nations than by poor ones.",
+                "They have only recently begun to cause disagreement.",
+                "They deserve to be examined in spite of the objections to them.",
+                "They have been replaced by better answers to the same question."
+              ],
+              "answer": "C"
+            },
+            {
+              "q": 28,
+              "stem": "What does the writer find to praise in Montesquieu?",
+              "options": [
+                "his belief that the influence of climate could be opposed",
+                "his use of an experiment to test what he believed",
+                "his fairness in judging climates different from his own",
+                "his understanding of how cold affects the human body"
+              ],
+              "answer": "A"
+            },
+            {
+              "q": 29,
+              "stem": "What does the writer suggest about Huntington's two maps?",
+              "options": [
+                "They agreed less closely than Huntington claimed.",
+                "The information about climate was out of date.",
+                "They were based on the replies of too few scholars.",
+                "One of them reflected the bias of the people consulted."
+              ],
+              "answer": "D"
+            },
+            {
+              "q": 30,
+              "stem": "According to the fourth paragraph, Diamond believed that societies developed differently because",
+              "options": [
+                "some had started to farm animals before they grew crops.",
+                "they did not all have the same natural resources.",
+                "some made better use than others of similar species.",
+                "they differed in their capacity to solve problems."
+              ],
+              "answer": "B"
+            },
+            {
+              "q": 31,
+              "stem": "What is the writer's view of the historians' criticism of Diamond?",
+              "options": [
+                "It is based on a misunderstanding of the period he covers.",
+                "It ignores what he says about the divisions within Europe.",
+                "It is justified, since his theory cannot account for particular events.",
+                "It would be stronger if it offered another explanation of European power."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "style": "endings",
+          "from": 32,
+          "to": 35,
+          "options": [
+            "held back the spread of a useful plant.",
+            "split a continent into competing states.",
+            "led to very different living standards in identical surroundings.",
+            "discouraged experts from investigating a whole field.",
+            "gave some peoples a degree of protection against illness.",
+            "encouraged forms of rule that benefited only a few."
+          ],
+          "items": [
+            { "q": 32, "text": "The bad reputation of Huntington's work", "answer": "D" },
+            { "q": 33, "text": "The direction in which the Americas extend", "answer": "A" },
+            { "q": 34, "text": "The existing wealth of certain colonised lands", "answer": "F" },
+            { "q": 35, "text": "The border that runs through Nogales", "answer": "C" }
+          ]
+        },
+        {
+          "type": "tfng",
+          "from": 36,
+          "to": 40,
+          "mode": "YES",
+          "items": [
+            { "q": 36, "text": "It is fair to regard Diamond's book as a new version of Huntington's ideas.", "answer": "NO" },
+            {
+              "q": 37,
+              "text": "Natural conditions influenced the kinds of institution that Europeans established in their colonies.",
+              "answer": "YES"
+            },
+            { "q": 38, "text": "The case of Korea proves that institutions are always more important than geography.", "answer": "NO" },
+            { "q": 39, "text": "Other tropical countries would have become rich if they had followed Singapore's policies.", "answer": "NOT GIVEN" },
+            { "q": 40, "text": "Recognising the disadvantages of its geography can help a country to make progress.", "answer": "YES" }
+          ]
+        }
+      ]
+    }
+  ]
+}

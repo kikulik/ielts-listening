@@ -1,6 +1,6 @@
 # IELTS Listening and Reading Practice
 
-Sixty IELTS Listening practice tests with recordings, and fifty Academic Reading tests, made for one
+Sixty IELTS Listening practice tests with recordings, and sixty Academic Reading tests, made for one
 learner preparing for the exam. Both must be like the Cambridge IELTS tests. README.md describes
 the files and commands; docs/AUTHORING.md is the guide to writing listening tests and the speech
 rules; docs/AUTHORING-READING.md is the guide to writing reading tests.
